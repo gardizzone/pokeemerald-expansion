@@ -877,7 +877,32 @@
 #define TRAINER_GALACTIC_JUBILIFE_1     TRAINER_GRUNT_PETALBURG_WOODS
 #define TRAINER_GALACTIC_JUBILIFE_2     TRAINER_GRUNT_RUSTURF_TUNNEL
 
-#define TRAINERS_COUNT_EMERALD     855
+// Kanto characters and Team Rocket
+#define TRAINER_KANTO_GRUNT_MINE_1          855
+#define TRAINER_KANTO_GRUNT_MINE_2          856
+#define TRAINER_KANTO_GRUNT_R205_1          857
+#define TRAINER_KANTO_GRUNT_R205_2          858
+#define TRAINER_KANTO_ARIANA_1              859
+#define TRAINER_KANTO_BLUE_1                860
+#define TRAINER_KANTO_PROTON_1              861
+#define TRAINER_KANTO_GRUNT_VEIL_1          862
+#define TRAINER_KANTO_PETREL_1              863
+#define TRAINER_KANTO_GRUNT_MARSH_1         864
+#define TRAINER_KANTO_GRUNT_MARSH_2         865
+#define TRAINER_KANTO_ARIANA_2              866
+#define TRAINER_KANTO_LANCE_1               867
+#define TRAINER_KANTO_LANCE_2               868
+#define TRAINER_KANTO_BLUE_2                869
+#define TRAINER_KANTO_BLUE_3                870
+#define TRAINER_KANTO_PETREL_2              871
+#define TRAINER_KANTO_PROTON_2              872
+#define TRAINER_KANTO_ARIANA_3              873
+#define TRAINER_KANTO_ARCHER_1              874
+#define TRAINER_KANTO_GIOVANNI_1            875
+#define TRAINER_KANTO_RED                   876
+// End of the Kanto list
+
+#define TRAINERS_COUNT_EMERALD     877
 #define MAX_TRAINERS_COUNT_EMERALD 960
 
 #if IS_FRLG

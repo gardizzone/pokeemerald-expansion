@@ -39,6 +39,76 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "VeilstoneCity_GalacticWarehouse_EventScript_SNLooker",
       "flag": "FLAG_SN_HIDE_WH_IN_LOOKER"
+    },
+    {
+      "local_id": "LOCALID_KANTO_WH_FAKE",
+      "graphics_id": "OBJ_EVENT_GFX_KANTO_LANCE",
+      "x": 9,
+      "y": 6,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 1,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "0x0",
+      "flag": "FLAG_SN_HIDE_K_FAKE_LANCE"
+    },
+    {
+      "local_id": "LOCALID_KANTO_WH_PETREL",
+      "graphics_id": "OBJ_EVENT_GFX_KANTO_PETREL",
+      "x": 9,
+      "y": 6,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 1,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "0x0",
+      "flag": "FLAG_SN_HIDE_KANTO_ACTORS"
+    },
+    {
+      "local_id": "LOCALID_KANTO_WH_GRUNT1",
+      "graphics_id": "OBJ_EVENT_GFX_KANTO_ROCKET_M",
+      "x": 14,
+      "y": 4,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 1,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "0x0",
+      "flag": "FLAG_SN_HIDE_KANTO_ACTORS"
+    },
+    {
+      "local_id": "LOCALID_KANTO_WH_GRUNT2",
+      "graphics_id": "OBJ_EVENT_GFX_KANTO_ROCKET_F",
+      "x": 13,
+      "y": 4,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 1,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "0x0",
+      "flag": "FLAG_SN_HIDE_KANTO_ACTORS"
+    },
+    {
+      "local_id": "LOCALID_KANTO_WH_LANCE",
+      "graphics_id": "OBJ_EVENT_GFX_KANTO_LANCE",
+      "x": 9,
+      "y": 10,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
+      "movement_range_x": 1,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "0x0",
+      "flag": "FLAG_SN_HIDE_KANTO_ACTORS"
     }
   ],
   "warp_events": [
@@ -73,6 +143,141 @@
       "var": "VAR_TEMP_F",
       "var_value": "0",
       "script": "VeilstoneCity_GalacticWarehouse_EventScript_SNBackDoor"
+    },
+    {
+      "type": "trigger",
+      "x": 2,
+      "y": 9,
+      "elevation": 3,
+      "var": "VAR_SN_K_VEILSTONE",
+      "var_value": "0",
+      "script": "VeilstoneCity_GalacticWarehouse_EventScript_KPetrel"
+    },
+    {
+      "type": "trigger",
+      "x": 3,
+      "y": 9,
+      "elevation": 3,
+      "var": "VAR_SN_K_VEILSTONE",
+      "var_value": "0",
+      "script": "VeilstoneCity_GalacticWarehouse_EventScript_KPetrel"
+    },
+    {
+      "type": "trigger",
+      "x": 4,
+      "y": 9,
+      "elevation": 3,
+      "var": "VAR_SN_K_VEILSTONE",
+      "var_value": "0",
+      "script": "VeilstoneCity_GalacticWarehouse_EventScript_KPetrel"
+    },
+    {
+      "type": "trigger",
+      "x": 5,
+      "y": 9,
+      "elevation": 3,
+      "var": "VAR_SN_K_VEILSTONE",
+      "var_value": "0",
+      "script": "VeilstoneCity_GalacticWarehouse_EventScript_KPetrel"
+    },
+    {
+      "type": "trigger",
+      "x": 6,
+      "y": 9,
+      "elevation": 3,
+      "var": "VAR_SN_K_VEILSTONE",
+      "var_value": "0",
+      "script": "VeilstoneCity_GalacticWarehouse_EventScript_KPetrel"
+    },
+    {
+      "type": "trigger",
+      "x": 7,
+      "y": 9,
+      "elevation": 3,
+      "var": "VAR_SN_K_VEILSTONE",
+      "var_value": "0",
+      "script": "VeilstoneCity_GalacticWarehouse_EventScript_KPetrel"
+    },
+    {
+      "type": "trigger",
+      "x": 8,
+      "y": 9,
+      "elevation": 3,
+      "var": "VAR_SN_K_VEILSTONE",
+      "var_value": "0",
+      "script": "VeilstoneCity_GalacticWarehouse_EventScript_KPetrel"
+    },
+    {
+      "type": "trigger",
+      "x": 9,
+      "y": 9,
+      "elevation": 3,
+      "var": "VAR_SN_K_VEILSTONE",
+      "var_value": "0",
+      "script": "VeilstoneCity_GalacticWarehouse_EventScript_KPetrel"
+    },
+    {
+      "type": "trigger",
+      "x": 10,
+      "y": 9,
+      "elevation": 3,
+      "var": "VAR_SN_K_VEILSTONE",
+      "var_value": "0",
+      "script": "VeilstoneCity_GalacticWarehouse_EventScript_KPetrel"
+    },
+    {
+      "type": "trigger",
+      "x": 11,
+      "y": 9,
+      "elevation": 3,
+      "var": "VAR_SN_K_VEILSTONE",
+      "var_value": "0",
+      "script": "VeilstoneCity_GalacticWarehouse_EventScript_KPetrel"
+    },
+    {
+      "type": "trigger",
+      "x": 12,
+      "y": 9,
+      "elevation": 3,
+      "var": "VAR_SN_K_VEILSTONE",
+      "var_value": "0",
+      "script": "VeilstoneCity_GalacticWarehouse_EventScript_KPetrel"
+    },
+    {
+      "type": "trigger",
+      "x": 13,
+      "y": 9,
+      "elevation": 3,
+      "var": "VAR_SN_K_VEILSTONE",
+      "var_value": "0",
+      "script": "VeilstoneCity_GalacticWarehouse_EventScript_KPetrel"
+    },
+    {
+      "type": "trigger",
+      "x": 14,
+      "y": 9,
+      "elevation": 3,
+      "var": "VAR_SN_K_VEILSTONE",
+      "var_value": "0",
+      "script": "VeilstoneCity_GalacticWarehouse_EventScript_KPetrel"
+    },
+    {
+      "type": "trigger",
+      "x": 15,
+      "y": 9,
+      "elevation": 3,
+      "var": "VAR_SN_K_VEILSTONE",
+      "var_value": "0",
+      "script": "VeilstoneCity_GalacticWarehouse_EventScript_KPetrel"
+    },
+    {
+      "type": "trigger",
+      "x": 16,
+      "y": 9,
+      "elevation": 3,
+      "var": "VAR_SN_K_VEILSTONE",
+      "var_value": "0",
+      "script": "VeilstoneCity_GalacticWarehouse_EventScript_KPetrel"
     }
   ],
   "bg_events": []

@@ -27,6 +27,7 @@ void SinnohPartyMaxRibbons(void);
 void SinnohSpaTreatment(void);
 void SinnohUnownFormsCount(void);
 void SinnohCountAllMons(void);
+void SinnohGiratinaAltered(void);
 enum TrainerPicID SinnohTutorialBackPic(void);
 void SinnohLoadCounterpartMon(void);
 void SinnohStartCatchTutorial(void);

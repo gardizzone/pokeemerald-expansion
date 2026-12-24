@@ -1603,8 +1603,8 @@
 #define FLAG_DAILY_SN_BG_MIRA                       (DAILY_FLAGS_START + 0x1D) // Proyecto Sinnoh: Batallódromo
 #define FLAG_DAILY_SN_TROPHY                        (DAILY_FLAGS_START + 0x1E) // Proyecto Sinnoh: Jardín Trofeo
 #define FLAG_DAILY_SN_SWARM                         (DAILY_FLAGS_START + 0x1F) // Proyecto Sinnoh: enjambre del día
-#define FLAG_UNUSED_0x940                           (DAILY_FLAGS_START + 0x20) // Unused Flag
-#define FLAG_UNUSED_0x941                           (DAILY_FLAGS_START + 0x21) // Unused Flag
+#define FLAG_DAILY_SN_K_BLUE                        (DAILY_FLAGS_START + 0x20) // Kanto rematch of the day
+#define FLAG_DAILY_SN_K_LANCE                       (DAILY_FLAGS_START + 0x21) // Kanto rematch of the day
 #define FLAG_UNUSED_0x942                           (DAILY_FLAGS_START + 0x22) // Unused Flag
 #define FLAG_UNUSED_0x943                           (DAILY_FLAGS_START + 0x23) // Unused Flag
 #define FLAG_UNUSED_0x944                           (DAILY_FLAGS_START + 0x24) // Unused Flag
@@ -1745,6 +1745,28 @@
 #define FLAG_SN_R218_SCIENTIST_DONE                         (SINNOH_FLAGS_START + 0x65)
 #define FLAG_SN_HIDE_R224_MARLEY                            (SINNOH_FLAGS_START + 0x66)
 #define FLAG_SN_STARK_BUCK_MET                              (SINNOH_FLAGS_START + 0x67)
+#define FLAG_SN_HIDE_KANTO_ACTORS                           (SINNOH_FLAGS_START + 0x68)
+#define FLAG_SN_HIDE_K_MINE_GRUNTS                          (SINNOH_FLAGS_START + 0x69)
+#define FLAG_SN_HIDE_K_R205_GRUNTS                          (SINNOH_FLAGS_START + 0x6A)
+#define FLAG_SN_HIDE_K_ETERNA_ARIANA                        (SINNOH_FLAGS_START + 0x6B)
+#define FLAG_SN_HIDE_K_HEARTHOME                            (SINNOH_FLAGS_START + 0x6C)
+#define FLAG_SN_HIDE_K_TOWER                                (SINNOH_FLAGS_START + 0x6D)
+#define FLAG_SN_HIDE_K_FAKE_LANCE                           (SINNOH_FLAGS_START + 0x6E)
+#define FLAG_SN_HIDE_K_GC_PETREL                            (SINNOH_FLAGS_START + 0x6F)
+#define FLAG_SN_HIDE_K_MARSH                                (SINNOH_FLAGS_START + 0x70)
+#define FLAG_SN_HIDE_K_R217                                 (SINNOH_FLAGS_START + 0x71)
+#define FLAG_SN_K_DW_UXIE                                   (SINNOH_FLAGS_START + 0x72)
+#define FLAG_SN_K_DW_AZELF                                  (SINNOH_FLAGS_START + 0x73)
+#define FLAG_SN_K_DW_MESPRIT                                (SINNOH_FLAGS_START + 0x74)
+#define FLAG_SN_HIDE_K_DW_GIRATINA                          (SINNOH_FLAGS_START + 0x75)
+#define FLAG_SN_HIDE_K_SP_CYNTHIA                           (SINNOH_FLAGS_START + 0x76)
+#define FLAG_SN_HIDE_K_DW_CYRUS                             (SINNOH_FLAGS_START + 0x77)
+#define FLAG_SN_HIDE_K_LH_LANCE                             (SINNOH_FLAGS_START + 0x78)
+#define FLAG_SN_HIDE_K_FA_BLUE                              (SINNOH_FLAGS_START + 0x79)
+#define FLAG_SN_HIDE_K_SP_RED                               (SINNOH_FLAGS_START + 0x7A)
+#define FLAG_SN_HIDE_K_STARK_FAKE                           (SINNOH_FLAGS_START + 0x7B)
+#define FLAG_SN_HIDE_K_STARK_PROTON                         (SINNOH_FLAGS_START + 0x7C)
+#define FLAG_SN_K_RED_BEATEN                                (SINNOH_FLAGS_START + 0x7D)
 // Add new flags here, up to SINNOH_FLAGS_END
 #define SINNOH_FLAGS_END                            (SINNOH_FLAGS_START + 255)
 

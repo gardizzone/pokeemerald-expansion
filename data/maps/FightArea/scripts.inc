@@ -378,3 +378,77 @@ FightArea_EventScript_SNMulti_K1:
 	.string "Area or Stark Mountain.\p"
 	.string "You should come up there. You’ll get\n"
 	.string "toughened up for sure!$"
+
+@ Kanto scene: Blue
+
+FightArea_EventScript_KBlue::
+	lockall
+	sn_playerface LOCALID_KANTO_FA_BLUE
+	waitmovement 0
+	goto_if_set FLAG_DAILY_SN_K_BLUE, FightArea_EventScript_KBlueDone
+	msgbox FightArea_Text_KBlue1, MSGBOX_DEFAULT
+	msgbox FightArea_Text_KBlue2, MSGBOX_YESNO
+	closemessage
+	goto_if_eq VAR_RESULT, NO, FightArea_EventScript_KBlueNo
+	closemessage
+	trainerbattle_no_intro TRAINER_KANTO_BLUE_3, FightArea_Text_KBlue3
+	setflag FLAG_DAILY_SN_K_BLUE
+
+FightArea_EventScript_KBlueDone::
+	goto_if_set FLAG_SN_HIDE_K_SP_RED, FightArea_EventScript_KBlueAfterRed
+	msgbox FightArea_Text_KBlue4, MSGBOX_DEFAULT
+	closemessage
+	goto FightArea_EventScript_KBlueEnd
+
+FightArea_EventScript_KBlueAfterRed::
+	msgbox FightArea_Text_KBlue5, MSGBOX_DEFAULT
+	msgbox FightArea_Text_KBlue6, MSGBOX_DEFAULT
+
+FightArea_EventScript_KBlueEnd::
+	msgbox FightArea_Text_KBlue7, MSGBOX_DEFAULT
+	releaseall
+	closemessage
+	end
+
+FightArea_EventScript_KBlueNo::
+	msgbox FightArea_Text_KBlue8, MSGBOX_DEFAULT
+	releaseall
+	closemessage
+	end
+
+FightArea_Text_KBlue1:
+	.string "Blue: Hey, Champ! I’ve been warming up\n"
+	.string "on the locals. They’re not bad, but\p"
+	.string "they’re not you.$"
+
+FightArea_Text_KBlue2:
+	.string "Blue: So? Ready to give me my rematch?$"
+
+FightArea_Text_KBlue3:
+	.string "Blue: Aargh! So close! ...Okay, not that\n"
+	.string "close.$"
+
+FightArea_Text_KBlue4:
+	.string "Blue: Have you been up Mt. Coronet yet?\n"
+	.string "To the very top, where the pillars are?\p"
+	.string "If he’s there, don’t expect a chat.$"
+
+FightArea_Text_KBlue5:
+	.string "Blue: So you beat him, too. Hah! I knew\n"
+	.string "it. Did he say anything? No? ...Yeah.\p"
+	.string "That’s him, all right.$"
+
+FightArea_Text_KBlue6:
+	.string "He never stays away for long. If you\n"
+	.string "defend your title at the League, I bet\p"
+	.string "he’ll come back up there to see how\n"
+	.string "you’re doing.$"
+
+FightArea_Text_KBlue7:
+	.string "Come back tomorrow and I’ll battle you\n"
+	.string "again. Smell ya later!$"
+
+FightArea_Text_KBlue8:
+	.string "Blue: Scared? You? Go on, get your team\n"
+	.string "ready. I’ve got all day.$"
+@ End of scene: Blue

@@ -25,6 +25,21 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "GalacticHQ_4F_EventScript_SNCyrus",
+      "flag": "FLAG_SN_HIDE_HQ_CYRUS",
+      "local_id": "LOCALID_KANTO_HQ_CYRUS"
+    },
+    {
+      "local_id": "LOCALID_KANTO_HQ_ARCHER",
+      "graphics_id": "OBJ_EVENT_GFX_KANTO_ARCHER",
+      "x": 10,
+      "y": 8,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 1,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "GalacticHQ_4F_EventScript_KArcherTalk",
       "flag": "FLAG_SN_HIDE_HQ_CYRUS"
     }
   ],

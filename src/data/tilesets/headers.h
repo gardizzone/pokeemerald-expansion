@@ -1817,3 +1817,114 @@ const struct Tileset gTileset_OreburghMuseum =
     .metatileAttributes = gMetatileAttributes_OreburghMuseum,
     .callback = NULL,
 };
+
+// The Distortion World, drawn for this game
+const struct Tileset gTileset_DistortionWorld =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_DistortionWorld,
+    .palettes = gTilesetPalettes_DistortionWorld,
+    .metatiles = gMetatiles_DistortionWorld,
+    .metatileAttributes = gMetatileAttributes_DistortionWorld,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_HnsCave =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_HnsCave,
+    .palettes = gTilesetPalettes_HnsCave,
+    .metatiles = gMetatiles_HnsCave,
+    .metatileAttributes = gMetatileAttributes_HnsCave,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_HnsCaveGray =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_HnsCaveGray,
+    .palettes = gTilesetPalettes_HnsCaveGray,
+    .metatiles = gMetatiles_HnsCaveGray,
+    .metatileAttributes = gMetatileAttributes_HnsCaveGray,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_HnsCaveGreen =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_HnsCaveGreen,
+    .palettes = gTilesetPalettes_HnsCaveGreen,
+    .metatiles = gMetatiles_HnsCaveGreen,
+    .metatileAttributes = gMetatileAttributes_HnsCaveGreen,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_HnsCaveSandy =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_HnsCaveSandy,
+    .palettes = gTilesetPalettes_HnsCaveSandy,
+    .metatiles = gMetatiles_HnsCaveSandy,
+    .metatileAttributes = gMetatileAttributes_HnsCaveSandy,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_HnsCaveIce =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_HnsCaveIce,
+    .palettes = gTilesetPalettes_HnsCaveIce,
+    .metatiles = gMetatiles_HnsCaveIce,
+    .metatileAttributes = gMetatileAttributes_HnsCaveIce,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_HnsCaveLava =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_HnsCave,
+    .palettes = gTilesetPalettes_HnsCaveLava,
+    .metatiles = gMetatiles_HnsCave,
+    .metatileAttributes = gMetatileAttributes_HnsCave,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_HnsCaveDark =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_HnsCaveGray,
+    .palettes = gTilesetPalettes_HnsCaveDark,
+    .metatiles = gMetatiles_HnsCaveGray,
+    .metatileAttributes = gMetatileAttributes_HnsCaveGray,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_HnsLeague =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_HnsLeague,
+    .palettes = gTilesetPalettes_HnsLeague,
+    .metatiles = gMetatiles_HnsLeague,
+    .metatileAttributes = gMetatileAttributes_HnsLeague,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_HnsChampion =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_HnsChampion,
+    .palettes = gTilesetPalettes_HnsChampion,
+    .metatiles = gMetatiles_HnsChampion,
+    .metatileAttributes = gMetatileAttributes_HnsChampion,
+    .callback = NULL,
+};

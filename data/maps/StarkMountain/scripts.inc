@@ -218,3 +218,84 @@ StarkMountain_EventScript_SNFarewell_T6:
 StarkMountain_OnFrameSN:
 	map_script_2 VAR_TEMP_E, 0, StarkMountain_EventScript_SNFarewell
 	.2byte 0
+
+@ Kanto scene: Petrel
+
+StarkMountain_EventScript_KPetrel::
+	lockall
+	applymovement LOCALID_KANTO_STARK_FAKE, Common_Movement_ExclamationMark
+	waitmovement 0
+	sn_walktoplayer LOCALID_KANTO_STARK_FAKE, SN_SPEED_NORMAL, 0, 0
+	waitmovement 0
+	sn_playerface LOCALID_KANTO_STARK_FAKE
+	waitmovement 0
+	msgbox StarkMountain_Text_KPetrel1, MSGBOX_DEFAULT
+	msgbox StarkMountain_Text_KPetrel2, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_KANTO_STARK_FAKE, Common_Movement_QuestionMark
+	waitmovement 0
+	msgbox StarkMountain_Text_KPetrel3, MSGBOX_DEFAULT
+	msgbox StarkMountain_Text_KPetrel4, MSGBOX_DEFAULT
+	playse SE_M_FAINT_ATTACK
+	closemessage
+	fadescreenswapbuffers FADE_TO_BLACK
+	setvar VAR_0x8004, LOCALID_KANTO_STARK_FAKE
+	special SinnohGetObjectPos
+	setobjectxyperm LOCALID_KANTO_STARK_PETREL, VAR_0x8008, VAR_0x8009
+	removeobject LOCALID_KANTO_STARK_FAKE
+	addobject LOCALID_KANTO_STARK_PETREL
+	fadescreenswapbuffers FADE_FROM_BLACK
+	msgbox StarkMountain_Text_KPetrel5, MSGBOX_DEFAULT
+	msgbox StarkMountain_Text_KPetrel6, MSGBOX_DEFAULT
+	closemessage
+	trainerbattle_no_intro TRAINER_KANTO_PETREL_2, StarkMountain_Text_KPetrel7
+	msgbox StarkMountain_Text_KPetrel8, MSGBOX_DEFAULT
+	msgbox StarkMountain_Text_KPetrel9, MSGBOX_DEFAULT
+	setvar VAR_SN_K_STARK_PETREL, 1
+	setflag FLAG_SN_HIDE_K_STARK_FAKE
+	closemessage
+	fadescreenswapbuffers FADE_TO_BLACK
+	removeobject LOCALID_KANTO_STARK_PETREL
+	fadescreenswapbuffers FADE_FROM_BLACK
+	releaseall
+	end
+
+StarkMountain_Text_KPetrel1:
+	.string "Buck: Yo, stranger! It’s me, Buck! Buck\n"
+	.string "the... mountain guy! Listen, this place\p"
+	.string "is closed. Lava and stuff. Go home!$"
+
+StarkMountain_Text_KPetrel2:
+	.string "What? I asked you to come here? Me?\n"
+	.string "Just now?$"
+
+StarkMountain_Text_KPetrel3:
+	.string "Buck: Well, uh... that must have been\n"
+	.string "some other Buck. There are lots of us.\p"
+	.string "We’re a big family!$"
+
+StarkMountain_Text_KPetrel4:
+	.string "...You’re not buying it, are you.$"
+
+StarkMountain_Text_KPetrel5:
+	.string "Petrel: Every time! Every single time!\n"
+	.string "Do you have any idea how long that wig\p"
+	.string "took me?!$"
+
+StarkMountain_Text_KPetrel6:
+	.string "The great Giovanni has returned, and I\n"
+	.string "promised him nobody would get past me.\p"
+	.string "So for once, let’s do this properly!$"
+
+StarkMountain_Text_KPetrel7:
+	.string "Petrel: And my own face doesn’t work\n"
+	.string "either!$"
+
+StarkMountain_Text_KPetrel8:
+	.string "Petrel: Fine, fine. Go up there. See what\n"
+	.string "the boss does with little heroes.$"
+
+StarkMountain_Text_KPetrel9:
+	.string "Me, I’m done with volcanoes. I know a\n"
+	.string "grandmother who looks just like me...$"
+@ End of scene: Petrel

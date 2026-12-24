@@ -2101,6 +2101,7 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 	.include "data/maps/MtCoronet_Outside_South/scripts.inc"
 	.include "data/maps/SpearPillar/scripts.inc"
 	.include "data/maps/HallOfOrigin/scripts.inc"
+	.include "data/maps/DistortionWorld/scripts.inc"
 	.include "data/maps/LakeVerity_LowWater/scripts.inc"
 	.include "data/maps/LakeValor_Drained/scripts.inc"
 	.include "data/maps/LakeAcuity_LowWater/scripts.inc"

@@ -597,6 +597,10 @@ const u8 gTrainerBackPic_SinnohBuck[] = INCGFX_U8("graphics/trainers/back_pics/s
 const u16 gTrainerBackPicPalette_SinnohBuck[] = INCGFX_U16("graphics/trainers/back_pics/sinnoh/buck.png", ".gbapal");
 const u8 gTrainerBackPic_SinnohMira[] = INCGFX_U8("graphics/trainers/back_pics/sinnoh/mira.png", ".4bpp");
 const u16 gTrainerBackPicPalette_SinnohMira[] = INCGFX_U16("graphics/trainers/back_pics/sinnoh/mira.png", ".gbapal");
+const u8 gTrainerBackPic_KantoBlue[] = INCGFX_U8("graphics/trainers/back_pics/kanto_blue.png", ".4bpp");
+const u16 gTrainerBackPicPalette_KantoBlue[] = INCGFX_U16("graphics/trainers/back_pics/kanto_blue.png", ".gbapal");
+const u8 gTrainerBackPic_KantoLance[] = INCGFX_U8("graphics/trainers/back_pics/kanto_lance.png", ".4bpp");
+const u16 gTrainerBackPicPalette_KantoLance[] = INCGFX_U16("graphics/trainers/back_pics/kanto_lance.png", ".gbapal");
 const u8 gTrainerBackPic_SinnohBarry[] = INCGFX_U8("graphics/trainers/back_pics/sinnoh/barry.png", ".4bpp");
 const u16 gTrainerBackPicPalette_SinnohBarry[] = INCGFX_U16("graphics/trainers/back_pics/sinnoh/barry.png", ".gbapal");
 // Proyecto Sinnoh: sprites de combate propios
@@ -722,6 +726,26 @@ const u32 gTrainerFrontPic_SinnohCommanderSaturn[] = INCGFX_U32("graphics/traine
 const u16 gTrainerPalette_SinnohCommanderSaturn[] = INCGFX_U16("graphics/trainers/front_pics/sinnoh/commander_saturn.png", ".gbapal");
 const u32 gTrainerFrontPic_SinnohGalacticBossCyrus[] = INCGFX_U32("graphics/trainers/front_pics/sinnoh/galactic_boss_cyrus.png", ".4bpp.smol");
 const u16 gTrainerPalette_SinnohGalacticBossCyrus[] = INCGFX_U16("graphics/trainers/front_pics/sinnoh/galactic_boss_cyrus.png", ".gbapal");
+const u32 gTrainerFrontPic_KantoBlue[] = INCGFX_U32("graphics/trainers/front_pics/kanto/blue.png", ".4bpp.smol");
+const u16 gTrainerPalette_KantoBlue[] = INCGFX_U16("graphics/trainers/front_pics/kanto/blue.png", ".gbapal");
+const u32 gTrainerFrontPic_KantoLance[] = INCGFX_U32("graphics/trainers/front_pics/kanto/lance.png", ".4bpp.smol");
+const u16 gTrainerPalette_KantoLance[] = INCGFX_U16("graphics/trainers/front_pics/kanto/lance.png", ".gbapal");
+const u32 gTrainerFrontPic_KantoRed[] = INCGFX_U32("graphics/trainers/front_pics/kanto/red.png", ".4bpp.smol");
+const u16 gTrainerPalette_KantoRed[] = INCGFX_U16("graphics/trainers/front_pics/kanto/red.png", ".gbapal");
+const u32 gTrainerFrontPic_KantoArcher[] = INCGFX_U32("graphics/trainers/front_pics/kanto/archer.png", ".4bpp.smol");
+const u16 gTrainerPalette_KantoArcher[] = INCGFX_U16("graphics/trainers/front_pics/kanto/archer.png", ".gbapal");
+const u32 gTrainerFrontPic_KantoAriana[] = INCGFX_U32("graphics/trainers/front_pics/kanto/ariana.png", ".4bpp.smol");
+const u16 gTrainerPalette_KantoAriana[] = INCGFX_U16("graphics/trainers/front_pics/kanto/ariana.png", ".gbapal");
+const u32 gTrainerFrontPic_KantoPetrel[] = INCGFX_U32("graphics/trainers/front_pics/kanto/petrel.png", ".4bpp.smol");
+const u16 gTrainerPalette_KantoPetrel[] = INCGFX_U16("graphics/trainers/front_pics/kanto/petrel.png", ".gbapal");
+const u32 gTrainerFrontPic_KantoProton[] = INCGFX_U32("graphics/trainers/front_pics/kanto/proton.png", ".4bpp.smol");
+const u16 gTrainerPalette_KantoProton[] = INCGFX_U16("graphics/trainers/front_pics/kanto/proton.png", ".gbapal");
+const u32 gTrainerFrontPic_KantoGiovanni[] = INCGFX_U32("graphics/trainers/front_pics/kanto/giovanni.png", ".4bpp.smol");
+const u16 gTrainerPalette_KantoGiovanni[] = INCGFX_U16("graphics/trainers/front_pics/kanto/giovanni.png", ".gbapal");
+const u32 gTrainerFrontPic_KantoRocketM[] = INCGFX_U32("graphics/trainers/front_pics/kanto/rocket_m.png", ".4bpp.smol");
+const u16 gTrainerPalette_KantoRocketM[] = INCGFX_U16("graphics/trainers/front_pics/kanto/rocket_m.png", ".gbapal");
+const u32 gTrainerFrontPic_KantoRocketF[] = INCGFX_U32("graphics/trainers/front_pics/kanto/rocket_f.png", ".4bpp.smol");
+const u16 gTrainerPalette_KantoRocketF[] = INCGFX_U16("graphics/trainers/front_pics/kanto/rocket_f.png", ".gbapal");
 
 const struct TrainerPicInfo gTrainerPicInfo[TRAINER_PIC_COUNT] =
 {
@@ -1613,6 +1637,48 @@ const struct TrainerPicInfo gTrainerPicInfo[TRAINER_PIC_COUNT] =
     [TRAINER_PIC_SINNOH_GALACTIC_BOSS_CYRUS] =
     {
         .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_SinnohGalacticBossCyrus, gTrainerPalette_SinnohGalacticBossCyrus),
+    },
+    [TRAINER_PIC_KANTO_BLUE] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_KantoBlue, gTrainerPalette_KantoBlue),
+        .backPic = TRAINER_BACK_PIC(4, gTrainerBackPic_KantoBlue, gTrainerBackPicPalette_KantoBlue, sBackAnims_Hoenn),
+    },
+    [TRAINER_PIC_KANTO_LANCE] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_KantoLance, gTrainerPalette_KantoLance),
+        .backPic = TRAINER_BACK_PIC(4, gTrainerBackPic_KantoLance, gTrainerBackPicPalette_KantoLance, sBackAnims_Hoenn),
+    },
+    [TRAINER_PIC_KANTO_RED] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_KantoRed, gTrainerPalette_KantoRed),
+    },
+    [TRAINER_PIC_KANTO_ARCHER] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_KantoArcher, gTrainerPalette_KantoArcher),
+    },
+    [TRAINER_PIC_KANTO_ARIANA] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_KantoAriana, gTrainerPalette_KantoAriana),
+    },
+    [TRAINER_PIC_KANTO_PETREL] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_KantoPetrel, gTrainerPalette_KantoPetrel),
+    },
+    [TRAINER_PIC_KANTO_PROTON] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_KantoProton, gTrainerPalette_KantoProton),
+    },
+    [TRAINER_PIC_KANTO_GIOVANNI] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_KantoGiovanni, gTrainerPalette_KantoGiovanni),
+    },
+    [TRAINER_PIC_KANTO_ROCKET_GRUNT_M] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_KantoRocketM, gTrainerPalette_KantoRocketM),
+    },
+    [TRAINER_PIC_KANTO_ROCKET_GRUNT_F] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_KantoRocketF, gTrainerPalette_KantoRocketF),
     },
     [TRAINER_PIC_SINNOH_CHERYL] =
     {

@@ -483,3 +483,27 @@ const u16 gMetatileAttributes_Church[] = INCBIN_U16("data/tilesets/secondary/chu
 
 const u16 gMetatiles_OreburghMuseum[] = INCBIN_U16("data/tilesets/secondary/oreburgh_museum/metatiles.bin");
 const u16 gMetatileAttributes_OreburghMuseum[] = INCBIN_U16("data/tilesets/secondary/oreburgh_museum/metatile_attributes.bin");
+
+const u16 gMetatiles_DistortionWorld[] = INCBIN_U16("data/tilesets/secondary/distortion_world/metatiles.bin");
+const u16 gMetatileAttributes_DistortionWorld[] = INCBIN_U16("data/tilesets/secondary/distortion_world/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsCave[] = INCBIN_U16("data/tilesets/secondary/hns_cave/metatiles.bin");
+const u16 gMetatileAttributes_HnsCave[] = INCBIN_U16("data/tilesets/secondary/hns_cave/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsCaveGray[] = INCBIN_U16("data/tilesets/secondary/hns_cave_gray/metatiles.bin");
+const u16 gMetatileAttributes_HnsCaveGray[] = INCBIN_U16("data/tilesets/secondary/hns_cave_gray/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsCaveGreen[] = INCBIN_U16("data/tilesets/secondary/hns_cave_green/metatiles.bin");
+const u16 gMetatileAttributes_HnsCaveGreen[] = INCBIN_U16("data/tilesets/secondary/hns_cave_green/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsCaveSandy[] = INCBIN_U16("data/tilesets/secondary/hns_cave_sandy/metatiles.bin");
+const u16 gMetatileAttributes_HnsCaveSandy[] = INCBIN_U16("data/tilesets/secondary/hns_cave_sandy/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsCaveIce[] = INCBIN_U16("data/tilesets/secondary/hns_cave_ice/metatiles.bin");
+const u16 gMetatileAttributes_HnsCaveIce[] = INCBIN_U16("data/tilesets/secondary/hns_cave_ice/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsLeague[] = INCBIN_U16("data/tilesets/secondary/hns_league/metatiles.bin");
+const u16 gMetatileAttributes_HnsLeague[] = INCBIN_U16("data/tilesets/secondary/hns_league/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsChampion[] = INCBIN_U16("data/tilesets/secondary/hns_champion/metatiles.bin");
+const u16 gMetatileAttributes_HnsChampion[] = INCBIN_U16("data/tilesets/secondary/hns_champion/metatile_attributes.bin");

@@ -18820,3 +18820,592 @@ Double Battle: No
 Kyogre
 Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+=== TRAINER_KANTO_GRUNT_MINE_1 ===
+Name: GRUNT
+Class: TRAINER_CLASS_TEAM_ROCKET
+Pic: TRAINER_PIC_KANTO_ROCKET_GRUNT_M
+Gender: Male
+Music: Dangerous
+Double Battle: No
+AI: Basic Trainer
+
+Rattata
+Level: 9
+
+Koffing
+Level: 10
+
+=== TRAINER_KANTO_GRUNT_MINE_2 ===
+Name: GRUNT
+Class: TRAINER_CLASS_TEAM_ROCKET
+Pic: TRAINER_PIC_KANTO_ROCKET_GRUNT_F
+Gender: Female
+Music: Dangerous
+Double Battle: No
+AI: Basic Trainer
+
+Zubat
+Level: 9
+
+Ekans
+Level: 10
+
+=== TRAINER_KANTO_GRUNT_R205_1 ===
+Name: GRUNT
+Class: TRAINER_CLASS_TEAM_ROCKET
+Pic: TRAINER_PIC_KANTO_ROCKET_GRUNT_M
+Gender: Male
+Music: Dangerous
+Double Battle: No
+AI: Basic Trainer
+
+Zubat
+Level: 16
+
+Raticate
+Level: 18
+
+=== TRAINER_KANTO_GRUNT_R205_2 ===
+Name: GRUNT
+Class: TRAINER_CLASS_TEAM_ROCKET
+Pic: TRAINER_PIC_KANTO_ROCKET_GRUNT_F
+Gender: Female
+Music: Dangerous
+Double Battle: No
+AI: Basic Trainer
+
+Ekans
+Level: 17
+
+Drowzee
+Level: 18
+
+=== TRAINER_KANTO_ARIANA_1 ===
+Name: ARIANA
+Class: TRAINER_CLASS_ROCKET_ADMIN
+Pic: TRAINER_PIC_KANTO_ARIANA
+Gender: Female
+Music: Dangerous
+Double Battle: No
+AI: Smart Trainer
+
+Arbok
+Level: 22
+
+Gloom
+Level: 21
+
+Murkrow
+Level: 23
+
+=== TRAINER_KANTO_BLUE_1 ===
+Name: BLUE
+Class: TRAINER_CLASS_PLAYER_FRLG
+Pic: TRAINER_PIC_KANTO_BLUE
+Gender: Male
+Music: Cool
+Double Battle: No
+AI: Smart Trainer
+
+Pidgeotto
+Level: 24
+
+Growlithe
+Level: 24
+
+Kadabra
+Level: 26
+
+=== TRAINER_KANTO_PROTON_1 ===
+Name: PROTON
+Class: TRAINER_CLASS_ROCKET_ADMIN
+Pic: TRAINER_PIC_KANTO_PROTON
+Gender: Male
+Music: Dangerous
+Double Battle: No
+AI: Smart Trainer
+
+Golbat
+Level: 28
+
+Haunter
+Level: 27
+
+Weezing
+Level: 29
+
+=== TRAINER_KANTO_GRUNT_VEIL_1 ===
+Name: GRUNT
+Class: TRAINER_CLASS_TEAM_ROCKET
+Pic: TRAINER_PIC_KANTO_ROCKET_GRUNT_M
+Gender: Male
+Music: Dangerous
+Double Battle: No
+AI: Basic Trainer
+
+Raticate
+Level: 30
+
+Weezing
+Level: 31
+
+=== TRAINER_KANTO_PETREL_1 ===
+Name: PETREL
+Class: TRAINER_CLASS_ROCKET_ADMIN
+Pic: TRAINER_PIC_KANTO_PETREL
+Gender: Male
+Music: Dangerous
+Double Battle: No
+AI: Smart Trainer
+
+Golbat
+Level: 31
+
+Raticate
+Level: 31
+
+Weezing
+Level: 33
+
+=== TRAINER_KANTO_GRUNT_MARSH_1 ===
+Name: GRUNT
+Class: TRAINER_CLASS_TEAM_ROCKET
+Pic: TRAINER_PIC_KANTO_ROCKET_GRUNT_M
+Gender: Male
+Music: Dangerous
+Double Battle: No
+AI: Basic Trainer
+
+Arbok
+Level: 32
+
+Golbat
+Level: 32
+
+=== TRAINER_KANTO_GRUNT_MARSH_2 ===
+Name: GRUNT
+Class: TRAINER_CLASS_TEAM_ROCKET
+Pic: TRAINER_PIC_KANTO_ROCKET_GRUNT_F
+Gender: Female
+Music: Dangerous
+Double Battle: No
+AI: Basic Trainer
+
+Gloom
+Level: 32
+
+Hypno
+Level: 33
+
+=== TRAINER_KANTO_ARIANA_2 ===
+Name: ARIANA
+Class: TRAINER_CLASS_ROCKET_ADMIN
+Pic: TRAINER_PIC_KANTO_ARIANA
+Gender: Female
+Music: Dangerous
+Double Battle: No
+AI: Smart Trainer
+
+Arbok
+Level: 38
+
+Vileplume
+Level: 38
+
+Honchkrow
+Level: 40
+
+=== TRAINER_KANTO_LANCE_1 ===
+Name: LANCE
+Class: TRAINER_CLASS_CHAMPION_FRLG
+Pic: TRAINER_PIC_KANTO_LANCE
+Gender: Male
+Music: Cool
+Items: Full Restore
+Double Battle: No
+AI: Smart Trainer
+
+Gyarados
+Level: 48
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+- Waterfall
+- Bite
+- Ice Fang
+- Dragon Dance
+
+Aerodactyl
+Level: 48
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+- Rock Slide
+- Aerial Ace
+- Crunch
+- Thunder Fang
+
+Charizard
+Level: 49
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+- Flamethrower
+- Air Slash
+- Dragon Claw
+- Slash
+
+Dragonite @ Sitrus Berry
+Level: 51
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Outrage
+- Fire Punch
+- Thunder Punch
+- Aerial Ace
+
+=== TRAINER_KANTO_LANCE_2 ===
+Name: LANCE
+Class: TRAINER_CLASS_CHAMPION_FRLG
+Pic: TRAINER_PIC_KANTO_LANCE
+Gender: Male
+Music: Cool
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer
+
+Gyarados
+Level: 68
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Waterfall
+- Earthquake
+- Ice Fang
+- Dragon Dance
+
+Aerodactyl
+Level: 68
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Stone Edge
+- Aerial Ace
+- Earthquake
+- Crunch
+
+Kingdra
+Level: 69
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Dragon Pulse
+- Surf
+- Ice Beam
+- Rain Dance
+
+Charizard
+Level: 70
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Flamethrower
+- Air Slash
+- Dragon Pulse
+- Solar Beam
+
+Salamence
+Level: 70
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Dragon Claw
+- Fire Blast
+- Earthquake
+- Aerial Ace
+
+Dragonite @ Sitrus Berry
+Level: 73
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Outrage
+- Extreme Speed
+- Fire Punch
+- Earthquake
+
+=== TRAINER_KANTO_BLUE_2 ===
+Name: BLUE
+Class: TRAINER_CLASS_PLAYER_FRLG
+Pic: TRAINER_PIC_KANTO_BLUE
+Gender: Male
+Music: Cool
+Items: Full Restore
+Double Battle: No
+AI: Smart Trainer
+
+Pidgeot
+Level: 50
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+- Aerial Ace
+- Steel Wing
+- Quick Attack
+- Feather Dance
+
+Exeggutor
+Level: 50
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+- Psychic
+- Giga Drain
+- Sleep Powder
+- Stomp
+
+Arcanine
+Level: 51
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+- Flamethrower
+- Extreme Speed
+- Crunch
+- Dig
+
+Rhydon
+Level: 50
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+- Earthquake
+- Rock Slide
+- Megahorn
+- Scary Face
+
+Alakazam @ Sitrus Berry
+Level: 52
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Psychic
+- Shadow Ball
+- Recover
+- Reflect
+
+=== TRAINER_KANTO_BLUE_3 ===
+Name: BLUE
+Class: TRAINER_CLASS_PLAYER_FRLG
+Pic: TRAINER_PIC_KANTO_BLUE
+Gender: Male
+Music: Cool
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer
+
+Pidgeot
+Level: 69
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Aerial Ace
+- Steel Wing
+- Quick Attack
+- Double Team
+
+Exeggutor
+Level: 69
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Psychic
+- Energy Ball
+- Sleep Powder
+- Explosion
+
+Gyarados
+Level: 69
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Waterfall
+- Ice Fang
+- Earthquake
+- Dragon Dance
+
+Rhyperior
+Level: 70
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Earthquake
+- Stone Edge
+- Megahorn
+- Avalanche
+
+Arcanine
+Level: 71
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Flare Blitz
+- Extreme Speed
+- Crunch
+- Thunder Fang
+
+Alakazam @ Sitrus Berry
+Level: 73
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Psychic
+- Shadow Ball
+- Focus Blast
+- Recover
+
+=== TRAINER_KANTO_PETREL_2 ===
+Name: PETREL
+Class: TRAINER_CLASS_ROCKET_ADMIN
+Pic: TRAINER_PIC_KANTO_PETREL
+Gender: Male
+Music: Dangerous
+Double Battle: No
+AI: Smart Trainer
+
+Crobat
+Level: 58
+
+Muk
+Level: 58
+
+Raticate
+Level: 57
+
+Weezing
+Level: 60
+
+=== TRAINER_KANTO_PROTON_2 ===
+Name: PROTON
+Class: TRAINER_CLASS_ROCKET_ADMIN
+Pic: TRAINER_PIC_KANTO_PROTON
+Gender: Male
+Music: Dangerous
+Double Battle: No
+AI: Smart Trainer
+
+Crobat
+Level: 58
+
+Gengar
+Level: 58
+
+Drapion
+Level: 58
+
+Weezing
+Level: 60
+
+=== TRAINER_KANTO_ARIANA_3 ===
+Name: ARIANA
+Class: TRAINER_CLASS_ROCKET_ADMIN
+Pic: TRAINER_PIC_KANTO_ARIANA
+Gender: Female
+Music: Dangerous
+Double Battle: No
+AI: Smart Trainer
+
+Vileplume
+Level: 59
+
+Honchkrow
+Level: 59
+
+Arbok @ Sitrus Berry
+Level: 61
+
+=== TRAINER_KANTO_ARCHER_1 ===
+Name: ARCHER
+Class: TRAINER_CLASS_ROCKET_ADMIN
+Pic: TRAINER_PIC_KANTO_ARCHER
+Gender: Male
+Music: Dangerous
+Double Battle: No
+AI: Smart Trainer
+
+Weezing
+Level: 59
+
+Magnezone
+Level: 59
+
+Houndoom @ Sitrus Berry
+Level: 61
+
+=== TRAINER_KANTO_GIOVANNI_1 ===
+Name: GIOVANNI
+Class: TRAINER_CLASS_ROCKET_BOSS
+Pic: TRAINER_PIC_KANTO_GIOVANNI
+Gender: Male
+Music: Dangerous
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer
+
+Persian
+Level: 62
+IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+- Slash
+- Shadow Claw
+- Fake Out
+- Swagger
+
+Nidoqueen
+Level: 62
+IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+- Earthquake
+- Poison Jab
+- Superpower
+- Ice Beam
+
+Kangaskhan
+Level: 63
+IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+- Return
+- Earthquake
+- Sucker Punch
+- Fake Out
+
+Nidoking
+Level: 63
+IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+- Earthquake
+- Megahorn
+- Poison Jab
+- Thunderbolt
+
+Rhyperior @ Sitrus Berry
+Level: 65
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Earthquake
+- Stone Edge
+- Megahorn
+- Rock Polish
+
+=== TRAINER_KANTO_RED ===
+Name: RED
+Class: TRAINER_CLASS_PLAYER_FRLG
+Pic: TRAINER_PIC_KANTO_RED
+Gender: Male
+Music: Dangerous
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer
+
+Pikachu @ Light Ball
+Level: 80
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Volt Tackle
+- Iron Tail
+- Quick Attack
+- Thunderbolt
+
+Lapras @ Leftovers
+Level: 76
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Ice Beam
+- Surf
+- Psychic
+- Body Slam
+
+Snorlax @ Chesto Berry
+Level: 77
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Body Slam
+- Crunch
+- Earthquake
+- Rest
+
+Venusaur @ Black Sludge
+Level: 78
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Giga Drain
+- Sludge Bomb
+- Sleep Powder
+- Leech Seed
+
+Charizard @ Charcoal
+Level: 78
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Flare Blitz
+- Air Slash
+- Dragon Pulse
+- Earthquake
+
+Blastoise @ Mystic Water
+Level: 78
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Hydro Pump
+- Ice Beam
+- Flash Cannon
+- Rapid Spin
