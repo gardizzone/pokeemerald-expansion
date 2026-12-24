@@ -17,7 +17,7 @@
     {
       "graphics_id": "OBJ_EVENT_GFX_SINNOH_SCIENTIST_F",
       "x": 8,
-      "y": 7,
+      "y": 8,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_WANDER_AROUND",
       "movement_range_x": 1,
@@ -30,7 +30,7 @@
     {
       "graphics_id": "OBJ_EVENT_GFX_YOUNGSTER_FRLG",
       "x": 5,
-      "y": 4,
+      "y": 5,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 1,
@@ -44,7 +44,7 @@
       "local_id": "LOCALID_SN_LIB_ROWAN",
       "graphics_id": "OBJ_EVENT_GFX_SINNOH_ROWAN",
       "x": 6,
-      "y": 6,
+      "y": 7,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 0,
@@ -58,7 +58,7 @@
       "local_id": "LOCALID_SN_LIB_COUNTERPART",
       "graphics_id": "OBJ_EVENT_GFX_VAR_0",
       "x": 5,
-      "y": 6,
+      "y": 7,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 0,
@@ -72,7 +72,7 @@
       "local_id": "LOCALID_SN_LIB_BARRY",
       "graphics_id": "OBJ_EVENT_GFX_SINNOH_BARRY",
       "x": 7,
-      "y": 6,
+      "y": 7,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 0,
@@ -85,8 +85,8 @@
   ],
   "warp_events": [
     {
-      "x": 1,
-      "y": 1,
+      "x": 2,
+      "y": 2,
       "elevation": 0,
       "dest_map": "MAP_CANALAVE_CITY_LIBRARY_F2",
       "dest_warp_id": "1"
@@ -95,7 +95,7 @@
   "coord_events": [
     {
       "type": "trigger",
-      "x": 1,
+      "x": 3,
       "y": 2,
       "elevation": 0,
       "var": "VAR_TEMP_F",
@@ -105,7 +105,7 @@
     {
       "type": "trigger",
       "x": 2,
-      "y": 2,
+      "y": 3,
       "elevation": 0,
       "var": "VAR_TEMP_F",
       "var_value": "0",
@@ -116,7 +116,7 @@
     {
       "type": "sign",
       "x": 4,
-      "y": 2,
+      "y": 1,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "CanalaveCity_Library_F3_EventScript_PtSign1"
@@ -124,7 +124,7 @@
     {
       "type": "sign",
       "x": 6,
-      "y": 2,
+      "y": 1,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "CanalaveCity_Library_F3_EventScript_PtSign2"
@@ -132,7 +132,7 @@
     {
       "type": "sign",
       "x": 5,
-      "y": 2,
+      "y": 1,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "CanalaveCity_Library_F3_EventScript_PtSign3"
@@ -140,7 +140,7 @@
     {
       "type": "sign",
       "x": 7,
-      "y": 2,
+      "y": 1,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "CanalaveCity_Library_F3_EventScript_PtSign4"
@@ -148,7 +148,7 @@
     {
       "type": "sign",
       "x": 9,
-      "y": 2,
+      "y": 1,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "CanalaveCity_Library_F3_EventScript_PtSign5"
@@ -156,7 +156,7 @@
     {
       "type": "sign",
       "x": 11,
-      "y": 2,
+      "y": 1,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "CanalaveCity_Library_F3_EventScript_PtSign6"
@@ -164,7 +164,7 @@
     {
       "type": "sign",
       "x": 10,
-      "y": 2,
+      "y": 1,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "CanalaveCity_Library_F3_EventScript_PtSign7"
@@ -172,7 +172,7 @@
     {
       "type": "sign",
       "x": 12,
-      "y": 2,
+      "y": 1,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "CanalaveCity_Library_F3_EventScript_PtSign8"
@@ -228,7 +228,7 @@
     {
       "type": "sign",
       "x": 8,
-      "y": 2,
+      "y": 1,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "CanalaveCity_Library_F3_EventScript_PtSign15"
@@ -252,7 +252,7 @@
     {
       "type": "sign",
       "x": 13,
-      "y": 2,
+      "y": 1,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "CanalaveCity_Library_F3_EventScript_PtSign18"

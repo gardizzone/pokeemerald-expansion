@@ -19,7 +19,7 @@ SurvivalArea_Battleground_EventScript_SNWelcome::
 	waitmovement OBJ_EVENT_ID_PLAYER
 	msgbox SurvivalArea_Battleground_Text_SNWelcome, MSGBOX_DEFAULT
 	closemessage
-	sn_walkto LOCALID_BG_EXPERT, 9, 3, SN_SPEED_NORMAL, DIR_SOUTH, 0, 0
+	sn_walkto LOCALID_BG_EXPERT, 9, 4, SN_SPEED_NORMAL, DIR_SOUTH, 0, 0
 	waitmovement LOCALID_BG_EXPERT
 	releaseall
 	end
@@ -30,7 +30,7 @@ SurvivalArea_Battleground_EventScript_SNBuckIntro::
 	msgbox SurvivalArea_Battleground_Text_SNBuckIntro, MSGBOX_DEFAULT
 	closemessage
 	setflag FLAG_SN_BG_BUCK_LEFT
-	sn_walkto VAR_LAST_TALKED, 7, 8, SN_SPEED_NORMAL, 0, 0, 0
+	sn_walkto VAR_LAST_TALKED, 6, 9, SN_SPEED_NORMAL, 0, 0, 0
 	waitmovement 0
 	playse SE_EXIT
 	removeobject VAR_LAST_TALKED

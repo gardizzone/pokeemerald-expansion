@@ -81,7 +81,7 @@ CanalaveCity_Library_F1_EventScript_SNLucianLeave:
 	msgbox CanalaveCity_Library_F1_Text_SNSeeAtLeague, MSGBOX_DEFAULT
 	closemessage
 	setflag FLAG_SN_HIDE_LIB_LUCIAN
-	sn_walkto LOCALID_LIB_LUCIAN, 7, 11, SN_SPEED_NORMAL, 0, 0, 0
+	sn_walkto LOCALID_LIB_LUCIAN, 6, 11, SN_SPEED_NORMAL, 0, 0, 0
 	waitmovement LOCALID_LIB_LUCIAN
 	playse SE_EXIT
 	removeobject LOCALID_LIB_LUCIAN
