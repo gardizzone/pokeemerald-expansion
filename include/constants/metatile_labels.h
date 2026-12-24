@@ -179,6 +179,18 @@
 #define METATILE_Dewford_Door              0x225
 #define METATILE_Dewford_Door_BattleTower  0x25D
 
+// gTileset_HnsLeague
+#define METATILE_HnsLeague_OpenDoor_Frame                 0x2CD
+#define METATILE_HnsLeague_OpenDoor_Opening               0x2CE
+#define METATILE_HnsLeague_Entry_1                        0x2CF
+#define METATILE_HnsLeague_Entry_2                        0x2D0
+#define METATILE_HnsLeague_Entry_3                        0x2D1
+#define METATILE_HnsLeague_Entry_4                        0x2D2
+#define METATILE_HnsLeague_Entry_5                        0x2D3
+#define METATILE_HnsLeague_Entry_6                        0x2D4
+#define METATILE_HnsChampion_OpenDoor_Frame               0x271
+#define METATILE_HnsChampion_OpenDoor_Opening             0x272
+
 // gTileset_EliteFour
 #define METATILE_EliteFour_EntryDoor_ClosedBottom    0x20E
 #define METATILE_EliteFour_EntryDoor_ClosedTop       0x206

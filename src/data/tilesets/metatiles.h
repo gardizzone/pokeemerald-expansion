@@ -501,3 +501,9 @@ const u16 gMetatileAttributes_HnsCaveSandy[] = INCBIN_U16("data/tilesets/seconda
 
 const u16 gMetatiles_HnsCaveIce[] = INCBIN_U16("data/tilesets/secondary/hns_cave_ice/metatiles.bin");
 const u16 gMetatileAttributes_HnsCaveIce[] = INCBIN_U16("data/tilesets/secondary/hns_cave_ice/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsLeague[] = INCBIN_U16("data/tilesets/secondary/hns_league/metatiles.bin");
+const u16 gMetatileAttributes_HnsLeague[] = INCBIN_U16("data/tilesets/secondary/hns_league/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsChampion[] = INCBIN_U16("data/tilesets/secondary/hns_champion/metatiles.bin");
+const u16 gMetatileAttributes_HnsChampion[] = INCBIN_U16("data/tilesets/secondary/hns_champion/metatile_attributes.bin");

@@ -34,6 +34,12 @@ PokemonLeague_ChampionRoom_EventScript_EnterRoom::
 PokemonLeague_ChampionRoom_Movement_PlayerApproachWallace:
 	walk_up
 	walk_up
+	walk_up
+	walk_up
+	walk_up
+	walk_up
+	walk_up
+	walk_up
 	step_end
 
 PokemonLeague_ChampionRoom_EventScript_Wallace::
@@ -48,8 +54,8 @@ PokemonLeague_ChampionRoom_EventScript_SNAfterBattle:
 PokemonLeague_ChampionRoom_EventScript_Defeated::
 	call_if_ge VAR_SN_K_STARK, 2, PokemonLeague_ChampionRoom_EventScript_KRedReturns
 	playse SE_DOOR
-	setmetatile 6, 1, METATILE_EliteFour_OpenDoorChampion_Frame, FALSE
-	setmetatile 6, 2, METATILE_EliteFour_OpenDoorChampion_Opening, FALSE
+	setmetatile 6, 1, METATILE_HnsChampion_OpenDoor_Frame, FALSE
+	setmetatile 6, 2, METATILE_HnsChampion_OpenDoor_Opening, FALSE
 	special DrawWholeMapView
 	msgbox PokemonLeague_ChampionRoom_Text_PostBattleSpeech, MSGBOX_DEFAULT
 	closemessage
@@ -69,6 +75,7 @@ PokemonLeague_ChampionRoom_EventScript_Defeated::
 PokemonLeague_ChampionRoom_Movement_PlayerExitStart:
 	walk_up
 	walk_up
+	walk_up
 	step_end
 
 PokemonLeague_ChampionRoom_Movement_PlayerExit:
@@ -80,6 +87,7 @@ PokemonLeague_ChampionRoom_Movement_PlayerExit:
 	step_end
 
 PokemonLeague_ChampionRoom_Movement_WallaceExitStart:
+	walk_up
 	walk_up
 	walk_up
 	walk_in_place_faster_down
