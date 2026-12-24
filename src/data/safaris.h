@@ -6,9 +6,11 @@ static const struct SafariData sSafariZones[SAFARI_EVENT_COUNT] = {
         .startingSteps = 500,
         .catchMultiplier = 150,
         .exitWarp = {
-            .mapGroup = MAP_GROUP(MAP_ROUTE121_SAFARI_ZONE_ENTRANCE),
-            .mapNum = MAP_NUM(MAP_ROUTE121_SAFARI_ZONE_ENTRANCE),
-            .warpId = 0
+            .mapGroup = MAP_GROUP(MAP_PASTORIA_CITY_GREAT_MARSH_GATE),
+            .mapNum = MAP_NUM(MAP_PASTORIA_CITY_GREAT_MARSH_GATE),
+            .warpId = WARP_ID_NONE,
+            .x = 4,
+            .y = 4
         }
     },
     [SAFARI_EVENT_KANTO] = {
