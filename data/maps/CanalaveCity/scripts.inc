@@ -368,6 +368,7 @@ CanalaveCity_EventScript_SNCANALAVECITYBARRY_T0::
 	waitmovement 0
 	sn_playerface LOCALID_SN_CANALAVECITY_BARRY
 	waitmovement OBJ_EVENT_ID_PLAYER
+	sn_talkto LOCALID_SN_CANALAVECITY_BARRY
 	goto CanalaveCity_EventScript_SNBarry
 CanalaveCity_EventScript_SNCANALAVECITYBARRY_T0_End:
 	end
@@ -390,6 +391,7 @@ CanalaveCity_EventScript_SNCANALAVECITYBARRY_T1::
 	waitmovement 0
 	sn_playerface LOCALID_SN_CANALAVECITY_BARRY
 	waitmovement OBJ_EVENT_ID_PLAYER
+	sn_talkto LOCALID_SN_CANALAVECITY_BARRY
 	goto CanalaveCity_EventScript_SNBarry
 CanalaveCity_EventScript_SNCANALAVECITYBARRY_T1_End:
 	end
@@ -411,6 +413,7 @@ CanalaveCity_EventScript_SNCANALAVECITYBARRY_T2::
 	waitmovement 0
 	sn_playerface LOCALID_SN_CANALAVECITY_BARRY
 	waitmovement OBJ_EVENT_ID_PLAYER
+	sn_talkto LOCALID_SN_CANALAVECITY_BARRY
 	goto CanalaveCity_EventScript_SNBarry
 CanalaveCity_EventScript_SNCANALAVECITYBARRY_T2_End:
 	end

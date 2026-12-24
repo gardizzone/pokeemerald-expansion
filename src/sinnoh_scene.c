@@ -58,7 +58,15 @@ static struct ObjectEvent *GetMover(u16 localId)
     if (localId == OBJ_EVENT_ID_PLAYER)
         return &gObjectEvents[gPlayerAvatar.objectEventId];
     if (TryGetObjectEventIdByLocalIdAndMap(localId, gSaveBlock1Ptr->location.mapNum, gSaveBlock1Ptr->location.mapGroup, &id))
-        return NULL;
+    {
+        // Too far from the camera to be loaded: bring the character in, unless its flag hides it.
+        const struct ObjectEventTemplate *template = GetObjectEventTemplateByLocalIdAndMap(localId, gSaveBlock1Ptr->location.mapNum, gSaveBlock1Ptr->location.mapGroup);
+        if (template == NULL || FlagGet(template->flagId))
+            return NULL;
+        id = TrySpawnObjectEvent(localId, gSaveBlock1Ptr->location.mapNum, gSaveBlock1Ptr->location.mapGroup);
+        if (id >= OBJECT_EVENTS_COUNT)
+            return NULL;
+    }
     return &gObjectEvents[id];
 }
 
@@ -215,4 +223,15 @@ void SinnohGetObjectPos(void)
         return;
     gSpecialVar_0x8008 = o->currentCoords.x - MAP_OFFSET;
     gSpecialVar_0x8009 = o->currentCoords.y - MAP_OFFSET;
+}
+
+// Makes the object in VAR_0x8004 the one being talked to, for scenes that start from a
+// trigger and then share the script of a conversation (faceplayer, VAR_LAST_TALKED).
+void SinnohSelectObject(void)
+{
+    struct ObjectEvent *o = GetMover(gSpecialVar_0x8004);
+    if (o == NULL)
+        return;
+    gSelectedObjectEvent = o - gObjectEvents;
+    gSpecialVar_LastTalked = o->localId;
 }

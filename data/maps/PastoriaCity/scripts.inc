@@ -199,6 +199,7 @@ PastoriaCity_EventScript_SNPASTORIACITYBARRY_T0::
 	waitmovement 0
 	sn_playerface LOCALID_SN_PASTORIACITY_BARRY
 	waitmovement OBJ_EVENT_ID_PLAYER
+	sn_talkto LOCALID_SN_PASTORIACITY_BARRY
 	goto PastoriaCity_EventScript_SNBarry
 PastoriaCity_EventScript_SNPASTORIACITYBARRY_T0_End:
 	end
@@ -220,6 +221,7 @@ PastoriaCity_EventScript_SNPASTORIACITYBARRY_T1::
 	waitmovement 0
 	sn_playerface LOCALID_SN_PASTORIACITY_BARRY
 	waitmovement OBJ_EVENT_ID_PLAYER
+	sn_talkto LOCALID_SN_PASTORIACITY_BARRY
 	goto PastoriaCity_EventScript_SNBarry
 PastoriaCity_EventScript_SNPASTORIACITYBARRY_T1_End:
 	end
@@ -240,6 +242,7 @@ PastoriaCity_EventScript_SNPASTORIACITYBARRY_T2::
 	waitmovement 0
 	sn_playerface LOCALID_SN_PASTORIACITY_BARRY
 	waitmovement OBJ_EVENT_ID_PLAYER
+	sn_talkto LOCALID_SN_PASTORIACITY_BARRY
 	goto PastoriaCity_EventScript_SNBarry
 PastoriaCity_EventScript_SNPASTORIACITYBARRY_T2_End:
 	end
