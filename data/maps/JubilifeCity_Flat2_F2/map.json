@@ -56,15 +56,15 @@
   ],
   "warp_events": [
     {
-      "x": 3,
-      "y": 1,
+      "x": 2,
+      "y": 2,
       "elevation": 0,
       "dest_map": "MAP_JUBILIFE_CITY_FLAT2_F1",
       "dest_warp_id": "2"
     },
     {
-      "x": 1,
-      "y": 1,
+      "x": 11,
+      "y": 2,
       "elevation": 0,
       "dest_map": "MAP_JUBILIFE_CITY_FLAT2_F3",
       "dest_warp_id": "0"

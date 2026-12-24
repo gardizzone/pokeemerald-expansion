@@ -490,6 +490,7 @@ const u8 gInitialMovementTypeFacingDirections[NUM_MOVEMENT_TYPES] = {
 #include "data/object_events/object_event_graphics_info_pointers.h"
 #include "data/field_effects/field_effect_object_template_pointers.h"
 #include "data/object_events/object_event_pic_tables.h"
+#include "data/object_events/swimming_mons.h"
 #include "data/object_events/object_event_anims.h"
 #include "data/object_events/base_oam.h"
 #include "data/object_events/object_event_subsprites.h"
@@ -1997,6 +1998,23 @@ static u8 TrySetupObjectEventSprite(const struct ObjectEventTemplate *objectEven
     return objectEventId;
 }
 
+// Pokémon in water use pictures that show them partly under the surface.
+static const struct SpriteFrameImage *GetObjectEventImages(const struct ObjectEvent *objectEvent, const struct ObjectEventGraphicsInfo *graphicsInfo)
+{
+    u32 i;
+
+    if (!(objectEvent->graphicsId & OBJ_EVENT_MON)
+     || !MetatileBehavior_IsSurfableWaterOrUnderwater(MapGridGetMetatileBehaviorAt(objectEvent->currentCoords.x, objectEvent->currentCoords.y)))
+        return graphicsInfo->images;
+
+    for (i = 0; i < ARRAY_COUNT(sSwimmingMonPics); i++)
+    {
+        if (sSwimmingMonPics[i].species == OW_SPECIES(objectEvent))
+            return &sSwimmingMonPics[i].image;
+    }
+    return graphicsInfo->images;
+}
+
 u8 TrySpawnObjectEventTemplate(const struct ObjectEventTemplate *objectEventTemplate, u8 mapNum, u8 mapGroup, s16 cameraX, s16 cameraY)
 {
     u8 objectEventId;
@@ -2015,7 +2033,7 @@ u8 TrySpawnObjectEventTemplate(const struct ObjectEventTemplate *objectEventTemp
     if (objectEventId == OBJECT_EVENTS_COUNT)
         return OBJECT_EVENTS_COUNT;
 
-    gSprites[gObjectEvents[objectEventId].spriteId].images = graphicsInfo->images;
+    gSprites[gObjectEvents[objectEventId].spriteId].images = GetObjectEventImages(&gObjectEvents[objectEventId], graphicsInfo);
     gSprites[gObjectEvents[objectEventId].spriteId].compressedFast = graphicsInfo->compressionMode == OBJECT_EVENT_COMPRESSION_FAST;
     if (subspriteTables)
         SetSubspriteTables(&gSprites[gObjectEvents[objectEventId].spriteId], subspriteTables);
@@ -3138,7 +3156,7 @@ static void SpawnObjectEventOnReturnToField(u8 objectEventId, s16 x, s16 y)
         sprite->centerToCornerVecY = -(graphicsInfo->height >> 1);
         sprite->x += 8;
         sprite->y += 16 + sprite->centerToCornerVecY;
-        sprite->images = graphicsInfo->images;
+        sprite->images = GetObjectEventImages(objectEvent, graphicsInfo);
         if (objectEvent->movementType == MOVEMENT_TYPE_PLAYER)
         {
             SetPlayerAvatarObjectEventIdAndObjectId(objectEventId, i);
@@ -3227,7 +3245,7 @@ static void ObjectEventSetGraphics(struct ObjectEvent *objectEvent, const struct
 
     sprite->oam.shape = graphicsInfo->oam->shape;
     sprite->oam.size = graphicsInfo->oam->size;
-    sprite->images = graphicsInfo->images;
+    sprite->images = GetObjectEventImages(objectEvent, graphicsInfo);
     sprite->anims = graphicsInfo->anims;
     sprite->animCmdIndex = 0;
     sprite->compressedFast = graphicsInfo->compressionMode == OBJECT_EVENT_COMPRESSION_FAST;
