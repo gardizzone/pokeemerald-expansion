@@ -46,6 +46,7 @@ PokemonLeague_ChampionRoom_EventScript_SNAfterBattle:
 	end
 
 PokemonLeague_ChampionRoom_EventScript_Defeated::
+	call_if_ge VAR_SN_K_STARK, 2, PokemonLeague_ChampionRoom_EventScript_KRedReturns
 	playse SE_DOOR
 	setmetatile 6, 1, METATILE_EliteFour_OpenDoorChampion_Frame, FALSE
 	setmetatile 6, 2, METATILE_EliteFour_OpenDoorChampion_Opening, FALSE
@@ -171,3 +172,8 @@ PokemonLeague_ChampionRoom_Text_SNRematchIntro:
 	.string "I, Cynthia, accept your challenge as\n"
 	.string "the POKéMON League Champion!\p"
 	.string "There won’t be any letup from me!$"
+
+@ Red climbs Mt. Coronet again each time the title is defended
+PokemonLeague_ChampionRoom_EventScript_KRedReturns:
+	clearflag FLAG_SN_HIDE_K_SP_RED
+	return

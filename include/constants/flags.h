@@ -1603,8 +1603,8 @@
 #define FLAG_DAILY_SN_BG_MIRA                       (DAILY_FLAGS_START + 0x1D) // Proyecto Sinnoh: Batallódromo
 #define FLAG_DAILY_SN_TROPHY                        (DAILY_FLAGS_START + 0x1E) // Proyecto Sinnoh: Jardín Trofeo
 #define FLAG_DAILY_SN_SWARM                         (DAILY_FLAGS_START + 0x1F) // Proyecto Sinnoh: enjambre del día
-#define FLAG_UNUSED_0x940                           (DAILY_FLAGS_START + 0x20) // Unused Flag
-#define FLAG_UNUSED_0x941                           (DAILY_FLAGS_START + 0x21) // Unused Flag
+#define FLAG_DAILY_SN_K_BLUE                        (DAILY_FLAGS_START + 0x20) // Kanto rematch of the day
+#define FLAG_DAILY_SN_K_LANCE                       (DAILY_FLAGS_START + 0x21) // Kanto rematch of the day
 #define FLAG_UNUSED_0x942                           (DAILY_FLAGS_START + 0x22) // Unused Flag
 #define FLAG_UNUSED_0x943                           (DAILY_FLAGS_START + 0x23) // Unused Flag
 #define FLAG_UNUSED_0x944                           (DAILY_FLAGS_START + 0x24) // Unused Flag
@@ -1761,6 +1761,12 @@
 #define FLAG_SN_HIDE_K_DW_GIRATINA                          (SINNOH_FLAGS_START + 0x75)
 #define FLAG_SN_HIDE_K_SP_CYNTHIA                           (SINNOH_FLAGS_START + 0x76)
 #define FLAG_SN_HIDE_K_DW_CYRUS                             (SINNOH_FLAGS_START + 0x77)
+#define FLAG_SN_HIDE_K_LH_LANCE                             (SINNOH_FLAGS_START + 0x78)
+#define FLAG_SN_HIDE_K_FA_BLUE                              (SINNOH_FLAGS_START + 0x79)
+#define FLAG_SN_HIDE_K_SP_RED                               (SINNOH_FLAGS_START + 0x7A)
+#define FLAG_SN_HIDE_K_STARK_FAKE                           (SINNOH_FLAGS_START + 0x7B)
+#define FLAG_SN_HIDE_K_STARK_PROTON                         (SINNOH_FLAGS_START + 0x7C)
+#define FLAG_SN_K_RED_BEATEN                                (SINNOH_FLAGS_START + 0x7D)
 // Add new flags here, up to SINNOH_FLAGS_END
 #define SINNOH_FLAGS_END                            (SINNOH_FLAGS_START + 255)
 

@@ -597,6 +597,10 @@ const u8 gTrainerBackPic_SinnohBuck[] = INCGFX_U8("graphics/trainers/back_pics/s
 const u16 gTrainerBackPicPalette_SinnohBuck[] = INCGFX_U16("graphics/trainers/back_pics/sinnoh/buck.png", ".gbapal");
 const u8 gTrainerBackPic_SinnohMira[] = INCGFX_U8("graphics/trainers/back_pics/sinnoh/mira.png", ".4bpp");
 const u16 gTrainerBackPicPalette_SinnohMira[] = INCGFX_U16("graphics/trainers/back_pics/sinnoh/mira.png", ".gbapal");
+const u8 gTrainerBackPic_KantoBlue[] = INCGFX_U8("graphics/trainers/back_pics/kanto_blue.png", ".4bpp");
+const u16 gTrainerBackPicPalette_KantoBlue[] = INCGFX_U16("graphics/trainers/back_pics/kanto_blue.png", ".gbapal");
+const u8 gTrainerBackPic_KantoLance[] = INCGFX_U8("graphics/trainers/back_pics/kanto_lance.png", ".4bpp");
+const u16 gTrainerBackPicPalette_KantoLance[] = INCGFX_U16("graphics/trainers/back_pics/kanto_lance.png", ".gbapal");
 const u8 gTrainerBackPic_SinnohBarry[] = INCGFX_U8("graphics/trainers/back_pics/sinnoh/barry.png", ".4bpp");
 const u16 gTrainerBackPicPalette_SinnohBarry[] = INCGFX_U16("graphics/trainers/back_pics/sinnoh/barry.png", ".gbapal");
 // Proyecto Sinnoh: sprites de combate propios
@@ -1637,10 +1641,12 @@ const struct TrainerPicInfo gTrainerPicInfo[TRAINER_PIC_COUNT] =
     [TRAINER_PIC_KANTO_BLUE] =
     {
         .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_KantoBlue, gTrainerPalette_KantoBlue),
+        .backPic = TRAINER_BACK_PIC(4, gTrainerBackPic_KantoBlue, gTrainerBackPicPalette_KantoBlue, sBackAnims_Hoenn),
     },
     [TRAINER_PIC_KANTO_LANCE] =
     {
         .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_KantoLance, gTrainerPalette_KantoLance),
+        .backPic = TRAINER_BACK_PIC(4, gTrainerBackPic_KantoLance, gTrainerBackPicPalette_KantoLance, sBackAnims_Hoenn),
     },
     [TRAINER_PIC_KANTO_RED] =
     {

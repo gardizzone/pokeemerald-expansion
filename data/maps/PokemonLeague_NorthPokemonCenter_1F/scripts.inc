@@ -178,6 +178,7 @@ PokemonLeague_NorthPokemonCenter_1F_EventScript_SNBarry_B2:
 PokemonLeague_NorthPokemonCenter_1F_EventScript_SNBarry_After:
 	msgbox PokemonLeague_NorthPokemonCenter_1F_EventScript_SNBarry_Post, MSGBOX_DEFAULT
 	closemessage
+	call PokemonLeague_NorthPokemonCenter_1F_EventScript_KBarry
 	sn_walkto VAR_LAST_TALKED, 8, 11, SN_SPEED_FAST, 0, 0, 0
 	waitmovement VAR_LAST_TALKED
 	removeobject VAR_LAST_TALKED
@@ -328,3 +329,68 @@ PokemonLeague_NorthPokemonCenter_1F_EventScript_SNPtLEAGUENORTHGUITARIST_Text:
 	.string "take my word for it.\p"
 	.string "Take the challenge and experience it\n"
 	.string "for yourself!$"
+
+@ Kanto scene: Barry
+
+PokemonLeague_NorthPokemonCenter_1F_EventScript_KBarry::
+	goto_if_eq VAR_SN_K_LEAGUE, 0, PokemonLeague_NorthPokemonCenter_1F_EventScript_KBarryEnd
+	copyvar VAR_0x8006, VAR_LAST_TALKED
+	addobject LOCALID_KANTO_NPC_BLUE
+	msgbox PokemonLeague_NorthPokemonCenter_1F_Text_KBarry1, MSGBOX_DEFAULT
+	closemessage
+	sn_walkto LOCALID_KANTO_NPC_BLUE, 11, 7, SN_SPEED_NORMAL, 0, 0, 0
+	waitmovement 0
+	msgbox PokemonLeague_NorthPokemonCenter_1F_Text_KBarry2, MSGBOX_DEFAULT
+	msgbox PokemonLeague_NorthPokemonCenter_1F_Text_KBarry3, MSGBOX_DEFAULT
+	msgbox PokemonLeague_NorthPokemonCenter_1F_Text_KBarry4, MSGBOX_DEFAULT
+	msgbox PokemonLeague_NorthPokemonCenter_1F_Text_KBarry5, MSGBOX_DEFAULT
+	msgbox PokemonLeague_NorthPokemonCenter_1F_Text_KBarry6, MSGBOX_DEFAULT
+	msgbox PokemonLeague_NorthPokemonCenter_1F_Text_KBarry7, MSGBOX_DEFAULT
+	msgbox PokemonLeague_NorthPokemonCenter_1F_Text_KBarry8, MSGBOX_DEFAULT
+	closemessage
+	closemessage
+	sn_walkto LOCALID_KANTO_NPC_BLUE, 10, 10, SN_SPEED_FAST, 0, 0, 0
+	waitmovement 0
+	removeobject LOCALID_KANTO_NPC_BLUE
+	copyvar VAR_LAST_TALKED, VAR_0x8006
+
+PokemonLeague_NorthPokemonCenter_1F_EventScript_KBarryEnd::
+	return
+
+PokemonLeague_NorthPokemonCenter_1F_Text_KBarry1:
+	.string "???: Hey, blond kid. What’s your name?$"
+
+PokemonLeague_NorthPokemonCenter_1F_Text_KBarry2:
+	.string "Barry: Huh? It’s {RIVAL}! And if you’re here\n"
+	.string "to laugh at me, I’m fining you ten\p"
+	.string "million!$"
+
+PokemonLeague_NorthPokemonCenter_1F_Text_KBarry3:
+	.string "Blue: Relax. I watched the whole thing.\n"
+	.string "I know that look on your face. I wore it\p"
+	.string "for years.$"
+
+PokemonLeague_NorthPokemonCenter_1F_Text_KBarry4:
+	.string "You run after {PLAYER} so hard that you\n"
+	.string "never notice how fast you’ve become.\p"
+	.string "Most people never get this far.$"
+
+PokemonLeague_NorthPokemonCenter_1F_Text_KBarry5:
+	.string "Barry: ......\p"
+	.string "You... you really think so?$"
+
+PokemonLeague_NorthPokemonCenter_1F_Text_KBarry6:
+	.string "Blue: I was a Champion. Of course I’m\n"
+	.string "right. Losing to somebody that good\p"
+	.string "only counts if you stop there. So don’t.$"
+
+PokemonLeague_NorthPokemonCenter_1F_Text_KBarry7:
+	.string "Barry: ...Okay. Okay! Then I’m not\n"
+	.string "stopping! Hey, wait, you were a\p"
+	.string "CHAMPION?! You have to train me! Right\n"
+	.string "now!$"
+
+PokemonLeague_NorthPokemonCenter_1F_Text_KBarry8:
+	.string "Blue: What? No. That’s not what I... Hey,\n"
+	.string "let go of my jacket!$"
+@ End of scene: Barry

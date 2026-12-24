@@ -774,6 +774,7 @@ SpearPillar_EventScript_KReturn::
 	msgbox SpearPillar_Text_KReturn6, MSGBOX_DEFAULT
 	msgbox SpearPillar_Text_KReturn7, MSGBOX_DEFAULT
 	setvar VAR_SN_K_DISTORTION, 5
+	clearflag FLAG_SN_HIDE_K_LH_LANCE
 	closemessage
 	sn_walkto LOCALID_KANTO_SP_BARRY, 15, 21, SN_SPEED_FASTER, 0, 0, 0
 	waitmovement LOCALID_KANTO_SP_BARRY
@@ -824,3 +825,64 @@ SpearPillar_Text_KReturn7:
 	.string "meet will be at the League, and I’ll be\p"
 	.string "waiting for you there! Don’t be late!$"
 @ End of scene: Return
+
+@ Kanto scene: Red
+
+SpearPillar_EventScript_KRed::
+	lockall
+	msgbox SpearPillar_Text_KRed1, MSGBOX_DEFAULT
+	closemessage
+	delay 30
+	sn_playerface LOCALID_KANTO_SP_RED
+	waitmovement 0
+	delay 30
+	msgbox SpearPillar_Text_KRed2, MSGBOX_DEFAULT
+	closemessage
+	playmoncry SPECIES_PIKACHU, CRY_MODE_ENCOUNTER
+	waitmoncry
+	trainerbattle_no_intro TRAINER_KANTO_RED, SpearPillar_Text_KRed3
+	delay 60
+	msgbox SpearPillar_Text_KRed4, MSGBOX_DEFAULT
+	closemessage
+	delay 30
+	call_if_unset FLAG_SN_K_RED_BEATEN, SpearPillar_EventScript_KRedGift
+	playmoncry SPECIES_PIKACHU, CRY_MODE_NORMAL
+	waitmoncry
+	msgbox SpearPillar_Text_KRed5, MSGBOX_DEFAULT
+	closemessage
+	fadescreenswapbuffers FADE_TO_BLACK
+	removeobject LOCALID_KANTO_SP_RED
+	setflag FLAG_SN_HIDE_K_SP_RED
+	fadescreenswapbuffers FADE_FROM_BLACK
+	releaseall
+	end
+
+SpearPillar_EventScript_KRedGift::
+	msgbox SpearPillar_Text_KRed6, MSGBOX_DEFAULT
+	closemessage
+	giveitem ITEM_LIGHT_BALL
+	setflag FLAG_SN_K_RED_BEATEN
+	return
+
+SpearPillar_Text_KRed1:
+	.string "......$"
+
+SpearPillar_Text_KRed2:
+	.string "......\p"
+	.string "......!$"
+
+SpearPillar_Text_KRed3:
+	.string "......$"
+
+SpearPillar_Text_KRed4:
+	.string "......\p"
+	.string "......$"
+
+SpearPillar_Text_KRed5:
+	.string "Red tips his cap. For a moment, it looks\n"
+	.string "as if he is smiling.$"
+
+SpearPillar_Text_KRed6:
+	.string "Red holds out his hand. There is\n"
+	.string "something in it, still warm.$"
+@ End of scene: Red

@@ -387,3 +387,51 @@ StarkMountain_Room2_EventScript_SNBuck_Stick:
 	.string "lonesome here!\p"
 	.string "Well, if you gotta go, you gotta go. I’ll\n"
 	.string "stick around here for you.$"
+
+@ Kanto scene: Proton
+
+StarkMountain_Room2_West_EventScript_KProton::
+	lockall
+	applymovement LOCALID_KANTO_STARK_PROTON, Common_Movement_ExclamationMark
+	waitmovement 0
+	sn_walktoplayer LOCALID_KANTO_STARK_PROTON, SN_SPEED_NORMAL, 0, 0
+	waitmovement 0
+	sn_playerface LOCALID_KANTO_STARK_PROTON
+	waitmovement 0
+	msgbox StarkMountain_Room2_West_Text_KProton1, MSGBOX_DEFAULT
+	msgbox StarkMountain_Room2_West_Text_KProton2, MSGBOX_DEFAULT
+	msgbox StarkMountain_Room2_West_Text_KProton3, MSGBOX_DEFAULT
+	closemessage
+	trainerbattle_no_intro TRAINER_KANTO_PROTON_2, StarkMountain_Room2_West_Text_KProton4
+	msgbox StarkMountain_Room2_West_Text_KProton5, MSGBOX_DEFAULT
+	setvar VAR_SN_K_STARK_PROTON, 1
+	setflag FLAG_SN_HIDE_K_STARK_PROTON
+	closemessage
+	fadescreenswapbuffers FADE_TO_BLACK
+	removeobject LOCALID_KANTO_STARK_PROTON
+	fadescreenswapbuffers FADE_FROM_BLACK
+	releaseall
+	end
+
+StarkMountain_Room2_West_Text_KProton1:
+	.string "Proton: Of course. Who else would climb\n"
+	.string "through a burning mountain just to ruin\p"
+	.string "my day?$"
+
+StarkMountain_Room2_West_Text_KProton2:
+	.string "You’re too late, you know. The boss is in\n"
+	.string "there, with that old Galactic fool who\p"
+	.string "thinks he’s in charge.$"
+
+StarkMountain_Room2_West_Text_KProton3:
+	.string "They call me the cruelest man in Team\n"
+	.string "Rocket. This time, I’ll earn it!$"
+
+StarkMountain_Room2_West_Text_KProton4:
+	.string "Proton: No... Not in front of the boss...$"
+
+StarkMountain_Room2_West_Text_KProton5:
+	.string "Proton: I’m not running this time. I\n"
+	.string "just... happen to be walking. Quickly.\p"
+	.string "That way.$"
+@ End of scene: Proton

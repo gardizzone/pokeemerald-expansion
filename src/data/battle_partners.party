@@ -508,3 +508,34 @@ IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 - MOVE_EMBER
 - MOVE_SCRATCH
 
+=== PARTNER_BLUE ===
+Name: BLUE
+Class: Pkmn Trainer 1
+Pic: Kanto Blue
+Gender: Male
+Music: Male
+AI: Smart Trainer
+
+Alakazam
+Level: 62
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Psychic
+- Shadow Ball
+- Recover
+- Reflect
+
+Arcanine
+Level: 62
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Flamethrower
+- Extreme Speed
+- Crunch
+- Dig
+
+Pidgeot @ Sitrus Berry
+Level: 63
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Aerial Ace
+- Steel Wing
+- Quick Attack
+- Double Team

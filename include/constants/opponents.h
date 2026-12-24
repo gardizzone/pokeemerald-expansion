@@ -890,9 +890,19 @@
 #define TRAINER_KANTO_GRUNT_MARSH_1         864
 #define TRAINER_KANTO_GRUNT_MARSH_2         865
 #define TRAINER_KANTO_ARIANA_2              866
+#define TRAINER_KANTO_LANCE_1               867
+#define TRAINER_KANTO_LANCE_2               868
+#define TRAINER_KANTO_BLUE_2                869
+#define TRAINER_KANTO_BLUE_3                870
+#define TRAINER_KANTO_PETREL_2              871
+#define TRAINER_KANTO_PROTON_2              872
+#define TRAINER_KANTO_ARIANA_3              873
+#define TRAINER_KANTO_ARCHER_1              874
+#define TRAINER_KANTO_GIOVANNI_1            875
+#define TRAINER_KANTO_RED                   876
 // End of the Kanto list
 
-#define TRAINERS_COUNT_EMERALD     867
+#define TRAINERS_COUNT_EMERALD     877
 #define MAX_TRAINERS_COUNT_EMERALD 960
 
 #if IS_FRLG

@@ -293,6 +293,11 @@
 #define VAR_SN_K_RED                             (SINNOH_VARS_START + 0x07)
 #define VAR_SN_K_R217                            (SINNOH_VARS_START + 0x08)
 #define VAR_SN_K_DISTORTION                      (SINNOH_VARS_START + 0x09)
+#define VAR_SN_K_LANCE                           (SINNOH_VARS_START + 0x0A)
+#define VAR_SN_K_LEAGUE                          (SINNOH_VARS_START + 0x0B)
+#define VAR_SN_K_STARK                           (SINNOH_VARS_START + 0x0C)
+#define VAR_SN_K_STARK_PETREL                    (SINNOH_VARS_START + 0x0D)
+#define VAR_SN_K_STARK_PROTON                    (SINNOH_VARS_START + 0x0E)
 // Add new vars here
 #define VARS_END                                         0x413F
 #define VARS_COUNT                                       (VARS_END - VARS_START + 1)
