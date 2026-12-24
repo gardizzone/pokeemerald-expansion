@@ -39,11 +39,12 @@ New trainers use ids from 855 in `include/constants/opponents.h`; new flags go i
 - [x] Victory Road exit: Blue battle, Barry
 - [x] League and Hall of Fame test
 - [x] Post-game: Stark Mountain, Giovanni, rematches, Red on Mt. Coronet
-- [ ] Final ROM
+- [x] Base ROM v0.7
 
 ## After the story, still part of the base ROM
 - [x] Heart & Soul caves (`cvb.py` builds the tilesets, `cvr.py` assigns them)
-- [ ] Heart & Soul look for the remaining gyms and buildings
+- [x] Pokémon League rooms; gyms and gates already shared the Heart & Soul art
+- [ ] Optional: Lost Tower, Galactic HQ, Old Chateau, lighthouse and Hall of Fame still have Emerald art
 
 ## Next phase (Giorgio's list, not to be built before the base ROM is delivered)
 - Complete Pokédex: areas of Sinnoh for every species missing from Platinum, with their sprites on the
@@ -52,7 +53,8 @@ New trainers use ids from 855 in `include/constants/opponents.h`; new flags go i
   berries, Pokémon to fight that give 3 EVs for each stat).
 - Difficulty check of the whole game, with a small power up of the trainers where needed.
 
-- First deliver the operational plan for the Pokédex and the events as a document, and wait for Giorgio.
+- Operational plan for the Pokédex and the events: written, linked in the project thread.
+  Wait for Giorgio's review before building it.
 
 ## Choices taken without asking (easy to change)
 - Veilstone warehouse: Lance fights the second grunt outside the battle screen. Petrel is battled in the
