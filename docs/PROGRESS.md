@@ -41,4 +41,14 @@ New trainers use ids from 855 in `include/constants/opponents.h`; new flags go i
 - [ ] Post-game: Stark Mountain, Giovanni, rematches, Red on Mt. Coronet
 - [ ] Final ROM
 
+## After the story, still part of the base ROM
+- [ ] Heart & Soul look for the remaining gyms, buildings and caves
+
+## Next phase (Giorgio's list, not to be built before the base ROM is delivered)
+- Complete Pokédex: areas of Sinnoh for every species missing from Platinum, with their sprites on the
+  routes and in the caves; places to get the event tickets; ways to unlock the other legendary Pokémon.
+- Battle Frontier with the five Platinum facilities, and an easy place for EV training (EV lowering
+  berries, Pokémon to fight that give 3 EVs for each stat).
+- Difficulty check of the whole game, with a small power up of the trainers where needed.
+
 ## Choices taken without asking (easy to change)

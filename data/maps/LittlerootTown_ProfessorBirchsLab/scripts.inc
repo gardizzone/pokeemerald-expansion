@@ -51,6 +51,8 @@ SandgemLab_EventScript_PtDexYes:
 	special SetUnlockedPokedexFlags
 	setflag FLAG_RECEIVED_POKEDEX_FROM_BIRCH
 	msgbox SandgemLab_Text_RowanPokedex, MSGBOX_DEFAULT
+	closemessage
+	call LittlerootTown_ProfessorBirchsLab_EventScript_KBlue
 	call Sinnoh_EventScript_BufferCounterpartName
 	checkplayergender
 	call_if_eq VAR_RESULT, MALE, SandgemLab_Text_PtCounterpart_ScrD
@@ -1581,3 +1583,85 @@ SandgemLab_Text_SNRadar2:
 	.string "POKéDEX, but you took care of that!\p"
 	.string "I’m sure it will be useful for your goal\n"
 	.string "of filling the National POKéDEX.$"
+
+@ Kanto scene: Blue
+
+LittlerootTown_ProfessorBirchsLab_EventScript_KBlue::
+	playse SE_DOOR
+	addobject LOCALID_KANTO_LAB_BLUE
+	applymovement LOCALID_KANTO_LAB_BLUE, Common_Movement_ExclamationMark
+	waitmovement 0
+	msgbox LittlerootTown_ProfessorBirchsLab_Text_KBlue1, MSGBOX_DEFAULT
+	closemessage
+	sn_walkto LOCALID_KANTO_LAB_BLUE, 5, 5, SN_SPEED_NORMAL, DIR_EAST, 0, 0
+	waitmovement 0
+	sn_playerface LOCALID_KANTO_LAB_BLUE
+	waitmovement 0
+	msgbox LittlerootTown_ProfessorBirchsLab_Text_KBlue2, MSGBOX_DEFAULT
+	msgbox LittlerootTown_ProfessorBirchsLab_Text_KBlue3, MSGBOX_DEFAULT
+	msgbox LittlerootTown_ProfessorBirchsLab_Text_KBlue4, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_KANTO_LAB_BLUE, Common_Movement_FaceUp
+	waitmovement 0
+	msgbox LittlerootTown_ProfessorBirchsLab_Text_KBlue5, MSGBOX_DEFAULT
+	closemessage
+	sn_playerface LOCALID_KANTO_LAB_BLUE
+	waitmovement 0
+	msgbox LittlerootTown_ProfessorBirchsLab_Text_KBlue6, MSGBOX_DEFAULT
+	msgbox LittlerootTown_ProfessorBirchsLab_Text_KBlue7, MSGBOX_DEFAULT
+	msgbox LittlerootTown_ProfessorBirchsLab_Text_KBlue8, MSGBOX_DEFAULT
+	closemessage
+	sn_walkto LOCALID_KANTO_LAB_BLUE, 6, 11, SN_SPEED_NORMAL, 0, 0, 0
+	waitmovement LOCALID_KANTO_LAB_BLUE
+	removeobject LOCALID_KANTO_LAB_BLUE
+	playse SE_DOOR
+	msgbox LittlerootTown_ProfessorBirchsLab_Text_KBlue9, MSGBOX_DEFAULT
+	closemessage
+	closemessage
+	return
+
+LittlerootTown_ProfessorBirchsLab_Text_KBlue1:
+	.string "???: Hey! Is this the right place?\n"
+	.string "Professor Rowan’s lab?$"
+
+LittlerootTown_ProfessorBirchsLab_Text_KBlue2:
+	.string "Rowan: Ah. You must be Oak’s grandson.$"
+
+LittlerootTown_ProfessorBirchsLab_Text_KBlue3:
+	.string "Blue: The name’s Blue. Former Champion\n"
+	.string "of Kanto. Gramps asked me to bring you\p"
+	.string "his latest research.$"
+
+LittlerootTown_ProfessorBirchsLab_Text_KBlue4:
+	.string "Rowan: Hm. Kanto POKéMON that have\n"
+	.string "been seen in Sinnoh lately. Thank you.\p"
+	.string "This is troubling reading.$"
+
+LittlerootTown_ProfessorBirchsLab_Text_KBlue5:
+	.string "Blue: That’s what he said. A lot of them\n"
+	.string "aren’t wild. Someone brought them here.$"
+
+LittlerootTown_ProfessorBirchsLab_Text_KBlue6:
+	.string "Blue: And you got a POKéDEX, huh? I had\n"
+	.string "one of those. Mine filled up faster\p"
+	.string "than anybody’s. Well... almost\n"
+	.string "anybody’s.$"
+
+LittlerootTown_ProfessorBirchsLab_Text_KBlue7:
+	.string "By the way, some kid in a scarf ran\n"
+	.string "straight into me outside. He said I’d be\p"
+	.string "fined ten million if I didn’t move!\p"
+	.string "I told him that a Trainer who can’t stop\n"
+	.string "his own feet will never stop an\p"
+	.string "opponent. You should have seen his\n"
+	.string "face.$"
+
+LittlerootTown_ProfessorBirchsLab_Text_KBlue8:
+	.string "He’s a friend of yours? Then tell him to\n"
+	.string "look where he’s going. And you, too. See\p"
+	.string "you around!$"
+
+LittlerootTown_ProfessorBirchsLab_Text_KBlue9:
+	.string "Rowan: ...Hmph. Oak’s grandson, no doubt\n"
+	.string "about it. But he is right to worry.$"
+@ End of scene: Blue

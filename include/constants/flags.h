@@ -1745,6 +1745,11 @@
 #define FLAG_SN_R218_SCIENTIST_DONE                         (SINNOH_FLAGS_START + 0x65)
 #define FLAG_SN_HIDE_R224_MARLEY                            (SINNOH_FLAGS_START + 0x66)
 #define FLAG_SN_STARK_BUCK_MET                              (SINNOH_FLAGS_START + 0x67)
+#define FLAG_SN_HIDE_KANTO_ACTORS                           (SINNOH_FLAGS_START + 0x68)
+#define FLAG_SN_HIDE_K_MINE_GRUNTS                          (SINNOH_FLAGS_START + 0x69)
+#define FLAG_SN_HIDE_K_R205_GRUNTS                          (SINNOH_FLAGS_START + 0x6A)
+#define FLAG_SN_HIDE_K_ETERNA_ARIANA                        (SINNOH_FLAGS_START + 0x6B)
+#define FLAG_SN_HIDE_K_HEARTHOME                            (SINNOH_FLAGS_START + 0x6C)
 // Add new flags here, up to SINNOH_FLAGS_END
 #define SINNOH_FLAGS_END                            (SINNOH_FLAGS_START + 255)
 

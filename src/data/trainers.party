@@ -18820,3 +18820,99 @@ Double Battle: No
 Kyogre
 Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+=== TRAINER_KANTO_GRUNT_MINE_1 ===
+Name: GRUNT
+Class: TRAINER_CLASS_TEAM_ROCKET
+Pic: TRAINER_PIC_KANTO_ROCKET_GRUNT_M
+Gender: Male
+Music: Dangerous
+Double Battle: No
+AI: Basic Trainer
+
+Rattata
+Level: 9
+
+Koffing
+Level: 10
+
+=== TRAINER_KANTO_GRUNT_MINE_2 ===
+Name: GRUNT
+Class: TRAINER_CLASS_TEAM_ROCKET
+Pic: TRAINER_PIC_KANTO_ROCKET_GRUNT_F
+Gender: Female
+Music: Dangerous
+Double Battle: No
+AI: Basic Trainer
+
+Zubat
+Level: 9
+
+Ekans
+Level: 10
+
+=== TRAINER_KANTO_GRUNT_R205_1 ===
+Name: GRUNT
+Class: TRAINER_CLASS_TEAM_ROCKET
+Pic: TRAINER_PIC_KANTO_ROCKET_GRUNT_M
+Gender: Male
+Music: Dangerous
+Double Battle: No
+AI: Basic Trainer
+
+Zubat
+Level: 16
+
+Raticate
+Level: 18
+
+=== TRAINER_KANTO_GRUNT_R205_2 ===
+Name: GRUNT
+Class: TRAINER_CLASS_TEAM_ROCKET
+Pic: TRAINER_PIC_KANTO_ROCKET_GRUNT_F
+Gender: Female
+Music: Dangerous
+Double Battle: No
+AI: Basic Trainer
+
+Ekans
+Level: 17
+
+Drowzee
+Level: 18
+
+=== TRAINER_KANTO_ARIANA_1 ===
+Name: ARIANA
+Class: TRAINER_CLASS_ROCKET_ADMIN
+Pic: TRAINER_PIC_KANTO_ARIANA
+Gender: Female
+Music: Dangerous
+Double Battle: No
+AI: Smart Trainer
+
+Arbok
+Level: 22
+
+Gloom
+Level: 21
+
+Murkrow
+Level: 23
+
+=== TRAINER_KANTO_BLUE_1 ===
+Name: BLUE
+Class: TRAINER_CLASS_PLAYER_FRLG
+Pic: TRAINER_PIC_KANTO_BLUE
+Gender: Male
+Music: Cool
+Double Battle: No
+AI: Smart Trainer
+
+Pidgeotto
+Level: 24
+
+Growlithe
+Level: 24
+
+Kadabra
+Level: 26

@@ -516,6 +516,48 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Sinnoh_EventScript_OwMon_Tentacruel",
       "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_KANTO_R205_1",
+      "graphics_id": "OBJ_EVENT_GFX_KANTO_ROCKET_M",
+      "x": 15,
+      "y": 53,
+      "elevation": 4,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 1,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "0x0",
+      "flag": "FLAG_SN_HIDE_K_R205_GRUNTS"
+    },
+    {
+      "local_id": "LOCALID_KANTO_R205_2",
+      "graphics_id": "OBJ_EVENT_GFX_KANTO_ROCKET_F",
+      "x": 16,
+      "y": 53,
+      "elevation": 4,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 1,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "0x0",
+      "flag": "FLAG_SN_HIDE_K_R205_GRUNTS"
+    },
+    {
+      "local_id": "LOCALID_KANTO_R205_MON",
+      "graphics_id": "OBJ_EVENT_GFX_SINNOH_MON_BUNEARY",
+      "x": 16,
+      "y": 52,
+      "elevation": 4,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 1,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "0x0",
+      "flag": "FLAG_SN_HIDE_K_R205_GRUNTS"
     }
   ],
   "warp_events": [
@@ -712,6 +754,51 @@
       "var": "VAR_SINNOH_STORY",
       "var_value": "20",
       "script": "Route205_South_EventScript_GirlScene"
+    },
+    {
+      "type": "trigger",
+      "x": 14,
+      "y": 56,
+      "elevation": 4,
+      "var": "VAR_SN_K_R205",
+      "var_value": "0",
+      "script": "Route205_South_EventScript_KRocket"
+    },
+    {
+      "type": "trigger",
+      "x": 15,
+      "y": 56,
+      "elevation": 4,
+      "var": "VAR_SN_K_R205",
+      "var_value": "0",
+      "script": "Route205_South_EventScript_KRocket"
+    },
+    {
+      "type": "trigger",
+      "x": 16,
+      "y": 56,
+      "elevation": 4,
+      "var": "VAR_SN_K_R205",
+      "var_value": "0",
+      "script": "Route205_South_EventScript_KRocket"
+    },
+    {
+      "type": "trigger",
+      "x": 17,
+      "y": 56,
+      "elevation": 4,
+      "var": "VAR_SN_K_R205",
+      "var_value": "0",
+      "script": "Route205_South_EventScript_KRocket"
+    },
+    {
+      "type": "trigger",
+      "x": 18,
+      "y": 56,
+      "elevation": 4,
+      "var": "VAR_SN_K_R205",
+      "var_value": "0",
+      "script": "Route205_South_EventScript_KRocket"
     }
   ],
   "bg_events": [

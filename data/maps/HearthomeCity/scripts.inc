@@ -402,3 +402,99 @@ HearthomeCity_Text_SNContestHall:
 HearthomeCity_Text_SNHappy:
 	.string "It makes me happy knowing I’ve helped\n"
 	.string "another person.$"
+
+@ Kanto scene: Blue
+
+HearthomeCity_EventScript_KBlue::
+	lockall
+	playmoncry SPECIES_PIDGEOTTO, CRY_MODE_ENCOUNTER
+	msgbox HearthomeCity_Text_KBlue1, MSGBOX_DEFAULT
+	closemessage
+	waitmoncry
+	playse SE_M_WING_ATTACK
+	waitse
+	msgbox HearthomeCity_Text_KBlue2, MSGBOX_DEFAULT
+	msgbox HearthomeCity_Text_KBlue3, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_KANTO_HH_BLUE, Common_Movement_ExclamationMark
+	waitmovement 0
+	sn_walkto LOCALID_KANTO_HH_BLUE, 16, 43, SN_SPEED_NORMAL, DIR_WEST, 0, 0
+	applymovement LOCALID_KANTO_HH_BARRY, Common_Movement_FaceLeft
+	waitmovement 0
+	sn_walktoplayer LOCALID_KANTO_HH_BLUE, SN_SPEED_NORMAL, 0, 0
+	waitmovement 0
+	sn_playerface LOCALID_KANTO_HH_BLUE
+	waitmovement 0
+	msgbox HearthomeCity_Text_KBlue4, MSGBOX_DEFAULT
+	msgbox HearthomeCity_Text_KBlue5, MSGBOX_DEFAULT
+	closemessage
+	trainerbattle_no_intro TRAINER_KANTO_BLUE_1, HearthomeCity_Text_KBlue6
+	msgbox HearthomeCity_Text_KBlue7, MSGBOX_DEFAULT
+	msgbox HearthomeCity_Text_KBlue8, MSGBOX_DEFAULT
+	setvar VAR_SN_K_HEARTHOME, 1
+	closemessage
+	special HealPlayerParty
+	sn_walkto LOCALID_KANTO_HH_BLUE, 6, 45, SN_SPEED_NORMAL, 0, 0, 0
+	waitmovement LOCALID_KANTO_HH_BLUE
+	removeobject LOCALID_KANTO_HH_BLUE
+	sn_walktoplayer LOCALID_KANTO_HH_BARRY, SN_SPEED_NORMAL, 0, 0
+	waitmovement 0
+	sn_playerface LOCALID_KANTO_HH_BARRY
+	waitmovement 0
+	msgbox HearthomeCity_Text_KBlue9, MSGBOX_DEFAULT
+	msgbox HearthomeCity_Text_KBlue10, MSGBOX_DEFAULT
+	closemessage
+	sn_walkto LOCALID_KANTO_HH_BARRY, 21, 45, SN_SPEED_FASTER, 0, 0, 0
+	waitmovement LOCALID_KANTO_HH_BARRY
+	removeobject LOCALID_KANTO_HH_BARRY
+	setflag FLAG_SN_HIDE_K_HEARTHOME
+	releaseall
+	end
+
+HearthomeCity_Text_KBlue1:
+	.string "Blue: Pidgeotto, finish it! Wing Attack!$"
+
+HearthomeCity_Text_KBlue2:
+	.string "Barry: Whaaat?! That’s three in a row!\n"
+	.string "How are you so fast?!$"
+
+HearthomeCity_Text_KBlue3:
+	.string "Blue: I’m not fast. You’re loud. You\n"
+	.string "shout your next move before you’ve\p"
+	.string "even thought about it.\p"
+	.string "That’s the difference between you and\n"
+	.string "me, scarf boy.$"
+
+HearthomeCity_Text_KBlue4:
+	.string "Blue: Well, look who it is! Rowan’s kid\n"
+	.string "with the POKéDEX.$"
+
+HearthomeCity_Text_KBlue5:
+	.string "I left my old team at home. A new region\n"
+	.string "means a new team, raised from scratch.\p"
+	.string "Let’s see if you can keep up with it!$"
+
+HearthomeCity_Text_KBlue6:
+	.string "Hey! Not bad. Not bad at all.$"
+
+HearthomeCity_Text_KBlue7:
+	.string "Blue: Heh. You remind me of somebody. He\n"
+	.string "never says a word, either.$"
+
+HearthomeCity_Text_KBlue8:
+	.string "You two should watch your backs. I\n"
+	.string "counted six people with an R on their\p"
+	.string "shirts between here and Mt. Coronet.$"
+
+HearthomeCity_Text_KBlue9:
+	.string "Barry: ......\p"
+	.string "You beat him. I lost three times, and\n"
+	.string "you beat him on your first try.$"
+
+HearthomeCity_Text_KBlue10:
+	.string "Barry: ...Okay. No more rushing in. I’m\n"
+	.string "going to train until I can beat that\p"
+	.string "guy, and then I’m going to beat you!\p"
+	.string "If I’m late for that, I’ll pay the fine\n"
+	.string "myself!$"
+@ End of scene: Blue

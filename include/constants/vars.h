@@ -281,7 +281,14 @@
 #define VAR_UNUSED_0x40FE                                0x40FE // Unused Var
 #define VAR_UNUSED_0x40FF                                0x40FF // Unused Var
 
-#define VARS_END                                         0x40FF
+// Vars added for the Sinnoh and Kanto story, after the ones of Emerald
+#define SINNOH_VARS_START                                0x4100
+#define VAR_SN_K_MINE                            (SINNOH_VARS_START + 0x00)
+#define VAR_SN_K_R205                            (SINNOH_VARS_START + 0x01)
+#define VAR_SN_K_ETERNA                          (SINNOH_VARS_START + 0x02)
+#define VAR_SN_K_HEARTHOME                       (SINNOH_VARS_START + 0x03)
+// Add new vars here
+#define VARS_END                                         0x413F
 #define VARS_COUNT                                       (VARS_END - VARS_START + 1)
 
 // FRLG vars

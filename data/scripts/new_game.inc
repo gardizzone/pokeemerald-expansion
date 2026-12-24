@@ -162,6 +162,7 @@ EventScript_ResetAllBerries::
 
 EventScript_ResetAllMapFlags::
 	setflag FLAG_HIDE_ROUTE201_BARRY
+	setflag FLAG_SN_HIDE_KANTO_ACTORS
 	setflag FLAG_HIDE_ROUTE201_ROWAN
 	setflag FLAG_HIDE_SANDGEM_BARRY
 	setflag FLAG_HIDE_SANDGEM_ROWAN

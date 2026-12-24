@@ -36,15 +36,18 @@ ValleyWindoworks_Indoor_EventScript_Grunt2::
 ValleyWindoworks_Indoor_EventScript_Mars::
 	lockall
 	goto_if_ge VAR_SINNOH_STORY, 22, ValleyWindoworks_Indoor_EventScript_MarsEnd
+	call ValleyWindoworks_Indoor_EventScript_KProton
 	msgbox ValleyWindoworks_Indoor_Text_MarsIntro, MSGBOX_DEFAULT
 	closemessage
 	trainerbattle_no_intro TRAINER_BRAXTON, ValleyWindoworks_Indoor_Text_MarsDefeat
 	msgbox ValleyWindoworks_Indoor_Text_MarsAfter, MSGBOX_DEFAULT
+	call ValleyWindoworks_Indoor_EventScript_KProtonAfter
 	msgbox ValleyWindoworks_Indoor_Text_Charon, MSGBOX_DEFAULT
 	closemessage
 	fadescreenswapbuffers FADE_TO_BLACK
 	removeobject LOCALID_WINDWORKS_MARS
 	removeobject LOCALID_WINDWORKS_CHARON
+	removeobject LOCALID_KANTO_WW_PROTON
 	setflag FLAG_HIDE_WINDWORKS_TEAM
 	setflag FLAG_HIDE_ROUTE205_GRUNTS
 	clearflag FLAG_HIDE_WINDWORKS_LOOKER
@@ -69,6 +72,8 @@ ValleyWindoworks_Indoor_EventScript_Mars::
 	waitmovement 0
 	msgbox ValleyWindoworks_Indoor_Text_SNPapa3, MSGBOX_DEFAULT
 	setvar VAR_SINNOH_STORY, 22
+	closemessage
+	call ValleyWindoworks_Indoor_EventScript_KLance
 ValleyWindoworks_Indoor_EventScript_MarsEnd::
 	releaseall
 	end
@@ -250,3 +255,104 @@ ValleyWindoworks_Indoor_Text_SNDoorGrunt:
 	.string "the loser in this after all!\p"
 	.string "This is no time for self-pity! I’ve got\n"
 	.string "to alert the Commander!$"
+
+@ Kanto scene: Proton
+
+ValleyWindoworks_Indoor_EventScript_KProton::
+	msgbox ValleyWindoworks_Indoor_Text_KProton1, MSGBOX_DEFAULT
+	msgbox ValleyWindoworks_Indoor_Text_KProton2, MSGBOX_DEFAULT
+	msgbox ValleyWindoworks_Indoor_Text_KProton3, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_KANTO_WW_PROTON, Common_Movement_ExclamationMark
+	waitmovement 0
+	sn_playerface LOCALID_WINDWORKS_MARS
+	waitmovement 0
+	msgbox ValleyWindoworks_Indoor_Text_KProton4, MSGBOX_DEFAULT
+	closemessage
+	return
+
+ValleyWindoworks_Indoor_EventScript_KProtonAfter::
+	msgbox ValleyWindoworks_Indoor_Text_KProton5, MSGBOX_DEFAULT
+	msgbox ValleyWindoworks_Indoor_Text_KProton6, MSGBOX_DEFAULT
+	closemessage
+	return
+
+ValleyWindoworks_Indoor_Text_KProton1:
+	.string "Proton: So that’s the last crate. One\n"
+	.string "storage unit, straight from the Rocket\p"
+	.string "workshops in Kanto. It will hold every\n"
+	.string "spark this place can make.$"
+
+ValleyWindoworks_Indoor_Text_KProton2:
+	.string "Mars: You’re late. And you talk too\n"
+	.string "much.$"
+
+ValleyWindoworks_Indoor_Text_KProton3:
+	.string "Proton: Late? You should thank me. I’m\n"
+	.string "Proton, the cruelest man in Team\p"
+	.string "Rocket. I don’t usually do deliveries.$"
+
+ValleyWindoworks_Indoor_Text_KProton4:
+	.string "Proton: Heh. It looks like you’ve got a\n"
+	.string "visitor, Commander. Go on, show me what\p"
+	.string "Galactic can do.$"
+
+ValleyWindoworks_Indoor_Text_KProton5:
+	.string "Proton: Beaten by a child! And here I\n"
+	.string "thought that only happened to us.$"
+
+ValleyWindoworks_Indoor_Text_KProton6:
+	.string "Mars: Not another word, Rocket!$"
+@ End of scene: Proton
+
+@ Kanto scene: Lance
+
+ValleyWindoworks_Indoor_EventScript_KLance::
+	playse SE_DOOR
+	addobject LOCALID_KANTO_WW_LANCE
+	sn_walktoplayer LOCALID_KANTO_WW_LANCE, SN_SPEED_NORMAL, 0, 0
+	waitmovement 0
+	sn_playerface LOCALID_KANTO_WW_LANCE
+	waitmovement 0
+	msgbox ValleyWindoworks_Indoor_Text_KLance1, MSGBOX_DEFAULT
+	msgbox ValleyWindoworks_Indoor_Text_KLance2, MSGBOX_DEFAULT
+	msgbox ValleyWindoworks_Indoor_Text_KLance3, MSGBOX_DEFAULT
+	msgbox ValleyWindoworks_Indoor_Text_KLance4, MSGBOX_DEFAULT
+	msgbox ValleyWindoworks_Indoor_Text_KLance5, MSGBOX_DEFAULT
+	closemessage
+	sn_walkto LOCALID_KANTO_WW_LANCE, 10, 14, SN_SPEED_NORMAL, 0, 0, 0
+	waitmovement LOCALID_KANTO_WW_LANCE
+	removeobject LOCALID_KANTO_WW_LANCE
+	playse SE_DOOR
+	return
+
+ValleyWindoworks_Indoor_Text_KLance1:
+	.string "???: Hold it! ...No. You’re not one of\n"
+	.string "them.$"
+
+ValleyWindoworks_Indoor_Text_KLance2:
+	.string "I am too late, then. And you drove them\n"
+	.string "off alone? I’m impressed.$"
+
+ValleyWindoworks_Indoor_Text_KLance3:
+	.string "Lance: My name is Lance. I am a Dragon\n"
+	.string "master from Kanto. I have been\p"
+	.string "following Team Rocket for months.\p"
+	.string "They were broken up when their leader,\n"
+	.string "Giovanni, walked away. But some of his\p"
+	.string "old officers refuse to give up.$"
+
+ValleyWindoworks_Indoor_Text_KLance4:
+	.string "Now they have crossed the sea, and\n"
+	.string "they have found new friends. That\p"
+	.string "machine was Rocket work. Why would\n"
+	.string "Team Galactic need so much power?$"
+
+ValleyWindoworks_Indoor_Text_KLance5:
+	.string "I can’t watch every road in Sinnoh. If\n"
+	.string "you meet that red R again, be careful.\p"
+	.string "They don’t fight fair.\p"
+	.string "But keep walking your own road,\n"
+	.string "{PLAYER}. You don’t need me to walk it\p"
+	.string "for you.$"
+@ End of scene: Lance

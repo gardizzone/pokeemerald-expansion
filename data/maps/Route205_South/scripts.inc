@@ -293,3 +293,89 @@ Route205_South_EventScript_SNHoneyTree_Fresh:
 Route205_South_EventScript_SNHoneyTree_End:
 	release
 	end
+
+@ Kanto scene: Rocket
+
+Route205_South_EventScript_KRocket::
+	goto_if_lt VAR_SINNOH_STORY, 22, Route205_South_EventScript_KRocketNo
+	lockall
+	msgbox Route205_South_Text_KRocket1, MSGBOX_DEFAULT
+	msgbox Route205_South_Text_KRocket2, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_KANTO_R205_1, Common_Movement_ExclamationMark
+	waitmovement 0
+	sn_walktoplayer LOCALID_KANTO_R205_1, SN_SPEED_NORMAL, 0, 0
+	waitmovement 0
+	sn_playerface LOCALID_KANTO_R205_1
+	waitmovement 0
+	msgbox Route205_South_Text_KRocket3, MSGBOX_DEFAULT
+	closemessage
+	trainerbattle_no_intro TRAINER_KANTO_GRUNT_R205_1, Route205_South_Text_KRocket4
+	sn_walktoplayer LOCALID_KANTO_R205_2, SN_SPEED_NORMAL, 0, 0
+	waitmovement 0
+	sn_playerface LOCALID_KANTO_R205_2
+	waitmovement 0
+	msgbox Route205_South_Text_KRocket5, MSGBOX_DEFAULT
+	closemessage
+	trainerbattle_no_intro TRAINER_KANTO_GRUNT_R205_2, Route205_South_Text_KRocket6
+	msgbox Route205_South_Text_KRocket7, MSGBOX_DEFAULT
+	setvar VAR_SN_K_R205, 1
+	closemessage
+	sn_walkto LOCALID_KANTO_R205_1, 14, 49, SN_SPEED_FAST, 0, 0, 0
+	sn_walkto LOCALID_KANTO_R205_2, 15, 49, SN_SPEED_FAST, 0, 0, 0
+	waitmovement LOCALID_KANTO_R205_2
+	removeobject LOCALID_KANTO_R205_2
+	removeobject LOCALID_KANTO_R205_1
+	setflag FLAG_SN_HIDE_K_R205_GRUNTS
+	playmoncry SPECIES_BUNEARY, CRY_MODE_NORMAL
+	sn_walktoplayer LOCALID_KANTO_R205_MON, SN_SPEED_NORMAL, 0, 0
+	waitmovement 0
+	sn_playerface LOCALID_KANTO_R205_MON
+	waitmovement 0
+	msgbox Route205_South_Text_KRocket8, MSGBOX_DEFAULT
+	closemessage
+	waitmoncry
+	msgbox Route205_South_Text_KRocket9, MSGBOX_DEFAULT
+	closemessage
+	sn_walkto LOCALID_KANTO_R205_MON, 15, 50, SN_SPEED_FAST, 0, 0, 0
+	waitmovement LOCALID_KANTO_R205_MON
+	removeobject LOCALID_KANTO_R205_MON
+	releaseall
+
+Route205_South_EventScript_KRocketNo::
+	end
+
+Route205_South_Text_KRocket1:
+	.string "Buneary: Bun! Buneee!$"
+
+Route205_South_Text_KRocket2:
+	.string "Grunt: Quit squirming! You belong to\n"
+	.string "Team Rocket now.$"
+
+Route205_South_Text_KRocket3:
+	.string "Grunt: Halt! This is a toll bridge. The\n"
+	.string "price to cross is one POKéMON. Yours\p"
+	.string "will do nicely.$"
+
+Route205_South_Text_KRocket4:
+	.string "I can’t afford you!$"
+
+Route205_South_Text_KRocket5:
+	.string "Grunt: You broke my partner’s bridge\n"
+	.string "game! Now I’m mad!$"
+
+Route205_South_Text_KRocket6:
+	.string "Bridges are out. Next time, tunnels.$"
+
+Route205_South_Text_KRocket7:
+	.string "Grunt: Leave the Buneary! They want us\n"
+	.string "in Eterna City anyway, at that building\p"
+	.string "with the spikes.$"
+
+Route205_South_Text_KRocket8:
+	.string "Buneary: Bunee!$"
+
+Route205_South_Text_KRocket9:
+	.string "The Buneary bows its head and hops\n"
+	.string "away.$"
+@ End of scene: Rocket
