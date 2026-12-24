@@ -1906,25 +1906,3 @@ const struct Tileset gTileset_HnsCaveDark =
     .metatileAttributes = gMetatileAttributes_HnsCaveGray,
     .callback = NULL,
 };
-
-const struct Tileset gTileset_HnsCaveLava =
-{
-    .isCompressed = TRUE,
-    .isSecondary = TRUE,
-    .tiles = gTilesetTiles_HnsCave,
-    .palettes = gTilesetPalettes_HnsCaveLava,
-    .metatiles = gMetatiles_HnsCave,
-    .metatileAttributes = gMetatileAttributes_HnsCave,
-    .callback = NULL,
-};
-
-const struct Tileset gTileset_HnsCaveDark =
-{
-    .isCompressed = TRUE,
-    .isSecondary = TRUE,
-    .tiles = gTilesetTiles_HnsCaveGray,
-    .palettes = gTilesetPalettes_HnsCaveDark,
-    .metatiles = gMetatiles_HnsCaveGray,
-    .metatileAttributes = gMetatileAttributes_HnsCaveGray,
-    .callback = NULL,
-};

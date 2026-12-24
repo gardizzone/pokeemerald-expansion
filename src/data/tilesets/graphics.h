@@ -3688,37 +3688,3 @@ const u16 gTilesetPalettes_HnsCaveDark[][16] =
     INCGFX_U16("data/tilesets/secondary/hns_cave_dark/palettes/11.pal", ".gbapal"),
     INCGFX_U16("data/tilesets/secondary/hns_cave_dark/palettes/12.pal", ".gbapal"),
 };
-
-const u16 gTilesetPalettes_HnsCaveLava[][16] =
-{
-    INCGFX_U16("data/tilesets/secondary/hns_cave_lava/palettes/00.pal", ".gbapal"),
-    INCGFX_U16("data/tilesets/secondary/hns_cave_lava/palettes/01.pal", ".gbapal"),
-    INCGFX_U16("data/tilesets/secondary/hns_cave_lava/palettes/02.pal", ".gbapal"),
-    INCGFX_U16("data/tilesets/secondary/hns_cave_lava/palettes/03.pal", ".gbapal"),
-    INCGFX_U16("data/tilesets/secondary/hns_cave_lava/palettes/04.pal", ".gbapal"),
-    INCGFX_U16("data/tilesets/secondary/hns_cave_lava/palettes/05.pal", ".gbapal"),
-    INCGFX_U16("data/tilesets/secondary/hns_cave_lava/palettes/06.pal", ".gbapal"),
-    INCGFX_U16("data/tilesets/secondary/hns_cave_lava/palettes/07.pal", ".gbapal"),
-    INCGFX_U16("data/tilesets/secondary/hns_cave_lava/palettes/08.pal", ".gbapal"),
-    INCGFX_U16("data/tilesets/secondary/hns_cave_lava/palettes/09.pal", ".gbapal"),
-    INCGFX_U16("data/tilesets/secondary/hns_cave_lava/palettes/10.pal", ".gbapal"),
-    INCGFX_U16("data/tilesets/secondary/hns_cave_lava/palettes/11.pal", ".gbapal"),
-    INCGFX_U16("data/tilesets/secondary/hns_cave_lava/palettes/12.pal", ".gbapal"),
-};
-
-const u16 gTilesetPalettes_HnsCaveDark[][16] =
-{
-    INCGFX_U16("data/tilesets/secondary/hns_cave_dark/palettes/00.pal", ".gbapal"),
-    INCGFX_U16("data/tilesets/secondary/hns_cave_dark/palettes/01.pal", ".gbapal"),
-    INCGFX_U16("data/tilesets/secondary/hns_cave_dark/palettes/02.pal", ".gbapal"),
-    INCGFX_U16("data/tilesets/secondary/hns_cave_dark/palettes/03.pal", ".gbapal"),
-    INCGFX_U16("data/tilesets/secondary/hns_cave_dark/palettes/04.pal", ".gbapal"),
-    INCGFX_U16("data/tilesets/secondary/hns_cave_dark/palettes/05.pal", ".gbapal"),
-    INCGFX_U16("data/tilesets/secondary/hns_cave_dark/palettes/06.pal", ".gbapal"),
-    INCGFX_U16("data/tilesets/secondary/hns_cave_dark/palettes/07.pal", ".gbapal"),
-    INCGFX_U16("data/tilesets/secondary/hns_cave_dark/palettes/08.pal", ".gbapal"),
-    INCGFX_U16("data/tilesets/secondary/hns_cave_dark/palettes/09.pal", ".gbapal"),
-    INCGFX_U16("data/tilesets/secondary/hns_cave_dark/palettes/10.pal", ".gbapal"),
-    INCGFX_U16("data/tilesets/secondary/hns_cave_dark/palettes/11.pal", ".gbapal"),
-    INCGFX_U16("data/tilesets/secondary/hns_cave_dark/palettes/12.pal", ".gbapal"),
-};
