@@ -174,8 +174,8 @@ CanalaveCity_Library_F3_EventScript_SNEnter1::
 	closemessage
 	sn_walktoplayer LOCALID_SN_LIB_BARRY, SN_SPEED_FAST, 0, 0
 	waitmovement LOCALID_SN_LIB_BARRY
-	sn_walkto LOCALID_SN_LIB_BARRY, 7, 7, SN_SPEED_NORMAL, DIR_NORTH, 0, 0
-	sn_walkto OBJ_EVENT_ID_PLAYER, 6, 7, SN_SPEED_NORMAL, DIR_NORTH, 0, 1
+	sn_walkto LOCALID_SN_LIB_BARRY, 7, 8, SN_SPEED_NORMAL, DIR_NORTH, 0, 0
+	sn_walkto OBJ_EVENT_ID_PLAYER, 6, 8, SN_SPEED_NORMAL, DIR_NORTH, 0, 1
 	waitmovement LOCALID_SN_LIB_BARRY
 	waitmovement OBJ_EVENT_ID_PLAYER
 	goto CanalaveCity_Library_F3_EventScript_SNRowan
@@ -261,7 +261,7 @@ CanalaveCity_Library_F3_EventScript_SNL_DoN:
 	msgbox CanalaveCity_Library_F3_Text_SNLUnharmed, MSGBOX_DEFAULT
 	msgbox CanalaveCity_Library_F3_Text_SNLWhat, MSGBOX_DEFAULT
 	closemessage
-	sn_walkto LOCALID_SN_LIB_BARRY, 8, 4, SN_SPEED_FAST, DIR_NORTH, 0, 0
+	sn_walkto LOCALID_SN_LIB_BARRY, 9, 4, SN_SPEED_FAST, DIR_NORTH, 0, 0
 	waitmovement LOCALID_SN_LIB_BARRY
 	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_FaceUp
 	waitmovement 0
@@ -272,19 +272,19 @@ CanalaveCity_Library_F3_EventScript_SNL_DoN:
 	msgbox CanalaveCity_Library_F3_Text_SNLExplosion, MSGBOX_DEFAULT
 	msgbox CanalaveCity_Library_F3_Text_SNLOutside, MSGBOX_DEFAULT
 	closemessage
-	sn_walkto LOCALID_SN_LIB_COUNTERPART, 1, 2, SN_SPEED_NORMAL, 0, 0, 0
-	sn_walkto LOCALID_SN_LIB_BARRY, 2, 2, SN_SPEED_FAST, 0, 0, 1
+	sn_walkto LOCALID_SN_LIB_COUNTERPART, 2, 2, SN_SPEED_NORMAL, 0, 0, 0
+	sn_walkto LOCALID_SN_LIB_BARRY, 3, 2, SN_SPEED_FAST, 0, 0, 1
 	waitmovement LOCALID_SN_LIB_BARRY
 	removeobject LOCALID_SN_LIB_BARRY
 	waitmovement LOCALID_SN_LIB_COUNTERPART
 	removeobject LOCALID_SN_LIB_COUNTERPART
-	sn_walkto LOCALID_SN_LIB_ROWAN, 2, 3, SN_SPEED_NORMAL, DIR_SOUTH, 0, 2
+	sn_walkto LOCALID_SN_LIB_ROWAN, 3, 3, SN_SPEED_NORMAL, DIR_SOUTH, 0, 2
 	waitmovement LOCALID_SN_LIB_ROWAN
 	sn_playerface LOCALID_SN_LIB_ROWAN, 1
 	waitmovement OBJ_EVENT_ID_PLAYER
 	msgbox CanalaveCity_Library_F3_Text_SNLLeave, MSGBOX_DEFAULT
 	closemessage
-	sn_walkto LOCALID_SN_LIB_ROWAN, 1, 2, SN_SPEED_NORMAL, 0, 0, 2
+	sn_walkto LOCALID_SN_LIB_ROWAN, 2, 2, SN_SPEED_NORMAL, 0, 0, 2
 	waitmovement LOCALID_SN_LIB_ROWAN
 	playse SE_EXIT
 	removeobject LOCALID_SN_LIB_ROWAN

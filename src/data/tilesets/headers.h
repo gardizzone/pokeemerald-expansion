@@ -591,6 +591,17 @@ const struct Tileset gTileset_HnsMart =
     .callback = NULL,
 };
 
+const struct Tileset gTileset_HnsCafe =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_HnsCafe,
+    .palettes = gTilesetPalettes_HnsCafe,
+    .metatiles = gMetatiles_HnsCafe,
+    .metatileAttributes = gMetatileAttributes_HnsCafe,
+    .callback = NULL,
+};
+
 const struct Tileset gTileset_HnsOffice =
 {
     .isCompressed = TRUE,

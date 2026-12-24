@@ -135,6 +135,9 @@ const u16 gMetatileAttributes_HnsPokemonCenter[] = INCBIN_U16("data/tilesets/sec
 const u16 gMetatiles_HnsMart[] = INCBIN_U16("data/tilesets/secondary/hns_mart/metatiles.bin");
 const u16 gMetatileAttributes_HnsMart[] = INCBIN_U16("data/tilesets/secondary/hns_mart/metatile_attributes.bin");
 
+const u16 gMetatiles_HnsCafe[] = INCBIN_U16("data/tilesets/secondary/hns_cafe/metatiles.bin");
+const u16 gMetatileAttributes_HnsCafe[] = INCBIN_U16("data/tilesets/secondary/hns_cafe/metatile_attributes.bin");
+
 const u16 gMetatiles_HnsOffice[] = INCBIN_U16("data/tilesets/secondary/hns_office/metatiles.bin");
 const u16 gMetatileAttributes_HnsOffice[] = INCBIN_U16("data/tilesets/secondary/hns_office/metatile_attributes.bin");
 
