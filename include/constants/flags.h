@@ -1755,6 +1755,12 @@
 #define FLAG_SN_HIDE_K_GC_PETREL                            (SINNOH_FLAGS_START + 0x6F)
 #define FLAG_SN_HIDE_K_MARSH                                (SINNOH_FLAGS_START + 0x70)
 #define FLAG_SN_HIDE_K_R217                                 (SINNOH_FLAGS_START + 0x71)
+#define FLAG_SN_K_DW_UXIE                                   (SINNOH_FLAGS_START + 0x72)
+#define FLAG_SN_K_DW_AZELF                                  (SINNOH_FLAGS_START + 0x73)
+#define FLAG_SN_K_DW_MESPRIT                                (SINNOH_FLAGS_START + 0x74)
+#define FLAG_SN_HIDE_K_DW_GIRATINA                          (SINNOH_FLAGS_START + 0x75)
+#define FLAG_SN_HIDE_K_SP_CYNTHIA                           (SINNOH_FLAGS_START + 0x76)
+#define FLAG_SN_HIDE_K_DW_CYRUS                             (SINNOH_FLAGS_START + 0x77)
 // Add new flags here, up to SINNOH_FLAGS_END
 #define SINNOH_FLAGS_END                            (SINNOH_FLAGS_START + 255)
 

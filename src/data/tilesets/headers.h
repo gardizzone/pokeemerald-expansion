@@ -1817,3 +1817,15 @@ const struct Tileset gTileset_OreburghMuseum =
     .metatileAttributes = gMetatileAttributes_OreburghMuseum,
     .callback = NULL,
 };
+
+// The Distortion World, drawn for this game
+const struct Tileset gTileset_DistortionWorld =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_DistortionWorld,
+    .palettes = gTilesetPalettes_DistortionWorld,
+    .metatiles = gMetatiles_DistortionWorld,
+    .metatileAttributes = gMetatileAttributes_DistortionWorld,
+    .callback = NULL,
+};

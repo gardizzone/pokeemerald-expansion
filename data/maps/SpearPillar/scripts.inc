@@ -1,6 +1,11 @@
 SpearPillar_MapScripts::
 	map_script MAP_SCRIPT_ON_TRANSITION, SpearPillar_OnTransitionSN
+	map_script MAP_SCRIPT_ON_FRAME_TABLE, SpearPillar_OnFrameKanto
 	.byte 0
+
+SpearPillar_OnFrameKanto:
+	map_script_2 VAR_SN_K_DISTORTION, 4, SpearPillar_EventScript_KReturn
+	.2byte 0
 
 SpearPillar_Text_PtNpc1_0:
 	.string "We are not capable of slowing you.\p"
@@ -57,6 +62,7 @@ SpearPillar_OnTransitionSN:
 	call SpearPillar_EventScript_SNVis_SP_CYRUS
 	call SpearPillar_EventScript_SNVis_DIALGA
 	call SpearPillar_EventScript_SNVis_PALKIA
+	call SpearPillar_EventScript_KRiftVisible
 	end
 
 SpearPillar_EventScript_SNVis_SP_GRUNT1:
@@ -99,6 +105,7 @@ SpearPillar_EventScript_SNVis_SP_CYRUS:
 	setflag FLAG_SN_HIDE_SP_CYRUS
 	goto_if_lt VAR_SINNOH_STORY, 32, SpearPillar_EventScript_SNVis_SP_CYRUS_End
 	goto_if_ge VAR_SINNOH_STORY, 33, SpearPillar_EventScript_SNVis_SP_CYRUS_End
+	goto_if_ge VAR_SN_K_DISTORTION, 1, SpearPillar_EventScript_SNVis_SP_CYRUS_End
 	clearflag FLAG_SN_HIDE_SP_CYRUS
 SpearPillar_EventScript_SNVis_SP_CYRUS_End:
 	return
@@ -228,30 +235,9 @@ SpearPillar_EventScript_SNCyrus::
 	lock
 	faceplayer
 	msgbox SpearPillar_EventScript_SNCyrus_T1, MSGBOX_DEFAULT
-	msgbox SpearPillar_EventScript_SNCyrus_T2, MSGBOX_DEFAULT
 	closemessage
-	trainerbattle_no_intro TRAINER_DYLAN_5, SpearPillar_EventScript_SNCyrus_Defeat
-	msgbox SpearPillar_EventScript_SNCyrus_T3, MSGBOX_DEFAULT
-	closemessage
-	fadescreen FADE_TO_BLACK
-	removeobject VAR_LAST_TALKED
-	setflag FLAG_SN_HIDE_SP_CYRUS
-	fadescreen FADE_FROM_BLACK
-	msgbox SpearPillar_EventScript_SNCyrus_T4, MSGBOX_DEFAULT
-	closemessage
-	waitse
-	playmoncry SPECIES_GIRATINA, CRY_MODE_ENCOUNTER
-	delay 40
-	waitmoncry
-	setwildbattle SPECIES_GIRATINA, 47
-	special BattleSetup_StartLegendaryBattle
-	specialvar VAR_RESULT, GetBattleOutcome
-	goto_if_ne VAR_RESULT, B_OUTCOME_CAUGHT, SpearPillar_EventScript_SNCyrus_NotCaught
-	setflag FLAG_SN_DONE_GIRATINA
-SpearPillar_EventScript_SNCyrus_NotCaught:
-	setvar VAR_SINNOH_STORY, 33
-	release
-	end
+	goto SpearPillar_EventScript_KRiftOpens
+
 SpearPillar_EventScript_SNCyrus_T1:
 	.string "Cyrus: ... ...\p"
 	.string "Everything is ready for the creation\n"
@@ -278,16 +264,6 @@ SpearPillar_EventScript_SNCyrus_T2:
 	.string "abilities as mine!\p"
 	.string "With the power I wield, I will create an\n"
 	.string "entirely new world!$"
-
-SpearPillar_EventScript_SNCyrus_Defeat:
-	.string "Cyrus: ...How can this be?$"
-
-SpearPillar_EventScript_SNCyrus_T3:
-	.string "Cyrus: ...I should have expected as\n"
-	.string "much.\p"
-	.string "UXIE, “The Being of Knowledge.”\p"
-	.string "AZELF, “The Being of Willpower.”\p"
-	.string "And MESPRIT, “The Being of Emotion”...$"
 
 SpearPillar_EventScript_SNCyrus_T4:
 	.string "Cyrus: Interesting.\p"
@@ -577,3 +553,274 @@ SpearPillar_EventScript_SNVis_SP_BARRY:
 	clearflag FLAG_SN_HIDE_SP_BARRY
 SpearPillar_EventScript_SNVis_SP_BARRY_End:
 	return
+
+@ Kanto scene: Rift
+
+SpearPillar_EventScript_KRiftVisible::
+	setflag FLAG_SN_HIDE_K_SP_CYNTHIA
+	goto_if_lt VAR_SN_K_DISTORTION, 1, SpearPillar_EventScript_KRiftVisibleEnd
+	goto_if_ge VAR_SN_K_DISTORTION, 4, SpearPillar_EventScript_KRiftVisibleEnd
+	clearflag FLAG_SN_HIDE_K_SP_CYNTHIA
+
+SpearPillar_EventScript_KRiftVisibleEnd::
+	return
+
+SpearPillar_EventScript_KRiftOpens::
+	playmoncry SPECIES_HOUNDOOM, CRY_MODE_ENCOUNTER
+	addobject LOCALID_KANTO_SP_ARCHER
+	msgbox SpearPillar_Text_KRift1, MSGBOX_DEFAULT
+	closemessage
+	waitmoncry
+	applymovement LOCALID_KANTO_SP_CYRUS, Common_Movement_FacePlayer
+	waitmovement 0
+	applymovement LOCALID_KANTO_SP_CYRUS, Common_Movement_ExclamationMark
+	waitmovement 0
+	sn_walkto LOCALID_KANTO_SP_ARCHER, 13, 13, SN_SPEED_FASTER, 0, 0, 0
+	waitmovement 0
+	applymovement LOCALID_KANTO_SP_ARCHER, Common_Movement_FaceUp
+	waitmovement 0
+	msgbox SpearPillar_Text_KRift2, MSGBOX_DEFAULT
+	playse SE_M_THUNDERBOLT
+	closemessage
+	fadescreen FADE_TO_WHITE
+	fadescreen FADE_FROM_WHITE
+	msgbox SpearPillar_Text_KRift3, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_KANTO_SP_CYRUS, Common_Movement_FaceLeft
+	waitmovement 0
+	msgbox SpearPillar_Text_KRift4, MSGBOX_DEFAULT
+	playse SE_M_FAINT_ATTACK
+	closemessage
+	sn_walkto LOCALID_KANTO_SP_ARCHER, 11, 17, SN_SPEED_FASTER, 0, 0, 0
+	waitmovement 0
+	msgbox SpearPillar_Text_KRift5, MSGBOX_DEFAULT
+	closemessage
+	sn_walkto LOCALID_KANTO_SP_ARCHER, 14, 21, SN_SPEED_FASTER, 0, 0, 0
+	waitmovement LOCALID_KANTO_SP_ARCHER
+	removeobject LOCALID_KANTO_SP_ARCHER
+	applymovement LOCALID_KANTO_SP_CYRUS, Common_Movement_FacePlayer
+	waitmovement 0
+	msgbox SpearPillar_EventScript_SNCyrus_T2, MSGBOX_DEFAULT
+	closemessage
+	playse SE_M_EARTHQUAKE
+	fadescreen FADE_TO_WHITE
+	addobject LOCALID_KANTO_SP_DIALGA
+	addobject LOCALID_KANTO_SP_PALKIA
+	fadescreen FADE_FROM_WHITE
+	playmoncry SPECIES_DIALGA, CRY_MODE_ENCOUNTER
+	waitmoncry
+	playmoncry SPECIES_PALKIA, CRY_MODE_ENCOUNTER
+	waitmoncry
+	msgbox SpearPillar_Text_KRift6, MSGBOX_DEFAULT
+	closemessage
+	closemessage
+	fadescreen FADE_TO_BLACK
+	playmoncry SPECIES_GIRATINA, CRY_MODE_ENCOUNTER
+	waitmoncry
+	fadescreen FADE_FROM_BLACK
+	applymovement LOCALID_KANTO_SP_CYRUS, Common_Movement_ExclamationMark
+	waitmovement 0
+	msgbox SpearPillar_EventScript_SNCyrus_T4, MSGBOX_DEFAULT
+	closemessage
+	playse SE_M_FAINT_ATTACK
+	fadescreen FADE_TO_BLACK
+	removeobject LOCALID_KANTO_SP_CYRUS
+	removeobject LOCALID_KANTO_SP_DIALGA
+	removeobject LOCALID_KANTO_SP_PALKIA
+	setflag FLAG_SN_HIDE_SP_CYRUS
+	playmoncry SPECIES_GIRATINA, CRY_MODE_ROAR_1
+	waitmoncry
+	fadescreen FADE_FROM_BLACK
+	msgbox SpearPillar_Text_KRift7, MSGBOX_DEFAULT
+	closemessage
+	setobjectxyperm LOCALID_KANTO_SP_CYNTHIA, 14, 21
+	addobject LOCALID_KANTO_SP_CYNTHIA
+	msgbox SpearPillar_Text_KRift8, MSGBOX_DEFAULT
+	closemessage
+	sn_walktoplayer LOCALID_KANTO_SP_CYNTHIA, SN_SPEED_FAST, 0, 0
+	waitmovement 0
+	sn_playerface LOCALID_KANTO_SP_CYNTHIA
+	waitmovement 0
+	msgbox SpearPillar_Text_KRift9, MSGBOX_DEFAULT
+	msgbox SpearPillar_Text_KRift10, MSGBOX_DEFAULT
+	closemessage
+	addobject LOCALID_KANTO_SP_LANCE
+	addobject LOCALID_KANTO_SP_BARRY
+	sn_walkto LOCALID_KANTO_SP_LANCE, 13, 16, SN_SPEED_FAST, 0, 0, 0
+	sn_walkto LOCALID_KANTO_SP_BARRY, 15, 16, SN_SPEED_FAST, 0, 0, 1
+	waitmovement 0
+	waitmovement LOCALID_KANTO_SP_LANCE
+	msgbox SpearPillar_Text_KRift11, MSGBOX_DEFAULT
+	msgbox SpearPillar_Text_KRift12, MSGBOX_DEFAULT
+	closemessage
+	sn_playerface LOCALID_KANTO_SP_CYNTHIA
+	waitmovement 0
+	msgbox SpearPillar_Text_KRift13, MSGBOX_DEFAULT
+	setvar VAR_SN_K_DISTORTION, 1
+	closemessage
+	goto SpearPillar_EventScript_KRiftEnter
+
+SpearPillar_EventScript_KRift::
+	lock
+	faceplayer
+	special HealPlayerParty
+	msgbox SpearPillar_Text_KRift14, MSGBOX_YESNO
+	closemessage
+	goto_if_eq VAR_RESULT, NO, SpearPillar_EventScript_KRiftWait
+	closemessage
+	goto SpearPillar_EventScript_KRiftEnter
+
+SpearPillar_EventScript_KRiftWait::
+	msgbox SpearPillar_Text_KRift15, MSGBOX_DEFAULT
+	closemessage
+	closemessage
+	release
+	end
+
+SpearPillar_EventScript_KRiftEnter::
+	playse SE_WARP_IN
+	fadescreen FADE_TO_WHITE
+	warp MAP_DISTORTION_WORLD, 23, 46
+	waitstate
+	releaseall
+	end
+
+SpearPillar_Text_KRift1:
+	.string "???: I’ll be taking that Chain!$"
+
+SpearPillar_Text_KRift2:
+	.string "Archer: Nobody move! With this, I can\n"
+	.string "bring Giovanni home! Open, I order you!\p"
+	.string "OPEN!$"
+
+SpearPillar_Text_KRift3:
+	.string "Archer: Aaargh! It burns! It won’t... it\n"
+	.string "won’t listen to me!$"
+
+SpearPillar_Text_KRift4:
+	.string "Cyrus: Naturally. The Red Chain answers\n"
+	.string "only to a will without desire. Yours\p"
+	.string "drips with longing. Be gone.$"
+
+SpearPillar_Text_KRift5:
+	.string "Archer: Giovanni... forgive me...$"
+
+SpearPillar_Text_KRift6:
+	.string "Cyrus: Yes... Yes! Time and space, bent\n"
+	.string "to a single mind! The new world begins...$"
+
+SpearPillar_Text_KRift7:
+	.string "The giant shadow swallowed Cyrus\n"
+	.string "whole! Where he stood, a hole is torn in\p"
+	.string "the air itself.$"
+
+SpearPillar_Text_KRift8:
+	.string "???: {PLAYER}!$"
+
+SpearPillar_Text_KRift9:
+	.string "Cynthia: I’m too late to stop him... but\n"
+	.string "not too late to bring him back.$"
+
+SpearPillar_Text_KRift10:
+	.string "That shadow was the third dragon, the\n"
+	.string "one the old stories are afraid to name.\p"
+	.string "It lives on the other side of our world,\n"
+	.string "where time doesn’t flow and space isn’t\p"
+	.string "fixed.$"
+
+SpearPillar_Text_KRift11:
+	.string "Lance: The Commanders have\n"
+	.string "surrendered. Archer slipped past us.\p"
+	.string "...What in the name of all Dragons is\n"
+	.string "that hole?$"
+
+SpearPillar_Text_KRift12:
+	.string "Barry: Whoa! You’re going IN there?\n"
+	.string "Then I’m coming, t...\p"
+	.string "...No. Somebody has to keep this side\n"
+	.string "safe. Go, {PLAYER}! I’ve got your back!$"
+
+SpearPillar_Text_KRift13:
+	.string "Cynthia: If that hole isn’t closed, both\n"
+	.string "worlds will fall apart. Come with me!$"
+
+SpearPillar_Text_KRift14:
+	.string "Cynthia: Your POKéMON are rested. The\n"
+	.string "rift is still open. Shall we go back in?$"
+
+SpearPillar_Text_KRift15:
+	.string "Cynthia: Prepare well, but hurry. The\n"
+	.string "hole is getting wider.$"
+@ End of scene: Rift
+
+@ Kanto scene: Return
+
+SpearPillar_EventScript_KReturn::
+	lockall
+	applymovement LOCALID_PLAYER, Common_Movement_FaceDown
+	addobject LOCALID_KANTO_SP_LANCE
+	addobject LOCALID_KANTO_SP_BARRY
+	applymovement LOCALID_KANTO_SP_BARRY, Common_Movement_ExclamationMark
+	waitmovement 0
+	sn_walkto LOCALID_KANTO_SP_BARRY, 15, 16, SN_SPEED_FASTER, 0, 0, 0
+	sn_walkto LOCALID_KANTO_SP_LANCE, 13, 16, SN_SPEED_NORMAL, 0, 0, 1
+	waitmovement 0
+	waitmovement LOCALID_KANTO_SP_BARRY
+	msgbox SpearPillar_Text_KReturn1, MSGBOX_DEFAULT
+	msgbox SpearPillar_Text_KReturn2, MSGBOX_DEFAULT
+	msgbox SpearPillar_Text_KReturn3, MSGBOX_DEFAULT
+	msgbox SpearPillar_Text_KReturn4, MSGBOX_DEFAULT
+	msgbox SpearPillar_Text_KReturn5, MSGBOX_DEFAULT
+	msgbox SpearPillar_Text_KReturn6, MSGBOX_DEFAULT
+	msgbox SpearPillar_Text_KReturn7, MSGBOX_DEFAULT
+	setvar VAR_SN_K_DISTORTION, 5
+	closemessage
+	sn_walkto LOCALID_KANTO_SP_BARRY, 15, 21, SN_SPEED_FASTER, 0, 0, 0
+	waitmovement LOCALID_KANTO_SP_BARRY
+	removeobject LOCALID_KANTO_SP_BARRY
+	sn_walkto LOCALID_KANTO_SP_LANCE, 13, 21, SN_SPEED_NORMAL, 0, 0, 0
+	waitmovement LOCALID_KANTO_SP_LANCE
+	removeobject LOCALID_KANTO_SP_LANCE
+	releaseall
+	end
+
+SpearPillar_Text_KReturn1:
+	.string "Barry: You’re back! You’re actually\n"
+	.string "back! I was about to fine you a hundred\p"
+	.string "million for taking so long!$"
+
+SpearPillar_Text_KReturn2:
+	.string "Some old guy in a black coat walked out\n"
+	.string "of the hole before you. He fixed his\p"
+	.string "hat, said Good evening, and just... left.\n"
+	.string "Like he was leaving a restaurant!$"
+
+SpearPillar_Text_KReturn3:
+	.string "Lance: Giovanni. He looked straight at\n"
+	.string "me, and I couldn’t move a finger. After\p"
+	.string "three years on the other side, he only\n"
+	.string "smiled.$"
+
+SpearPillar_Text_KReturn4:
+	.string "Archer will find him before we do. Team\n"
+	.string "Rocket has its leader back. ...That is my\p"
+	.string "burden, {PLAYER}, not yours. You saved\n"
+	.string "two worlds today.$"
+
+SpearPillar_Text_KReturn5:
+	.string "Barry: So what about that Cyrus guy?\p"
+	.string "He stayed there? By himself? ...That’s\n"
+	.string "kind of sad.$"
+
+SpearPillar_Text_KReturn6:
+	.string "Lance: You still have one Badge to win.\n"
+	.string "Sunyshore City lies to the east, by the\p"
+	.string "sea. I’ll be there as well: the\n"
+	.string "lighthouse is the best place to watch\p"
+	.string "for ships.$"
+
+SpearPillar_Text_KReturn7:
+	.string "Barry: Then I’ll go train! Next time we\n"
+	.string "meet will be at the League, and I’ll be\p"
+	.string "waiting for you there! Don’t be late!$"
+@ End of scene: Return

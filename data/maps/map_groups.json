@@ -269,7 +269,8 @@
     "StarkMountain_Room1",
     "StarkMountain_Room3",
     "StarkMountain_Room2_West",
-    "StarkMountain_Room2_East"
+    "StarkMountain_Room2_East",
+    "DistortionWorld"
   ],
   "gMapGroup_IndoorSinnoh": [
     "Route206_North",

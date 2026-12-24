@@ -1308,6 +1308,14 @@
       "height": 1
     },
     {
+      "id": "MAPSEC_DISTORTION_WORLD",
+      "name": "DISTORTION WORLD",
+      "x": 10,
+      "y": 3,
+      "width": 1,
+      "height": 1
+    },
+    {
       "id": "MAPSEC_SENDOFF_SPRING",
       "name": "SENDOFF SPRING",
       "x": 18,

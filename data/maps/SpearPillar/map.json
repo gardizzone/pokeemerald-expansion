@@ -81,7 +81,8 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "SpearPillar_EventScript_SNCyrus",
-      "flag": "FLAG_SN_HIDE_SP_CYRUS"
+      "flag": "FLAG_SN_HIDE_SP_CYRUS",
+      "local_id": "LOCALID_KANTO_SP_CYRUS"
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_SINNOH_MON_DIALGA",
@@ -94,7 +95,8 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "SpearPillar_EventScript_SNDIALGA",
-      "flag": "FLAG_SN_HIDE_DIALGA"
+      "flag": "FLAG_SN_HIDE_DIALGA",
+      "local_id": "LOCALID_KANTO_SP_DIALGA"
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_SINNOH_MON_PALKIA",
@@ -107,7 +109,8 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "SpearPillar_EventScript_SNPALKIA",
-      "flag": "FLAG_SN_HIDE_PALKIA"
+      "flag": "FLAG_SN_HIDE_PALKIA",
+      "local_id": "LOCALID_KANTO_SP_PALKIA"
     },
     {
       "local_id": "LOCALID_SN_SP_BARRY",
@@ -122,6 +125,62 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "SpearPillar_EventScript_SNSPBarryTalk",
       "flag": "FLAG_SN_HIDE_SP_BARRY"
+    },
+    {
+      "local_id": "LOCALID_KANTO_SP_ARCHER",
+      "graphics_id": "OBJ_EVENT_GFX_KANTO_ARCHER",
+      "x": 14,
+      "y": 20,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
+      "movement_range_x": 1,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "0x0",
+      "flag": "FLAG_SN_HIDE_KANTO_ACTORS"
+    },
+    {
+      "local_id": "LOCALID_KANTO_SP_LANCE",
+      "graphics_id": "OBJ_EVENT_GFX_KANTO_LANCE",
+      "x": 13,
+      "y": 20,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
+      "movement_range_x": 1,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "0x0",
+      "flag": "FLAG_SN_HIDE_KANTO_ACTORS"
+    },
+    {
+      "local_id": "LOCALID_KANTO_SP_BARRY",
+      "graphics_id": "OBJ_EVENT_GFX_SINNOH_BARRY",
+      "x": 15,
+      "y": 20,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
+      "movement_range_x": 1,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "0x0",
+      "flag": "FLAG_SN_HIDE_KANTO_ACTORS"
+    },
+    {
+      "local_id": "LOCALID_KANTO_SP_CYNTHIA",
+      "graphics_id": "OBJ_EVENT_GFX_SINNOH_CYNTHIA",
+      "x": 14,
+      "y": 12,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 1,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "SpearPillar_EventScript_KRift",
+      "flag": "FLAG_SN_HIDE_K_SP_CYNTHIA"
     }
   ],
   "warp_events": [

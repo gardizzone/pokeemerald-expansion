@@ -13362,6 +13362,16 @@
       "secondary_tileset": "gTileset_Mauville",
       "border_filepath": "data/layouts/SeabreakPath_South/border.bin",
       "blockdata_filepath": "data/layouts/SeabreakPath_South/map.bin"
+    },
+    {
+      "id": "LAYOUT_DISTORTION_WORLD",
+      "name": "DistortionWorld_Layout",
+      "width": 48,
+      "height": 56,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_DistortionWorld",
+      "border_filepath": "data/layouts/DistortionWorld/border.bin",
+      "blockdata_filepath": "data/layouts/DistortionWorld/map.bin"
     }
   ]
 }

@@ -472,3 +472,28 @@ void SinnohRestaurantVariant(void)
 {
     gSpecialVar_Result = VarGet(VAR_DAYS) % 3;
 }
+
+// The Giratina caught in the Distortion World takes its usual form once it leaves with the player.
+void SinnohGiratinaAltered(void)
+{
+    u32 i, box, pos;
+    enum Species species = SPECIES_GIRATINA_ALTERED;
+
+    for (i = 0; i < PARTY_SIZE; i++)
+    {
+        struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][i];
+        if (GetMonData(mon, MON_DATA_SPECIES) == SPECIES_GIRATINA_ORIGIN && GetMonData(mon, MON_DATA_HELD_ITEM) == ITEM_NONE)
+        {
+            SetMonData(mon, MON_DATA_SPECIES, &species);
+            CalculateMonStats(mon);
+        }
+    }
+    for (box = 0; box < TOTAL_BOXES_COUNT; box++)
+    {
+        for (pos = 0; pos < IN_BOX_COUNT; pos++)
+        {
+            if (GetBoxMonDataAt(box, pos, MON_DATA_SPECIES) == SPECIES_GIRATINA_ORIGIN && GetBoxMonDataAt(box, pos, MON_DATA_HELD_ITEM) == ITEM_NONE)
+                SetBoxMonDataAt(box, pos, MON_DATA_SPECIES, &species);
+        }
+    }
+}

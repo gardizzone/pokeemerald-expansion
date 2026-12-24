@@ -3540,3 +3540,22 @@ const u16 gTilesetPalettes_OreburghMuseum[][16] =
 };
 
 const u32 gTilesetTiles_OreburghMuseum[] = INCGFX_U32("data/tilesets/secondary/oreburgh_museum/tiles.png", ".4bpp.fastSmol");
+
+const u16 gTilesetPalettes_DistortionWorld[][16] =
+{
+    INCGFX_U16("data/tilesets/secondary/distortion_world/palettes/00.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/distortion_world/palettes/01.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/distortion_world/palettes/02.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/distortion_world/palettes/03.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/distortion_world/palettes/04.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/distortion_world/palettes/05.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/distortion_world/palettes/06.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/distortion_world/palettes/07.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/distortion_world/palettes/08.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/distortion_world/palettes/09.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/distortion_world/palettes/10.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/distortion_world/palettes/11.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/distortion_world/palettes/12.pal", ".gbapal"),
+};
+
+const u32 gTilesetTiles_DistortionWorld[] = INCGFX_U32("data/tilesets/secondary/distortion_world/tiles.png", ".4bpp.fastSmol");

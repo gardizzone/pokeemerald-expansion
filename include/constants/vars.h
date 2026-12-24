@@ -292,6 +292,7 @@
 #define VAR_SN_K_MARSH                           (SINNOH_VARS_START + 0x06)
 #define VAR_SN_K_RED                             (SINNOH_VARS_START + 0x07)
 #define VAR_SN_K_R217                            (SINNOH_VARS_START + 0x08)
+#define VAR_SN_K_DISTORTION                      (SINNOH_VARS_START + 0x09)
 // Add new vars here
 #define VARS_END                                         0x413F
 #define VARS_COUNT                                       (VARS_END - VARS_START + 1)
