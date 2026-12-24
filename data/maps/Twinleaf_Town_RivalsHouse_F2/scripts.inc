@@ -11,9 +11,11 @@ Twinleaf_Town_RivalsHouse_F2_EventScript_Barry::
 	playbgm MUS_RG_ENCOUNTER_RIVAL, 0
 	msgbox Twinleaf_Town_RivalsHouse_F2_Text_Barry, MSGBOX_DEFAULT
 	closemessage
-	applymovement LOCALID_PLAYER, Twinleaf_Town_RivalsHouse_F2_Movement_SNPlayerMoveAside
+	getplayerxy VAR_0x8008, VAR_0x8009
+	call_if_eq VAR_0x8008, 1, Twinleaf_Town_RivalsHouse_F2_EventScript_SNPlayerMoveAside
+	sn_walkto LOCALID_RIVAL_ROOM_BARRY, 1, 2, SN_SPEED_FAST
 	waitmovement 0
-	sn_walkto LOCALID_RIVAL_ROOM_BARRY, 1, 1, SN_SPEED_FAST
+	applymovement LOCALID_RIVAL_ROOM_BARRY, Twinleaf_Town_RivalsHouse_F2_Movement_SNDownstairs
 	waitmovement 0
 	playse SE_EXIT
 	removeobject LOCALID_RIVAL_ROOM_BARRY
@@ -23,6 +25,11 @@ Twinleaf_Town_RivalsHouse_F2_EventScript_Barry::
 	setvar VAR_SINNOH_STORY, 3
 	releaseall
 	end
+
+Twinleaf_Town_RivalsHouse_F2_EventScript_SNPlayerMoveAside:
+	applymovement LOCALID_PLAYER, Twinleaf_Town_RivalsHouse_F2_Movement_SNPlayerMoveAside
+	waitmovement 0
+	return
 
 Twinleaf_Town_RivalsHouse_F2_EventScript_BarryTalk:
 	applymovement LOCALID_RIVAL_ROOM_BARRY, Common_Movement_FacePlayer
@@ -43,8 +50,13 @@ Twinleaf_Town_RivalsHouse_F2_Movement_SNNotice:
 
 Twinleaf_Town_RivalsHouse_F2_Movement_SNPlayerMoveAside:
 	delay_16
-	walk_down
-	walk_in_place_up
+	walk_left
+	walk_in_place_right
+	step_end
+
+Twinleaf_Town_RivalsHouse_F2_Movement_SNDownstairs:
+	walk_fast_right
+	set_invisible
 	step_end
 
 Twinleaf_Town_RivalsHouse_F2_Text_SNTakeBag:

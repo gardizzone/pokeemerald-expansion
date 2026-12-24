@@ -64,7 +64,7 @@ TwinleafTown_MainHouse_2F_EventScript_Barry::
 	waitmovement LOCALID_PLAYER
 	msgbox TwinleafTown_MainHouse_2F_Text_SeeProfRowan, MSGBOX_DEFAULT
 	closemessage
-	sn_walkto LOCALID_PLAYER_ROOM_BARRY, 7, 2, SN_SPEED_FAST, DIR_NORTH
+	sn_walkto LOCALID_PLAYER_ROOM_BARRY, 7, 2, SN_SPEED_FAST, DIR_WEST
 	waitmovement 0
 	applymovement LOCALID_PLAYER_ROOM_BARRY, TwinleafTown_MainHouse_2F_Movement_LeaveRoom
 	waitmovement 0
@@ -77,11 +77,11 @@ TwinleafTown_MainHouse_2F_EventScript_Barry::
 	end
 
 TwinleafTown_MainHouse_2F_Movement_EnterRoom:
-	walk_fast_down
+	walk_fast_right
 	step_end
 
 TwinleafTown_MainHouse_2F_Movement_LeaveRoom:
-	walk_fast_up
+	walk_fast_left
 	set_invisible
 	step_end
 

@@ -70,7 +70,7 @@
   ],
   "warp_events": [
     {
-      "x": 6,
+      "x": 7,
       "y": 8,
       "elevation": 0,
       "dest_map": "MAP_SOLACEON_TOWN",
