@@ -475,6 +475,8 @@
 #define METATILE_Petalburg_Door             0x229
 #define METATILE_Petalburg_Door_BirchsLab   0x249
 #define METATILE_Petalburg_Door_Littleroot  0x248
+#define METATILE_Petalburg_Door_HouseGreen                       0x3C1
+#define METATILE_Petalburg_Door_HouseBlue                        0x3D9
 #define METATILE_Petalburg_Door_Oldale      0x287
 
 // gTileset_PetalburgGym
