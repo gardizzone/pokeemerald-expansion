@@ -51,4 +51,6 @@ New trainers use ids from 855 in `include/constants/opponents.h`; new flags go i
   berries, Pokémon to fight that give 3 EVs for each stat).
 - Difficulty check of the whole game, with a small power up of the trainers where needed.
 
+- First deliver the operational plan for the Pokédex and the events as a document, and wait for Giorgio.
+
 ## Choices taken without asking (easy to change)
