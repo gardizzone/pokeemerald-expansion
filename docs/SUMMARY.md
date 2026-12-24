@@ -162,3 +162,5 @@
     - [Escenas](ESCENAS.md)
     - [Pendiente](PENDIENTE.md)
     - [Comparación con Platino](COMPARACION_PLATINO.md)
+
+- [Platinum + Kanto project progress](PROGRESS.md)

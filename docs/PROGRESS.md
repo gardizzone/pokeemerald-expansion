@@ -42,7 +42,8 @@ New trainers use ids from 855 in `include/constants/opponents.h`; new flags go i
 - [ ] Final ROM
 
 ## After the story, still part of the base ROM
-- [ ] Heart & Soul look for the remaining gyms, buildings and caves
+- [x] Heart & Soul caves (`cvb.py` builds the tilesets, `cvr.py` assigns them)
+- [ ] Heart & Soul look for the remaining gyms and buildings
 
 ## Next phase (Giorgio's list, not to be built before the base ROM is delivered)
 - Complete Pokédex: areas of Sinnoh for every species missing from Platinum, with their sprites on the

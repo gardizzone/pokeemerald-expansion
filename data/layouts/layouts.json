@@ -9910,7 +9910,7 @@
       "width": 29,
       "height": 27,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCave",
       "border_filepath": "data/layouts/OreburghGate_1F/border.bin",
       "blockdata_filepath": "data/layouts/OreburghGate_1F/map.bin"
     },
@@ -9930,7 +9930,7 @@
       "width": 32,
       "height": 28,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCave",
       "border_filepath": "data/layouts/OreburghMine_B2F/border.bin",
       "blockdata_filepath": "data/layouts/OreburghMine_B2F/map.bin"
     },
@@ -9940,7 +9940,7 @@
       "width": 32,
       "height": 45,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCave",
       "border_filepath": "data/layouts/RavagedPath/border.bin",
       "blockdata_filepath": "data/layouts/RavagedPath/map.bin"
     },
@@ -9970,7 +9970,7 @@
       "width": 42,
       "height": 32,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCaveGray",
       "border_filepath": "data/layouts/MtCoronet_1F_South/border.bin",
       "blockdata_filepath": "data/layouts/MtCoronet_1F_South/map.bin"
     },
@@ -9980,7 +9980,7 @@
       "width": 36,
       "height": 51,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCaveGray",
       "border_filepath": "data/layouts/MtCoronet_1F_North_Room1/border.bin",
       "blockdata_filepath": "data/layouts/MtCoronet_1F_North_Room1/map.bin"
     },
@@ -9990,7 +9990,7 @@
       "width": 19,
       "height": 16,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCaveGray",
       "border_filepath": "data/layouts/MtCoronet_1F_North_Room2/border.bin",
       "blockdata_filepath": "data/layouts/MtCoronet_1F_North_Room2/map.bin"
     },
@@ -10000,7 +10000,7 @@
       "width": 32,
       "height": 65,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCaveGray",
       "border_filepath": "data/layouts/MtCoronet_B1F/border.bin",
       "blockdata_filepath": "data/layouts/MtCoronet_B1F/map.bin"
     },
@@ -11366,7 +11366,7 @@
       "width": 13,
       "height": 16,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCaveSandy",
       "border_filepath": "data/layouts/SolaceonRuins_ManiacTunnelRoom/border.bin",
       "blockdata_filepath": "data/layouts/SolaceonRuins_ManiacTunnelRoom/map.bin"
     },
@@ -11376,7 +11376,7 @@
       "width": 9,
       "height": 16,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCaveSandy",
       "border_filepath": "data/layouts/SolaceonRuins_Room1/border.bin",
       "blockdata_filepath": "data/layouts/SolaceonRuins_Room1/map.bin"
     },
@@ -11386,7 +11386,7 @@
       "width": 9,
       "height": 16,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCaveSandy",
       "border_filepath": "data/layouts/SolaceonRuins_Room2/border.bin",
       "blockdata_filepath": "data/layouts/SolaceonRuins_Room2/map.bin"
     },
@@ -11396,7 +11396,7 @@
       "width": 9,
       "height": 16,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCaveSandy",
       "border_filepath": "data/layouts/SolaceonRuins_Room3/border.bin",
       "blockdata_filepath": "data/layouts/SolaceonRuins_Room3/map.bin"
     },
@@ -11406,7 +11406,7 @@
       "width": 9,
       "height": 16,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCaveSandy",
       "border_filepath": "data/layouts/SolaceonRuins_Room4/border.bin",
       "blockdata_filepath": "data/layouts/SolaceonRuins_Room4/map.bin"
     },
@@ -11416,7 +11416,7 @@
       "width": 11,
       "height": 16,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCaveSandy",
       "border_filepath": "data/layouts/SolaceonRuins_Room5/border.bin",
       "blockdata_filepath": "data/layouts/SolaceonRuins_Room5/map.bin"
     },
@@ -11426,7 +11426,7 @@
       "width": 9,
       "height": 16,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCaveSandy",
       "border_filepath": "data/layouts/SolaceonRuins_Room6/border.bin",
       "blockdata_filepath": "data/layouts/SolaceonRuins_Room6/map.bin"
     },
@@ -11436,7 +11436,7 @@
       "width": 13,
       "height": 16,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCaveSandy",
       "border_filepath": "data/layouts/SolaceonRuins_Room7/border.bin",
       "blockdata_filepath": "data/layouts/SolaceonRuins_Room7/map.bin"
     },
@@ -11446,7 +11446,7 @@
       "width": 10,
       "height": 9,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCaveSandy",
       "border_filepath": "data/layouts/SolaceonRuins_Room1_Northwest/border.bin",
       "blockdata_filepath": "data/layouts/SolaceonRuins_Room1_Northwest/map.bin"
     },
@@ -11456,7 +11456,7 @@
       "width": 10,
       "height": 9,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCaveSandy",
       "border_filepath": "data/layouts/SolaceonRuins_Room1_Southeast/border.bin",
       "blockdata_filepath": "data/layouts/SolaceonRuins_Room1_Southeast/map.bin"
     },
@@ -11466,7 +11466,7 @@
       "width": 10,
       "height": 9,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCaveSandy",
       "border_filepath": "data/layouts/SolaceonRuins_Room2_Northeast/border.bin",
       "blockdata_filepath": "data/layouts/SolaceonRuins_Room2_Northeast/map.bin"
     },
@@ -11476,7 +11476,7 @@
       "width": 10,
       "height": 9,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCaveSandy",
       "border_filepath": "data/layouts/SolaceonRuins_Room2_Southeast/border.bin",
       "blockdata_filepath": "data/layouts/SolaceonRuins_Room2_Southeast/map.bin"
     },
@@ -11486,7 +11486,7 @@
       "width": 10,
       "height": 9,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCaveSandy",
       "border_filepath": "data/layouts/SolaceonRuins_Room3_Northwest/border.bin",
       "blockdata_filepath": "data/layouts/SolaceonRuins_Room3_Northwest/map.bin"
     },
@@ -11496,7 +11496,7 @@
       "width": 10,
       "height": 9,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCaveSandy",
       "border_filepath": "data/layouts/SolaceonRuins_Room3_Southwest/border.bin",
       "blockdata_filepath": "data/layouts/SolaceonRuins_Room3_Southwest/map.bin"
     },
@@ -11506,7 +11506,7 @@
       "width": 10,
       "height": 9,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCaveSandy",
       "border_filepath": "data/layouts/SolaceonRuins_Room4_Southeast/border.bin",
       "blockdata_filepath": "data/layouts/SolaceonRuins_Room4_Southeast/map.bin"
     },
@@ -11516,7 +11516,7 @@
       "width": 10,
       "height": 9,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCaveSandy",
       "border_filepath": "data/layouts/SolaceonRuins_Room5_Southeast/border.bin",
       "blockdata_filepath": "data/layouts/SolaceonRuins_Room5_Southeast/map.bin"
     },
@@ -11526,7 +11526,7 @@
       "width": 11,
       "height": 9,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCaveSandy",
       "border_filepath": "data/layouts/SolaceonRuins_Room5_Southwest/border.bin",
       "blockdata_filepath": "data/layouts/SolaceonRuins_Room5_Southwest/map.bin"
     },
@@ -11536,7 +11536,7 @@
       "width": 10,
       "height": 9,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCaveSandy",
       "border_filepath": "data/layouts/SolaceonRuins_Room6_Northwest/border.bin",
       "blockdata_filepath": "data/layouts/SolaceonRuins_Room6_Northwest/map.bin"
     },
@@ -11546,7 +11546,7 @@
       "width": 10,
       "height": 9,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCaveSandy",
       "border_filepath": "data/layouts/SolaceonRuins_Room6_Southeast/border.bin",
       "blockdata_filepath": "data/layouts/SolaceonRuins_Room6_Southeast/map.bin"
     },
@@ -12066,7 +12066,7 @@
       "width": 15,
       "height": 13,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCaveGreen",
       "border_filepath": "data/layouts/IronIsland_1F/border.bin",
       "blockdata_filepath": "data/layouts/IronIsland_1F/map.bin"
     },
@@ -12076,7 +12076,7 @@
       "width": 20,
       "height": 20,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCaveGreen",
       "border_filepath": "data/layouts/IronIsland_B1F_Left/border.bin",
       "blockdata_filepath": "data/layouts/IronIsland_B1F_Left/map.bin"
     },
@@ -12086,7 +12086,7 @@
       "width": 26,
       "height": 32,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCaveGreen",
       "border_filepath": "data/layouts/IronIsland_B1F_Right/border.bin",
       "blockdata_filepath": "data/layouts/IronIsland_B1F_Right/map.bin"
     },
@@ -12096,7 +12096,7 @@
       "width": 44,
       "height": 55,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCaveGreen",
       "border_filepath": "data/layouts/IronIsland_B2F_Left/border.bin",
       "blockdata_filepath": "data/layouts/IronIsland_B2F_Left/map.bin"
     },
@@ -12106,7 +12106,7 @@
       "width": 23,
       "height": 27,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCaveGreen",
       "border_filepath": "data/layouts/IronIsland_B2F_Right/border.bin",
       "blockdata_filepath": "data/layouts/IronIsland_B2F_Right/map.bin"
     },
@@ -12116,7 +12116,7 @@
       "width": 21,
       "height": 22,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCaveGreen",
       "border_filepath": "data/layouts/IronIsland_B3F/border.bin",
       "blockdata_filepath": "data/layouts/IronIsland_B3F/map.bin"
     },
@@ -12176,7 +12176,7 @@
       "width": 19,
       "height": 18,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCaveIce",
       "border_filepath": "data/layouts/SnowpointTemple_1F/border.bin",
       "blockdata_filepath": "data/layouts/SnowpointTemple_1F/map.bin"
     },
@@ -12186,7 +12186,7 @@
       "width": 19,
       "height": 18,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCaveIce",
       "border_filepath": "data/layouts/SnowpointTemple_B1F/border.bin",
       "blockdata_filepath": "data/layouts/SnowpointTemple_B1F/map.bin"
     },
@@ -12196,7 +12196,7 @@
       "width": 19,
       "height": 18,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCaveIce",
       "border_filepath": "data/layouts/SnowpointTemple_B2F/border.bin",
       "blockdata_filepath": "data/layouts/SnowpointTemple_B2F/map.bin"
     },
@@ -12206,7 +12206,7 @@
       "width": 19,
       "height": 18,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCaveIce",
       "border_filepath": "data/layouts/SnowpointTemple_B3F/border.bin",
       "blockdata_filepath": "data/layouts/SnowpointTemple_B3F/map.bin"
     },
@@ -12216,7 +12216,7 @@
       "width": 19,
       "height": 23,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCaveIce",
       "border_filepath": "data/layouts/SnowpointTemple_B4F/border.bin",
       "blockdata_filepath": "data/layouts/SnowpointTemple_B4F/map.bin"
     },
@@ -12226,7 +12226,7 @@
       "width": 23,
       "height": 25,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCaveIce",
       "border_filepath": "data/layouts/SnowpointTemple_B5F/border.bin",
       "blockdata_filepath": "data/layouts/SnowpointTemple_B5F/map.bin"
     },
@@ -12359,7 +12359,7 @@
       "width": 98,
       "height": 60,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCave",
       "border_filepath": "data/layouts/WaywardCave_1F/border.bin",
       "blockdata_filepath": "data/layouts/WaywardCave_1F/map.bin"
     },
@@ -12369,7 +12369,7 @@
       "width": 46,
       "height": 45,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCave",
       "border_filepath": "data/layouts/WaywardCave_B1F/border.bin",
       "blockdata_filepath": "data/layouts/WaywardCave_B1F/map.bin"
     },
@@ -12379,7 +12379,7 @@
       "width": 31,
       "height": 60,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCaveGray",
       "border_filepath": "data/layouts/MtCoronet_1F_TunnelRoom/border.bin",
       "blockdata_filepath": "data/layouts/MtCoronet_1F_TunnelRoom/map.bin"
     },
@@ -12389,7 +12389,7 @@
       "width": 33,
       "height": 66,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCaveGray",
       "border_filepath": "data/layouts/MtCoronet_2F/border.bin",
       "blockdata_filepath": "data/layouts/MtCoronet_2F/map.bin"
     },
@@ -12399,7 +12399,7 @@
       "width": 24,
       "height": 23,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCaveGray",
       "border_filepath": "data/layouts/MtCoronet_3F/border.bin",
       "blockdata_filepath": "data/layouts/MtCoronet_3F/map.bin"
     },
@@ -12409,7 +12409,7 @@
       "width": 65,
       "height": 32,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCaveGray",
       "border_filepath": "data/layouts/MtCoronet_4F_Room1/border.bin",
       "blockdata_filepath": "data/layouts/MtCoronet_4F_Room1/map.bin"
     },
@@ -12419,7 +12419,7 @@
       "width": 29,
       "height": 14,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCaveGray",
       "border_filepath": "data/layouts/MtCoronet_4F_Room3/border.bin",
       "blockdata_filepath": "data/layouts/MtCoronet_4F_Room3/map.bin"
     },
@@ -12429,7 +12429,7 @@
       "width": 23,
       "height": 26,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCaveGray",
       "border_filepath": "data/layouts/MtCoronet_5F/border.bin",
       "blockdata_filepath": "data/layouts/MtCoronet_5F/map.bin"
     },
@@ -12439,7 +12439,7 @@
       "width": 13,
       "height": 27,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCaveGray",
       "border_filepath": "data/layouts/MtCoronet_6F/border.bin",
       "blockdata_filepath": "data/layouts/MtCoronet_6F/map.bin"
     },
@@ -12469,7 +12469,7 @@
       "width": 29,
       "height": 58,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCaveGray",
       "border_filepath": "data/layouts/SpearPillar/border.bin",
       "blockdata_filepath": "data/layouts/SpearPillar/map.bin"
     },
@@ -12479,7 +12479,7 @@
       "width": 17,
       "height": 35,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCaveGray",
       "border_filepath": "data/layouts/HallOfOrigin/border.bin",
       "blockdata_filepath": "data/layouts/HallOfOrigin/map.bin"
     },
@@ -12519,7 +12519,7 @@
       "width": 31,
       "height": 34,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCaveGray",
       "border_filepath": "data/layouts/LakeVerity_Cavern/border.bin",
       "blockdata_filepath": "data/layouts/LakeVerity_Cavern/map.bin"
     },
@@ -12529,7 +12529,7 @@
       "width": 31,
       "height": 34,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCaveGray",
       "border_filepath": "data/layouts/LakeValor_Cavern/border.bin",
       "blockdata_filepath": "data/layouts/LakeValor_Cavern/map.bin"
     },
@@ -12539,7 +12539,7 @@
       "width": 31,
       "height": 34,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCaveIce",
       "border_filepath": "data/layouts/LakeAcuity_Cavern/border.bin",
       "blockdata_filepath": "data/layouts/LakeAcuity_Cavern/map.bin"
     },
@@ -12549,7 +12549,7 @@
       "width": 48,
       "height": 82,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCave",
       "border_filepath": "data/layouts/SinnohVictoryRoad_1F/border.bin",
       "blockdata_filepath": "data/layouts/SinnohVictoryRoad_1F/map.bin"
     },
@@ -12559,7 +12559,7 @@
       "width": 61,
       "height": 42,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCave",
       "border_filepath": "data/layouts/SinnohVictoryRoad_2F/border.bin",
       "blockdata_filepath": "data/layouts/SinnohVictoryRoad_2F/map.bin"
     },
@@ -12569,7 +12569,7 @@
       "width": 39,
       "height": 51,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCave",
       "border_filepath": "data/layouts/SinnohVictoryRoad_B1F/border.bin",
       "blockdata_filepath": "data/layouts/SinnohVictoryRoad_B1F/map.bin"
     },
@@ -12579,7 +12579,7 @@
       "width": 23,
       "height": 21,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCave",
       "border_filepath": "data/layouts/SinnohVictoryRoad_1F_Room1/border.bin",
       "blockdata_filepath": "data/layouts/SinnohVictoryRoad_1F_Room1/map.bin"
     },
@@ -12589,7 +12589,7 @@
       "width": 61,
       "height": 64,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCave",
       "border_filepath": "data/layouts/SinnohVictoryRoad_1F_Room2/border.bin",
       "blockdata_filepath": "data/layouts/SinnohVictoryRoad_1F_Room2/map.bin"
     },
@@ -12599,7 +12599,7 @@
       "width": 24,
       "height": 11,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCave",
       "border_filepath": "data/layouts/SinnohVictoryRoad_1F_Room3/border.bin",
       "blockdata_filepath": "data/layouts/SinnohVictoryRoad_1F_Room3/map.bin"
     },
@@ -12609,7 +12609,7 @@
       "width": 17,
       "height": 17,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCaveGray",
       "border_filepath": "data/layouts/IronRuins/border.bin",
       "blockdata_filepath": "data/layouts/IronRuins/map.bin"
     },
@@ -12619,7 +12619,7 @@
       "width": 17,
       "height": 17,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCaveIce",
       "border_filepath": "data/layouts/IcebergRuins/border.bin",
       "blockdata_filepath": "data/layouts/IcebergRuins/map.bin"
     },
@@ -12629,7 +12629,7 @@
       "width": 17,
       "height": 17,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCaveSandy",
       "border_filepath": "data/layouts/RockPeakRuins/border.bin",
       "blockdata_filepath": "data/layouts/RockPeakRuins/map.bin"
     },
@@ -12639,7 +12639,7 @@
       "width": 97,
       "height": 15,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCave",
       "border_filepath": "data/layouts/ManiacTunnel/border.bin",
       "blockdata_filepath": "data/layouts/ManiacTunnel/map.bin"
     },
@@ -12669,7 +12669,7 @@
       "width": 25,
       "height": 25,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCaveDark",
       "border_filepath": "data/layouts/TurnbackCave_Entrance/border.bin",
       "blockdata_filepath": "data/layouts/TurnbackCave_Entrance/map.bin"
     },
@@ -12679,7 +12679,7 @@
       "width": 25,
       "height": 25,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCaveDark",
       "border_filepath": "data/layouts/TurnbackCave_Room1/border.bin",
       "blockdata_filepath": "data/layouts/TurnbackCave_Room1/map.bin"
     },
@@ -12689,7 +12689,7 @@
       "width": 25,
       "height": 25,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCaveDark",
       "border_filepath": "data/layouts/TurnbackCave_Pillar1/border.bin",
       "blockdata_filepath": "data/layouts/TurnbackCave_Pillar1/map.bin"
     },
@@ -12699,7 +12699,7 @@
       "width": 25,
       "height": 25,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCaveDark",
       "border_filepath": "data/layouts/TurnbackCave_Room2/border.bin",
       "blockdata_filepath": "data/layouts/TurnbackCave_Room2/map.bin"
     },
@@ -12709,7 +12709,7 @@
       "width": 25,
       "height": 25,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCaveDark",
       "border_filepath": "data/layouts/TurnbackCave_Pillar2/border.bin",
       "blockdata_filepath": "data/layouts/TurnbackCave_Pillar2/map.bin"
     },
@@ -12719,7 +12719,7 @@
       "width": 25,
       "height": 25,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCaveDark",
       "border_filepath": "data/layouts/TurnbackCave_Room3/border.bin",
       "blockdata_filepath": "data/layouts/TurnbackCave_Room3/map.bin"
     },
@@ -12729,7 +12729,7 @@
       "width": 25,
       "height": 25,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCaveDark",
       "border_filepath": "data/layouts/TurnbackCave_Pillar3/border.bin",
       "blockdata_filepath": "data/layouts/TurnbackCave_Pillar3/map.bin"
     },
@@ -12739,7 +12739,7 @@
       "width": 25,
       "height": 25,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCaveDark",
       "border_filepath": "data/layouts/TurnbackCave_GiratinaRoom/border.bin",
       "blockdata_filepath": "data/layouts/TurnbackCave_GiratinaRoom/map.bin"
     },
@@ -12999,7 +12999,7 @@
       "width": 35,
       "height": 34,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCaveLava",
       "border_filepath": "data/layouts/StarkMountain_Room1/border.bin",
       "blockdata_filepath": "data/layouts/StarkMountain_Room1/map.bin"
     },
@@ -13009,7 +13009,7 @@
       "width": 13,
       "height": 19,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCaveLava",
       "border_filepath": "data/layouts/StarkMountain_Room3/border.bin",
       "blockdata_filepath": "data/layouts/StarkMountain_Room3/map.bin"
     },
@@ -13029,7 +13029,7 @@
       "width": 60,
       "height": 30,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCave",
       "border_filepath": "data/layouts/OreburghGate_B1F/border.bin",
       "blockdata_filepath": "data/layouts/OreburghGate_B1F/map.bin"
     },
@@ -13329,7 +13329,7 @@
       "width": 48,
       "height": 91,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCaveLava",
       "border_filepath": "data/layouts/StarkMountain_Room2_West/border.bin",
       "blockdata_filepath": "data/layouts/StarkMountain_Room2_West/map.bin"
     },
@@ -13339,7 +13339,7 @@
       "width": 48,
       "height": 91,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_HnsCaveLava",
       "border_filepath": "data/layouts/StarkMountain_Room2_East/border.bin",
       "blockdata_filepath": "data/layouts/StarkMountain_Room2_East/map.bin"
     },
