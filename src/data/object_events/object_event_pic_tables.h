@@ -2920,6 +2920,46 @@ static const struct SpriteFrameImage sPicTable_SinnohRiley[] = {
     overworld_ascending_frames(gObjectEventPic_SinnohRiley, 2, 4),
 };
 
+static const struct SpriteFrameImage sPicTable_KantoBlue[] = {
+    overworld_ascending_frames(gObjectEventPic_KantoBlue, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_KantoLance[] = {
+    overworld_ascending_frames(gObjectEventPic_KantoLance, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_KantoRed[] = {
+    overworld_ascending_frames(gObjectEventPic_KantoRed, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_KantoArcher[] = {
+    overworld_ascending_frames(gObjectEventPic_KantoArcher, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_KantoAriana[] = {
+    overworld_ascending_frames(gObjectEventPic_KantoAriana, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_KantoPetrel[] = {
+    overworld_ascending_frames(gObjectEventPic_KantoPetrel, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_KantoProton[] = {
+    overworld_ascending_frames(gObjectEventPic_KantoProton, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_KantoGiovanni[] = {
+    overworld_ascending_frames(gObjectEventPic_KantoGiovanni, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_KantoRocketM[] = {
+    overworld_ascending_frames(gObjectEventPic_KantoRocketM, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_KantoRocketF[] = {
+    overworld_ascending_frames(gObjectEventPic_KantoRocketF, 2, 4),
+};
+
 static const struct SpriteFrameImage sPicTable_SinnohBuck[] = {
     overworld_ascending_frames(gObjectEventPic_SinnohBuck, 2, 4),
 };

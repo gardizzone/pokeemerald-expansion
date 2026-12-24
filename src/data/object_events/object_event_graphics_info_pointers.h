@@ -508,6 +508,16 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SinnohMonAr
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SinnohMarley;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SinnohJasmine;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SinnohBuck;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_KantoBlue;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_KantoLance;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_KantoRed;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_KantoArcher;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_KantoAriana;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_KantoPetrel;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_KantoProton;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_KantoGiovanni;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_KantoRocketM;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_KantoRocketF;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SinnohRiley;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SinnohCheryl;
 
@@ -1009,6 +1019,16 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_SINNOH_MARLEY] = &gObjectEventGraphicsInfo_SinnohMarley,
     [OBJ_EVENT_GFX_SINNOH_JASMINE] = &gObjectEventGraphicsInfo_SinnohJasmine,
     [OBJ_EVENT_GFX_SINNOH_BUCK] = &gObjectEventGraphicsInfo_SinnohBuck,
+    [OBJ_EVENT_GFX_KANTO_BLUE] = &gObjectEventGraphicsInfo_KantoBlue,
+    [OBJ_EVENT_GFX_KANTO_LANCE] = &gObjectEventGraphicsInfo_KantoLance,
+    [OBJ_EVENT_GFX_KANTO_RED] = &gObjectEventGraphicsInfo_KantoRed,
+    [OBJ_EVENT_GFX_KANTO_ARCHER] = &gObjectEventGraphicsInfo_KantoArcher,
+    [OBJ_EVENT_GFX_KANTO_ARIANA] = &gObjectEventGraphicsInfo_KantoAriana,
+    [OBJ_EVENT_GFX_KANTO_PETREL] = &gObjectEventGraphicsInfo_KantoPetrel,
+    [OBJ_EVENT_GFX_KANTO_PROTON] = &gObjectEventGraphicsInfo_KantoProton,
+    [OBJ_EVENT_GFX_KANTO_GIOVANNI] = &gObjectEventGraphicsInfo_KantoGiovanni,
+    [OBJ_EVENT_GFX_KANTO_ROCKET_M] = &gObjectEventGraphicsInfo_KantoRocketM,
+    [OBJ_EVENT_GFX_KANTO_ROCKET_F] = &gObjectEventGraphicsInfo_KantoRocketF,
     [OBJ_EVENT_GFX_SINNOH_RILEY] = &gObjectEventGraphicsInfo_SinnohRiley,
     [OBJ_EVENT_GFX_SINNOH_CHERYL] = &gObjectEventGraphicsInfo_SinnohCheryl,
 };
