@@ -3193,6 +3193,12 @@
 	applymovement OBJ_EVENT_ID_PLAYER, gSinnohMoveBuf\buf
 	.endm
 
+	@ The object becomes the one being talked to (faceplayer, VAR_LAST_TALKED).
+	.macro sn_talkto localid:req
+	setvar VAR_0x8004, \localid
+	special SinnohSelectObject
+	.endm
+
 	@ Igual que sn_walkto, pero el destino ya está en VAR_0x8008 / VAR_0x8009 (p. ej. con getplayerxy).
 	.macro sn_walkto_vars localid:req, speed=SN_SPEED_NORMAL, face=0, flags=0, buf=0
 	.if \localid >= 0x4000

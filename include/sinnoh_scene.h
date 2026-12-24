@@ -12,5 +12,6 @@ void SinnohPathToPlayer(void);
 void SinnohPathTo(void);
 void SinnohPlayerFaceObject(void);
 void SinnohGetObjectPos(void);
+void SinnohSelectObject(void);
 
 #endif // GUARD_SINNOH_SCENE_H

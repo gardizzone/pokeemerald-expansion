@@ -63,10 +63,7 @@ CelesticTown_EventScript_SNCEL_GRUNT::
 	waitmovement 0
 	removeobject VAR_LAST_TALKED
 	setflag FLAG_SN_HIDE_CEL_GRUNT
-	sn_walkto LOCALID_SN_CEL_ELDER_OUT, 18, 13, SN_SPEED_NORMAL, 0, 0, 0
-	waitmovement LOCALID_SN_CEL_ELDER_OUT
-	playse SE_EXIT
-	removeobject LOCALID_SN_CEL_ELDER_OUT
+	@ The elder waits too far south to be loaded here, so she goes home off screen.
 	setflag FLAG_SN_HIDE_CEL_ELDER_OUT
 	release
 	end
