@@ -158,3 +158,7 @@
     - [Release Schedule and Process](team_procedures/schedule.md)
     - [Merge Checklist](team_procedures/merge_checklist.md)
     - [Scope Guidelines](team_procedures/scope.md)
+- [Proyecto Sinnoh]()
+    - [Escenas](ESCENAS.md)
+    - [Pendiente](PENDIENTE.md)
+    - [Comparación con Platino](COMPARACION_PLATINO.md)
