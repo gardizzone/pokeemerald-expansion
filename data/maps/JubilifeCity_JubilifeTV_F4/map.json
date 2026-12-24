@@ -30,7 +30,7 @@
     {
       "graphics_id": "OBJ_EVENT_GFX_WOMAN_3_FRLG",
       "x": 3,
-      "y": 3,
+      "y": 4,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_WANDER_AROUND",
       "movement_range_x": 1,
@@ -69,7 +69,7 @@
   ],
   "warp_events": [
     {
-      "x": 1,
+      "x": 4,
       "y": 2,
       "elevation": 0,
       "dest_map": "MAP_JUBILIFE_CITY_JUBILIFE_TV_F3",

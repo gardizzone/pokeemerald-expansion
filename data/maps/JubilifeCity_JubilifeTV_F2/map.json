@@ -16,7 +16,7 @@
   "object_events": [
     {
       "graphics_id": "OBJ_EVENT_GFX_LITTLE_GIRL_FRLG",
-      "x": 12,
+      "x": 11,
       "y": 7,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_WANDER_AROUND",
@@ -42,7 +42,7 @@
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_MAN",
-      "x": 5,
+      "x": 4,
       "y": 9,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_WANDER_AROUND",
@@ -95,14 +95,14 @@
   ],
   "warp_events": [
     {
-      "x": 1,
+      "x": 2,
       "y": 2,
       "elevation": 0,
       "dest_map": "MAP_JUBILIFE_CITY_JUBILIFE_TV_F1",
       "dest_warp_id": "2"
     },
     {
-      "x": 4,
+      "x": 13,
       "y": 2,
       "elevation": 0,
       "dest_map": "MAP_JUBILIFE_CITY_JUBILIFE_TV_F3",

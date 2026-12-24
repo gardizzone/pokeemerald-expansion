@@ -69,15 +69,15 @@
   ],
   "warp_events": [
     {
-      "x": 14,
-      "y": 1,
+      "x": 2,
+      "y": 2,
       "elevation": 0,
       "dest_map": "MAP_JUBILIFE_CITY_POKETCH_COMPANY_F1",
       "dest_warp_id": "4"
     },
     {
-      "x": 2,
-      "y": 1,
+      "x": 16,
+      "y": 2,
       "elevation": 0,
       "dest_map": "MAP_JUBILIFE_CITY_POKETCH_COMPANY_F3",
       "dest_warp_id": "0"
