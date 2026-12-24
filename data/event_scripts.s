@@ -2224,3 +2224,4 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 
 	.include "data/maps/EternaCity_GalacticBuilding_B1F/scripts.inc"
 
+	.include "data/scripts/sinnoh_overworld_pokemon.inc"

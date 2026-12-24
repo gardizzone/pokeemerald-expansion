@@ -115,6 +115,7 @@ ValleyWindworks_Text_Sign1:
 
 ValleyWindworks_OnTransitionSN:
 	call ValleyWindworks_EventScript_SNVis_DRIFLOON
+	call Sinnoh_EventScript_RotateOwMons
 	end
 
 ValleyWindworks_EventScript_SNVis_DRIFLOON:

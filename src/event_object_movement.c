@@ -9962,6 +9962,12 @@ static u8 ObjectEventGetNearbyReflectionType(struct ObjectEvent *objEvent)
     u8 result, b; // used by RETURN_REFLECTION_TYPE_AT
     s16 one = 1;
 
+    // Wild Pokémon swimming on the map are in the water, not above it. This also saves them a second palette each.
+    if (IS_OW_MON_OBJ(objEvent)
+     && objEvent->localId != OBJ_EVENT_ID_FOLLOWER
+     && MetatileBehavior_IsSurfableWaterOrUnderwater(objEvent->currentMetatileBehavior))
+        return REFL_TYPE_NONE;
+
     for (i = 0; i < height; i++)
     {
         RETURN_REFLECTION_TYPE_AT(objEvent->currentCoords.x, objEvent->currentCoords.y + one + i)

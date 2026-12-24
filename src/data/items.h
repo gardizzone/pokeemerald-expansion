@@ -7328,9 +7328,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("Vs. Recorder"),
         .price = 0,
         .description = COMPOUND_STRING(
-            "A device given by\n"
-            "LOOKER that records\n"
-            "battles you fight."),
+            "LOOKER's device.\n"
+            "It records your\n"
+            "battles."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
