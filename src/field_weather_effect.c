@@ -826,7 +826,9 @@ bool8 Snow_Finish(void)
     return FALSE;
 }
 
-// Variantes: SnowLight (8 copos), SnowHeavy (32 copos) y Blizzard (64 copos rápidos con tinte)
+// Variantes: SnowLight (8 copos), SnowHeavy (32 copos) y Blizzard (copos rápidos con tinte)
+// Leaves enough of the 64 sprites for the characters and Pokémon on the map
+#define NUM_BLIZZARD_SNOWFLAKE_SPRITES 36
 void SnowLight_InitVars(void) { Snow_InitVars(); gWeatherPtr->targetSnowflakeSpriteCount = 8; }
 void SnowLight_InitAll(void) { u16 i; SnowLight_InitVars(); while (!gWeatherPtr->weatherGfxLoaded) { SnowLight_Main(); for (i = 0; i < gWeatherPtr->snowflakeSpriteCount; i++) UpdateSnowflakeSprite(gWeatherPtr->sprites.s1.snowflakeSprites[i]); } }
 void SnowLight_Main(void) { Snow_Main(); }
@@ -837,7 +839,7 @@ void SnowHeavy_InitAll(void) { u16 i; SnowHeavy_InitVars(); while (!gWeatherPtr-
 void SnowHeavy_Main(void) { Snow_Main(); }
 bool8 SnowHeavy_Finish(void) { return Snow_Finish(); }
 
-void Blizzard_InitVars(void) { Snow_InitVars(); gWeatherPtr->targetColorMapIndex = 3; gWeatherPtr->targetSnowflakeSpriteCount = 64; }
+void Blizzard_InitVars(void) { Snow_InitVars(); gWeatherPtr->targetColorMapIndex = 3; gWeatherPtr->targetSnowflakeSpriteCount = NUM_BLIZZARD_SNOWFLAKE_SPRITES; }
 void Blizzard_InitAll(void) { u16 i; Blizzard_InitVars(); while (!gWeatherPtr->weatherGfxLoaded) { Blizzard_Main(); for (i = 0; i < gWeatherPtr->snowflakeSpriteCount; i++) UpdateSnowflakeSprite(gWeatherPtr->sprites.s1.snowflakeSprites[i]); } }
 void Blizzard_Main(void) { Snow_Main(); }
 bool8 Blizzard_Finish(void) { return Snow_Finish(); }
@@ -856,7 +858,11 @@ static bool8 UpdateVisibleSnowflakeSprites(void)
     {
         gWeatherPtr->snowflakeVisibleCounter = 0;
         if (gWeatherPtr->snowflakeSpriteCount < gWeatherPtr->targetSnowflakeSpriteCount)
-            CreateSnowflakeSprite();
+        {
+            // No free sprites left: settle for the ones on screen, or the *_InitAll loops would never end
+            if (!CreateSnowflakeSprite())
+                gWeatherPtr->targetSnowflakeSpriteCount = gWeatherPtr->snowflakeSpriteCount;
+        }
         else
             DestroySnowflakeSprite();
     }

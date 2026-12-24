@@ -1,5 +1,10 @@
 Route211_East_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, Route211_East_OnTransition
 	.byte 0
+
+Route211_East_OnTransition:
+	call Sinnoh_EventScript_RotateOwMons
+	end
 
 Route211_East_EventScript_Katherine::
 	trainerbattle_single TRAINER_DUDLEY, Route211_East_Text_KatherineIntro, Route211_East_Text_KatherineDefeat
