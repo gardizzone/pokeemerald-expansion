@@ -353,19 +353,19 @@ Route205_South_Text_KRocket2:
 	.string "Team Rocket now.$"
 
 Route205_South_Text_KRocket3:
-	.string "Grunt: Halt! This is a toll bridge. The\n"
-	.string "price to cross is one POKéMON. Yours\p"
-	.string "will do nicely.$"
+	.string "Grunt: Halt! This is a toll road now. The\n"
+	.string "price to pass is one POKéMON. Yours will\p"
+	.string "do nicely.$"
 
 Route205_South_Text_KRocket4:
 	.string "I can’t afford you!$"
 
 Route205_South_Text_KRocket5:
-	.string "Grunt: You broke my partner’s bridge\n"
-	.string "game! Now I’m mad!$"
+	.string "Grunt: Hey! That was our whole business\n"
+	.string "plan! Now I’m mad!$"
 
 Route205_South_Text_KRocket6:
-	.string "Bridges are out. Next time, tunnels.$"
+	.string "Roads are out. Next time, tunnels.$"
 
 Route205_South_Text_KRocket7:
 	.string "Grunt: Leave the Buneary! They want us\n"

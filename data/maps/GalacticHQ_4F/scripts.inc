@@ -55,6 +55,7 @@ GalacticHQ_4F_EventScript_SNVis_HQ_CYRUS_End:
 
 GalacticHQ_4F_EventScript_SNCyrus::
 	lock
+	call GalacticHQ_4F_EventScript_KArcher
 	faceplayer
 	msgbox GalacticHQ_4F_EventScript_SNCyrus_Intro, MSGBOX_DEFAULT
 	closemessage
@@ -164,3 +165,68 @@ GalacticHQ_4F_Text_SNWarpPanel:
 	.string "where destiny awaits me.\p"
 	.string "It is there that I will create my new\n"
 	.string "world...$"
+
+@ Kanto scene: Archer
+
+GalacticHQ_4F_EventScript_KArcherTalk::
+	sn_talkto LOCALID_KANTO_HQ_CYRUS
+	goto GalacticHQ_4F_EventScript_SNCyrus
+
+GalacticHQ_4F_EventScript_KArcher::
+	applymovement LOCALID_KANTO_HQ_CYRUS, Common_Movement_FaceRight
+	waitmovement 0
+	msgbox GalacticHQ_4F_Text_KArcher1, MSGBOX_DEFAULT
+	msgbox GalacticHQ_4F_Text_KArcher2, MSGBOX_DEFAULT
+	msgbox GalacticHQ_4F_Text_KArcher3, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_KANTO_HQ_ARCHER, Common_Movement_FaceDown
+	waitmovement 0
+	delay 20
+	applymovement LOCALID_KANTO_HQ_ARCHER, Common_Movement_FaceLeft
+	waitmovement 0
+	msgbox GalacticHQ_4F_Text_KArcher4, MSGBOX_DEFAULT
+	msgbox GalacticHQ_4F_Text_KArcher5, MSGBOX_DEFAULT
+	msgbox GalacticHQ_4F_Text_KArcher6, MSGBOX_DEFAULT
+	msgbox GalacticHQ_4F_Text_KArcher7, MSGBOX_DEFAULT
+	closemessage
+	sn_walkto LOCALID_KANTO_HQ_ARCHER, 10, 13, SN_SPEED_FAST, 0, 0, 0
+	waitmovement LOCALID_KANTO_HQ_ARCHER
+	removeobject LOCALID_KANTO_HQ_ARCHER
+	return
+
+GalacticHQ_4F_Text_KArcher1:
+	.string "Archer: I brought you men, machines,\n"
+	.string "money. The lakes are empty, and your\p"
+	.string "Chain is ready. Now keep your side of\n"
+	.string "the deal, Cyrus. Open the way to\p"
+	.string "Giovanni!$"
+
+GalacticHQ_4F_Text_KArcher2:
+	.string "Cyrus: Giovanni. The man who fell\n"
+	.string "through a crack in the world, and whom\p"
+	.string "you wish to have back.$"
+
+GalacticHQ_4F_Text_KArcher3:
+	.string "How sentimental. You are no different\n"
+	.string "from the child standing behind you.$"
+
+GalacticHQ_4F_Text_KArcher4:
+	.string "Archer: You promised us a place in your\n"
+	.string "new world!$"
+
+GalacticHQ_4F_Text_KArcher5:
+	.string "Cyrus: I promised you that this world\n"
+	.string "would end. There will be no Team Rocket\p"
+	.string "in the next one. No Team Galactic,\n"
+	.string "either. No spirit at all.$"
+
+GalacticHQ_4F_Text_KArcher6:
+	.string "Archer: ...You never meant to...\p"
+	.string "You’re insane! Rockets! We’re leaving!\n"
+	.string "The deal is off!$"
+
+GalacticHQ_4F_Text_KArcher7:
+	.string "Archer: You haven’t seen the last of us,\n"
+	.string "Cyrus. If that Chain can open the way,\p"
+	.string "then I’ll be the one holding it!$"
+@ End of scene: Archer

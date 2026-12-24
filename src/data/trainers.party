@@ -18916,3 +18916,102 @@ Level: 24
 
 Kadabra
 Level: 26
+
+=== TRAINER_KANTO_PROTON_1 ===
+Name: PROTON
+Class: TRAINER_CLASS_ROCKET_ADMIN
+Pic: TRAINER_PIC_KANTO_PROTON
+Gender: Male
+Music: Dangerous
+Double Battle: No
+AI: Smart Trainer
+
+Golbat
+Level: 28
+
+Haunter
+Level: 27
+
+Weezing
+Level: 29
+
+=== TRAINER_KANTO_GRUNT_VEIL_1 ===
+Name: GRUNT
+Class: TRAINER_CLASS_TEAM_ROCKET
+Pic: TRAINER_PIC_KANTO_ROCKET_GRUNT_M
+Gender: Male
+Music: Dangerous
+Double Battle: No
+AI: Basic Trainer
+
+Raticate
+Level: 30
+
+Weezing
+Level: 31
+
+=== TRAINER_KANTO_PETREL_1 ===
+Name: PETREL
+Class: TRAINER_CLASS_ROCKET_ADMIN
+Pic: TRAINER_PIC_KANTO_PETREL
+Gender: Male
+Music: Dangerous
+Double Battle: No
+AI: Smart Trainer
+
+Golbat
+Level: 31
+
+Raticate
+Level: 31
+
+Weezing
+Level: 33
+
+=== TRAINER_KANTO_GRUNT_MARSH_1 ===
+Name: GRUNT
+Class: TRAINER_CLASS_TEAM_ROCKET
+Pic: TRAINER_PIC_KANTO_ROCKET_GRUNT_M
+Gender: Male
+Music: Dangerous
+Double Battle: No
+AI: Basic Trainer
+
+Arbok
+Level: 32
+
+Golbat
+Level: 32
+
+=== TRAINER_KANTO_GRUNT_MARSH_2 ===
+Name: GRUNT
+Class: TRAINER_CLASS_TEAM_ROCKET
+Pic: TRAINER_PIC_KANTO_ROCKET_GRUNT_F
+Gender: Female
+Music: Dangerous
+Double Battle: No
+AI: Basic Trainer
+
+Gloom
+Level: 32
+
+Hypno
+Level: 33
+
+=== TRAINER_KANTO_ARIANA_2 ===
+Name: ARIANA
+Class: TRAINER_CLASS_ROCKET_ADMIN
+Pic: TRAINER_PIC_KANTO_ARIANA
+Gender: Female
+Music: Dangerous
+Double Battle: No
+AI: Smart Trainer
+
+Arbok
+Level: 38
+
+Vileplume
+Level: 38
+
+Honchkrow
+Level: 40

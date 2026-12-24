@@ -46,6 +46,7 @@ LakeValor_Cavern_EventScript_SNSaturn_Won:
 	removeobject VAR_LAST_TALKED
 	setflag FLAG_SN_HIDE_VALOR_SATURN
 	fadescreen FADE_FROM_BLACK
+	call LakeValor_Cavern_EventScript_KLance
 	release
 	end
 LakeValor_Cavern_EventScript_SNSaturn_Intro:
@@ -106,3 +107,44 @@ LakeValor_Cavern_EventScript_SNExitWarp:
 LakeValor_Cavern_EventScript_SNExitDrained:
 	setdynamicwarp MAP_LAKE_VALOR_DRAINED, 1
 	return
+
+@ Kanto scene: Lance
+
+LakeValor_Cavern_EventScript_KLance::
+	addobject LOCALID_KANTO_VALOR_LANCE
+	sn_walktoplayer LOCALID_KANTO_VALOR_LANCE, SN_SPEED_FAST, 0, 0
+	waitmovement 0
+	sn_playerface LOCALID_KANTO_VALOR_LANCE
+	waitmovement 0
+	msgbox LakeValor_Cavern_Text_KLance1, MSGBOX_DEFAULT
+	msgbox LakeValor_Cavern_Text_KLance2, MSGBOX_DEFAULT
+	msgbox LakeValor_Cavern_Text_KLance3, MSGBOX_DEFAULT
+	msgbox LakeValor_Cavern_Text_KLance4, MSGBOX_DEFAULT
+	closemessage
+	sn_walkto LOCALID_KANTO_VALOR_LANCE, 15, 26, SN_SPEED_FAST, 0, 0, 0
+	waitmovement LOCALID_KANTO_VALOR_LANCE
+	removeobject LOCALID_KANTO_VALOR_LANCE
+	return
+
+LakeValor_Cavern_Text_KLance1:
+	.string "Lance: {PLAYER}! Is Azelf...?\p"
+	.string "...I see. Gone.$"
+
+LakeValor_Cavern_Text_KLance2:
+	.string "Forty Rockets were holding the north\n"
+	.string "shore. By the time I broke through, the\p"
+	.string "lake was already empty. They were never\n"
+	.string "meant to win. Only to make me late.$"
+
+LakeValor_Cavern_Text_KLance3:
+	.string "Three lakes, and three blows struck at\n"
+	.string "once. Blue is on his way to Lake Verity.\p"
+	.string "Your friend Barry ran off to Lake\n"
+	.string "Acuity before anyone could stop him.$"
+
+LakeValor_Cavern_Text_KLance4:
+	.string "Mars should still be at Verity. Go to\n"
+	.string "your Professor. I will help the people\p"
+	.string "here, and then I’ll find out where\n"
+	.string "Archer is hiding.$"
+@ End of scene: Lance

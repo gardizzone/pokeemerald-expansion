@@ -39,6 +39,20 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "LakeValor_Cavern_EventScript_SNAZELF",
       "flag": "FLAG_SN_HIDE_AZELF"
+    },
+    {
+      "local_id": "LOCALID_KANTO_VALOR_LANCE",
+      "graphics_id": "OBJ_EVENT_GFX_KANTO_LANCE",
+      "x": 15,
+      "y": 26,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
+      "movement_range_x": 1,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "0x0",
+      "flag": "FLAG_SN_HIDE_KANTO_ACTORS"
     }
   ],
   "warp_events": [

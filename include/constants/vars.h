@@ -287,6 +287,11 @@
 #define VAR_SN_K_R205                            (SINNOH_VARS_START + 0x01)
 #define VAR_SN_K_ETERNA                          (SINNOH_VARS_START + 0x02)
 #define VAR_SN_K_HEARTHOME                       (SINNOH_VARS_START + 0x03)
+#define VAR_SN_K_TOWER                           (SINNOH_VARS_START + 0x04)
+#define VAR_SN_K_VEILSTONE                       (SINNOH_VARS_START + 0x05)
+#define VAR_SN_K_MARSH                           (SINNOH_VARS_START + 0x06)
+#define VAR_SN_K_RED                             (SINNOH_VARS_START + 0x07)
+#define VAR_SN_K_R217                            (SINNOH_VARS_START + 0x08)
 // Add new vars here
 #define VARS_END                                         0x413F
 #define VARS_COUNT                                       (VARS_END - VARS_START + 1)

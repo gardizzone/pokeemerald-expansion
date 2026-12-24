@@ -1750,6 +1750,11 @@
 #define FLAG_SN_HIDE_K_R205_GRUNTS                          (SINNOH_FLAGS_START + 0x6A)
 #define FLAG_SN_HIDE_K_ETERNA_ARIANA                        (SINNOH_FLAGS_START + 0x6B)
 #define FLAG_SN_HIDE_K_HEARTHOME                            (SINNOH_FLAGS_START + 0x6C)
+#define FLAG_SN_HIDE_K_TOWER                                (SINNOH_FLAGS_START + 0x6D)
+#define FLAG_SN_HIDE_K_FAKE_LANCE                           (SINNOH_FLAGS_START + 0x6E)
+#define FLAG_SN_HIDE_K_GC_PETREL                            (SINNOH_FLAGS_START + 0x6F)
+#define FLAG_SN_HIDE_K_MARSH                                (SINNOH_FLAGS_START + 0x70)
+#define FLAG_SN_HIDE_K_R217                                 (SINNOH_FLAGS_START + 0x71)
 // Add new flags here, up to SINNOH_FLAGS_END
 #define SINNOH_FLAGS_END                            (SINNOH_FLAGS_START + 255)
 

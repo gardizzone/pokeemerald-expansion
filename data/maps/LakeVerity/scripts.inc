@@ -205,6 +205,8 @@ LakeVerity_EventScript_SNVERITY_MARS_Won:
 	checkplayergender
 	call_if_eq VAR_RESULT, MALE, LakeVerity_Text_SNAfterMars2_ScrD
 	call_if_eq VAR_RESULT, FEMALE, LakeVerity_Text_SNAfterMars2_ScrL
+	closemessage
+	call LakeVerity_EventScript_KBlue
 	release
 	end
 LakeVerity_EventScript_SNVERITY_MARS_Intro:
@@ -494,3 +496,46 @@ LakeVerity_Text_SNMarsDefeat2:
 	.string "POKéMON to our HQ...\p"
 	.string "...That’s right! I accomplished my\n"
 	.string "mission without a problem!$"
+
+@ Kanto scene: Blue
+
+LakeVerity_EventScript_KBlue::
+	addobject LOCALID_KANTO_VERITY_BLUE
+	sn_walktoplayer LOCALID_KANTO_VERITY_BLUE, SN_SPEED_FASTER, 0, 0
+	waitmovement 0
+	sn_playerface LOCALID_KANTO_VERITY_BLUE
+	waitmovement 0
+	msgbox LakeVerity_Text_KBlue1, MSGBOX_DEFAULT
+	msgbox LakeVerity_Text_KBlue2, MSGBOX_DEFAULT
+	msgbox LakeVerity_Text_KBlue3, MSGBOX_DEFAULT
+	msgbox LakeVerity_Text_KBlue4, MSGBOX_DEFAULT
+	msgbox LakeVerity_Text_KBlue5, MSGBOX_DEFAULT
+	closemessage
+	sn_walkto LOCALID_KANTO_VERITY_BLUE, 37, 42, SN_SPEED_FASTER, 0, 0, 0
+	waitmovement LOCALID_KANTO_VERITY_BLUE
+	removeobject LOCALID_KANTO_VERITY_BLUE
+	return
+
+LakeVerity_Text_KBlue1:
+	.string "Blue: Huff... huff... Am I late? I’m late.\n"
+	.string "I’m never late!$"
+
+LakeVerity_Text_KBlue2:
+	.string "Some clown with purple hair sent me to\n"
+	.string "the wrong lake. He was dressed up as\p"
+	.string "Rowan! He even had the mustache!$"
+
+LakeVerity_Text_KBlue3:
+	.string "So they’ve got Mesprit, too. That\n"
+	.string "leaves the lake up north, and... hang on.\p"
+	.string "Where’s scarf boy?$"
+
+LakeVerity_Text_KBlue4:
+	.string "He went alone? Against a Commander?\n"
+	.string "That idiot! ...That’s exactly what I\p"
+	.string "would have done at his age.$"
+
+LakeVerity_Text_KBlue5:
+	.string "I’ll fly ahead. You get up there as fast\n"
+	.string "as you can!$"
+@ End of scene: Blue

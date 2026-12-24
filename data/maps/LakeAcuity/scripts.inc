@@ -74,6 +74,7 @@ LakeAcuity_EventScript_SNScene::
 	waitmovement 0
 	msgbox LakeAcuity_Text_SNStronger, MSGBOX_DEFAULT
 	closemessage
+	call LakeAcuity_EventScript_KBlue
 	sn_walkto LOCALID_SN_ACUITY_BARRY, 7, 49, SN_SPEED_FAST, 0, 0, 0
 	waitmovement LOCALID_SN_ACUITY_BARRY
 	playse SE_EXIT
@@ -123,3 +124,61 @@ LakeAcuity_Text_SNJupiter:
 	.string "Dream on, little kid.\p"
 	.string "But, eww, it’s so cold here. Let’s go\n"
 	.string "back to the Veilstone HQ.$"
+
+@ Kanto scene: Blue
+
+LakeAcuity_EventScript_KBlue::
+	addobject LOCALID_KANTO_ACUITY_BLUE
+	sn_walktoplayer LOCALID_KANTO_ACUITY_BLUE, SN_SPEED_NORMAL, 0, 0
+	waitmovement 0
+	sn_playerface LOCALID_KANTO_ACUITY_BLUE
+	waitmovement 0
+	applymovement LOCALID_KANTO_ACUITY_BLUE, Common_Movement_FaceUp
+	waitmovement 0
+	msgbox LakeAcuity_Text_KBlue1, MSGBOX_DEFAULT
+	msgbox LakeAcuity_Text_KBlue2, MSGBOX_DEFAULT
+	msgbox LakeAcuity_Text_KBlue3, MSGBOX_DEFAULT
+	msgbox LakeAcuity_Text_KBlue4, MSGBOX_DEFAULT
+	closemessage
+	delay 30
+	msgbox LakeAcuity_Text_KBlue5, MSGBOX_DEFAULT
+	closemessage
+	sn_playerface LOCALID_KANTO_ACUITY_BLUE
+	waitmovement 0
+	msgbox LakeAcuity_Text_KBlue6, MSGBOX_DEFAULT
+	closemessage
+	sn_walkto LOCALID_KANTO_ACUITY_BLUE, 8, 48, SN_SPEED_NORMAL, 0, 0, 0
+	waitmovement LOCALID_KANTO_ACUITY_BLUE
+	removeobject LOCALID_KANTO_ACUITY_BLUE
+	return
+
+LakeAcuity_Text_KBlue1:
+	.string "Blue: ...So I’m late here as well.$"
+
+LakeAcuity_Text_KBlue2:
+	.string "Barry: Go on. Say it. You told me so.$"
+
+LakeAcuity_Text_KBlue3:
+	.string "Blue: I lost once, right after I’d\n"
+	.string "become Champion. I held the title for\p"
+	.string "about as long as it takes to boil an\n"
+	.string "egg.\p"
+	.string "I know what that silence sounds like.\n"
+	.string "So no. I’m not going to say it.$"
+
+LakeAcuity_Text_KBlue4:
+	.string "Barry: ......\p"
+	.string "Teach me. Please. I don’t want to be\n"
+	.string "fast anymore. I want to be good.$"
+
+LakeAcuity_Text_KBlue5:
+	.string "Blue: Heh. Took you long enough. Get up,\n"
+	.string "then. We start tonight, and I’m not\p"
+	.string "going to be nice about it.$"
+
+LakeAcuity_Text_KBlue6:
+	.string "Blue: {PLAYER}, they’re taking all three\n"
+	.string "to their headquarters in Veilstone.\p"
+	.string "We’ll catch up with you. Don’t you dare\n"
+	.string "finish this without us!$"
+@ End of scene: Blue

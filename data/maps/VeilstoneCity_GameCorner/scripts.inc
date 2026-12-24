@@ -811,3 +811,82 @@ VeilstoneCity_GameCorner_Text_SNNothingGoingMyWay:
 	.string "Gym Leader?\p"
 	.string "She happens to be my daughter. She’s\n"
 	.string "some kind of tough!$"
+
+@ Kanto scene: Petrel
+
+VeilstoneCity_GameCorner_EventScript_KPetrel::
+	lockall
+	applymovement LOCALID_KANTO_GC_FAKE, Common_Movement_ExclamationMark
+	waitmovement 0
+	sn_walktoplayer LOCALID_KANTO_GC_FAKE, SN_SPEED_NORMAL, 0, 0
+	waitmovement 0
+	sn_playerface LOCALID_KANTO_GC_FAKE
+	waitmovement 0
+	msgbox VeilstoneCity_GameCorner_Text_KPetrel1, MSGBOX_DEFAULT
+	msgbox VeilstoneCity_GameCorner_Text_KPetrel2, MSGBOX_DEFAULT
+	closemessage
+	delay 40
+	msgbox VeilstoneCity_GameCorner_Text_KPetrel3, MSGBOX_DEFAULT
+	playse SE_M_FAINT_ATTACK
+	closemessage
+	fadescreenswapbuffers FADE_TO_BLACK
+	setvar VAR_0x8004, LOCALID_KANTO_GC_FAKE
+	special SinnohGetObjectPos
+	setobjectxyperm LOCALID_KANTO_GC_PETREL, VAR_0x8008, VAR_0x8009
+	removeobject LOCALID_KANTO_GC_FAKE
+	addobject LOCALID_KANTO_GC_PETREL
+	fadescreenswapbuffers FADE_FROM_BLACK
+	sn_walktoplayer LOCALID_KANTO_GC_PETREL, SN_SPEED_NORMAL, 0, 0
+	waitmovement 0
+	sn_playerface LOCALID_KANTO_GC_PETREL
+	waitmovement 0
+	msgbox VeilstoneCity_GameCorner_Text_KPetrel4, MSGBOX_DEFAULT
+	closemessage
+	trainerbattle_no_intro TRAINER_KANTO_PETREL_1, VeilstoneCity_GameCorner_Text_KPetrel5
+	msgbox VeilstoneCity_GameCorner_Text_KPetrel6, MSGBOX_DEFAULT
+	msgbox VeilstoneCity_GameCorner_Text_KPetrel7, MSGBOX_DEFAULT
+	closemessage
+	giveitem ITEM_NUGGET
+	setvar VAR_SN_K_VEILSTONE, 2
+	setflag FLAG_SN_HIDE_K_GC_PETREL
+	sn_walkto LOCALID_KANTO_GC_PETREL, 11, 9, SN_SPEED_FAST, 0, 0, 0
+	waitmovement LOCALID_KANTO_GC_PETREL
+	removeobject LOCALID_KANTO_GC_PETREL
+	playse SE_DOOR
+	releaseall
+	end
+
+VeilstoneCity_GameCorner_Text_KPetrel1:
+	.string "Looker: Ah, my friend! It is I, the\n"
+	.string "Looker, yes! I am, er, looking!$"
+
+VeilstoneCity_GameCorner_Text_KPetrel2:
+	.string "There is nothing suspicious in this\n"
+	.string "Game Corner. The machines are not\p"
+	.string "rigged, no! You should, how do you say\n"
+	.string "it, go away!$"
+
+VeilstoneCity_GameCorner_Text_KPetrel3:
+	.string "Looker: ......\p"
+	.string "It was the shoes, wasn’t it?$"
+
+VeilstoneCity_GameCorner_Text_KPetrel4:
+	.string "Petrel: I had this place paying out for\n"
+	.string "Team Rocket, just like the good old\p"
+	.string "days in Celadon. And you have to walk\n"
+	.string "in!$"
+
+VeilstoneCity_GameCorner_Text_KPetrel5:
+	.string "The house always wins! Why didn’t the\n"
+	.string "house win?!$"
+
+VeilstoneCity_GameCorner_Text_KPetrel6:
+	.string "Petrel: Listen, kid, no hard feelings.\n"
+	.string "Archer wants everyone at the three\p"
+	.string "lakes soon. I’ll be glad to get out of\n"
+	.string "this city.$"
+
+VeilstoneCity_GameCorner_Text_KPetrel7:
+	.string "Here. A little something, and you never\n"
+	.string "saw me.$"
+@ End of scene: Petrel

@@ -245,3 +245,62 @@ Route217_EventScript_SNIceRock::
 Route217_EventScript_SNIceRock_Text:
 	.string "The boulder is encrusted with ice. It is\n"
 	.string "bone chilling to touch.$"
+
+@ Kanto scene: Ariana
+
+Route217_EventScript_KAriana::
+	goto_if_lt VAR_SINNOH_STORY, 31, Route217_EventScript_KArianaNo
+	lockall
+	applymovement LOCALID_KANTO_R217_ARIANA, Common_Movement_ExclamationMark
+	waitmovement 0
+	msgbox Route217_Text_KAriana1, MSGBOX_DEFAULT
+	closemessage
+	sn_walktoplayer LOCALID_KANTO_R217_ARIANA, SN_SPEED_NORMAL, 0, 0
+	waitmovement 0
+	sn_playerface LOCALID_KANTO_R217_ARIANA
+	waitmovement 0
+	msgbox Route217_Text_KAriana2, MSGBOX_DEFAULT
+	msgbox Route217_Text_KAriana3, MSGBOX_DEFAULT
+	closemessage
+	trainerbattle_no_intro TRAINER_KANTO_ARIANA_2, Route217_Text_KAriana4
+	msgbox Route217_Text_KAriana5, MSGBOX_DEFAULT
+	msgbox Route217_Text_KAriana6, MSGBOX_DEFAULT
+	setvar VAR_SN_K_R217, 1
+	closemessage
+	sn_walkto LOCALID_KANTO_R217_ARIANA, 24, 107, SN_SPEED_FAST, 0, 0, 0
+	waitmovement LOCALID_KANTO_R217_ARIANA
+	removeobject LOCALID_KANTO_R217_ARIANA
+	setflag FLAG_SN_HIDE_K_R217
+	releaseall
+
+Route217_EventScript_KArianaNo::
+	end
+
+Route217_Text_KAriana1:
+	.string "Ariana: You there! Stop! ...Oh,\n"
+	.string "wonderful. Of all the people in this\p"
+	.string "frozen waste, it had to be you.$"
+
+Route217_Text_KAriana2:
+	.string "Ariana: I was told to guard this road\n"
+	.string "until Galactic is done at the lake. In\p"
+	.string "heels. In a blizzard. Archer will hear\n"
+	.string "about this.$"
+
+Route217_Text_KAriana3:
+	.string "A battle will warm me up at least!$"
+
+Route217_Text_KAriana4:
+	.string "I can’t feel my toes!$"
+
+Route217_Text_KAriana5:
+	.string "Ariana: Go, then! You’re too late\n"
+	.string "anyway. Their Commander has already\p"
+	.string "reached the third lake.$"
+
+Route217_Text_KAriana6:
+	.string "Once the three spirits are caught,\n"
+	.string "Cyrus will make his Red Chain. And with\p"
+	.string "it, we will pull our leader back from\n"
+	.string "wherever he is!$"
+@ End of scene: Ariana
