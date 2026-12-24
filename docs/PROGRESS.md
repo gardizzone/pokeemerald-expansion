@@ -20,25 +20,25 @@ New trainers use ids from 855 in `include/constants/opponents.h`; new flags go i
 - Kanto map sprites, battle pictures and Team Rocket trainer classes.
 
 ## Scenes
-- [ ] Rowan's lab: Blue
-- [ ] Oreburgh Mine: two Rocket grunts
-- [ ] Route 205 bridge: two grunts
-- [ ] Valley Windworks: Proton, then Lance
-- [ ] Eterna Galactic Building: Ariana
-- [ ] Hearthome: Blue, Barry, player
-- [ ] Lost Tower: Proton
-- [ ] Veilstone: Petrel as Lance, Game Corner
-- [ ] Great Marsh: poaching grunts
-- [ ] Iron Island: Red, unnamed
-- [ ] Lakes: Lance, Blue, Barry
-- [ ] Route 217: Ariana
-- [ ] Galactic HQ: Archer
-- [ ] Spear Pillar: Archer, Lance, Barry
-- [ ] Distortion World: Cyrus, Giratina, Giovanni
-- [ ] Sunyshore lighthouse: Lance battle
-- [ ] Victory Road exit: Blue battle, Barry
-- [ ] League and Hall of Fame test
-- [ ] Post-game: Stark Mountain, Giovanni, rematches, Red on Mt. Coronet
+- [x] Rowan's lab: Blue
+- [x] Oreburgh Mine: two Rocket grunts
+- [x] Route 205 bridge: two grunts
+- [x] Valley Windworks: Proton, then Lance
+- [x] Eterna Galactic Building: Ariana
+- [x] Hearthome: Blue, Barry, player
+- [x] Lost Tower: Proton
+- [x] Veilstone: Petrel as Lance, Game Corner
+- [x] Great Marsh: poaching grunts
+- [x] Iron Island: Red, unnamed
+- [x] Lakes: Lance, Blue, Barry
+- [x] Route 217: Ariana
+- [x] Galactic HQ: Archer
+- [x] Spear Pillar: Archer, Lance, Barry
+- [x] Distortion World: Cyrus, Giratina, Giovanni
+- [x] Sunyshore lighthouse: Lance battle
+- [x] Victory Road exit: Blue battle, Barry
+- [x] League and Hall of Fame test
+- [x] Post-game: Stark Mountain, Giovanni, rematches, Red on Mt. Coronet
 - [ ] Final ROM
 
 ## After the story, still part of the base ROM
@@ -54,3 +54,14 @@ New trainers use ids from 855 in `include/constants/opponents.h`; new flags go i
 - First deliver the operational plan for the Pokédex and the events as a document, and wait for Giorgio.
 
 ## Choices taken without asking (easy to change)
+- Veilstone warehouse: Lance fights the second grunt outside the battle screen. Petrel is battled in the
+  Game Corner, disguised as Looker.
+- Proton at the Windworks and Archer in the Galactic HQ and at Spear Pillar have no battle.
+- Blue raised a new team from zero in Sinnoh.
+- Distortion World: a new map with three lake spirits that raise the way to Cyrus. Giratina is fought in
+  its Origin Forme there and takes its usual form when it leaves with the player.
+- Lance's first battle is optional. He gives a Dragon Fang; Red gives a Light Ball.
+- Giovanni walks away free after disbanding Team Rocket; Lance arrests Archer and Ariana.
+- Lance (lighthouse) and Blue (Fight Area) can be battled again once a day after Stark Mountain. Red comes
+  back to Spear Pillar each time the title is defended.
+- Back pictures of Blue and Lance are recoloured from Steven's: Heart & Soul has none for them.
