@@ -1,5 +1,13 @@
 ## Credits ✨
 
+## Sinnoh and Heart & Soul sources
+
+This project is built on work shared by other ROM hack authors:
+
+- **Sinnoh maps, scripts, trainers and music:** [Sinnoh pokeemerald-expansion](https://github.com/LiderMorti00/sinnoh-pokeemerald-expansion) by Lider Morti, whose graphics build on [Hoenn FR Style](https://github.com/Jaizu/Hoenn_FR_Style) by Jaizu.
+- **Engine:** [pokeemerald-expansion](https://github.com/rh-hideout/pokeemerald-expansion) by RHH and [pokeemerald](https://github.com/pret/pokeemerald) by pret.
+
+
 Thanks goes to these wonderful people ([emoji key](https://allcontributors.org/en/reference/emoji-key/)):
 
 <!-- ALL-CONTRIBUTORS-LIST:START - Do not remove or modify this section -->
