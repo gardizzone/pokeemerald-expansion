@@ -5,6 +5,10 @@ StarkMountain_Room1_MapScripts::
 
 StarkMountain_Room1_OnTransitionSN:
 	call StarkMountain_Room1_EventScript_SNVis_STARK_R1
+	goto_if_unset FLAG_SN_HIDE_STARK_R1, StarkMountain_Room1_OnTransitionSN_End
+	@ Nothing to show: skip the frame script, which would close the place name
+	setvar VAR_TEMP_E, 1
+StarkMountain_Room1_OnTransitionSN_End:
 	end
 
 StarkMountain_Room1_EventScript_SNVis_STARK_R1:
