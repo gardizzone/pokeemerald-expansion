@@ -9,9 +9,6 @@ CanalaveCity_OnFrameSN:
 
 CanalaveCity_EventScript_SNOnFrame::
 	setvar VAR_TEMP_2, 1
-	checkplayergender
-	call_if_eq VAR_RESULT, MALE, CanalaveCity_EventScript_SNGfxDawn
-	call_if_eq VAR_RESULT, FEMALE, CanalaveCity_EventScript_SNGfxLucas
 	goto_if_unset FLAG_SN_HIDE_CANAL_GYM_BARRY, CanalaveCity_EventScript_SNGymBarry
 	goto_if_unset FLAG_SN_HIDE_CANAL_EXPLOSION, CanalaveCity_EventScript_SNExplosion
 	end
@@ -276,6 +273,14 @@ CanalaveCity_OnTransitionSN:
 	call CanalaveCity_EventScript_SNVis_CANAL_EXPLOSION
 	call CanalaveCity_EventScript_SNVis_CANAL_SAILOR
 	call CanalaveCity_EventScript_SNVis_CANAL_BARRY
+	checkplayergender
+	call_if_eq VAR_RESULT, MALE, CanalaveCity_EventScript_SNGfxDawn
+	call_if_eq VAR_RESULT, FEMALE, CanalaveCity_EventScript_SNGfxLucas
+	goto_if_unset FLAG_SN_HIDE_CANAL_GYM_BARRY, CanalaveCity_OnTransitionSN_End
+	goto_if_unset FLAG_SN_HIDE_CANAL_EXPLOSION, CanalaveCity_OnTransitionSN_End
+	@ Nothing to show: skip the frame script, which would close the place name
+	setvar VAR_TEMP_2, 1
+CanalaveCity_OnTransitionSN_End:
 	end
 
 CanalaveCity_EventScript_SNVis_CANAL_BARRY:

@@ -18,7 +18,7 @@ TwinleafTown_MainHouse_1F_EventScript_MomGrass::
 	msgbox TwinleafTown_MainHouse_1F_Text_MomGrass, MSGBOX_DEFAULT
 	closemessage
 	delay 15
-	sn_walkto LOCALID_TWINLEAF_MOM, 2, 3, SN_SPEED_NORMAL, DIR_NORTH
+	sn_walkto LOCALID_TWINLEAF_MOM, 1, 2, SN_SPEED_NORMAL, DIR_NORTH
 	waitmovement 0
 	setvar VAR_SINNOH_STORY, 2
 	releaseall
@@ -26,9 +26,11 @@ TwinleafTown_MainHouse_1F_EventScript_MomGrass::
 
 TwinleafTown_MainHouse_1F_EventScript_MomShoes::
 	lockall
-	applymovement LOCALID_PLAYER, Common_Movement_FaceUp
-	applymovement LOCALID_TWINLEAF_MOM, TwinleafTown_MainHouse_1F_Movement_MomToPlayer
+	sn_playerface LOCALID_TWINLEAF_MOM
+	sn_walktoplayer LOCALID_TWINLEAF_MOM, SN_SPEED_NORMAL
 	waitmovement 0
+	sn_playerface LOCALID_TWINLEAF_MOM
+	waitmovement LOCALID_PLAYER
 	msgbox TwinleafTown_MainHouse_1F_Text_MomShoes, MSGBOX_DEFAULT
 	playfanfare MUS_OBTAIN_ITEM
 	message TwinleafTown_MainHouse_1F_Text_ReceivedShoes
@@ -37,7 +39,7 @@ TwinleafTown_MainHouse_1F_EventScript_MomShoes::
 	setflag FLAG_SYS_B_DASH
 	msgbox TwinleafTown_MainHouse_1F_Text_ShoesInfo, MSGBOX_DEFAULT
 	closemessage
-	applymovement LOCALID_TWINLEAF_MOM, TwinleafTown_MainHouse_1F_Movement_MomBack
+	sn_walkto LOCALID_TWINLEAF_MOM, 1, 2, SN_SPEED_NORMAL, DIR_NORTH
 	waitmovement 0
 	setvar VAR_SINNOH_STORY, 5
 	releaseall
@@ -85,7 +87,7 @@ TwinleafTown_MainHouse_1F_EventScript_MomJournal::
 	playse SE_EXIT
 	removeobject LOCALID_HOME_BARRYS_MOM
 	setflag FLAG_HIDE_HOME_BARRYS_MOM
-	sn_walkto LOCALID_TWINLEAF_MOM, 2, 3, SN_SPEED_NORMAL, DIR_NORTH
+	sn_walkto LOCALID_TWINLEAF_MOM, 1, 2, SN_SPEED_NORMAL, DIR_NORTH
 	waitmovement 0
 	setvar VAR_SINNOH_STORY, 11
 	releaseall
@@ -303,17 +305,6 @@ TwinleafTown_MainHouse_1F_Text_MomTalk:
 	.string "kindness.\p"
 	.string "Your POKéMON work hard, not for\n"
 	.string "themselves, but for you!$"
-
-TwinleafTown_MainHouse_1F_Movement_MomToPlayer:
-	walk_down
-	walk_down
-	step_end
-
-TwinleafTown_MainHouse_1F_Movement_MomBack:
-	walk_up
-	walk_up
-	face_up
-	step_end
 
 TwinleafTown_MainHouse_1F_Text_SNMomPost:
 	.string "Mom: {PLAYER}!\p"

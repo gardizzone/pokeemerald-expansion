@@ -536,6 +536,61 @@ const struct Tileset gTileset_SootopolisGym =
     .callback = InitTilesetAnim_SootopolisGym,
 };
 
+const struct Tileset gTileset_HnsBuilding =
+{
+    .isCompressed = TRUE,
+    .isSecondary = FALSE,
+    .tiles = gTilesetTiles_HnsBuilding,
+    .palettes = gTilesetPalettes_HnsBuilding,
+    .metatiles = gMetatiles_HnsBuilding,
+    .metatileAttributes = gMetatileAttributes_HnsBuilding,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_HnsHouse =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_HnsHouse,
+    .palettes = gTilesetPalettes_HnsHouse,
+    .metatiles = gMetatiles_HnsHouse,
+    .metatileAttributes = gMetatileAttributes_HnsHouse,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_HnsPlayersHouse =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_HnsPlayersHouse,
+    .palettes = gTilesetPalettes_HnsPlayersHouse,
+    .metatiles = gMetatiles_HnsPlayersHouse,
+    .metatileAttributes = gMetatileAttributes_HnsPlayersHouse,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_HnsPokemonCenter =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_HnsPokemonCenter,
+    .palettes = gTilesetPalettes_HnsPokemonCenter,
+    .metatiles = gMetatiles_HnsPokemonCenter,
+    .metatileAttributes = gMetatileAttributes_HnsPokemonCenter,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_HnsMart =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_HnsMart,
+    .palettes = gTilesetPalettes_HnsMart,
+    .metatiles = gMetatiles_HnsMart,
+    .metatileAttributes = gMetatileAttributes_HnsMart,
+    .callback = NULL,
+};
+
 const struct Tileset gTileset_GenericBuilding =
 {
     .isCompressed = TRUE,

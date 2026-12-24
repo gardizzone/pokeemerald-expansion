@@ -23,6 +23,10 @@ StarkMountain_Text_DarienPost:
 StarkMountain_OnTransitionSN:
 	call StarkMountain_EventScript_SNVis_STARK_OUT_GRUNTS
 	call StarkMountain_EventScript_SNVis_STARK_FAREWELL
+	goto_if_unset FLAG_SN_HIDE_STARK_FAREWELL, StarkMountain_OnTransitionSN_End
+	@ Nothing to show: skip the frame script, which would close the place name
+	setvar VAR_TEMP_E, 1
+StarkMountain_OnTransitionSN_End:
 	end
 
 StarkMountain_EventScript_SNVis_STARK_OUT_GRUNTS:
