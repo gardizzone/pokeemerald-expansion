@@ -3768,3 +3768,21 @@ const u16 gTilesetPalettes_SinnohFrontierOutside[][16] =
     INCGFX_U16("data/tilesets/secondary/sinnoh_frontier_outside/palettes/14.pal", ".gbapal"),
     INCGFX_U16("data/tilesets/secondary/sinnoh_frontier_outside/palettes/15.pal", ".gbapal"),
 };
+
+// Hall of Origin: the gray cave with other colors
+const u16 gTilesetPalettes_HnsCaveWhite[][16] =
+{
+    INCGFX_U16("data/tilesets/secondary/hns_cave_white/palettes/00.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/hns_cave_white/palettes/01.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/hns_cave_white/palettes/02.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/hns_cave_white/palettes/03.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/hns_cave_white/palettes/04.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/hns_cave_white/palettes/05.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/hns_cave_white/palettes/06.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/hns_cave_white/palettes/07.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/hns_cave_white/palettes/08.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/hns_cave_white/palettes/09.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/hns_cave_white/palettes/10.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/hns_cave_white/palettes/11.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/hns_cave_white/palettes/12.pal", ".gbapal"),
+};

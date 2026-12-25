@@ -12479,7 +12479,7 @@
       "width": 17,
       "height": 35,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_HnsCaveGray",
+      "secondary_tileset": "gTileset_HnsCaveWhite",
       "border_filepath": "data/layouts/HallOfOrigin/border.bin",
       "blockdata_filepath": "data/layouts/HallOfOrigin/map.bin"
     },
