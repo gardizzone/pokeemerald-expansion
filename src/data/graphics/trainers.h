@@ -750,6 +750,8 @@ const u16 gTrainerPalette_SinnohPi[] = INCGFX_U16("graphics/trainers/front_pics/
 
 const u32 gTrainerFrontPic_SinnohJogger[] = INCGFX_U32("graphics/trainers/front_pics/sinnoh/jogger.png", ".4bpp.smol");
 const u16 gTrainerPalette_SinnohJogger[] = INCGFX_U16("graphics/trainers/front_pics/sinnoh/jogger.png", ".gbapal");
+const u32 gTrainerFrontPic_SinnohClaude[] = INCGFX_U32("graphics/trainers/front_pics/sinnoh/claude.png", ".4bpp.smol");
+const u16 gTrainerPalette_SinnohClaude[] = INCGFX_U16("graphics/trainers/front_pics/sinnoh/claude.png", ".gbapal");
 const u32 gTrainerFrontPic_SinnohGalacticGruntM[] = INCGFX_U32("graphics/trainers/front_pics/sinnoh/galactic_grunt_m.png", ".4bpp.smol");
 const u16 gTrainerPalette_SinnohGalacticGruntM[] = INCGFX_U16("graphics/trainers/front_pics/sinnoh/galactic_grunt_m.png", ".gbapal");
 const u32 gTrainerFrontPic_SinnohGalacticGruntF[] = INCGFX_U32("graphics/trainers/front_pics/sinnoh/galactic_grunt_f.png", ".4bpp.smol");
@@ -1697,6 +1699,10 @@ const struct TrainerPicInfo gTrainerPicInfo[TRAINER_PIC_COUNT] =
     [TRAINER_PIC_SINNOH_JOGGER] =
     {
         .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_SinnohJogger, gTrainerPalette_SinnohJogger),
+    },
+    [TRAINER_PIC_SINNOH_CLAUDE] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_SinnohClaude, gTrainerPalette_SinnohClaude),
     },
     [TRAINER_PIC_SINNOH_GALACTIC_GRUNT_M] =
     {

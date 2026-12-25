@@ -1837,6 +1837,8 @@
 #define FLAG_ITEM_ROUTE222_DEEP_SEA_SCALE                   FLAG_HIDE_SOOTOPOLIS_CITY_MAN_1
 #define FLAG_ITEM_MTCORONET_B1F_PRISM_SCALE                 FLAG_HIDE_LILYCOVE_MUSEUM_CURATOR
 #define FLAG_HIDDEN_ITEM_MTCORONET_B1F_PRISM_SCALE          (SINNOH_FLAGS_START + 0xF4)
+#define FLAG_SN_MEWTWO_STORY_DONE                           (SINNOH_FLAGS_START + 0xF5) // Never cleared: the strongest League teams
+#define FLAG_SN_DIPLOMA                                     (SINNOH_FLAGS_START + 0xF6)
 // Add new flags here, up to SINNOH_FLAGS_START + 0xFE
 
 // Sinnoh Battle Frontier, up to SINNOH_FLAGS_START + 0xFE

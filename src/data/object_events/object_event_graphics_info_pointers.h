@@ -425,6 +425,7 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SinnohDrago
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SinnohGentleman;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SinnohAceTrainerF;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SinnohAceTrainerM;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SinnohClaude;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SinnohAceTrainerSnowF;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SinnohAceTrainerSnowM;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SinnohSchoolKidF;
@@ -939,6 +940,7 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_SINNOH_GENTLEMAN] = &gObjectEventGraphicsInfo_SinnohGentleman,
     [OBJ_EVENT_GFX_SINNOH_ACE_TRAINER_F] = &gObjectEventGraphicsInfo_SinnohAceTrainerF,
     [OBJ_EVENT_GFX_SINNOH_ACE_TRAINER_M] = &gObjectEventGraphicsInfo_SinnohAceTrainerM,
+    [OBJ_EVENT_GFX_SINNOH_CLAUDE] = &gObjectEventGraphicsInfo_SinnohClaude,
     [OBJ_EVENT_GFX_SINNOH_ACE_TRAINER_SNOW_F] = &gObjectEventGraphicsInfo_SinnohAceTrainerSnowF,
     [OBJ_EVENT_GFX_SINNOH_ACE_TRAINER_SNOW_M] = &gObjectEventGraphicsInfo_SinnohAceTrainerSnowM,
     [OBJ_EVENT_GFX_SINNOH_SCHOOL_KID_F] = &gObjectEventGraphicsInfo_SinnohSchoolKidF,

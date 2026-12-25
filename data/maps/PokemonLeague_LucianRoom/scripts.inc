@@ -89,6 +89,18 @@ PokemonLeague_LucianRoom_Text_PostBattleSpeech:
 	.string "deal with all situations without\p"
 	.string "panicking.$"
 
+@ The teams grow after Stark Mountain and once more after the Mewtwo story
 PokemonLeague_LucianRoom_EventScript_SNRematchBattle:
+	goto_if_set FLAG_SN_MEWTWO_STORY_DONE, PokemonLeague_LucianRoom_EventScript_SNThirdBattle
+	goto_if_set FLAG_SN_DONE_MEWTWO, PokemonLeague_LucianRoom_EventScript_SNThirdBattle
+	goto_if_ge VAR_SN_K_STARK, 2, PokemonLeague_LucianRoom_EventScript_SNSecondBattle
+	trainerbattle_no_intro TRAINER_DRAKE, PokemonLeague_LucianRoom_Text_Defeat
+	goto PokemonLeague_LucianRoom_EventScript_SNAfterBattle
+
+PokemonLeague_LucianRoom_EventScript_SNSecondBattle:
 	trainerbattle_no_intro TRAINER_NICOLAS_5, PokemonLeague_LucianRoom_Text_Defeat
+	goto PokemonLeague_LucianRoom_EventScript_SNAfterBattle
+
+PokemonLeague_LucianRoom_EventScript_SNThirdBattle:
+	trainerbattle_no_intro TRAINER_LUCIAN_3, PokemonLeague_LucianRoom_Text_Defeat
 	goto PokemonLeague_LucianRoom_EventScript_SNAfterBattle

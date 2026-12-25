@@ -449,6 +449,7 @@ const struct TrainerClass gTrainerClasses[TRAINER_CLASS_COUNT] =
     [TRAINER_CLASS_ROUGHNECK] = { _("ROUGHNECK"), 10 },
     [TRAINER_CLASS_WAITER] = { _("WAITER"), 10 },
     [TRAINER_CLASS_WAITRESS] = { _("WAITRESS"), 10 },
+    [TRAINER_CLASS_AI_ASSISTANT] = { _("AI"), 25 },
 };
 
 static void (*const sTurnActionsFuncsTable[])(void) =

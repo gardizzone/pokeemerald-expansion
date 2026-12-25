@@ -82,6 +82,7 @@ PokemonLeague_HallOfFameRoom_EventScript_SNWelcome:
 	delay 40
 	setvar VAR_TEMP_1, 1
 	call EverGrandeCity_HallOfFame_EventScript_SetGameClearFlags
+	call_if_set FLAG_SN_DONE_MEWTWO, PokemonLeague_HallOfFameRoom_EventScript_KeepMewtwoStory
 	special SinnohReviveLegendaries
 	checkplayergender
 	goto_if_eq VAR_RESULT, MALE, PokemonLeague_HallOfFameRoom_EventScript_GameClearMale
@@ -189,3 +190,8 @@ PokemonLeague_HallOfFameRoom_Text_SNLegacy:
 	.string "This room is a legacy to the hopes,\n"
 	.string "dreams, and struggles of POKéMON\l"
 	.string "and their Trainers to excel.$"
+
+@ FLAG_SN_DONE_MEWTWO is cleared if Mewtwo was defeated and not caught
+PokemonLeague_HallOfFameRoom_EventScript_KeepMewtwoStory:
+	setflag FLAG_SN_MEWTWO_STORY_DONE
+	return

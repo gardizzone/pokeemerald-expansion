@@ -86,6 +86,18 @@ PokemonLeague_BerthaRoom_Text_PostBattleSpeech:
 	.string "However, I think you can go as far as\n"
 	.string "you desire. Ahahaha!$"
 
+@ The teams grow after Stark Mountain and once more after the Mewtwo story
 PokemonLeague_BerthaRoom_EventScript_SNRematchBattle:
+	goto_if_set FLAG_SN_MEWTWO_STORY_DONE, PokemonLeague_BerthaRoom_EventScript_SNThirdBattle
+	goto_if_set FLAG_SN_DONE_MEWTWO, PokemonLeague_BerthaRoom_EventScript_SNThirdBattle
+	goto_if_ge VAR_SN_K_STARK, 2, PokemonLeague_BerthaRoom_EventScript_SNSecondBattle
+	trainerbattle_no_intro TRAINER_PHOEBE, PokemonLeague_BerthaRoom_Text_Defeat
+	goto PokemonLeague_BerthaRoom_EventScript_SNAfterBattle
+
+PokemonLeague_BerthaRoom_EventScript_SNSecondBattle:
 	trainerbattle_no_intro TRAINER_NICOLAS_3, PokemonLeague_BerthaRoom_Text_Defeat
+	goto PokemonLeague_BerthaRoom_EventScript_SNAfterBattle
+
+PokemonLeague_BerthaRoom_EventScript_SNThirdBattle:
+	trainerbattle_no_intro TRAINER_BERTHA_3, PokemonLeague_BerthaRoom_Text_Defeat
 	goto PokemonLeague_BerthaRoom_EventScript_SNAfterBattle

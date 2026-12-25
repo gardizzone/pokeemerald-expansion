@@ -4398,6 +4398,7 @@ AI: Smart Trainer
 
 SPECIES_MEDITITE
 Level: 28
+EVs: 36 HP / 36 Atk
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_DRAIN_PUNCH
 - MOVE_CONFUSION
@@ -4406,6 +4407,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_MACHOKE
 Level: 29
+EVs: 36 HP / 36 Atk
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_KARATE_CHOP
 - MOVE_ROCK_TOMB
@@ -4414,6 +4416,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_LUCARIO @ Sitrus Berry
 Level: 32
+EVs: 36 Atk / 36 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_DRAIN_PUNCH
 - MOVE_FORCE_PALM
@@ -4622,6 +4625,7 @@ AI: Smart Trainer
 
 SPECIES_GYARADOS
 Level: 33
+EVs: 60 SpA / 60 Spe
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 - MOVE_WATERFALL
 - MOVE_BRINE
@@ -4630,6 +4634,7 @@ IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
 SPECIES_QUAGSIRE @ Mystic Water
 Level: 34
+EVs: 60 HP / 60 Atk
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 - MOVE_MUD_SHOT
 - MOVE_ROCK_TOMB
@@ -4638,6 +4643,7 @@ IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
 SPECIES_FLOATZEL @ ITEM_SITRUS_BERRY
 Level: 37
+EVs: 60 SpA / 60 Spe
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 - MOVE_BRINE
 - MOVE_ICE_FANG
@@ -4825,6 +4831,7 @@ AI: Smart Trainer
 
 SPECIES_YANMEGA
 Level: 49
+EVs: 140 Atk / 140 Spe
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_AIR_SLASH
 - MOVE_BUG_BUZZ
@@ -4833,6 +4840,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_SCIZOR
 Level: 49
+EVs: 140 HP / 140 Atk
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_IRON_HEAD
 - MOVE_X_SCISSOR
@@ -4841,6 +4849,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_VESPIQUEN @ Silver Powder
 Level: 50
+EVs: 140 HP / 140 Atk
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_ATTACK_ORDER
 - MOVE_DEFEND_ORDER
@@ -4849,6 +4858,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_HERACROSS @ Silver Powder
 Level: 51
+EVs: 140 Atk / 140 Spe
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_MEGAHORN
 - MOVE_CLOSE_COMBAT
@@ -4857,6 +4867,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_DRAPION @ ITEM_SITRUS_BERRY
 Level: 53
+EVs: 140 Atk / 140 Spe
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_X_SCISSOR
 - MOVE_CROSS_POISON
@@ -4876,6 +4887,7 @@ AI: Smart Trainer
 
 SPECIES_WHISCASH
 Level: 50
+EVs: 152 HP / 152 SpA
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_EARTH_POWER
 - MOVE_AQUA_TAIL
@@ -4884,6 +4896,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_GLISCOR @ Soft Sand
 Level: 53
+EVs: 76 Atk / 76 SpA / 152 Spe
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_EARTHQUAKE
 - MOVE_ICE_FANG
@@ -4892,6 +4905,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_HIPPOWDON @ Soft Sand
 Level: 52
+EVs: 152 HP / 152 Atk
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_EARTHQUAKE
 - MOVE_STONE_EDGE
@@ -4900,6 +4914,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_GOLEM
 Level: 52
+EVs: 152 HP / 76 Atk / 76 SpA
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_EARTHQUAKE
 - MOVE_FIRE_PUNCH
@@ -4908,6 +4923,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_RHYPERIOR @ ITEM_SITRUS_BERRY
 Level: 55
+EVs: 152 HP / 152 Atk
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_EARTHQUAKE
 - MOVE_ROCK_WRECKER
@@ -4927,6 +4943,7 @@ AI: Smart Trainer
 
 SPECIES_HOUNDOOM
 Level: 52
+EVs: 160 SpA / 160 Spe
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_FLAMETHROWER
 - MOVE_SLUDGE_BOMB
@@ -4935,6 +4952,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_FLAREON @ Charcoal
 Level: 55
+EVs: 160 HP / 80 Atk / 80 SpA
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_OVERHEAT
 - MOVE_GIGA_IMPACT
@@ -4943,6 +4961,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_RAPIDASH
 Level: 53
+EVs: 160 SpA / 160 Spe
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_FLARE_BLITZ
 - MOVE_SOLAR_BEAM
@@ -4951,6 +4970,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_INFERNAPE @ Charcoal
 Level: 55
+EVs: 80 Atk / 80 SpA / 160 Spe
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_FLARE_BLITZ
 - MOVE_THUNDER_PUNCH
@@ -4959,6 +4979,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_MAGMORTAR @ ITEM_SITRUS_BERRY
 Level: 57
+EVs: 160 SpA / 160 Spe
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_FLAMETHROWER
 - MOVE_THUNDERBOLT
@@ -4978,6 +4999,7 @@ AI: Smart Trainer
 
 SPECIES_MR_MIME
 Level: 53
+EVs: 4 HP / 172 SpA / 172 Spe
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_PSYCHIC
 - MOVE_THUNDERBOLT
@@ -4986,6 +5008,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_ESPEON @ Twisted Spoon
 Level: 55
+EVs: 4 HP / 88 Atk / 88 SpA / 172 Spe
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_PSYCHIC
 - MOVE_SHADOW_BALL
@@ -4994,6 +5017,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_BRONZONG
 Level: 54
+EVs: 172 HP / 172 Atk / 4 SpD
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_PSYCHIC
 - MOVE_GYRO_BALL
@@ -5002,6 +5026,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_ALAKAZAM @ Twisted Spoon
 Level: 56
+EVs: 4 HP / 172 SpA / 172 Spe
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_PSYCHIC
 - MOVE_ENERGY_BALL
@@ -5010,6 +5035,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_GALLADE @ ITEM_SITRUS_BERRY
 Level: 59
+EVs: 4 HP / 172 Atk / 172 Spe
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_DRAIN_PUNCH
 - MOVE_PSYCHO_CUT
@@ -5407,6 +5433,7 @@ AI: Smart Trainer
 
 SPECIES_MAGNETON
 Level: 37
+EVs: 80 HP / 40 Atk / 40 SpA
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_FLASH_CANNON
 - MOVE_THUNDERBOLT
@@ -5415,6 +5442,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_STEELIX @ Metal Coat
 Level: 38
+EVs: 80 HP / 80 Atk
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_FLASH_CANNON
 - MOVE_ICE_FANG
@@ -5423,6 +5451,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_BASTIODON @ ITEM_SITRUS_BERRY
 Level: 41
+EVs: 80 HP / 80 SpD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_METAL_BURST
 - MOVE_STONE_EDGE
@@ -5621,6 +5650,7 @@ AI: Smart Trainer
 
 SPECIES_SNEASEL
 Level: 40
+EVs: 96 Atk / 96 Spe
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_SLASH
 - MOVE_AERIAL_ACE
@@ -5629,6 +5659,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_PILOSWINE
 Level: 40
+EVs: 96 HP / 96 Atk
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_AVALANCHE
 - MOVE_STONE_EDGE
@@ -5637,6 +5668,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_ABOMASNOW @ Miracle Seed
 Level: 42
+EVs: 96 HP / 48 Atk / 48 SpA
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_AVALANCHE
 - MOVE_WOOD_HAMMER
@@ -5645,6 +5677,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_FROSLASS @ ITEM_SITRUS_BERRY
 Level: 44
+EVs: 96 SpA / 96 Spe
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_BLIZZARD
 - MOVE_DOUBLE_TEAM
@@ -5865,6 +5898,7 @@ AI: Smart Trainer
 
 SPECIES_JOLTEON @ Magnet
 Level: 46
+EVs: 64 Atk / 64 SpA / 128 Spe
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_THUNDER_WAVE
 - MOVE_CHARGE_BEAM
@@ -5873,6 +5907,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_RAICHU
 Level: 46
+EVs: 128 Atk / 128 Spe
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_CHARGE_BEAM
 - MOVE_FOCUS_BLAST
@@ -5881,6 +5916,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_LUXRAY @ Magnet
 Level: 48
+EVs: 128 HP / 128 SpA
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_ICE_FANG
 - MOVE_THUNDER_FANG
@@ -5889,6 +5925,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_ELECTIVIRE @ ITEM_SITRUS_BERRY
 Level: 50
+EVs: 64 Atk / 64 SpA / 128 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_THUNDER_PUNCH
 - MOVE_FIRE_PUNCH
@@ -6494,6 +6531,7 @@ AI: Smart Trainer
 
 SPECIES_STARAVIA @ Silk Scarf
 Level: 34
+EVs: 56 Atk / 56 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 - MOVE_WING_ATTACK
 - MOVE_QUICK_ATTACK
@@ -6502,6 +6540,7 @@ IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 
 SPECIES_ROSELIA
 Level: 32
+EVs: 56 HP / 56 SpA
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 - MOVE_MEGA_DRAIN
 - MOVE_POISON_STING
@@ -6510,6 +6549,7 @@ IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 
 SPECIES_PONYTA
 Level: 32
+EVs: 56 Atk / 56 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 - MOVE_EMBER
 - MOVE_STOMP
@@ -6518,6 +6558,7 @@ IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 
 SPECIES_PRINPLUP @ Sitrus Berry
 Level: 36
+EVs: 56 HP / 28 Atk / 28 SpA
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 - MOVE_BUBBLE_BEAM
 - MOVE_PECK
@@ -6536,6 +6577,7 @@ AI: Smart Trainer
 
 SPECIES_STARAVIA @ Silk Scarf
 Level: 34
+EVs: 56 Atk / 56 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 - MOVE_WING_ATTACK
 - MOVE_QUICK_ATTACK
@@ -6544,6 +6586,7 @@ IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 
 SPECIES_BUIZEL
 Level: 32
+EVs: 56 SpA / 56 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 - MOVE_AQUA_JET
 - MOVE_QUICK_ATTACK
@@ -6552,6 +6595,7 @@ IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 
 SPECIES_PONYTA
 Level: 32
+EVs: 56 Atk / 56 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 - MOVE_EMBER
 - MOVE_STOMP
@@ -6560,6 +6604,7 @@ IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 
 SPECIES_GROTLE @ Sitrus Berry
 Level: 36
+EVs: 56 HP / 28 Atk / 28 SpA
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 - MOVE_RAZOR_LEAF
 - MOVE_BITE
@@ -6578,6 +6623,7 @@ AI: Smart Trainer
 
 SPECIES_STARAVIA @ Silk Scarf
 Level: 34
+EVs: 56 Atk / 56 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 - MOVE_WING_ATTACK
 - MOVE_QUICK_ATTACK
@@ -6586,6 +6632,7 @@ IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 
 SPECIES_BUIZEL
 Level: 32
+EVs: 56 SpA / 56 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 - MOVE_AQUA_JET
 - MOVE_QUICK_ATTACK
@@ -6594,6 +6641,7 @@ IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 
 SPECIES_ROSELIA
 Level: 32
+EVs: 56 HP / 56 SpA
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 - MOVE_MEGA_DRAIN
 - MOVE_POISON_STING
@@ -6602,6 +6650,7 @@ IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 
 SPECIES_MONFERNO @ Sitrus Berry
 Level: 36
+EVs: 28 Atk / 28 SpA / 56 Spe
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 - MOVE_FLAME_WHEEL
 - MOVE_MACH_PUNCH
@@ -6660,6 +6709,7 @@ AI: Smart Trainer
 
 SPECIES_SPIRITOMB
 Level: 58
+EVs: 184 HP / 92 Atk / 92 SpA / 4 SpD
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_DARK_PULSE
 - MOVE_PSYCHIC
@@ -6668,6 +6718,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_ROSERADE
 Level: 58
+EVs: 4 HP / 184 SpA / 184 Spe
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_ENERGY_BALL
 - MOVE_SLUDGE_BOMB
@@ -6676,6 +6727,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_TOGEKISS
 Level: 60
+EVs: 4 HP / 92 Atk / 92 SpA / 184 Spe
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_AIR_SLASH
 - MOVE_AURA_SPHERE
@@ -6684,6 +6736,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_LUCARIO @ Black Belt
 Level: 60
+EVs: 4 HP / 184 Atk / 184 Spe
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_AURA_SPHERE
 - MOVE_EXTREME_SPEED
@@ -6692,6 +6745,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_MILOTIC
 Level: 58
+EVs: 4 HP / 184 SpA / 184 Spe
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_SURF
 - MOVE_ICE_BEAM
@@ -6700,6 +6754,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_GARCHOMP @ ITEM_SITRUS_BERRY
 Level: 62
+EVs: 4 HP / 92 Atk / 92 SpA / 184 Spe
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_DRAGON_RUSH
 - MOVE_EARTHQUAKE
@@ -6884,6 +6939,7 @@ AI: Smart Trainer
 
 SPECIES_SNEASEL @ Black Glasses
 Level: 34
+EVs: 56 Atk / 56 Spe
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_SLASH
 - MOVE_ICE_PUNCH
@@ -6892,6 +6948,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_GOLBAT
 Level: 34
+EVs: 56 Atk / 56 Spe
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_POISON_FANG
 - MOVE_AIR_CUTTER
@@ -6900,6 +6957,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_MURKROW @ ITEM_SITRUS_BERRY
 Level: 36
+EVs: 56 Atk / 56 Spe
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_DRILL_PECK
 - MOVE_NIGHT_SHADE
@@ -6962,6 +7020,7 @@ AI: Smart Trainer
 
 SPECIES_STARAPTOR
 Level: 36
+EVs: 68 Atk / 68 Spe
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - MOVE_AERIAL_ACE
 - MOVE_TAKE_DOWN
@@ -6970,6 +7029,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 SPECIES_ROSERADE
 Level: 35
+EVs: 68 HP / 68 Def
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - MOVE_GIGA_DRAIN
 - MOVE_TOXIC_SPIKES
@@ -6978,6 +7038,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 SPECIES_HERACROSS @ Silver Powder
 Level: 37
+EVs: 68 Atk / 68 Spe
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - MOVE_BRICK_BREAK
 - MOVE_AERIAL_ACE
@@ -6986,6 +7047,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 SPECIES_RAPIDASH
 Level: 35
+EVs: 68 Atk / 68 Spe
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - MOVE_FIRE_SPIN
 - MOVE_TAKE_DOWN
@@ -6994,6 +7056,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 SPECIES_EMPOLEON @ Sitrus Berry
 Level: 38
+EVs: 68 HP / 32 Atk / 32 SpA
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - MOVE_BUBBLE_BEAM
 - MOVE_AERIAL_ACE
@@ -7060,6 +7123,7 @@ AI: Smart Trainer
 
 SPECIES_STARAPTOR
 Level: 36
+EVs: 68 Atk / 68 Spe
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - MOVE_AERIAL_ACE
 - MOVE_TAKE_DOWN
@@ -7068,6 +7132,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 SPECIES_FLOATZEL
 Level: 35
+EVs: 32 Atk / 32 SpA / 68 Spe
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - MOVE_AQUA_JET
 - MOVE_PURSUIT
@@ -7076,6 +7141,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 SPECIES_HERACROSS @ Silver Powder
 Level: 37
+EVs: 68 Atk / 68 Spe
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - MOVE_BRICK_BREAK
 - MOVE_AERIAL_ACE
@@ -7084,6 +7150,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 SPECIES_RAPIDASH
 Level: 35
+EVs: 68 Atk / 68 Spe
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - MOVE_FIRE_SPIN
 - MOVE_TAKE_DOWN
@@ -7092,6 +7159,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 SPECIES_TORTERRA @ Sitrus Berry
 Level: 38
+EVs: 68 HP / 32 Atk / 32 SpA
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - MOVE_RAZOR_LEAF
 - MOVE_BITE
@@ -7110,6 +7178,7 @@ AI: Smart Trainer
 
 SPECIES_STARAPTOR
 Level: 36
+EVs: 68 Atk / 68 Spe
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - MOVE_AERIAL_ACE
 - MOVE_TAKE_DOWN
@@ -7118,6 +7187,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 SPECIES_FLOATZEL
 Level: 35
+EVs: 32 Atk / 32 SpA / 68 Spe
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - MOVE_AQUA_JET
 - MOVE_PURSUIT
@@ -7126,6 +7196,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 SPECIES_HERACROSS @ Silver Powder
 Level: 37
+EVs: 68 Atk / 68 Spe
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - MOVE_BRICK_BREAK
 - MOVE_AERIAL_ACE
@@ -7134,6 +7205,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 SPECIES_ROSERADE
 Level: 35
+EVs: 68 HP / 68 Def
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - MOVE_GIGA_DRAIN
 - MOVE_TOXIC_SPIKES
@@ -7142,6 +7214,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 SPECIES_INFERNAPE @ Sitrus Berry
 Level: 38
+EVs: 68 Atk / 68 Spe
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - MOVE_BRICK_BREAK
 - MOVE_FLAME_WHEEL
@@ -7160,6 +7233,7 @@ AI: Smart Trainer
 
 SPECIES_GOLBAT @ Poison Barb
 Level: 38
+EVs: 76 Atk / 76 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_AIR_CUTTER
 - MOVE_BITE
@@ -7168,6 +7242,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_BRONZOR
 Level: 38
+EVs: 76 HP / 76 Atk
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_GYRO_BALL
 - MOVE_SHADOW_BALL
@@ -7176,6 +7251,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_TOXICROAK @ ITEM_SITRUS_BERRY
 Level: 40
+EVs: 76 Atk / 76 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_POISON_JAB
 - MOVE_REVENGE
@@ -7194,6 +7270,7 @@ AI: Smart Trainer
 
 SPECIES_GOLBAT @ Poison Barb
 Level: 38
+EVs: 76 Atk / 76 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_AIR_CUTTER
 - MOVE_BITE
@@ -7202,6 +7279,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_BRONZOR
 Level: 38
+EVs: 76 HP / 40 Atk / 40 SpA
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_GYRO_BALL
 - MOVE_EXTRASENSORY
@@ -7210,6 +7288,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_PURUGLY @ ITEM_SITRUS_BERRY
 Level: 40
+EVs: 76 Atk / 76 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_SLASH
 - MOVE_FEINT_ATTACK
@@ -7326,6 +7405,7 @@ AI: Smart Trainer
 
 SPECIES_GOLBAT @ Poison Barb
 Level: 42
+EVs: 96 Atk / 96 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_AIR_CUTTER
 - MOVE_BITE
@@ -7334,6 +7414,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_BRONZOR
 Level: 42
+EVs: 96 HP / 48 Atk / 48 SpA
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_GYRO_BALL
 - MOVE_EXTRASENSORY
@@ -7342,6 +7423,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_TOXICROAK @ ITEM_SITRUS_BERRY
 Level: 44
+EVs: 96 Atk / 96 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_POISON_JAB
 - MOVE_BRICK_BREAK
@@ -7361,6 +7443,7 @@ AI: Smart Trainer
 
 SPECIES_SNEASEL @ Black Glasses
 Level: 44
+EVs: 108 Atk / 108 Spe
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_SLASH
 - MOVE_ICE_PUNCH
@@ -7369,6 +7452,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_CROBAT
 Level: 44
+EVs: 108 Atk / 108 Spe
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_POISON_FANG
 - MOVE_AIR_CUTTER
@@ -7377,6 +7461,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_HONCHKROW @ ITEM_SITRUS_BERRY
 Level: 46
+EVs: 108 HP / 108 Atk
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_DRILL_PECK
 - MOVE_NIGHT_SHADE
@@ -7431,6 +7516,7 @@ AI: Smart Trainer
 
 SPECIES_BRONZOR @ Metal Coat
 Level: 44
+EVs: 108 HP / 52 Atk / 52 SpA
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_GYRO_BALL
 - MOVE_EXTRASENSORY
@@ -7439,6 +7525,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_GOLBAT
 Level: 44
+EVs: 108 Atk / 108 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_AIR_CUTTER
 - MOVE_BITE
@@ -7447,6 +7534,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_PURUGLY @ ITEM_SITRUS_BERRY
 Level: 46
+EVs: 108 Atk / 108 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_SLASH
 - MOVE_SHADOW_CLAW
@@ -7465,6 +7553,7 @@ AI: Smart Trainer
 
 SPECIES_BRONZOR @ Metal Coat
 Level: 44
+EVs: 108 HP / 52 Atk / 52 SpA
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_GYRO_BALL
 - MOVE_EXTRASENSORY
@@ -7473,6 +7562,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_GOLBAT
 Level: 44
+EVs: 108 Atk / 108 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_SLUDGE_BOMB
 - MOVE_AIR_CUTTER
@@ -7481,6 +7571,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_SKUNTANK @ ITEM_SITRUS_BERRY
 Level: 46
+EVs: 52 Atk / 52 SpA / 108 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_NIGHT_SLASH
 - MOVE_POISON_JAB
@@ -7500,6 +7591,7 @@ AI: Smart Trainer
 
 SPECIES_HOUNDOOM
 Level: 45
+EVs: 116 SpA / 116 Spe
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_FLAMETHROWER
 - MOVE_DARK_PULSE
@@ -7508,6 +7600,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_HONCHKROW @ Black Glasses
 Level: 47
+EVs: 116 HP / 116 SpA
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_DRILL_PECK
 - MOVE_NIGHT_SLASH
@@ -7516,6 +7609,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_CROBAT
 Level: 46
+EVs: 116 Atk / 116 Spe
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_CROSS_POISON
 - MOVE_AIR_SLASH
@@ -7524,6 +7618,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_GYARADOS
 Level: 46
+EVs: 60 Atk / 60 SpA / 116 Spe
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_GIGA_IMPACT
 - MOVE_WATERFALL
@@ -7532,6 +7627,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_WEAVILE @ ITEM_SITRUS_BERRY
 Level: 48
+EVs: 116 Atk / 116 Spe
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_NIGHT_SLASH
 - MOVE_ICE_PUNCH
@@ -7550,6 +7646,7 @@ AI: Smart Trainer
 
 SPECIES_STARAPTOR @ Silk Scarf
 Level: 48
+EVs: 132 Atk / 132 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_CLOSE_COMBAT
 - MOVE_AERIAL_ACE
@@ -7558,6 +7655,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_ROSERADE
 Level: 47
+EVs: 68 Atk / 68 SpA / 132 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_POISON_JAB
 - MOVE_GIGA_DRAIN
@@ -7566,6 +7664,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_HERACROSS
 Level: 48
+EVs: 132 Atk / 132 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_CLOSE_COMBAT
 - MOVE_ROCK_SLIDE
@@ -7574,6 +7673,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_RAPIDASH
 Level: 47
+EVs: 68 Atk / 68 SpA / 132 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_FIRE_BLAST
 - MOVE_SUNNY_DAY
@@ -7582,6 +7682,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_SNORLAX @ Silk Scarf
 Level: 49
+EVs: 132 HP / 132 Atk
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_BODY_SLAM
 - MOVE_CRUNCH
@@ -7590,6 +7691,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_EMPOLEON @ Sitrus Berry
 Level: 51
+EVs: 132 HP / 68 Atk / 68 SpA
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_BRINE
 - MOVE_AERIAL_ACE
@@ -7608,6 +7710,7 @@ AI: Smart Trainer
 
 SPECIES_STARAPTOR @ Silk Scarf
 Level: 48
+EVs: 132 Atk / 132 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_CLOSE_COMBAT
 - MOVE_AERIAL_ACE
@@ -7616,6 +7719,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_FLOATZEL
 Level: 47
+EVs: 68 Atk / 68 SpA / 132 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_AQUA_JET
 - MOVE_CRUNCH
@@ -7624,6 +7728,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_HERACROSS
 Level: 48
+EVs: 132 Atk / 132 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_CLOSE_COMBAT
 - MOVE_ROCK_SLIDE
@@ -7632,6 +7737,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_RAPIDASH
 Level: 47
+EVs: 68 Atk / 68 SpA / 132 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_FIRE_BLAST
 - MOVE_SUNNY_DAY
@@ -7640,6 +7746,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_SNORLAX @ Silk Scarf
 Level: 49
+EVs: 132 HP / 132 Atk
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_BODY_SLAM
 - MOVE_CRUNCH
@@ -7648,6 +7755,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_TORTERRA @ Sitrus Berry
 Level: 51
+EVs: 132 HP / 68 Atk / 68 SpA
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_LEAF_STORM
 - MOVE_EARTHQUAKE
@@ -7666,6 +7774,7 @@ AI: Smart Trainer
 
 SPECIES_STARAPTOR @ Silk Scarf
 Level: 48
+EVs: 132 Atk / 132 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_CLOSE_COMBAT
 - MOVE_AERIAL_ACE
@@ -7674,6 +7783,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_FLOATZEL
 Level: 47
+EVs: 68 Atk / 68 SpA / 132 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_AQUA_JET
 - MOVE_CRUNCH
@@ -7682,6 +7792,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_HERACROSS
 Level: 48
+EVs: 132 Atk / 132 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_CLOSE_COMBAT
 - MOVE_ROCK_SLIDE
@@ -7690,6 +7801,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_ROSERADE
 Level: 47
+EVs: 68 Atk / 68 SpA / 132 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_POISON_JAB
 - MOVE_GIGA_DRAIN
@@ -7698,6 +7810,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_SNORLAX @ Silk Scarf
 Level: 49
+EVs: 132 HP / 132 Atk
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_BODY_SLAM
 - MOVE_CRUNCH
@@ -7706,6 +7819,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_INFERNAPE @ Sitrus Berry
 Level: 51
+EVs: 68 Atk / 68 SpA / 132 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_FLAMETHROWER
 - MOVE_FOCUS_BLAST
@@ -7899,6 +8013,7 @@ AI: Basic Trainer
 
 SPECIES_STARAPTOR
 Level: 53
+EVs: 156 Atk / 156 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_CLOSE_COMBAT
 - MOVE_AERIAL_ACE
@@ -7907,6 +8022,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_FLOATZEL
 Level: 52
+EVs: 80 Atk / 80 SpA / 156 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_AQUA_JET
 - MOVE_CRUNCH
@@ -7915,6 +8031,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_HERACROSS
 Level: 53
+EVs: 156 Atk / 156 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_CLOSE_COMBAT
 - MOVE_ROCK_SLIDE
@@ -7923,6 +8040,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_ROSERADE
 Level: 52
+EVs: 80 Atk / 80 SpA / 156 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_POISON_JAB
 - MOVE_GIGA_DRAIN
@@ -7931,6 +8049,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_SNORLAX
 Level: 54
+EVs: 156 HP / 156 Atk
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_BODY_SLAM
 - MOVE_CRUNCH
@@ -7939,6 +8058,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_INFERNAPE
 Level: 56
+EVs: 80 Atk / 80 SpA / 156 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_FLAMETHROWER
 - MOVE_FOCUS_BLAST
@@ -7958,6 +8078,7 @@ AI: Smart Trainer
 
 SPECIES_STARAPTOR @ Silk Scarf
 Level: 61
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_CLOSE_COMBAT
 - MOVE_AERIAL_ACE
@@ -7966,6 +8087,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_ROSERADE
 Level: 59
+EVs: 4 HP / 128 Atk / 128 SpA / 252 Spe
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_POISON_JAB
 - MOVE_GIGA_DRAIN
@@ -7974,6 +8096,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_HERACROSS
 Level: 61
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_MEGAHORN
 - MOVE_CLOSE_COMBAT
@@ -7982,6 +8105,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_RAPIDASH
 Level: 59
+EVs: 4 HP / 128 Atk / 128 SpA / 252 Spe
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_FIRE_BLAST
 - MOVE_SUNNY_DAY
@@ -7990,6 +8114,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_SNORLAX @ Silk Scarf
 Level: 63
+EVs: 252 HP / 252 Atk / 4 SpD
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_BODY_SLAM
 - MOVE_CRUNCH
@@ -7998,6 +8123,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_EMPOLEON @ ITEM_SITRUS_BERRY
 Level: 65
+EVs: 252 HP / 128 Atk / 128 SpA / 4 SpD
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_HYDRO_PUMP
 - MOVE_METAL_CLAW
@@ -8032,6 +8158,7 @@ AI: Smart Trainer
 
 SPECIES_STARAPTOR @ Silk Scarf
 Level: 61
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_CLOSE_COMBAT
 - MOVE_AERIAL_ACE
@@ -8040,6 +8167,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_FLOATZEL
 Level: 59
+EVs: 4 HP / 128 Atk / 128 SpA / 252 Spe
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_AQUA_JET
 - MOVE_CRUNCH
@@ -8048,6 +8176,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_HERACROSS
 Level: 61
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_MEGAHORN
 - MOVE_CLOSE_COMBAT
@@ -8056,6 +8185,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_RAPIDASH
 Level: 59
+EVs: 4 HP / 128 Atk / 128 SpA / 252 Spe
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_FIRE_BLAST
 - MOVE_SUNNY_DAY
@@ -8064,6 +8194,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_SNORLAX @ Silk Scarf
 Level: 63
+EVs: 252 HP / 252 Atk / 4 SpD
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_BODY_SLAM
 - MOVE_CRUNCH
@@ -8072,6 +8203,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_TORTERRA @ ITEM_SITRUS_BERRY
 Level: 65
+EVs: 252 HP / 128 Atk / 128 SpA / 4 SpD
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_LEAF_STORM
 - MOVE_EARTHQUAKE
@@ -8091,6 +8223,7 @@ AI: Smart Trainer
 
 SPECIES_STARAPTOR @ Silk Scarf
 Level: 61
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_CLOSE_COMBAT
 - MOVE_AERIAL_ACE
@@ -8099,6 +8232,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_FLOATZEL
 Level: 59
+EVs: 4 HP / 128 Atk / 128 SpA / 252 Spe
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_AQUA_JET
 - MOVE_CRUNCH
@@ -8107,6 +8241,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_HERACROSS
 Level: 61
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_MEGAHORN
 - MOVE_CLOSE_COMBAT
@@ -8115,6 +8250,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_ROSERADE
 Level: 59
+EVs: 4 HP / 128 Atk / 128 SpA / 252 Spe
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_POISON_JAB
 - MOVE_GIGA_DRAIN
@@ -8123,6 +8259,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_SNORLAX @ Silk Scarf
 Level: 63
+EVs: 252 HP / 252 Atk / 4 SpD
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_BODY_SLAM
 - MOVE_CRUNCH
@@ -8131,6 +8268,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_INFERNAPE @ ITEM_SITRUS_BERRY
 Level: 65
+EVs: 4 HP / 128 Atk / 128 SpA / 252 Spe
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_FLAMETHROWER
 - MOVE_FOCUS_BLAST
@@ -8150,6 +8288,7 @@ AI: Smart Trainer
 
 SPECIES_OMASTAR @ Hard Stone
 Level: 63
+EVs: 252 HP / 252 SpA / 4 SpD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Surf
 - Ice Beam
@@ -8158,6 +8297,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_CRADILY
 Level: 62
+EVs: 252 HP / 252 Atk / 4 SpD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Giga Drain
 - Ancient Power
@@ -8166,6 +8306,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_PROBOPASS
 Level: 61
+EVs: 252 HP / 128 Atk / 128 SpA / 4 SpD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_EARTH_POWER
 - MOVE_STEALTH_ROCK
@@ -8174,6 +8315,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_GOLEM
 Level: 61
+EVs: 252 HP / 252 Atk / 4 SpD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_STONE_EDGE
 - MOVE_EARTHQUAKE
@@ -8182,6 +8324,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_RAMPARDOS @ Hard Stone
 Level: 63
+EVs: 252 HP / 252 Atk / 4 SpD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_HEAD_SMASH
 - MOVE_ZEN_HEADBUTT
@@ -8190,6 +8333,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_TYRANITAR @ ITEM_SITRUS_BERRY
 Level: 65
+EVs: 252 HP / 128 Atk / 128 SpA / 4 SpD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_STONE_EDGE
 - MOVE_CRUNCH
@@ -8209,6 +8353,7 @@ AI: Smart Trainer
 
 SPECIES_TROPIUS @ Miracle Seed
 Level: 63
+EVs: 252 HP / 252 Def / 4 SpD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Razor Leaf
 - Air Slash
@@ -8217,6 +8362,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_JUMPLUFF
 Level: 61
+EVs: 252 HP / 252 Def / 4 SpD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_SILVER_WIND
 - MOVE_TOXIC
@@ -8225,6 +8371,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_LEAFEON
 Level: 62
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Leaf Blade
 - X-Scissor
@@ -8233,6 +8380,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_TANGROWTH
 Level: 61
+EVs: 252 HP / 128 Atk / 128 SpA / 4 SpD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Power Whip
 - Ancient Power
@@ -8241,6 +8389,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_CHERRIM
 Level: 63
+EVs: 252 HP / 252 Def / 4 SpD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Solar Beam
 - Sunny Day
@@ -8249,6 +8398,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_ROSERADE @ ITEM_SITRUS_BERRY
 Level: 65
+EVs: 4 HP / 128 Atk / 128 SpA / 252 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_SHADOW_BALL
 - MOVE_LEAF_STORM
@@ -8319,6 +8469,7 @@ AI: Smart Trainer
 
 SPECIES_MISMAGIUS @ Spell Tag
 Level: 63
+EVs: 4 HP / 252 SpA / 252 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Shadow Ball
 - Thunderbolt
@@ -8327,6 +8478,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_BANETTE
 Level: 61
+EVs: 252 HP / 128 Atk / 128 SpA / 4 SpD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_SHADOW_CLAW
 - MOVE_FEINT_ATTACK
@@ -8335,6 +8487,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_DRIFBLIM
 Level: 61
+EVs: 4 HP / 128 Atk / 128 SpA / 252 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Shadow Ball
 - Minimize
@@ -8343,6 +8496,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_DUSKNOIR
 Level: 62
+EVs: 252 HP / 252 Atk / 4 SpD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Shadow Punch
 - Earthquake
@@ -8351,6 +8505,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_SPIRITOMB @ Spell Tag
 Level: 63
+EVs: 252 HP / 252 SpA / 4 SpD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Dark Pulse
 - Shadow Ball
@@ -8359,6 +8514,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_GENGAR @ ITEM_SITRUS_BERRY
 Level: 65
+EVs: 4 HP / 252 SpA / 252 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_SHADOW_BALL
 - MOVE_PSYCHIC
@@ -8395,6 +8551,7 @@ AI: Smart Trainer
 
 SPECIES_MEDICHAM @ Black Belt
 Level: 64
+EVs: 4 HP / 128 Atk / 128 SpA / 252 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - High Jump Kick
 - Zen Headbutt
@@ -8403,6 +8560,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_HITMONTOP
 Level: 62
+EVs: 252 HP / 252 Atk / 4 SpD
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_TRIPLE_KICK
 - MOVE_AERIAL_ACE
@@ -8411,6 +8569,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_HERACROSS
 Level: 63
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Megahorn
 - Close Combat
@@ -8419,6 +8578,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_BRELOOM
 Level: 62
+EVs: 252 HP / 252 Atk / 4 SpD
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_STONE_EDGE
 - MOVE_SPORE
@@ -8427,6 +8587,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_MACHAMP @ Black Belt
 Level: 64
+EVs: 252 HP / 252 Atk / 4 SpD
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_CROSS_CHOP
 - MOVE_ROCK_CLIMB
@@ -8435,6 +8596,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_LUCARIO @ Sitrus Berry
 Level: 66
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_DRAIN_PUNCH
 - MOVE_CLOSE_COMBAT
@@ -8454,6 +8616,7 @@ AI: Smart Trainer
 
 SPECIES_GASTRODON
 Level: 63
+EVs: 252 HP / 252 SpA / 4 SpD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Surf
 - Earth Power
@@ -8462,6 +8625,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_SHARPEDO
 Level: 61
+EVs: 4 HP / 128 Atk / 128 SpA / 252 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_AQUA_JET
 - MOVE_NIGHT_SLASH
@@ -8470,6 +8634,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_QUAGSIRE
 Level: 61
+EVs: 252 HP / 252 Atk / 4 SpD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_EARTHQUAKE
 - MOVE_STONE_EDGE
@@ -8478,6 +8643,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_GYARADOS
 Level: 62
+EVs: 4 HP / 128 Atk / 128 SpA / 252 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_AQUA_TAIL
 - MOVE_AVALANCHE
@@ -8486,6 +8652,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_FLOATZEL @ Mystic Water
 Level: 63
+EVs: 4 HP / 252 SpA / 252 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_BRINE
 - MOVE_ICE_FANG
@@ -8494,6 +8661,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_LUDICOLO @ ITEM_SITRUS_BERRY
 Level: 65
+EVs: 252 HP / 252 SpA / 4 SpD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_SURF
 - MOVE_ICE_BEAM
@@ -8513,6 +8681,7 @@ AI: Smart Trainer
 
 SPECIES_METAGROSS @ Metal Coat
 Level: 63
+EVs: 252 HP / 252 Atk / 4 SpD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Meteor Mash
 - Zen Headbutt
@@ -8521,6 +8690,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_SKARMORY
 Level: 61
+EVs: 252 HP / 252 Atk / 4 SpD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_NIGHT_SLASH
 - MOVE_DRILL_PECK
@@ -8529,6 +8699,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_STEELIX
 Level: 61
+EVs: 252 HP / 128 Atk / 128 SpA / 4 SpD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_GYRO_BALL
 - MOVE_ICE_FANG
@@ -8537,6 +8708,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_MAGNEZONE
 Level: 62
+EVs: 252 HP / 252 SpA / 4 SpD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_FLASH_CANNON
 - MOVE_THUNDERBOLT
@@ -8545,6 +8717,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_BASTIODON @ Hard Stone
 Level: 63
+EVs: 252 HP / 4 Def / 252 SpD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_METAL_BURST
 - MOVE_ANCIENT_POWER
@@ -8553,6 +8726,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_AGGRON @ ITEM_SITRUS_BERRY
 Level: 65
+EVs: 252 HP / 252 Atk / 4 SpD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_METAL_BURST
 - MOVE_STONE_EDGE
@@ -8572,6 +8746,7 @@ AI: Smart Trainer
 
 SPECIES_WALREIN @ Never-Melt Ice
 Level: 63
+EVs: 252 HP / 128 Atk / 128 SpA / 4 SpD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Surf
 - Ice Beam
@@ -8580,6 +8755,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_WEAVILE
 Level: 62
+EVs: 4 HP / 128 Atk / 128 SpA / 252 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_AVALANCHE
 - MOVE_SLASH
@@ -8588,6 +8764,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_MAMOSWINE
 Level: 61
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_AVALANCHE
 - MOVE_ANCIENT_POWER
@@ -8596,6 +8773,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_ABOMASNOW
 Level: 61
+EVs: 252 HP / 252 SpA / 4 SpD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_AVALANCHE
 - MOVE_WOOD_HAMMER
@@ -8604,6 +8782,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_FROSLASS @ Never-Melt Ice
 Level: 63
+EVs: 4 HP / 128 Atk / 128 SpA / 252 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_BLIZZARD
 - MOVE_CONFUSE_RAY
@@ -8612,6 +8791,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_GLACEON @ ITEM_SITRUS_BERRY
 Level: 65
+EVs: 252 HP / 252 SpA / 4 SpD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_BLIZZARD
 - MOVE_MIRROR_COAT
@@ -8631,6 +8811,7 @@ AI: Smart Trainer
 
 SPECIES_AMPHAROS @ Magnet
 Level: 63
+EVs: 252 HP / 128 Atk / 128 SpA / 4 SpD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Thunderbolt
 - Thunder Wave
@@ -8639,6 +8820,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_JOLTEON
 Level: 61
+EVs: 4 HP / 128 Atk / 128 SpA / 252 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_PIN_MISSILE
 - MOVE_CHARGE_BEAM
@@ -8647,6 +8829,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_MAGNEZONE
 Level: 61
+EVs: 252 HP / 128 Atk / 128 SpA / 4 SpD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Thunderbolt
 - Flash Cannon
@@ -8655,6 +8838,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_LUXRAY
 Level: 62
+EVs: 252 HP / 252 SpA / 4 SpD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_ICE_FANG
 - MOVE_THUNDER_FANG
@@ -8663,6 +8847,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_LANTURN @ Mystic Water
 Level: 63
+EVs: 252 HP / 252 SpA / 4 SpD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_DISCHARGE
 - MOVE_SIGNAL_BEAM
@@ -8671,6 +8856,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_ELECTIVIRE @ ITEM_SITRUS_BERRY
 Level: 65
+EVs: 4 HP / 128 Atk / 128 SpA / 252 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_THUNDER_PUNCH
 - MOVE_FIRE_PUNCH
@@ -8690,6 +8876,7 @@ AI: Smart Trainer
 
 SPECIES_SCIZOR @ Silver Powder
 Level: 67
+EVs: 252 HP / 252 Atk / 4 SpD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - X-Scissor
 - Bullet Punch
@@ -8698,6 +8885,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_YANMEGA
 Level: 65
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_AIR_SLASH
 - MOVE_BUG_BUZZ
@@ -8706,6 +8894,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_VESPIQUEN
 Level: 65
+EVs: 252 HP / 252 Atk / 4 SpD
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Attack Order
 - Defend Order
@@ -8714,6 +8903,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_SHUCKLE
 Level: 66
+EVs: 252 HP / 252 Def / 4 SpD
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Toxic
 - Rest
@@ -8722,6 +8912,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_HERACROSS @ Silver Powder
 Level: 67
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_MEGAHORN
 - MOVE_CLOSE_COMBAT
@@ -8730,6 +8921,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_DRAPION @ ITEM_SITRUS_BERRY
 Level: 69
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_X_SCISSOR
 - MOVE_CROSS_POISON
@@ -8749,6 +8941,7 @@ AI: Smart Trainer
 
 SPECIES_NIDOQUEEN @ Poison Barb
 Level: 69
+EVs: 4 HP / 128 Atk / 128 SpA / 252 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Earth Power
 - Ice Beam
@@ -8757,6 +8950,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_WHISCASH
 Level: 66
+EVs: 252 HP / 252 SpA / 4 SpD
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_EARTH_POWER
 - MOVE_AQUA_TAIL
@@ -8765,6 +8959,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_MAMOSWINE @ Never-Melt Ice
 Level: 69
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Ice Fang
 - Earthquake
@@ -8773,6 +8968,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_HIPPOWDON
 Level: 68
+EVs: 252 HP / 128 Atk / 128 SpA / 4 SpD
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Earthquake
 - Crunch
@@ -8781,6 +8977,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_GOLEM
 Level: 68
+EVs: 252 HP / 128 Atk / 128 SpA / 4 SpD
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_EARTHQUAKE
 - MOVE_FIRE_PUNCH
@@ -8789,6 +8986,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_RHYPERIOR @ ITEM_SITRUS_BERRY
 Level: 71
+EVs: 252 HP / 252 Atk / 4 SpD
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_EARTHQUAKE
 - MOVE_ROCK_WRECKER
@@ -8808,6 +9006,7 @@ AI: Smart Trainer
 
 SPECIES_HOUNDOOM @ Black Glasses
 Level: 71
+EVs: 4 HP / 252 SpA / 252 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Flamethrower
 - Dark Pulse
@@ -8816,6 +9015,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_RAPIDASH
 Level: 68
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Flare Blitz
 - Bounce
@@ -8824,6 +9024,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_INFERNAPE @ Charcoal
 Level: 71
+EVs: 4 HP / 128 Atk / 128 SpA / 252 Spe
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Flare Blitz
 - Close Combat
@@ -8832,6 +9033,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_FLAREON
 Level: 69
+EVs: 252 HP / 128 Atk / 128 SpA / 4 SpD
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Flamethrower
 - Shadow Ball
@@ -8840,6 +9042,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_TORKOAL
 Level: 71
+EVs: 252 HP / 252 Atk / 4 SpD
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Lava Plume
 - Earthquake
@@ -8848,6 +9051,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_MAGMORTAR @ ITEM_SITRUS_BERRY
 Level: 73
+EVs: 4 HP / 252 SpA / 252 Spe
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_FLAMETHROWER
 - MOVE_THUNDERBOLT
@@ -8867,6 +9071,7 @@ AI: Smart Trainer
 
 SPECIES_ESPEON @ Twisted Spoon
 Level: 73
+EVs: 4 HP / 128 Atk / 128 SpA / 252 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Psychic
 - Shadow Ball
@@ -8875,6 +9080,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_MR_MIME
 Level: 69
+EVs: 4 HP / 252 SpA / 252 Spe
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_PSYCHIC
 - MOVE_THUNDERBOLT
@@ -8883,6 +9089,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_GARDEVOIR
 Level: 71
+EVs: 4 HP / 252 SpA / 252 Spe
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Psychic
 - Thunderbolt
@@ -8891,6 +9098,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_BRONZONG
 Level: 70
+EVs: 252 HP / 252 Atk / 4 SpD
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_PSYCHIC
 - MOVE_GYRO_BALL
@@ -8899,6 +9107,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_ALAKAZAM @ Twisted Spoon
 Level: 72
+EVs: 4 HP / 252 SpA / 252 Spe
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_PSYCHIC
 - MOVE_ENERGY_BALL
@@ -8907,6 +9116,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_GALLADE @ ITEM_SITRUS_BERRY
 Level: 75
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_DRAIN_PUNCH
 - MOVE_PSYCHO_CUT
@@ -9094,6 +9304,7 @@ AI: Smart Trainer
 
 SPECIES_SPIRITOMB
 Level: 74
+EVs: 252 HP / 252 SpA / 4 SpD
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Dark Pulse
 - Shadow Ball
@@ -9102,6 +9313,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_ROSERADE
 Level: 74
+EVs: 4 HP / 128 Atk / 128 SpA / 252 Spe
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Energy Ball
 - Sludge Bomb
@@ -9110,6 +9322,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_TOGEKISS
 Level: 76
+EVs: 4 HP / 128 Atk / 128 SpA / 252 Spe
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Air Slash
 - Aura Sphere
@@ -9118,6 +9331,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_LUCARIO @ Black Belt
 Level: 76
+EVs: 4 HP / 252 SpA / 252 Spe
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Aura Sphere
 - Dark Pulse
@@ -9126,6 +9340,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_MILOTIC
 Level: 74
+EVs: 4 HP / 252 SpA / 252 Spe
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_SURF
 - MOVE_ICE_BEAM
@@ -9134,6 +9349,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_GARCHOMP @ ITEM_SITRUS_BERRY
 Level: 78
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_DRAGON_RUSH
 - MOVE_EARTHQUAKE
@@ -14740,6 +14956,7 @@ AI: Smart Trainer
 
 SPECIES_BRONZONG @ Metal Coat
 Level: 58
+EVs: 176 HP / 88 Atk / 88 SpA / 4 SpD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_GYRO_BALL
 - MOVE_EXTRASENSORY
@@ -14748,6 +14965,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_GOLBAT @ Poison Barb
 Level: 58
+EVs: 4 HP / 176 Atk / 176 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_AIR_CUTTER
 - MOVE_BITE
@@ -14756,6 +14974,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_PURUGLY @ ITEM_SITRUS_BERRY
 Level: 60
+EVs: 4 HP / 176 Atk / 176 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_SLASH
 - MOVE_SHADOW_CLAW
@@ -14774,6 +14993,7 @@ AI: Smart Trainer
 
 SPECIES_BRONZONG @ Metal Coat
 Level: 58
+EVs: 176 HP / 88 Atk / 88 SpA / 4 SpD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_GYRO_BALL
 - MOVE_EXTRASENSORY
@@ -14782,6 +15002,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_GOLBAT @ Poison Barb
 Level: 58
+EVs: 4 HP / 176 Atk / 176 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_SLUDGE_BOMB
 - MOVE_AIR_CUTTER
@@ -14790,6 +15011,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_SKUNTANK @ ITEM_SITRUS_BERRY
 Level: 60
+EVs: 4 HP / 88 Atk / 88 SpA / 176 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_NIGHT_SLASH
 - MOVE_POISON_JAB
@@ -14845,6 +15067,7 @@ AI: Smart Trainer
 
 SPECIES_HOUNDOOM @ Black Glasses
 Level: 56
+EVs: 4 HP / 168 SpA / 168 Spe
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_FLAMETHROWER
 - MOVE_SLUDGE_BOMB
@@ -14853,6 +15076,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_FLAREON @ Charcoal
 Level: 56
+EVs: 168 HP / 84 Atk / 84 SpA / 4 SpD
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_OVERHEAT
 - MOVE_GIGA_IMPACT
@@ -14861,6 +15085,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_MAGMORTAR @ ITEM_SITRUS_BERRY
 Level: 58
+EVs: 4 HP / 168 SpA / 168 Spe
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_FLAMETHROWER
 - MOVE_THUNDERBOLT
@@ -14880,6 +15105,7 @@ AI: Smart Trainer
 
 SPECIES_LUXRAY @ Magnet
 Level: 56
+EVs: 168 HP / 168 SpA / 4 SpD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_ICE_FANG
 - MOVE_THUNDER_FANG
@@ -14888,6 +15114,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_JOLTEON @ Magnet
 Level: 56
+EVs: 4 HP / 84 Atk / 84 SpA / 168 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_PIN_MISSILE
 - MOVE_CHARGE_BEAM
@@ -14896,6 +15123,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_ELECTIVIRE @ ITEM_SITRUS_BERRY
 Level: 58
+EVs: 4 HP / 84 Atk / 84 SpA / 168 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_THUNDER_PUNCH
 - MOVE_FIRE_PUNCH
@@ -14915,6 +15143,7 @@ AI: Smart Trainer
 
 SPECIES_AERODACTYL
 Level: 62
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_STONE_EDGE
 - MOVE_AERIAL_ACE
@@ -14923,6 +15152,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_PROBOPASS
 Level: 61
+EVs: 252 HP / 128 Atk / 128 SpA / 4 SpD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_EARTH_POWER
 - MOVE_STEALTH_ROCK
@@ -14931,6 +15161,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_GOLEM
 Level: 61
+EVs: 252 HP / 252 Atk / 4 SpD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_STONE_EDGE
 - MOVE_EARTHQUAKE
@@ -14939,6 +15170,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_RAMPARDOS
 Level: 63
+EVs: 252 HP / 252 Atk / 4 SpD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_HEAD_SMASH
 - MOVE_ZEN_HEADBUTT
@@ -14947,6 +15179,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_TYRANITAR @ ITEM_SITRUS_BERRY
 Level: 65
+EVs: 252 HP / 128 Atk / 128 SpA / 4 SpD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_STONE_EDGE
 - MOVE_CRUNCH
@@ -14966,6 +15199,7 @@ AI: Smart Trainer
 
 SPECIES_JUMPLUFF
 Level: 61
+EVs: 252 HP / 252 Def / 4 SpD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_SILVER_WIND
 - MOVE_TOXIC
@@ -14974,6 +15208,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_CHERRIM
 Level: 62
+EVs: 252 HP / 252 Def / 4 SpD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_SOLAR_BEAM
 - MOVE_TOXIC
@@ -14982,6 +15217,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_BELLOSSOM
 Level: 61
+EVs: 252 HP / 128 Atk / 128 SpA / 4 SpD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_DRAIN_PUNCH
 - MOVE_GIGA_DRAIN
@@ -14990,6 +15226,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_TORTERRA
 Level: 63
+EVs: 252 HP / 128 Atk / 128 SpA / 4 SpD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_WOOD_HAMMER
 - MOVE_CRUNCH
@@ -14998,6 +15235,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_ROSERADE @ ITEM_SITRUS_BERRY
 Level: 65
+EVs: 4 HP / 128 Atk / 128 SpA / 252 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_SHADOW_BALL
 - MOVE_LEAF_STORM
@@ -15017,6 +15255,7 @@ AI: Smart Trainer
 
 SPECIES_BANETTE
 Level: 61
+EVs: 252 HP / 128 Atk / 128 SpA / 4 SpD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_SHADOW_CLAW
 - MOVE_FEINT_ATTACK
@@ -15025,6 +15264,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_DRIFBLIM
 Level: 61
+EVs: 4 HP / 128 Atk / 128 SpA / 252 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_OMINOUS_WIND
 - MOVE_PSYCHIC
@@ -15033,6 +15273,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_DUSKNOIR @ Spell Tag
 Level: 62
+EVs: 252 HP / 252 Atk / 4 SpD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_ROCK_SLIDE
 - MOVE_SHADOW_PUNCH
@@ -15041,6 +15282,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_MISMAGIUS @ Spell Tag
 Level: 63
+EVs: 4 HP / 252 SpA / 252 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_SHADOW_BALL
 - MOVE_PSYCHIC
@@ -15049,6 +15291,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_GENGAR @ ITEM_SITRUS_BERRY
 Level: 65
+EVs: 4 HP / 252 SpA / 252 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_SHADOW_BALL
 - MOVE_PSYCHIC
@@ -15067,6 +15310,7 @@ AI: Smart Trainer
 
 SPECIES_HITMONTOP
 Level: 62
+EVs: 252 HP / 252 Atk / 4 SpD
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_TRIPLE_KICK
 - MOVE_AERIAL_ACE
@@ -15075,6 +15319,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_MEDICHAM @ Black Belt
 Level: 63
+EVs: 4 HP / 128 Atk / 128 SpA / 252 Spe
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_FIRE_PUNCH
 - MOVE_ICE_PUNCH
@@ -15083,6 +15328,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_BRELOOM
 Level: 62
+EVs: 252 HP / 252 Atk / 4 SpD
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_STONE_EDGE
 - MOVE_SPORE
@@ -15091,6 +15337,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_MACHAMP @ Black Belt
 Level: 64
+EVs: 252 HP / 252 Atk / 4 SpD
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_CROSS_CHOP
 - MOVE_ROCK_CLIMB
@@ -15099,6 +15346,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 SPECIES_LUCARIO @ Sitrus Berry
 Level: 66
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_DRAIN_PUNCH
 - MOVE_CLOSE_COMBAT
@@ -15118,6 +15366,7 @@ AI: Smart Trainer
 
 SPECIES_SHARPEDO
 Level: 61
+EVs: 4 HP / 128 Atk / 128 SpA / 252 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_AQUA_JET
 - MOVE_NIGHT_SLASH
@@ -15126,6 +15375,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_QUAGSIRE
 Level: 61
+EVs: 252 HP / 252 Atk / 4 SpD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_EARTHQUAKE
 - MOVE_STONE_EDGE
@@ -15134,6 +15384,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_GYARADOS @ Mystic Water
 Level: 62
+EVs: 4 HP / 128 Atk / 128 SpA / 252 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_AQUA_TAIL
 - MOVE_AVALANCHE
@@ -15142,6 +15393,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_FLOATZEL @ Mystic Water
 Level: 63
+EVs: 4 HP / 252 SpA / 252 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_BRINE
 - MOVE_ICE_FANG
@@ -15150,6 +15402,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_LUDICOLO @ ITEM_SITRUS_BERRY
 Level: 65
+EVs: 252 HP / 252 SpA / 4 SpD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_SURF
 - MOVE_ICE_BEAM
@@ -15169,6 +15422,7 @@ AI: Smart Trainer
 
 SPECIES_SKARMORY
 Level: 61
+EVs: 252 HP / 252 Atk / 4 SpD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_NIGHT_SLASH
 - MOVE_DRILL_PECK
@@ -15177,6 +15431,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_STEELIX
 Level: 61
+EVs: 252 HP / 128 Atk / 128 SpA / 4 SpD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_GYRO_BALL
 - MOVE_ICE_FANG
@@ -15185,6 +15440,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_MAGNEZONE @ Magnet
 Level: 62
+EVs: 252 HP / 252 SpA / 4 SpD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_FLASH_CANNON
 - MOVE_THUNDERBOLT
@@ -15193,6 +15449,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_BASTIODON @ Hard Stone
 Level: 63
+EVs: 252 HP / 4 Def / 252 SpD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_METAL_BURST
 - MOVE_ANCIENT_POWER
@@ -15201,6 +15458,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_AGGRON @ ITEM_SITRUS_BERRY
 Level: 65
+EVs: 252 HP / 252 Atk / 4 SpD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_METAL_BURST
 - MOVE_STONE_EDGE
@@ -15220,6 +15478,7 @@ AI: Smart Trainer
 
 SPECIES_WEAVILE @ Black Glasses
 Level: 62
+EVs: 4 HP / 128 Atk / 128 SpA / 252 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_AVALANCHE
 - MOVE_SLASH
@@ -15228,6 +15487,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_MAMOSWINE
 Level: 61
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_AVALANCHE
 - MOVE_ANCIENT_POWER
@@ -15236,6 +15496,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_ABOMASNOW
 Level: 61
+EVs: 252 HP / 252 SpA / 4 SpD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_AVALANCHE
 - MOVE_WOOD_HAMMER
@@ -15244,6 +15505,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_FROSLASS @ Never-Melt Ice
 Level: 63
+EVs: 4 HP / 128 Atk / 128 SpA / 252 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_BLIZZARD
 - MOVE_CONFUSE_RAY
@@ -15252,6 +15514,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_GLACEON @ ITEM_SITRUS_BERRY
 Level: 65
+EVs: 252 HP / 252 SpA / 4 SpD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_BLIZZARD
 - MOVE_MIRROR_COAT
@@ -15271,6 +15534,7 @@ AI: Smart Trainer
 
 SPECIES_JOLTEON
 Level: 61
+EVs: 4 HP / 128 Atk / 128 SpA / 252 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_PIN_MISSILE
 - MOVE_CHARGE_BEAM
@@ -15279,6 +15543,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_RAICHU
 Level: 61
+EVs: 4 HP / 128 Atk / 128 SpA / 252 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_CHARGE_BEAM
 - MOVE_BRICK_BREAK
@@ -15287,6 +15552,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_LUXRAY @ Magnet
 Level: 62
+EVs: 252 HP / 252 SpA / 4 SpD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_ICE_FANG
 - MOVE_THUNDER_FANG
@@ -15295,6 +15561,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_LANTURN @ Mystic Water
 Level: 63
+EVs: 252 HP / 252 SpA / 4 SpD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_DISCHARGE
 - MOVE_SIGNAL_BEAM
@@ -15303,6 +15570,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_ELECTIVIRE @ ITEM_SITRUS_BERRY
 Level: 65
+EVs: 4 HP / 128 Atk / 128 SpA / 252 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_THUNDER_PUNCH
 - MOVE_FIRE_PUNCH
@@ -15322,6 +15590,7 @@ AI: Basic Trainer
 
 SPECIES_SHUCKLE
 Level: 61
+EVs: 252 HP / 252 Def / 4 SpD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_REST
 - MOVE_TOXIC
@@ -15330,6 +15599,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_UMBREON
 Level: 62
+EVs: 252 HP / 252 Def / 4 SpD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_DARK_PULSE
 - MOVE_PSYCHIC
@@ -15338,6 +15608,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_TORKOAL
 Level: 61
+EVs: 252 HP / 128 Atk / 128 SpA / 4 SpD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_EARTHQUAKE
 - MOVE_WILL_O_WISP
@@ -15346,6 +15617,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_DUSKNOIR
 Level: 63
+EVs: 252 HP / 128 Atk / 128 SpA / 4 SpD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_FIRE_PUNCH
 - MOVE_ICE_PUNCH
@@ -15354,6 +15626,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_CLAYDOL @ ITEM_SITRUS_BERRY
 Level: 65
+EVs: 4 HP / 128 Atk / 128 SpA / 252 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_EARTH_POWER
 - MOVE_PSYCHIC
@@ -15373,6 +15646,7 @@ AI: Basic Trainer
 
 SPECIES_WOBBUFFET
 Level: 61
+EVs: 252 HP / 252 Def / 4 SpD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_COUNTER
 - MOVE_MIRROR_COAT
@@ -15381,6 +15655,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_DRIFBLIM
 Level: 61
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_TOXIC
 - MOVE_OMINOUS_WIND
@@ -15389,6 +15664,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_HARIYAMA
 Level: 62
+EVs: 252 HP / 252 Atk / 4 SpD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_CLOSE_COMBAT
 - MOVE_EARTHQUAKE
@@ -15397,6 +15673,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_WAILORD
 Level: 63
+EVs: 252 HP / 128 Atk / 128 SpA / 4 SpD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_WATER_SPOUT
 - MOVE_BRINE
@@ -15405,6 +15682,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_BLISSEY @ ITEM_SITRUS_BERRY
 Level: 65
+EVs: 252 HP / 252 SpA / 4 SpD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_SOFT_BOILED
 - MOVE_COUNTER
@@ -15424,6 +15702,7 @@ AI: Basic Trainer
 
 SPECIES_ABSOL
 Level: 61
+EVs: 4 HP / 252 SpA / 252 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_PSYCHO_CUT
 - MOVE_NIGHT_SLASH
@@ -15432,6 +15711,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_URSARING
 Level: 61
+EVs: 252 HP / 252 Atk / 4 SpD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_AVALANCHE
 - MOVE_SLASH
@@ -15440,6 +15720,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_METAGROSS
 Level: 62
+EVs: 252 HP / 252 Atk / 4 SpD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_METEOR_MASH
 - MOVE_ZEN_HEADBUTT
@@ -15448,6 +15729,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_SALAMENCE
 Level: 63
+EVs: 4 HP / 252 SpA / 252 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_DRAGON_CLAW
 - MOVE_CRUNCH
@@ -15456,6 +15738,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_LUCARIO @ ITEM_SITRUS_BERRY
 Level: 65
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_EXTREME_SPEED
 - MOVE_CLOSE_COMBAT
@@ -15475,6 +15758,7 @@ AI: Basic Trainer
 
 SPECIES_NINJASK
 Level: 61
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_X_SCISSOR
 - MOVE_AERIAL_ACE
@@ -15483,6 +15767,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_ELECTRODE
 Level: 61
+EVs: 4 HP / 128 Atk / 128 SpA / 252 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_HYPER_BEAM
 - MOVE_THUNDER
@@ -15491,6 +15776,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_CROBAT
 Level: 62
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_AIR_SLASH
 - MOVE_POISON_FANG
@@ -15499,6 +15785,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_WEAVILE
 Level: 63
+EVs: 4 HP / 128 Atk / 128 SpA / 252 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_ICE_SHARD
 - MOVE_NIGHT_SLASH
@@ -15507,6 +15794,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_ARCANINE @ ITEM_SITRUS_BERRY
 Level: 65
+EVs: 4 HP / 128 Atk / 128 SpA / 252 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_EXTREME_SPEED
 - MOVE_FLARE_BLITZ
@@ -15526,6 +15814,7 @@ AI: Basic Trainer
 
 SPECIES_PORYGON_Z
 Level: 61
+EVs: 4 HP / 252 SpA / 252 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_TRI_ATTACK
 - MOVE_PSYCHIC
@@ -15534,6 +15823,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_GENGAR
 Level: 61
+EVs: 4 HP / 252 SpA / 252 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_SHADOW_BALL
 - MOVE_PSYCHIC
@@ -15542,6 +15832,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_MAGNEZONE
 Level: 62
+EVs: 252 HP / 128 Atk / 128 SpA / 4 SpD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_THUNDER
 - MOVE_FLASH_CANNON
@@ -15550,6 +15841,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_TOGEKISS
 Level: 63
+EVs: 4 HP / 128 Atk / 128 SpA / 252 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_EXTREME_SPEED
 - MOVE_AIR_SLASH
@@ -15558,6 +15850,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 SPECIES_ALAKAZAM @ ITEM_SITRUS_BERRY
 Level: 65
+EVs: 4 HP / 128 Atk / 128 SpA / 252 Spe
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_PSYCHIC
 - MOVE_FOCUS_BLAST
@@ -19097,12 +19390,15 @@ AI: Smart Trainer
 
 Golbat
 Level: 31
+EVs: 40 Atk / 40 Spe
 
 Raticate
 Level: 31
+EVs: 40 Atk / 40 Spe
 
 Weezing @ Sitrus Berry
 Level: 33
+EVs: 40 HP / 40 Atk
 
 === TRAINER_KANTO_GRUNT_MARSH_1 ===
 Name: GRUNT
@@ -19145,12 +19441,15 @@ AI: Smart Trainer
 
 Arbok @ Poison Barb
 Level: 38
+EVs: 76 Atk / 76 Spe
 
 Vileplume
 Level: 38
+EVs: 76 HP / 76 SpA
 
 Honchkrow @ Sitrus Berry
 Level: 40
+EVs: 76 HP / 76 Atk
 
 === TRAINER_KANTO_LANCE_1 ===
 Name: LANCE
@@ -19164,6 +19463,7 @@ AI: Smart Trainer
 
 Gyarados
 Level: 48
+EVs: 132 SpA / 132 Spe
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 - Waterfall
 - Bite
@@ -19172,6 +19472,7 @@ IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 
 Aerodactyl
 Level: 48
+EVs: 68 Atk / 68 SpA / 132 Spe
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 - Rock Slide
 - Aerial Ace
@@ -19180,6 +19481,7 @@ IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 
 Charizard
 Level: 49
+EVs: 68 Atk / 68 SpA / 132 Spe
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 - Flamethrower
 - Air Slash
@@ -19188,6 +19490,7 @@ IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 
 Dragonite @ Sitrus Berry
 Level: 51
+EVs: 132 SpA / 132 Spe
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Outrage
 - Fire Punch
@@ -19206,6 +19509,7 @@ AI: Smart Trainer
 
 Gyarados
 Level: 68
+EVs: 4 HP / 128 Atk / 128 SpA / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Waterfall
 - Earthquake
@@ -19214,6 +19518,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 Aerodactyl
 Level: 68
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Stone Edge
 - Aerial Ace
@@ -19222,6 +19527,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 Kingdra
 Level: 69
+EVs: 4 HP / 252 SpA / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Dragon Pulse
 - Surf
@@ -19230,6 +19536,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 Charizard
 Level: 70
+EVs: 4 HP / 252 SpA / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Flamethrower
 - Air Slash
@@ -19238,6 +19545,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 Salamence
 Level: 70
+EVs: 4 HP / 128 Atk / 128 SpA / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Dragon Claw
 - Fire Blast
@@ -19246,6 +19554,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 Dragonite @ Sitrus Berry
 Level: 73
+EVs: 4 HP / 128 Atk / 128 SpA / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Outrage
 - Extreme Speed
@@ -19264,6 +19573,7 @@ AI: Smart Trainer
 
 Pidgeot
 Level: 50
+EVs: 136 Atk / 136 Spe
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 - Aerial Ace
 - Steel Wing
@@ -19272,6 +19582,7 @@ IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 
 Exeggutor
 Level: 50
+EVs: 136 HP / 136 SpA
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 - Psychic
 - Giga Drain
@@ -19280,6 +19591,7 @@ IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 
 Arcanine
 Level: 51
+EVs: 68 Atk / 68 SpA / 136 Spe
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 - Flamethrower
 - Extreme Speed
@@ -19288,6 +19600,7 @@ IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 
 Rhydon
 Level: 50
+EVs: 136 HP / 136 Atk
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 - Earthquake
 - Rock Slide
@@ -19296,6 +19609,7 @@ IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 
 Alakazam @ Sitrus Berry
 Level: 52
+EVs: 136 SpA / 136 Spe
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Psychic
 - Shadow Ball
@@ -19314,6 +19628,7 @@ AI: Smart Trainer
 
 Pidgeot
 Level: 69
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Aerial Ace
 - Steel Wing
@@ -19322,6 +19637,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 Exeggutor
 Level: 69
+EVs: 252 HP / 252 SpA / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Psychic
 - Energy Ball
@@ -19330,6 +19646,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 Gyarados
 Level: 69
+EVs: 4 HP / 128 Atk / 128 SpA / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Waterfall
 - Ice Fang
@@ -19338,6 +19655,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 Rhyperior
 Level: 70
+EVs: 252 HP / 252 Atk / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Earthquake
 - Stone Edge
@@ -19346,6 +19664,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 Arcanine
 Level: 71
+EVs: 4 HP / 128 Atk / 128 SpA / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Flare Blitz
 - Extreme Speed
@@ -19354,6 +19673,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 Alakazam @ Sitrus Berry
 Level: 73
+EVs: 4 HP / 128 Atk / 128 SpA / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Psychic
 - Shadow Ball
@@ -19371,6 +19691,7 @@ AI: Smart Trainer
 
 Crobat @ Poison Barb
 Level: 58
+EVs: 4 HP / 176 Atk / 176 Spe
 - Cross Poison
 - Air Slash
 - Confuse Ray
@@ -19378,6 +19699,7 @@ Level: 58
 
 Muk @ Poison Barb
 Level: 58
+EVs: 176 HP / 176 Atk / 4 SpD
 - Sludge Bomb
 - Shadow Sneak
 - Minimize
@@ -19385,6 +19707,7 @@ Level: 58
 
 Raticate
 Level: 57
+EVs: 4 HP / 88 Atk / 88 SpA / 176 Spe
 - Hyper Fang
 - Sucker Punch
 - Crunch
@@ -19392,6 +19715,7 @@ Level: 57
 
 Weezing @ Sitrus Berry
 Level: 60
+EVs: 176 HP / 176 Atk / 4 SpD
 - Sludge Bomb
 - Will-O-Wisp
 - Shadow Ball
@@ -19408,6 +19732,7 @@ AI: Smart Trainer
 
 Crobat @ Poison Barb
 Level: 58
+EVs: 4 HP / 176 Atk / 176 Spe
 - Cross Poison
 - Air Slash
 - Confuse Ray
@@ -19415,6 +19740,7 @@ Level: 58
 
 Gengar @ Spell Tag
 Level: 58
+EVs: 4 HP / 88 Atk / 88 SpA / 176 Spe
 - Shadow Ball
 - Sludge Bomb
 - Hypnosis
@@ -19422,6 +19748,7 @@ Level: 58
 
 Drapion
 Level: 58
+EVs: 4 HP / 176 Atk / 176 Spe
 - Cross Poison
 - Night Slash
 - Earthquake
@@ -19429,6 +19756,7 @@ Level: 58
 
 Weezing @ Sitrus Berry
 Level: 60
+EVs: 176 HP / 176 Atk / 4 SpD
 - Sludge Bomb
 - Will-O-Wisp
 - Shadow Ball
@@ -19445,6 +19773,7 @@ AI: Smart Trainer
 
 Vileplume @ Miracle Seed
 Level: 59
+EVs: 180 HP / 92 Atk / 92 SpA / 4 SpD
 - Giga Drain
 - Sludge Bomb
 - Sleep Powder
@@ -19452,6 +19781,7 @@ Level: 59
 
 Honchkrow @ Black Glasses
 Level: 59
+EVs: 180 HP / 92 Atk / 92 SpA / 4 SpD
 - Night Slash
 - Drill Peck
 - Sucker Punch
@@ -19459,6 +19789,7 @@ Level: 59
 
 Arbok @ Sitrus Berry
 Level: 61
+EVs: 4 HP / 180 Atk / 180 Spe
 - Gunk Shot
 - Crunch
 - Earthquake
@@ -19475,6 +19806,7 @@ AI: Smart Trainer
 
 Weezing @ Poison Barb
 Level: 59
+EVs: 180 HP / 180 Atk / 4 SpD
 - Sludge Bomb
 - Will-O-Wisp
 - Shadow Ball
@@ -19482,6 +19814,7 @@ Level: 59
 
 Magnezone @ Magnet
 Level: 59
+EVs: 180 HP / 92 Atk / 92 SpA / 4 SpD
 - Thunderbolt
 - Flash Cannon
 - Thunder Wave
@@ -19489,6 +19822,7 @@ Level: 59
 
 Houndoom @ Sitrus Berry
 Level: 61
+EVs: 4 HP / 180 SpA / 180 Spe
 - Flamethrower
 - Dark Pulse
 - Sludge Bomb
@@ -19506,6 +19840,7 @@ AI: Smart Trainer
 
 Persian
 Level: 62
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Slash
 - Shadow Claw
@@ -19514,6 +19849,7 @@ IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 
 Nidoqueen
 Level: 62
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Earthquake
 - Poison Jab
@@ -19522,6 +19858,7 @@ IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 
 Kangaskhan @ Silk Scarf
 Level: 63
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Return
 - Earthquake
@@ -19530,6 +19867,7 @@ IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 
 Nidoking @ Poison Barb
 Level: 63
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Earthquake
 - Megahorn
@@ -19538,6 +19876,7 @@ IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 
 Rhyperior @ Sitrus Berry
 Level: 65
+EVs: 252 HP / 252 Atk / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Earthquake
 - Stone Edge
@@ -19556,6 +19895,7 @@ AI: Smart Trainer
 
 Pikachu @ Light Ball
 Level: 80
+EVs: 4 HP / 128 Atk / 128 SpA / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Volt Tackle
 - Iron Tail
@@ -19564,6 +19904,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 Lapras @ Leftovers
 Level: 76
+EVs: 252 HP / 252 SpA / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Ice Beam
 - Surf
@@ -19572,6 +19913,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 Snorlax @ Chesto Berry
 Level: 77
+EVs: 252 HP / 252 Atk / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Body Slam
 - Crunch
@@ -19580,6 +19922,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 Venusaur @ Black Sludge
 Level: 78
+EVs: 4 HP / 128 Atk / 128 SpA / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Giga Drain
 - Sludge Bomb
@@ -19588,6 +19931,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 Charizard @ Charcoal
 Level: 78
+EVs: 4 HP / 128 Atk / 128 SpA / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Flare Blitz
 - Air Slash
@@ -19596,6 +19940,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 Blastoise @ Mystic Water
 Level: 78
+EVs: 4 HP / 252 SpA / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Hydro Pump
 - Ice Beam
@@ -19847,15 +20192,19 @@ Double Battle: No
 AI: Smart Trainer
 
 Tauros @ Choice Band
-Level: 80
+Level: 89
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Body Slam
 - Earthquake
 - Rock Slide
-- Zen Headbutt
+- Iron Tail
 
 Exeggutor @ Sitrus Berry
-Level: 80
+Level: 89
+EVs: 252 HP / 252 SpA / 4 SpD
+Modest Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Psychic
 - Giga Drain
@@ -19863,7 +20212,9 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Ancient Power
 
 Arcanine @ Charcoal
-Level: 81
+Level: 90
+EVs: 4 HP / 128 Atk / 128 SpA / 252 Spe
+Naive Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Flare Blitz
 - Extreme Speed
@@ -19871,25 +20222,451 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Will-O-Wisp
 
 Gyarados @ Leftovers
-Level: 81
+Level: 90
+EVs: 4 HP / 252 Atk / 252 Spe
+Adamant Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Dragon Dance
-- Waterfall
 - Earthquake
-- Ice Fang
+- Bounce
+- Stone Edge
 
 Alakazam @ Twisted Spoon
-Level: 82
+Level: 91
+EVs: 4 HP / 252 SpA / 252 Spe
+Timid Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Psychic
-- Shadow Ball
-- Focus Blast
+- Energy Ball
+- Thunder Punch
 - Recover
 
 Dragonite @ Lum Berry
-Level: 83
+Level: 92
+EVs: 4 HP / 252 Atk / 252 Spe
+Adamant Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Dragon Dance
-- Outrage
 - Extreme Speed
-- Fire Punch
+- Earthquake
+- Wing Attack
+
+=== TRAINER_AARON_3 ===
+Name: AARON
+Class: TRAINER_CLASS_ELITE_FOUR
+Pic: TRAINER_PIC_SINNOH_ELITE_FOUR_AARON
+Gender: Male
+Music: Elite Four
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer
+
+Yanmega @ Leftovers
+Level: 81
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Air Slash
+- U-turn
+- Hypnosis
+- Double Team
+
+Forretress @ Lum Berry
+Level: 81
+EVs: 252 HP / 252 Atk / 4 SpD
+Impish Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Spikes
+- Toxic
+- Earthquake
+- Explosion
+
+Vespiquen @ Silver Powder
+Level: 81
+EVs: 252 HP / 252 Def / 4 SpD
+Impish Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Attack Order
+- Defend Order
+- Heal Order
+- Toxic
+
+Scizor @ Metal Coat
+Level: 82
+EVs: 252 HP / 252 Atk / 4 SpD
+Adamant Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Swords Dance
+- Bullet Punch
+- X-Scissor
+- Brick Break
+
+Heracross @ Choice Band
+Level: 83
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Megahorn
+- Close Combat
+- Rock Slide
+- Earthquake
+
+Drapion @ Sitrus Berry
+Level: 84
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Swords Dance
+- Cross Poison
+- Earthquake
+- X-Scissor
+
+=== TRAINER_BERTHA_3 ===
+Name: BERTHA
+Class: TRAINER_CLASS_ELITE_FOUR
+Pic: TRAINER_PIC_SINNOH_ELITE_FOUR_BERTHA
+Gender: Female
+Music: Elite Four
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer
+
+Hippowdon @ Leftovers
+Level: 82
+EVs: 252 HP / 252 Atk / 4 SpD
+Impish Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Earthquake
+- Rock Slide
+- Yawn
+- Slack Off
+
+Quagsire @ Lum Berry
+Level: 82
+EVs: 252 HP / 128 Atk / 128 SpA / 4 SpD
+Relaxed Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Earthquake
+- Surf
+- Ice Beam
+- Recover
+
+Gliscor @ Sharp Beak
+Level: 83
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Swords Dance
+- Earthquake
+- Aerial Ace
+- X-Scissor
+
+Mamoswine @ Choice Band
+Level: 84
+EVs: 4 HP / 252 Atk / 252 Spe
+Adamant Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Earthquake
+- Ice Fang
+- Stone Edge
+- Double-Edge
+
+Nidoqueen @ Black Sludge
+Level: 83
+EVs: 4 HP / 252 SpA / 252 Spe
+Modest Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Earth Power
+- Ice Beam
+- Thunderbolt
+- Flamethrower
+
+Rhyperior @ Sitrus Berry
+Level: 85
+EVs: 252 HP / 252 Atk / 4 SpD
+Adamant Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Swords Dance
+- Earthquake
+- Stone Edge
+- Megahorn
+
+=== TRAINER_FLINT_3 ===
+Name: FLINT
+Class: TRAINER_CLASS_ELITE_FOUR
+Pic: TRAINER_PIC_SINNOH_ELITE_FOUR_FLINT
+Gender: Male
+Music: Elite Four
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer
+
+Ninetales @ Heat Rock
+Level: 83
+EVs: 252 HP / 252 Def / 4 SpD
+Timid Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Sunny Day
+- Flamethrower
+- Will-O-Wisp
+- Confuse Ray
+
+Houndoom @ Life Orb
+Level: 84
+EVs: 4 HP / 252 SpA / 252 Spe
+Timid Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Nasty Plot
+- Fire Blast
+- Dark Pulse
+- Solar Beam
+
+Arcanine @ Lum Berry
+Level: 84
+EVs: 4 HP / 128 Atk / 128 SpA / 252 Spe
+Naive Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Flare Blitz
+- Extreme Speed
+- Thunder Fang
+- Will-O-Wisp
+
+Rapidash @ Choice Band
+Level: 84
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Double-Edge
+- Megahorn
+- Bounce
+- Flare Blitz
+
+Magmortar @ Charcoal
+Level: 86
+EVs: 4 HP / 252 SpA / 252 Spe
+Timid Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Fire Blast
+- Thunderbolt
+- Psychic
+- Solar Beam
+
+Infernape @ Sitrus Berry
+Level: 86
+EVs: 4 HP / 128 Atk / 128 SpA / 252 Spe
+Naive Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Fire Blast
+- Close Combat
+- Grass Knot
+- Nasty Plot
+
+=== TRAINER_LUCIAN_3 ===
+Name: LUCIAN
+Class: TRAINER_CLASS_ELITE_FOUR
+Pic: TRAINER_PIC_SINNOH_ELITE_FOUR_LUCIAN
+Gender: Male
+Music: Elite Four
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer
+
+Bronzong @ Light Clay
+Level: 84
+EVs: 252 HP / 252 Def / 4 SpD
+Relaxed Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Reflect
+- Light Screen
+- Gyro Ball
+- Hypnosis
+
+Espeon @ Life Orb
+Level: 84
+EVs: 4 HP / 252 SpA / 252 Spe
+Timid Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Calm Mind
+- Psychic
+- Grass Knot
+- Morning Sun
+
+Gardevoir @ Lum Berry
+Level: 85
+EVs: 4 HP / 252 SpA / 252 Spe
+Timid Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Calm Mind
+- Psychic
+- Thunderbolt
+- Will-O-Wisp
+
+Starmie @ Leftovers
+Level: 85
+EVs: 4 HP / 252 SpA / 252 Spe
+Timid Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Surf
+- Psychic
+- Ice Beam
+- Recover
+
+Gallade @ Choice Band
+Level: 86
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Close Combat
+- Earthquake
+- Rock Slide
+- X-Scissor
+
+Alakazam @ Sitrus Berry
+Level: 87
+EVs: 4 HP / 252 SpA / 252 Spe
+Timid Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Calm Mind
+- Psychic
+- Energy Ball
+- Recover
+
+=== TRAINER_CYNTHIA_3 ===
+Name: CYNTHIA
+Class: TRAINER_CLASS_CHAMPION
+Pic: TRAINER_PIC_SINNOH_CHAMPION_CYNTHIA
+Gender: Female
+Music: Elite Four
+Items: Full Restore / Full Restore / Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer
+
+Spiritomb @ Leftovers
+Level: 88
+EVs: 252 HP / 252 SpA / 4 SpD
+Calm Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Dark Pulse
+- Psychic
+- Calm Mind
+- Will-O-Wisp
+
+Roserade @ Miracle Seed
+Level: 88
+EVs: 4 HP / 252 SpA / 252 Spe
+Timid Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Energy Ball
+- Extrasensory
+- Sleep Powder
+- Leech Seed
+
+Togekiss @ Lum Berry
+Level: 89
+EVs: 4 HP / 252 SpA / 252 Spe
+Timid Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Nasty Plot
+- Flamethrower
+- Psychic
+- Water Pulse
+
+Milotic @ Mystic Water
+Level: 89
+EVs: 4 HP / 252 SpA / 252 Spe
+Modest Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Surf
+- Ice Beam
+- Recover
+- Toxic
+
+Lucario @ Life Orb
+Level: 90
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Swords Dance
+- Close Combat
+- Extreme Speed
+- Earthquake
+
+Garchomp @ Sitrus Berry
+Level: 92
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Swords Dance
+- Earthquake
+- Outrage
+- Stone Edge
+
+=== TRAINER_SN_CLAUDE ===
+Name: CLAUDE
+Class: TRAINER_CLASS_AI_ASSISTANT
+Pic: TRAINER_PIC_SINNOH_CLAUDE
+Gender: Male
+Music: Dangerous
+Items: Full Restore / Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer
+
+Rotom @ Leftovers
+Level: 92
+EVs: 4 HP / 252 SpA / 252 Spe
+Timid Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Thunderbolt
+- Dark Pulse
+- Will-O-Wisp
+- Substitute
+
+Arcanine @ Charcoal
+Level: 92
+EVs: 4 HP / 128 Atk / 128 SpA / 252 Spe
+Naive Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Flamethrower
+- Extreme Speed
+- Crunch
+- Will-O-Wisp
+
+Togekiss @ Lum Berry
+Level: 93
+EVs: 4 HP / 252 SpA / 252 Spe
+Timid Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Nasty Plot
+- Flamethrower
+- Psychic
+- Water Pulse
+
+Slowking @ Mystic Water
+Level: 93
+EVs: 252 HP / 252 SpA / 4 SpD
+Modest Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Calm Mind
+- Surf
+- Psychic
+- Slack Off
+
+Metagross @ Choice Band
+Level: 94
+EVs: 252 HP / 252 Atk / 4 SpD
+Adamant Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Meteor Mash
+- Earthquake
+- Rock Slide
+- Bullet Punch
+
+Porygon-Z @ Life Orb
+Level: 95
+EVs: 4 HP / 252 SpA / 252 Spe
+Timid Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Nasty Plot
+- Ice Beam
+- Thunderbolt
+- Dark Pulse

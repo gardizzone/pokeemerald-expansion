@@ -684,6 +684,9 @@ const u32 gObjectEventPic_SinnohAceTrainerF[] = INCGFX_U32("graphics/object_even
 const u16 gObjectEventPal_SinnohAceTrainerF[] = INCGFX_U16("graphics/object_events/palettes/sinnoh/ace_trainer_f.pal", ".gbapal");
 const u32 gObjectEventPic_SinnohAceTrainerM[] = INCGFX_U32("graphics/object_events/pics/people/sinnoh/ace_trainer_m.png", ".4bpp", "-mwidth 2 -mheight 4");
 const u16 gObjectEventPal_SinnohAceTrainerM[] = INCGFX_U16("graphics/object_events/palettes/sinnoh/ace_trainer_m.pal", ".gbapal");
+
+const u32 gObjectEventPic_SinnohClaude[] = INCGFX_U32("graphics/object_events/pics/people/sinnoh/claude.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u16 gObjectEventPal_SinnohClaude[] = INCGFX_U16("graphics/object_events/palettes/sinnoh/claude.pal", ".gbapal");
 const u32 gObjectEventPic_SinnohAceTrainerSnowF[] = INCGFX_U32("graphics/object_events/pics/people/sinnoh/ace_trainer_snow_f.png", ".4bpp", "-mwidth 2 -mheight 4");
 const u16 gObjectEventPal_SinnohAceTrainerSnowF[] = INCGFX_U16("graphics/object_events/palettes/sinnoh/ace_trainer_snow_f.pal", ".gbapal");
 const u32 gObjectEventPic_SinnohAceTrainerSnowM[] = INCGFX_U32("graphics/object_events/pics/people/sinnoh/ace_trainer_snow_m.png", ".4bpp", "-mwidth 2 -mheight 4");

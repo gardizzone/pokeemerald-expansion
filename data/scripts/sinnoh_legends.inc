@@ -235,6 +235,7 @@ Sinnoh_EventScript_Legend_MEWTWO::
 	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, Sinnoh_EventScript_LegendLeft_MEWTWO
 	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, Sinnoh_EventScript_LegendLeft_MEWTWO
 	setflag FLAG_SN_DONE_MEWTWO
+	setflag FLAG_SN_MEWTWO_STORY_DONE
 	setflag FLAG_TEMP_1C
 	goto Common_EventScript_RemoveStaticPokemon
 
