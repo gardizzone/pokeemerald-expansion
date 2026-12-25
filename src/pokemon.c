@@ -5088,8 +5088,54 @@ bool32 IsSpeciesInHoennDex(enum Species species)
         return TRUE;
 }
 
+static u16 GetSinnohLegendaryBGM(enum Species species)
+{
+    switch (species)
+    {
+    case SPECIES_UXIE:
+    case SPECIES_MESPRIT:
+    case SPECIES_AZELF:
+        return MUS_DP_VS_UXIE_MESPRIT_AZELF;
+    case SPECIES_DIALGA:
+    case SPECIES_PALKIA:
+        return MUS_DP_VS_DIALGA_PALKIA;
+    case SPECIES_GIRATINA:
+        return MUS_PL_VS_GIRATINA;
+    case SPECIES_ARCEUS:
+        return MUS_DP_VS_ARCEUS;
+    case SPECIES_ROTOM:
+    case SPECIES_HEATRAN:
+    case SPECIES_CRESSELIA:
+    case SPECIES_DARKRAI:
+    case SPECIES_SHAYMIN:
+    case SPECIES_MANAPHY:
+    case SPECIES_PHIONE:
+        return MUS_DP_VS_LEGEND;
+    case SPECIES_REGIROCK:
+    case SPECIES_REGICE:
+    case SPECIES_REGISTEEL:
+    case SPECIES_REGIGIGAS:
+        return MUS_PL_VS_REGI;
+    case SPECIES_RAIKOU:
+    case SPECIES_ENTEI:
+    case SPECIES_SUICUNE:
+        return MUS_C_VS_LEGEND_BEAST;
+    case SPECIES_MEWTWO:
+        return MUS_RG_VS_MEWTWO;
+    default:
+        return MUS_NONE;
+    }
+}
+
 u16 GetBattleBGM(void)
 {
+    if (!IsTrainerBattle())
+    {
+        u16 music = GetSinnohLegendaryBGM(GetMonData(&gParties[B_TRAINER_OPPONENT_A][0], MON_DATA_SPECIES));
+        if (music != MUS_NONE)
+            return music;
+    }
+
     if (HasAnyBattleFlags(BATTLE_TYPE_LEGENDARY))
     {
         switch (GetMonData(&gParties[B_TRAINER_OPPONENT_A][0], MON_DATA_SPECIES))
@@ -5099,10 +5145,6 @@ u16 GetBattleBGM(void)
         case SPECIES_KYOGRE:
         case SPECIES_GROUDON:
             return MUS_VS_KYOGRE_GROUDON;
-        case SPECIES_REGIROCK:
-        case SPECIES_REGICE:
-        case SPECIES_REGISTEEL:
-        case SPECIES_REGIGIGAS:
         case SPECIES_REGIELEKI:
         case SPECIES_REGIDRAGO:
             return MUS_VS_REGI;
@@ -5134,7 +5176,17 @@ u16 GetBattleBGM(void)
         case TRAINER_CLASS_TEAM_MAGMA:
         case TRAINER_CLASS_AQUA_ADMIN:
         case TRAINER_CLASS_MAGMA_ADMIN:
-            return MUS_DPP_VS_GALACTIC;
+            return MUS_DP_VS_GALACTIC;
+        case TRAINER_CLASS_TEAM_GALACTIC:
+            return MUS_DP_VS_GALACTIC;
+        case TRAINER_CLASS_GALACTIC_COMMANDER:
+            return MUS_DP_VS_GALACTIC_COMMANDER;
+        case TRAINER_CLASS_BOSS_FRLG: // Cyrus
+            return MUS_DP_VS_GALACTIC_BOSS;
+        case TRAINER_CLASS_PKMN_TRAINER_1:
+            if (!StringCompare(GetTrainerNameFromId(TRAINER_BATTLE_PARAM.opponentA), COMPOUND_STRING("BARRY")))
+                return MUS_DP_VS_RIVAL;
+            return MUS_DP_VS_TRAINER;
         case TRAINER_CLASS_LEADER:
             return MUS_VS_GYM_LEADER;
         case TRAINER_CLASS_CHAMPION:
@@ -5177,7 +5229,7 @@ u16 GetBattleBGM(void)
         if (GetCurrentRegion() == REGION_KANTO)
             return MUS_RG_VS_WILD;
         else
-            return MUS_DPP_VS_WILD;
+            return MUS_DP_VS_WILD;
     }
 }
 

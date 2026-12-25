@@ -2,7 +2,7 @@
   "id": "MAP_MT_CORONET_1F_TUNNEL_ROOM",
   "name": "MtCoronet_1F_TunnelRoom",
   "layout": "LAYOUT_MT_CORONET_1F_TUNNEL_ROOM",
-  "music": "MUS_DPP_MT_CORONET",
+  "music": "MUS_DP_MT_CORONET",
   "region_map_section": "MAPSEC_MT_CORONET",
   "requires_flash": false,
   "weather": "WEATHER_NONE",

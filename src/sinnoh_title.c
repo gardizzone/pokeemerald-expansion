@@ -187,7 +187,7 @@ void CB2_InitSinnohTitleScreen(void)
     // Si viene de la película completa, sigue sonando su música (en Platino el
     // final del opening es Giratina) y después empieza el tema de título.
     if (!gSinnohOpeningFinished)
-        PlayBGM(MUS_DPP_TITLE);
+        PlayBGM(MUS_PL_TITLE);
     gSinnohOpeningFinished = FALSE;
 }
 
@@ -232,7 +232,7 @@ static void Task_SinnohTitle(u8 taskId)
 
     tCounter++;
     if ((gMPlayInfo_BGM.status & 0xFFFF) == 0)
-        PlayBGM(MUS_DPP_TITLE);
+        PlayBGM(MUS_PL_TITLE);
     if ((tCounter % 6) == 0)
         CyclePortal();
     // Giratina flota

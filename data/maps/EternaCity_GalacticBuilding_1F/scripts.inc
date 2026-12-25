@@ -30,6 +30,7 @@ EternaCity_GalacticBuilding_1F_EventScript_SNLookerScene::
 	waitmovement LOCALID_SN_ETERNA_GRUNT_LOOKER
 	sn_playerface LOCALID_SN_ETERNA_GRUNT_LOOKER, 1
 	waitmovement OBJ_EVENT_ID_PLAYER
+	playbgm MUS_PL_LOOKER, FALSE
 	msgbox EternaCity_GalacticBuilding_1F_Text_SNHelloItIsMe, MSGBOX_DEFAULT
 	closemessage
 	applymovement LOCALID_SN_ETERNA_GRUNT_LOOKER, EternaCity_GalacticBuilding_1F_Movement_SNSpin
@@ -47,6 +48,7 @@ EternaCity_GalacticBuilding_1F_EventScript_SNLookerScene::
 	closemessage
 	applymovement LOCALID_SN_ETERNA_LOOKER, EternaCity_GalacticBuilding_1F_Movement_SNSpin
 	waitmovement 0
+	fadedefaultbgm
 	releaseall
 	end
 

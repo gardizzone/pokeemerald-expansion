@@ -109,6 +109,7 @@ LostTower_5F_EventScript_KProton::
 	msgbox LostTower_5F_Text_KProton1, MSGBOX_DEFAULT
 	closemessage
 	waitmoncry
+	playbgm MUS_RG_ENCOUNTER_ROCKET, FALSE
 	applymovement LOCALID_KANTO_TOWER_PROTON, Common_Movement_ExclamationMark
 	waitmovement 0
 	sn_walktoplayer LOCALID_KANTO_TOWER_PROTON, SN_SPEED_NORMAL, 0, 0

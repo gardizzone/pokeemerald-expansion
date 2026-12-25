@@ -99,7 +99,7 @@ Route209_Access_EventScript_SNR209BARRY_T2_P:
 
 Route209_Access_EventScript_SNBarry::
 	lockall
-	playbgm MUS_RG_ENCOUNTER_RIVAL, FALSE
+	playbgm MUS_DP_RIVAL, FALSE
 	msgbox Route209_Access_EventScript_SNBarry_Intro, MSGBOX_DEFAULT
 	closemessage
 	switch VAR_STARTER_MON

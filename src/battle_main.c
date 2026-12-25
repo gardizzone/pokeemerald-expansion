@@ -5110,8 +5110,19 @@ static void HandleEndTurn_BattleWon(void)
         switch (GetTrainerClassFromId(TRAINER_BATTLE_PARAM.opponentA))
         {
         case TRAINER_CLASS_ELITE_FOUR:
+            PlayBGM(MUS_DP_VICTORY_ELITE_FOUR);
+            break;
         case TRAINER_CLASS_CHAMPION:
-            PlayBGM(MUS_VICTORY_LEAGUE);
+            PlayBGM(MUS_DP_VICTORY_CHAMPION);
+            break;
+        case TRAINER_CLASS_TEAM_ROCKET:
+            PlayBGM(MUS_RG_VICTORY_TRAINER);
+            break;
+        case TRAINER_CLASS_ROCKET_ADMIN:
+        case TRAINER_CLASS_ROCKET_BOSS:
+        case TRAINER_CLASS_CHAMPION_FRLG:
+        case TRAINER_CLASS_PLAYER_FRLG:
+            PlayBGM(MUS_RG_VICTORY_GYM_LEADER);
             break;
         case TRAINER_CLASS_TEAM_AQUA:
         case TRAINER_CLASS_TEAM_MAGMA:
@@ -5119,7 +5130,10 @@ static void HandleEndTurn_BattleWon(void)
         case TRAINER_CLASS_AQUA_LEADER:
         case TRAINER_CLASS_MAGMA_ADMIN:
         case TRAINER_CLASS_MAGMA_LEADER:
-            PlayBGM(MUS_DPP_VICTORY_GALACTIC);
+        case TRAINER_CLASS_TEAM_GALACTIC:
+        case TRAINER_CLASS_GALACTIC_COMMANDER:
+        case TRAINER_CLASS_BOSS_FRLG:
+            PlayBGM(MUS_DP_VICTORY_GALACTIC);
             break;
         case TRAINER_CLASS_LEADER:
             PlayBGM(MUS_VICTORY_GYM_LEADER);

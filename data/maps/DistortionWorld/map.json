@@ -2,7 +2,7 @@
   "id": "MAP_DISTORTION_WORLD",
   "name": "DistortionWorld",
   "layout": "LAYOUT_DISTORTION_WORLD",
-  "music": "MUS_SEALED_CHAMBER",
+  "music": "MUS_PL_DISTORTION_WORLD",
   "region_map_section": "MAPSEC_DISTORTION_WORLD",
   "requires_flash": false,
   "weather": "WEATHER_NONE",

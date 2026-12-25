@@ -172,6 +172,7 @@ Route207_EventScript_SNVis_R207_COUNTERPART_End:
 Route207_EventScript_SNCounterpartScene::
 	goto_if_set FLAG_SN_HIDE_R207_COUNTERPART, Route207_EventScript_SNCounterpartScene_End
 	lockall
+	call Sinnoh_EventScript_PlayCounterpartMusic
 	applymovement LOCALID_R207_COUNTERPART, Common_Movement_ExclamationMark
 	waitmovement 0
 	sn_walktoplayer LOCALID_R207_COUNTERPART, SN_SPEED_NORMAL, 0, 0
@@ -206,6 +207,7 @@ Route207_EventScript_SNCounterpart_End:
 	waitmovement LOCALID_R207_COUNTERPART
 	removeobject LOCALID_R207_COUNTERPART
 	setflag FLAG_SN_HIDE_R207_COUNTERPART
+	fadedefaultbgm
 	releaseall
 	end
 Route207_EventScript_SNCounterpart_D1:

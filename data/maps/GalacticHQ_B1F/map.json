@@ -2,7 +2,7 @@
   "id": "MAP_GALACTIC_HQ_B1F",
   "name": "GalacticHQ_B1F",
   "layout": "LAYOUT_GALACTIC_HQ_B1F",
-  "music": "MUS_DPP_GALACTIC_HQ",
+  "music": "MUS_DP_GALACTIC_HQ",
   "region_map_section": "MAPSEC_GALACTIC_HQ",
   "requires_flash": false,
   "weather": "WEATHER_NONE",

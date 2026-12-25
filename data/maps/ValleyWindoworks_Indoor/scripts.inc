@@ -259,6 +259,7 @@ ValleyWindoworks_Indoor_Text_SNDoorGrunt:
 @ Kanto scene: Proton
 
 ValleyWindoworks_Indoor_EventScript_KProton::
+	playbgm MUS_RG_ENCOUNTER_ROCKET, FALSE
 	msgbox ValleyWindoworks_Indoor_Text_KProton1, MSGBOX_DEFAULT
 	msgbox ValleyWindoworks_Indoor_Text_KProton2, MSGBOX_DEFAULT
 	msgbox ValleyWindoworks_Indoor_Text_KProton3, MSGBOX_DEFAULT

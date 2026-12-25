@@ -95,7 +95,7 @@ TwinleafTown_EventScript_SNThud::
 	msgbox TwinleafTown_Text_SNThud, MSGBOX_DEFAULT
 	closemessage
 	delay 30
-	playbgm MUS_RG_ENCOUNTER_RIVAL, 0
+	playbgm MUS_DP_RIVAL, 0
 	applymovement LOCALID_TWINLEAF_BARRY, Common_Movement_ExclamationMark
 	waitmovement 0
 	msgbox TwinleafTown_Text_SNGoingToSeeProfRowan, MSGBOX_DEFAULT

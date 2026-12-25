@@ -2,7 +2,7 @@
   "id": "MAP_HALL_OF_ORIGIN",
   "name": "HallOfOrigin",
   "layout": "LAYOUT_HALL_OF_ORIGIN",
-  "music": "MUS_DPP_MT_CORONET",
+  "music": "MUS_DP_MT_CORONET",
   "region_map_section": "MAPSEC_HALL_OF_ORIGIN",
   "requires_flash": false,
   "weather": "WEATHER_NONE",

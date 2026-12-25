@@ -1015,6 +1015,7 @@ JubilifeCity_EventScript_LookerScene::
 	goto_if_lt VAR_SINNOH_STORY, 12, JubilifeCity_EventScript_LookerEnd
 	clearflag FLAG_HIDE_JUBILIFE_LOOKER
 	addobject LOCALID_JUBILIFE_LOOKER
+	playbgm MUS_PL_LOOKER, FALSE
 	applymovement LOCALID_JUBILIFE_LOOKER, Common_Movement_ExclamationMark
 	waitmovement 0
 	checkplayergender
@@ -1030,6 +1031,7 @@ JubilifeCity_EventScript_LookerScene::
 	setflag FLAG_HIDE_JUBILIFE_LOOKER
 	fadescreenswapbuffers FADE_FROM_BLACK
 	setvar VAR_SINNOH_LOOKER, 1
+	fadedefaultbgm
 JubilifeCity_EventScript_LookerEnd::
 	releaseall
 	end

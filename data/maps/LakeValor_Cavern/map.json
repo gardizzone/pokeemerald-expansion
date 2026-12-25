@@ -2,7 +2,7 @@
   "id": "MAP_LAKE_VALOR_CAVERN",
   "name": "LakeValor_Cavern",
   "layout": "LAYOUT_LAKE_VALOR_CAVERN",
-  "music": "MUS_DPP_LAKE",
+  "music": "MUS_DP_LAKE_CAVERNS",
   "region_map_section": "MAPSEC_LAKE_VALOR",
   "requires_flash": false,
   "weather": "WEATHER_NONE",

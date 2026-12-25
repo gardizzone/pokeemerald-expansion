@@ -392,6 +392,7 @@ StarkMountain_Room2_EventScript_SNBuck_Stick:
 
 StarkMountain_Room2_West_EventScript_KProton::
 	lockall
+	playbgm MUS_RG_ENCOUNTER_ROCKET, FALSE
 	applymovement LOCALID_KANTO_STARK_PROTON, Common_Movement_ExclamationMark
 	waitmovement 0
 	sn_walktoplayer LOCALID_KANTO_STARK_PROTON, SN_SPEED_NORMAL, 0, 0

@@ -697,15 +697,14 @@ static void Task_EvolutionScene(u8 taskId)
     case EVOSTATE_INTRO_SOUND:
         if (EvoScene_IsMonAnimFinished(sEvoStructPtr->preEvoSpriteId))
         {
-            PlaySE(MUS_EVOLUTION_INTRO);
+            PlayNewMapMusic(MUS_EVOLUTION); // The Sinnoh track includes the intro
             gTasks[taskId].tState++;
         }
         break;
     case EVOSTATE_START_MUSIC:
         if (!IsSEPlaying())
         {
-            // Start music, fade background to black
-            PlayNewMapMusic(MUS_EVOLUTION);
+            // Fade background to black
             gTasks[taskId].tState++;
             BeginNormalPaletteFade(0x1C, 4, 0, 0x10, RGB_BLACK);
         }
@@ -1130,15 +1129,13 @@ static void Task_TradeEvolutionScene(u8 taskId)
     case T_EVOSTATE_INTRO_SOUND:
         if (IsCryFinished())
         {
-            m4aSongNumStop(MUS_EVOLUTION);
-            PlaySE(MUS_EVOLUTION_INTRO);
+            PlayBGM(MUS_EVOLUTION); // The Sinnoh track includes the intro
             gTasks[taskId].tState++;
         }
         break;
     case T_EVOSTATE_START_MUSIC:
         if (!IsSEPlaying())
         {
-            PlayBGM(MUS_EVOLUTION);
             gTasks[taskId].tState++;
             BeginNormalPaletteFade(0x1C, 4, 0, 0x10, RGB_BLACK);
         }

@@ -87,7 +87,7 @@ Name: JANET
 Class: TRAINER_CLASS_POKE_KID
 Pic: TRAINER_PIC_SINNOH_POKE_KID
 Gender: Female
-Music: Girl
+Music: Twins
 Double Battle: No
 AI: Basic Trainer
 
@@ -103,7 +103,7 @@ Name: AXEL
 Class: TRAINER_CLASS_CYCLIST
 Pic: TRAINER_PIC_SINNOH_CYCLIST_M
 Gender: Male
-Music: Male
+Music: Swimmer
 Double Battle: No
 AI: Basic Trainer
 
@@ -141,7 +141,7 @@ Name: KATI
 Class: TRAINER_CLASS_LADY
 Pic: TRAINER_PIC_SINNOH_WAITRESS
 Gender: Female
-Music: Female
+Music: Rich
 Double Battle: No
 AI: Basic Trainer
 
@@ -154,7 +154,7 @@ Name: MEGAN
 Class: TRAINER_CLASS_CYCLIST
 Pic: TRAINER_PIC_CYCLING_TRIATHLETE_F
 Gender: Female
-Music: Female
+Music: Swimmer
 Double Battle: No
 AI: Basic Trainer
 
@@ -321,7 +321,7 @@ Name: JOHN
 Class: TRAINER_CLASS_CYCLIST
 Pic: TRAINER_PIC_SINNOH_CYCLIST_M
 Gender: Male
-Music: Male
+Music: Swimmer
 Double Battle: No
 AI: Basic Trainer
 
@@ -372,7 +372,7 @@ Name: KAYLA
 Class: TRAINER_CLASS_CYCLIST
 Pic: TRAINER_PIC_CYCLING_TRIATHLETE_F
 Gender: Female
-Music: Female
+Music: Swimmer
 Double Battle: No
 AI: Basic Trainer
 
@@ -402,7 +402,7 @@ Name: RYAN
 Class: TRAINER_CLASS_CYCLIST
 Pic: TRAINER_PIC_SINNOH_CYCLIST_M
 Gender: Male
-Music: Male
+Music: Swimmer
 Double Battle: No
 AI: Basic Trainer
 
@@ -414,7 +414,7 @@ Name: RACHEL
 Class: TRAINER_CLASS_CYCLIST
 Pic: TRAINER_PIC_CYCLING_TRIATHLETE_F
 Gender: Female
-Music: Female
+Music: Swimmer
 Double Battle: No
 AI: Basic Trainer
 
@@ -811,7 +811,7 @@ Name: BRENDON
 Class: TRAINER_CLASS_WORKER
 Pic: TRAINER_PIC_SINNOH_WORKER
 Gender: Male
-Music: Hiker
+Music: Interviewer
 Double Battle: No
 AI: Basic Trainer
 
@@ -830,7 +830,7 @@ Name: QUENTIN
 Class: TRAINER_CLASS_WORKER
 Pic: TRAINER_PIC_SINNOH_WORKER
 Gender: Male
-Music: Hiker
+Music: Interviewer
 Double Battle: No
 AI: Basic Trainer
 
@@ -1027,7 +1027,7 @@ Name: NOEL
 Class: TRAINER_CLASS_WORKER
 Pic: TRAINER_PIC_SINNOH_WORKER
 Gender: Male
-Music: Hiker
+Music: Interviewer
 Double Battle: No
 AI: Basic Trainer
 
@@ -1043,7 +1043,7 @@ Name: BRADEN
 Class: TRAINER_CLASS_WORKER
 Pic: TRAINER_PIC_SINNOH_WORKER
 Gender: Male
-Music: Hiker
+Music: Interviewer
 Double Battle: No
 AI: Basic Trainer
 
@@ -1056,7 +1056,7 @@ Name: DILLAN
 Class: TRAINER_CLASS_WORKER
 Pic: TRAINER_PIC_SINNOH_WORKER
 Gender: Male
-Music: Hiker
+Music: Interviewer
 Double Battle: No
 AI: Basic Trainer
 
@@ -1072,7 +1072,7 @@ Name: HOLDEN
 Class: TRAINER_CLASS_WORKER
 Pic: TRAINER_PIC_SINNOH_WORKER
 Gender: Male
-Music: Hiker
+Music: Interviewer
 Double Battle: No
 AI: Basic Trainer
 
@@ -1115,7 +1115,7 @@ Name: CONRAD
 Class: TRAINER_CLASS_WORKER
 Pic: TRAINER_PIC_SINNOH_WORKER
 Gender: Male
-Music: Hiker
+Music: Interviewer
 Double Battle: No
 AI: Basic Trainer
 
@@ -1791,7 +1791,7 @@ Name: CODY
 Class: TRAINER_CLASS_FISHERMAN
 Pic: TRAINER_PIC_FISHERMAN_FRLG
 Gender: Male
-Music: Hiker
+Music: Serious
 Double Battle: No
 AI: Basic Trainer
 
@@ -2064,7 +2064,7 @@ Name: WILLIAM
 Class: TRAINER_CLASS_ARTIST
 Pic: TRAINER_PIC_SINNOH_ARTIST
 Gender: Male
-Music: Suspicious
+Music: Interviewer
 Double Battle: No
 AI: Basic Trainer
 
@@ -2121,7 +2121,7 @@ Name: HANA
 Class: TRAINER_CLASS_BIRD_KEEPER
 Pic: TRAINER_PIC_SINNOH_BIRD_KEEPER
 Gender: Female
-Music: Cool
+Music: Swimmer
 Double Battle: No
 AI: Basic Trainer
 
@@ -2246,7 +2246,7 @@ Name: EDGAR
 Class: TRAINER_CLASS_VETERAN
 Pic: TRAINER_PIC_EXPERT_M
 Gender: Male
-Music: Intense
+Music: Cool
 Double Battle: No
 AI: Basic Trainer
 
@@ -2280,7 +2280,7 @@ Name: CLINTON
 Class: TRAINER_CLASS_DRAGON_TAMER
 Pic: TRAINER_PIC_SINNOH_DRAGON_TAMER
 Gender: Male
-Music: Intense
+Music: Cool
 Double Battle: No
 AI: Basic Trainer
 
@@ -2362,7 +2362,7 @@ Name: SHELLEY
 Class: TRAINER_CLASS_COWGIRL
 Pic: TRAINER_PIC_PICNICKER_FRLG
 Gender: Female
-Music: Girl
+Music: Hiker
 Double Battle: No
 AI: Basic Trainer
 
@@ -2374,7 +2374,7 @@ Name: RICHARD
 Class: TRAINER_CLASS_JOGGER
 Pic: TRAINER_PIC_RUNNING_TRIATHLETE_M
 Gender: Male
-Music: Male
+Music: Swimmer
 Double Battle: No
 AI: Basic Trainer
 
@@ -2386,7 +2386,7 @@ Name: CLAYTON
 Class: TRAINER_CLASS_VETERAN
 Pic: TRAINER_PIC_EXPERT_M
 Gender: Male
-Music: Intense
+Music: Cool
 Double Battle: No
 AI: Basic Trainer
 
@@ -2460,7 +2460,7 @@ Name: ONDREJ
 Class: TRAINER_CLASS_DRAGON_TAMER
 Pic: TRAINER_PIC_SINNOH_DRAGON_TAMER
 Gender: Male
-Music: Intense
+Music: Cool
 Double Battle: No
 AI: Basic Trainer
 
@@ -2523,7 +2523,7 @@ Name: RAUL
 Class: TRAINER_CLASS_JOGGER
 Pic: TRAINER_PIC_RUNNING_TRIATHLETE_M
 Gender: Male
-Music: Male
+Music: Swimmer
 Double Battle: No
 AI: Basic Trainer
 
@@ -2535,7 +2535,7 @@ Name: DANIELLE
 Class: TRAINER_CLASS_POKE_KID
 Pic: TRAINER_PIC_SINNOH_POKE_KID
 Gender: Female
-Music: Girl
+Music: Twins
 Double Battle: No
 AI: Basic Trainer
 
@@ -2662,7 +2662,7 @@ Name: TY & SUE
 Class: TRAINER_CLASS_YOUNG_COUPLE
 Pic: TRAINER_PIC_YOUNG_COUPLE_FRLG
 Gender: Female
-Music: Girl
+Music: Interviewer
 Double Battle: Yes
 AI: Basic Trainer
 
@@ -2766,7 +2766,7 @@ Name: JOEL
 Class: TRAINER_CLASS_NINJA_BOY
 Pic: TRAINER_PIC_NINJA_BOY
 Gender: Male
-Music: Suspicious
+Music: Twins
 Double Battle: No
 AI: Basic Trainer
 
@@ -2787,7 +2787,7 @@ Name: NATHAN
 Class: TRAINER_CLASS_NINJA_BOY
 Pic: TRAINER_PIC_NINJA_BOY
 Gender: Male
-Music: Suspicious
+Music: Twins
 Double Battle: No
 AI: Basic Trainer
 
@@ -2802,7 +2802,7 @@ Name: DAVIDO
 Class: TRAINER_CLASS_NINJA_BOY
 Pic: TRAINER_PIC_NINJA_BOY
 Gender: Male
-Music: Suspicious
+Music: Twins
 Double Battle: No
 AI: Basic Trainer
 
@@ -2814,7 +2814,7 @@ Name: PATRICK
 Class: TRAINER_CLASS_DRAGON_TAMER
 Pic: TRAINER_PIC_SINNOH_DRAGON_TAMER
 Gender: Male
-Music: Intense
+Music: Cool
 Double Battle: No
 AI: Basic Trainer
 
@@ -2826,7 +2826,7 @@ Name: BRIANNA
 Class: TRAINER_CLASS_BIRD_KEEPER
 Pic: TRAINER_PIC_SINNOH_BIRD_KEEPER
 Gender: Female
-Music: Cool
+Music: Swimmer
 Double Battle: No
 AI: Basic Trainer
 
@@ -2856,7 +2856,7 @@ Name: BRIAN
 Class: TRAINER_CLASS_VETERAN
 Pic: TRAINER_PIC_EXPERT_M
 Gender: Male
-Music: Intense
+Music: Cool
 Double Battle: No
 AI: Basic Trainer
 
@@ -2897,7 +2897,7 @@ Name: FABIAN
 Class: TRAINER_CLASS_NINJA_BOY
 Pic: TRAINER_PIC_NINJA_BOY
 Gender: Male
-Music: Suspicious
+Music: Twins
 Double Battle: No
 AI: Basic Trainer
 
@@ -2912,7 +2912,7 @@ Name: BRENNAN
 Class: TRAINER_CLASS_NINJA_BOY
 Pic: TRAINER_PIC_NINJA_BOY
 Gender: Male
-Music: Suspicious
+Music: Twins
 Double Battle: No
 AI: Basic Trainer
 
@@ -2942,7 +2942,7 @@ Name: BRUCE
 Class: TRAINER_CLASS_NINJA_BOY
 Pic: TRAINER_PIC_NINJA_BOY
 Gender: Male
-Music: Suspicious
+Music: Twins
 Double Battle: No
 AI: Basic Trainer
 
@@ -2954,7 +2954,7 @@ Name: WYATT
 Class: TRAINER_CLASS_JOGGER
 Pic: TRAINER_PIC_RUNNING_TRIATHLETE_M
 Gender: Male
-Music: Male
+Music: Swimmer
 Double Battle: No
 AI: Basic Trainer
 
@@ -2996,7 +2996,7 @@ Name: AVA & MATT
 Class: TRAINER_CLASS_BELLE_AND_PA
 Pic: TRAINER_PIC_SR_AND_JR
 Gender: Female
-Music: Twins
+Music: Hiker
 Double Battle: Yes
 AI: Basic Trainer
 
@@ -3023,7 +3023,7 @@ Name: KATHERINE
 Class: TRAINER_CLASS_BIRD_KEEPER
 Pic: TRAINER_PIC_SINNOH_BIRD_KEEPER
 Gender: Female
-Music: Cool
+Music: Swimmer
 Double Battle: No
 AI: Basic Trainer
 
@@ -3035,7 +3035,7 @@ Name: NICK
 Class: TRAINER_CLASS_NINJA_BOY
 Pic: TRAINER_PIC_NINJA_BOY
 Gender: Male
-Music: Suspicious
+Music: Twins
 Double Battle: No
 AI: Basic Trainer
 
@@ -3050,7 +3050,7 @@ Name: TERRELL
 Class: TRAINER_CLASS_VETERAN
 Pic: TRAINER_PIC_EXPERT_M
 Gender: Male
-Music: Intense
+Music: Cool
 Double Battle: No
 AI: Basic Trainer
 
@@ -3218,7 +3218,7 @@ Name: ALEXANDRA
 Class: TRAINER_CLASS_BIRD_KEEPER
 Pic: TRAINER_PIC_SINNOH_BIRD_KEEPER
 Gender: Female
-Music: Cool
+Music: Swimmer
 Double Battle: No
 AI: Basic Trainer
 
@@ -3264,7 +3264,7 @@ Name: AUTUMN
 Class: TRAINER_CLASS_BIRD_KEEPER
 Pic: TRAINER_PIC_SINNOH_BIRD_KEEPER
 Gender: Female
-Music: Cool
+Music: Swimmer
 Double Battle: No
 AI: Basic Trainer
 
@@ -3280,7 +3280,7 @@ Name: JOE
 Class: TRAINER_CLASS_DRAGON_TAMER
 Pic: TRAINER_PIC_SINNOH_DRAGON_TAMER
 Gender: Male
-Music: Intense
+Music: Cool
 Double Battle: No
 AI: Basic Trainer
 
@@ -3316,7 +3316,7 @@ Name: BRENDEN
 Class: TRAINER_CLASS_VETERAN
 Pic: TRAINER_PIC_EXPERT_M
 Gender: Male
-Music: Intense
+Music: Cool
 Double Battle: No
 AI: Basic Trainer
 
@@ -3365,7 +3365,7 @@ Name: ZACH
 Class: TRAINER_CLASS_NINJA_BOY
 Pic: TRAINER_PIC_NINJA_BOY
 Gender: Male
-Music: Suspicious
+Music: Twins
 Double Battle: No
 AI: Basic Trainer
 
@@ -3460,7 +3460,7 @@ Name: DARIEN
 Class: TRAINER_CLASS_DRAGON_TAMER
 Pic: TRAINER_PIC_SINNOH_DRAGON_TAMER
 Gender: Male
-Music: Intense
+Music: Cool
 Double Battle: No
 AI: Basic Trainer
 
@@ -3699,7 +3699,7 @@ Name: KRYSTAL
 Class: TRAINER_CLASS_BIRD_KEEPER
 Pic: TRAINER_PIC_SINNOH_BIRD_KEEPER
 Gender: Female
-Music: Cool
+Music: Swimmer
 Double Battle: No
 AI: Basic Trainer
 
@@ -3792,7 +3792,7 @@ Name: BOBBY
 Class: TRAINER_CLASS_POLICEMAN
 Pic: TRAINER_PIC_SINNOH_POLICEMAN
 Gender: Male
-Music: Suspicious
+Music: Intense
 Double Battle: No
 AI: Basic Trainer
 
@@ -3807,7 +3807,7 @@ Name: ALEX
 Class: TRAINER_CLASS_POLICEMAN
 Pic: TRAINER_PIC_SINNOH_POLICEMAN
 Gender: Male
-Music: Suspicious
+Music: Intense
 Double Battle: No
 AI: Basic Trainer
 
@@ -3822,7 +3822,7 @@ Name: DYLAN
 Class: TRAINER_CLASS_POLICEMAN
 Pic: TRAINER_PIC_SINNOH_POLICEMAN
 Gender: Male
-Music: Suspicious
+Music: Intense
 Double Battle: No
 AI: Basic Trainer
 
@@ -3837,7 +3837,7 @@ Name: CALEB
 Class: TRAINER_CLASS_POLICEMAN
 Pic: TRAINER_PIC_SINNOH_POLICEMAN
 Gender: Male
-Music: Suspicious
+Music: Intense
 Double Battle: No
 AI: Basic Trainer
 
@@ -3852,7 +3852,7 @@ Name: DRAKE
 Class: TRAINER_CLASS_DRAGON_TAMER
 Pic: TRAINER_PIC_SINNOH_DRAGON_TAMER
 Gender: Male
-Music: Intense
+Music: Cool
 Double Battle: No
 AI: Basic Trainer
 
@@ -3976,7 +3976,7 @@ Name: HARLAN
 Class: TRAINER_CLASS_VETERAN
 Pic: TRAINER_PIC_EXPERT_M
 Gender: Male
-Music: Intense
+Music: Cool
 Double Battle: No
 AI: Basic Trainer
 
@@ -4010,7 +4010,7 @@ Name: JUAN
 Class: TRAINER_CLASS_FISHERMAN
 Pic: TRAINER_PIC_FISHERMAN_FRLG
 Gender: Male
-Music: Hiker
+Music: Serious
 Double Battle: No
 AI: Basic Trainer
 
@@ -4022,7 +4022,7 @@ Name: JOSH
 Class: TRAINER_CLASS_FISHERMAN
 Pic: TRAINER_PIC_FISHERMAN_FRLG
 Gender: Male
-Music: Hiker
+Music: Serious
 Double Battle: No
 AI: Basic Trainer
 
@@ -4037,7 +4037,7 @@ Name: TRAVIS
 Class: TRAINER_CLASS_FISHERMAN
 Pic: TRAINER_PIC_FISHERMAN_FRLG
 Gender: Male
-Music: Hiker
+Music: Serious
 Double Battle: No
 AI: Basic Trainer
 
@@ -4058,7 +4058,7 @@ Name: KENNY
 Class: TRAINER_CLASS_DRAGON_TAMER
 Pic: TRAINER_PIC_SINNOH_DRAGON_TAMER
 Gender: Male
-Music: Intense
+Music: Cool
 Double Battle: No
 AI: Basic Trainer
 
@@ -4095,7 +4095,7 @@ Name: GRANT
 Class: TRAINER_CLASS_VETERAN
 Pic: TRAINER_PIC_EXPERT_M
 Gender: Male
-Music: Intense
+Music: Cool
 Double Battle: No
 AI: Basic Trainer
 
@@ -4272,7 +4272,7 @@ Name: DANNY
 Class: TRAINER_CLASS_POLICEMAN
 Pic: TRAINER_PIC_SINNOH_POLICEMAN
 Gender: Male
-Music: Suspicious
+Music: Intense
 Double Battle: No
 AI: Basic Trainer
 
@@ -4650,7 +4650,7 @@ Name: JACKY
 Class: TRAINER_CLASS_TUBER_M
 Pic: TRAINER_PIC_TUBER_M
 Gender: Male
-Music: Male
+Music: Twins
 Double Battle: No
 AI: Basic Trainer
 
@@ -4698,7 +4698,7 @@ Name: DAMIAN
 Class: TRAINER_CLASS_SAILOR
 Pic: TRAINER_PIC_SAILOR_FRLG
 Gender: Male
-Music: Male
+Music: Serious
 Double Battle: No
 AI: Basic Trainer
 
@@ -4722,7 +4722,7 @@ Name: CAITLYN
 Class: TRAINER_CLASS_TUBER_F
 Pic: TRAINER_PIC_TUBER_F_FRLG
 Gender: Female
-Music: Girl
+Music: Twins
 Double Battle: No
 AI: Basic Trainer
 
@@ -4755,7 +4755,7 @@ Name: SAMSON
 Class: TRAINER_CLASS_SAILOR
 Pic: TRAINER_PIC_SAILOR_FRLG
 Gender: Male
-Music: Male
+Music: Serious
 Double Battle: No
 AI: Basic Trainer
 
@@ -4786,7 +4786,7 @@ Name: ERICK
 Class: TRAINER_CLASS_FISHERMAN
 Pic: TRAINER_PIC_FISHERMAN_FRLG
 Gender: Male
-Music: Hiker
+Music: Serious
 Double Battle: No
 AI: Basic Trainer
 
@@ -5351,7 +5351,7 @@ Name: WALTER
 Class: TRAINER_CLASS_FISHERMAN
 Pic: TRAINER_PIC_FISHERMAN_FRLG
 Gender: Male
-Music: Hiker
+Music: Serious
 Double Battle: No
 AI: Basic Trainer
 
@@ -5461,7 +5461,7 @@ Name: JACKSON
 Class: TRAINER_CLASS_WORKER
 Pic: TRAINER_PIC_SINNOH_WORKER
 Gender: Male
-Music: Hiker
+Music: Interviewer
 Double Battle: No
 AI: Basic Trainer
 
@@ -5492,7 +5492,7 @@ Name: GARY
 Class: TRAINER_CLASS_WORKER
 Pic: TRAINER_PIC_SINNOH_WORKER
 Gender: Male
-Music: Hiker
+Music: Interviewer
 Double Battle: No
 AI: Basic Trainer
 
@@ -5559,7 +5559,7 @@ Name: GERARDO
 Class: TRAINER_CLASS_WORKER
 Pic: TRAINER_PIC_SINNOH_WORKER
 Gender: Male
-Music: Hiker
+Music: Interviewer
 Double Battle: No
 AI: Basic Trainer
 
@@ -5657,7 +5657,7 @@ Name: MARY
 Class: TRAINER_CLASS_SWIMMER_F
 Pic: TRAINER_PIC_SWIMMER_F_FRLG
 Gender: Female
-Music: Swimmer
+Music: Female
 Double Battle: No
 AI: Basic Trainer
 
@@ -5799,7 +5799,7 @@ Name: HALEY
 Class: TRAINER_CLASS_SWIMMER_F
 Pic: TRAINER_PIC_SWIMMER_F_FRLG
 Gender: Female
-Music: Swimmer
+Music: Female
 Double Battle: No
 AI: Basic Trainer
 
@@ -5840,7 +5840,7 @@ Name: JARED
 Class: TRAINER_CLASS_TUBER_M
 Pic: TRAINER_PIC_TUBER_M
 Gender: Male
-Music: Girl
+Music: Twins
 Double Battle: No
 AI: Basic Trainer
 
@@ -5960,7 +5960,7 @@ Name: CHELSEA
 Class: TRAINER_CLASS_TUBER_F
 Pic: TRAINER_PIC_TUBER_F_FRLG
 Gender: Female
-Music: Girl
+Music: Twins
 Double Battle: No
 AI: Basic Trainer
 
@@ -6005,7 +6005,7 @@ Name: MEGHAN
 Class: TRAINER_CLASS_POKE_KID
 Pic: TRAINER_PIC_SINNOH_POKE_KID
 Gender: Female
-Music: Girl
+Music: Twins
 Double Battle: No
 AI: Basic Trainer
 
@@ -6137,7 +6137,7 @@ Name: LEONARD
 Class: TRAINER_CLASS_POKEFAN
 Pic: TRAINER_PIC_SINNOH_POKEFAN_M
 Gender: Male
-Music: Twins
+Music: Interviewer
 Items: ITEM_FULL_HEAL / ITEM_SUPER_POTION
 Double Battle: No
 AI: Basic Trainer
@@ -6157,7 +6157,7 @@ Name: KIRBY
 Class: TRAINER_CLASS_BIKER_FRLG
 Pic: TRAINER_PIC_BIKER_FRLG
 Gender: Male
-Music: Suspicious
+Music: Intense
 Double Battle: No
 AI: Basic Trainer
 
@@ -6170,7 +6170,7 @@ Name: REBEKAH
 Class: TRAINER_CLASS_POKEFAN
 Pic: TRAINER_PIC_SINNOH_POKEFAN_F
 Gender: Female
-Music: Twins
+Music: Interviewer
 Items: ITEM_FULL_HEAL / ITEM_SUPER_POTION
 Double Battle: No
 AI: Basic Trainer
@@ -6184,7 +6184,7 @@ Name: MIKE AND N
 Class: TRAINER_CLASS_YOUNG_COUPLE
 Pic: TRAINER_PIC_YOUNG_COUPLE_FRLG
 Gender: Female
-Music: Girl
+Music: Interviewer
 Double Battle: Yes
 AI: Basic Trainer
 
@@ -6200,7 +6200,7 @@ Name: KENNETH
 Class: TRAINER_CLASS_FISHERMAN
 Pic: TRAINER_PIC_FISHERMAN_FRLG
 Gender: Male
-Music: Hiker
+Music: Serious
 Double Battle: No
 AI: Basic Trainer
 
@@ -6218,7 +6218,7 @@ Name: BETH AND B
 Class: TRAINER_CLASS_BELLE_AND_PA
 Pic: TRAINER_PIC_SR_AND_JR
 Gender: Female
-Music: Twins
+Music: Hiker
 Double Battle: Yes
 AI: Basic Trainer
 
@@ -6266,7 +6266,7 @@ Name: TY AND SUE
 Class: TRAINER_CLASS_YOUNG_COUPLE
 Pic: TRAINER_PIC_YOUNG_COUPLE_FRLG
 Gender: Female
-Music: Girl
+Music: Interviewer
 Double Battle: Yes
 AI: Basic Trainer
 
@@ -6407,7 +6407,7 @@ Name: PAUL
 Class: TRAINER_CLASS_SAILOR
 Pic: TRAINER_PIC_SAILOR_FRLG
 Gender: Male
-Music: Male
+Music: Serious
 Double Battle: No
 AI: Basic Trainer
 
@@ -6425,7 +6425,7 @@ Name: CARLOS
 Class: TRAINER_CLASS_PI
 Pic: TRAINER_PIC_GENTLEMAN_FRLG
 Gender: Male
-Music: Suspicious
+Music: Rich
 Double Battle: No
 AI: Basic Trainer
 
@@ -6472,7 +6472,7 @@ Name: AVA AND MA
 Class: TRAINER_CLASS_BELLE_AND_PA
 Pic: TRAINER_PIC_SR_AND_JR
 Gender: Female
-Music: Twins
+Music: Hiker
 Double Battle: Yes
 AI: Basic Trainer
 
@@ -7042,7 +7042,7 @@ Name: SCOTT
 Class: TRAINER_CLASS_JOGGER
 Pic: TRAINER_PIC_RUNNING_TRIATHLETE_M
 Gender: Male
-Music: Male
+Music: Swimmer
 Double Battle: No
 AI: Basic Trainer
 
@@ -8010,7 +8010,7 @@ Name: CRAIG
 Class: TRAINER_CLASS_JOGGER
 Pic: TRAINER_PIC_RUNNING_TRIATHLETE_M
 Gender: Male
-Music: Male
+Music: Swimmer
 Double Battle: No
 AI: Basic Trainer
 
@@ -8331,7 +8331,7 @@ Name: BRADLEY
 Class: TRAINER_CLASS_SKIER
 Pic: TRAINER_PIC_SINNOH_SKIER_M
 Gender: Male
-Music: Cool
+Music: Swimmer
 Double Battle: No
 AI: Basic Trainer
 
@@ -8859,7 +8859,7 @@ Name: KAITLYN
 Class: TRAINER_CLASS_SKIER
 Pic: TRAINER_PIC_SINNOH_SKIER_F
 Gender: Female
-Music: Cool
+Music: Swimmer
 Double Battle: No
 AI: Basic Trainer
 
@@ -8874,7 +8874,7 @@ Name: EDWARD
 Class: TRAINER_CLASS_SKIER
 Pic: TRAINER_PIC_SINNOH_SKIER_M
 Gender: Male
-Music: Cool
+Music: Swimmer
 Double Battle: No
 AI: Basic Trainer
 
@@ -8920,7 +8920,7 @@ Name: ANDREA
 Class: TRAINER_CLASS_SKIER
 Pic: TRAINER_PIC_SINNOH_SKIER_F
 Gender: Female
-Music: Cool
+Music: Swimmer
 Double Battle: No
 AI: Basic Trainer
 
@@ -8949,7 +8949,7 @@ Name: SHAWN
 Class: TRAINER_CLASS_SKIER
 Pic: TRAINER_PIC_SINNOH_SKIER_M
 Gender: Male
-Music: Cool
+Music: Swimmer
 Double Battle: No
 AI: Basic Trainer
 
@@ -9010,7 +9010,7 @@ Name: LEXIE
 Class: TRAINER_CLASS_SKIER
 Pic: TRAINER_PIC_SINNOH_SKIER_F
 Gender: Female
-Music: Cool
+Music: Swimmer
 Double Battle: No
 AI: Basic Trainer
 
@@ -9025,7 +9025,7 @@ Name: BJORN
 Class: TRAINER_CLASS_SKIER
 Pic: TRAINER_PIC_SINNOH_SKIER_M
 Gender: Male
-Music: Cool
+Music: Swimmer
 Double Battle: No
 AI: Basic Trainer
 
@@ -9140,7 +9140,7 @@ Name: MADISON
 Class: TRAINER_CLASS_SKIER
 Pic: TRAINER_PIC_SINNOH_SKIER_F
 Gender: Female
-Music: Cool
+Music: Swimmer
 Double Battle: No
 AI: Basic Trainer
 
@@ -9152,7 +9152,7 @@ Name: MATTHEW
 Class: TRAINER_CLASS_NINJA_BOY
 Pic: TRAINER_PIC_NINJA_BOY
 Gender: Male
-Music: Suspicious
+Music: Twins
 Double Battle: No
 AI: Basic Trainer
 
@@ -9164,7 +9164,7 @@ Name: ETHAN
 Class: TRAINER_CLASS_NINJA_BOY
 Pic: TRAINER_PIC_NINJA_BOY
 Gender: Male
-Music: Suspicious
+Music: Twins
 Double Battle: No
 AI: Basic Trainer
 
@@ -9487,7 +9487,7 @@ Name: SKYLER
 Class: TRAINER_CLASS_SAILOR
 Pic: TRAINER_PIC_SAILOR_FRLG
 Gender: Male
-Music: Male
+Music: Serious
 Double Battle: No
 AI: Basic Trainer
 
@@ -9502,7 +9502,7 @@ Name: MIGUEL
 Class: TRAINER_CLASS_FISHERMAN
 Pic: TRAINER_PIC_FISHERMAN_FRLG
 Gender: Male
-Music: Hiker
+Music: Serious
 Double Battle: No
 AI: Basic Trainer
 
@@ -9621,7 +9621,7 @@ Name: LUC
 Class: TRAINER_CLASS_FISHERMAN
 Pic: TRAINER_PIC_FISHERMAN_FRLG
 Gender: Male
-Music: Hiker
+Music: Serious
 Double Battle: No
 AI: Basic Trainer
 
@@ -9645,7 +9645,7 @@ Name: TRENTON
 Class: TRAINER_CLASS_TUBER_M
 Pic: TRAINER_PIC_TUBER_M
 Gender: Male
-Music: Girl
+Music: Twins
 Double Battle: No
 AI: Basic Trainer
 
@@ -9673,7 +9673,7 @@ Name: WILLIAM
 Class: TRAINER_CLASS_ARTIST
 Pic: TRAINER_PIC_SINNOH_ARTIST
 Gender: Male
-Music: Male
+Music: Interviewer
 Double Battle: No
 AI: Basic Trainer
 
@@ -9689,7 +9689,7 @@ Name: WILLIAM
 Class: TRAINER_CLASS_ARTIST
 Pic: TRAINER_PIC_SINNOH_ARTIST
 Gender: Male
-Music: Male
+Music: Interviewer
 Double Battle: No
 AI: Basic Trainer
 
@@ -9705,7 +9705,7 @@ Name: WILLIAM
 Class: TRAINER_CLASS_ARTIST
 Pic: TRAINER_PIC_SINNOH_ARTIST
 Gender: Male
-Music: Male
+Music: Interviewer
 Double Battle: No
 AI: Basic Trainer
 
@@ -9737,7 +9737,7 @@ Name: MARIEL
 Class: TRAINER_CLASS_TUBER_F
 Pic: TRAINER_PIC_TUBER_F_FRLG
 Gender: Female
-Music: Girl
+Music: Twins
 Double Battle: No
 AI: Basic Trainer
 
@@ -9779,7 +9779,7 @@ Name: JESSICA
 Class: TRAINER_CLASS_SWIMMER_F
 Pic: TRAINER_PIC_SWIMMER_F_FRLG
 Gender: Female
-Music: Swimmer
+Music: Female
 Double Battle: No
 AI: Basic Trainer
 
@@ -9800,7 +9800,7 @@ Name: ERICA
 Class: TRAINER_CLASS_SWIMMER_F
 Pic: TRAINER_PIC_SWIMMER_F_FRLG
 Gender: Female
-Music: Swimmer
+Music: Female
 Double Battle: No
 AI: Basic Trainer
 
@@ -9830,7 +9830,7 @@ Name: KATELYN
 Class: TRAINER_CLASS_SWIMMER_F
 Pic: TRAINER_PIC_SWIMMER_F_FRLG
 Gender: Female
-Music: Swimmer
+Music: Female
 Double Battle: No
 AI: Basic Trainer
 
@@ -9860,7 +9860,7 @@ Name: CLAIRE
 Class: TRAINER_CLASS_SWIMMER_F
 Pic: TRAINER_PIC_SWIMMER_F_FRLG
 Gender: Female
-Music: Swimmer
+Music: Female
 Double Battle: No
 AI: Basic Trainer
 
@@ -9905,7 +9905,7 @@ Name: VANESSA
 Class: TRAINER_CLASS_SWIMMER_F
 Pic: TRAINER_PIC_SWIMMER_F_FRLG
 Gender: Female
-Music: Swimmer
+Music: Female
 Double Battle: No
 AI: Basic Trainer
 
@@ -9917,7 +9917,7 @@ Name: CORY
 Class: TRAINER_CLASS_FISHERMAN
 Pic: TRAINER_PIC_FISHERMAN_FRLG
 Gender: Male
-Music: Hiker
+Music: Serious
 Double Battle: No
 AI: Basic Trainer
 
@@ -9995,7 +9995,7 @@ Name: BRETT
 Class: TRAINER_CLASS_FISHERMAN
 Pic: TRAINER_PIC_FISHERMAN_FRLG
 Gender: Male
-Music: Hiker
+Music: Serious
 Double Battle: No
 AI: Basic Trainer
 
@@ -10013,7 +10013,7 @@ Name: ALEC
 Class: TRAINER_CLASS_FISHERMAN
 Pic: TRAINER_PIC_FISHERMAN_FRLG
 Gender: Male
-Music: Hiker
+Music: Serious
 Double Battle: No
 AI: Basic Trainer
 
@@ -10028,7 +10028,7 @@ Name: GEORGE
 Class: TRAINER_CLASS_FISHERMAN
 Pic: TRAINER_PIC_FISHERMAN_FRLG
 Gender: Male
-Music: Hiker
+Music: Serious
 Double Battle: No
 AI: Basic Trainer
 
@@ -10049,7 +10049,7 @@ Name: COLE
 Class: TRAINER_CLASS_FISHERMAN
 Pic: TRAINER_PIC_FISHERMAN_FRLG
 Gender: Male
-Music: Hiker
+Music: Serious
 Double Battle: No
 AI: Basic Trainer
 
@@ -10079,7 +10079,7 @@ Name: CONNER
 Class: TRAINER_CLASS_TUBER_M
 Pic: TRAINER_PIC_TUBER_M
 Gender: Male
-Music: Girl
+Music: Twins
 Double Battle: No
 AI: Basic Trainer
 
@@ -10103,7 +10103,7 @@ Name: LUTHER
 Class: TRAINER_CLASS_SAILOR
 Pic: TRAINER_PIC_SAILOR_FRLG
 Gender: Male
-Music: Male
+Music: Serious
 Double Battle: No
 AI: Basic Trainer
 
@@ -10121,7 +10121,7 @@ Name: THOMAS
 Class: TRAINER_CLASS_POLICEMAN
 Pic: TRAINER_PIC_SINNOH_POLICEMAN
 Gender: Male
-Music: Suspicious
+Music: Intense
 Double Battle: No
 AI: Basic Trainer
 
@@ -10204,7 +10204,7 @@ Name: HOLLY
 Class: TRAINER_CLASS_TUBER_F
 Pic: TRAINER_PIC_TUBER_F_FRLG
 Gender: Female
-Music: Girl
+Music: Twins
 Double Battle: No
 AI: Basic Trainer
 
@@ -10216,7 +10216,7 @@ Name: MARC
 Class: TRAINER_CLASS_SAILOR
 Pic: TRAINER_PIC_SAILOR_FRLG
 Gender: Male
-Music: Male
+Music: Serious
 Double Battle: No
 AI: Basic Trainer
 
@@ -10270,7 +10270,7 @@ Name: AUDREY
 Class: TRAINER_CLASS_BIRD_KEEPER
 Pic: TRAINER_PIC_SINNOH_BIRD_KEEPER
 Gender: Female
-Music: Cool
+Music: Swimmer
 Double Battle: No
 AI: Basic Trainer
 
@@ -10319,7 +10319,7 @@ Name: BRIANNA
 Class: TRAINER_CLASS_BIRD_KEEPER
 Pic: TRAINER_PIC_SINNOH_BIRD_KEEPER
 Gender: Female
-Music: Cool
+Music: Swimmer
 Double Battle: No
 AI: Basic Trainer
 
@@ -10337,7 +10337,7 @@ Name: BRIANNA
 Class: TRAINER_CLASS_BIRD_KEEPER
 Pic: TRAINER_PIC_SINNOH_BIRD_KEEPER
 Gender: Female
-Music: Cool
+Music: Swimmer
 Double Battle: No
 AI: Basic Trainer
 
@@ -10469,7 +10469,7 @@ Name: MIRANDA
 Class: TRAINER_CLASS_SWIMMER_F
 Pic: TRAINER_PIC_SWIMMER_F_FRLG
 Gender: Female
-Music: Swimmer
+Music: Female
 Double Battle: No
 AI: Basic Trainer
 
@@ -10585,7 +10585,7 @@ Name: AUBREE
 Class: TRAINER_CLASS_SWIMMER_F
 Pic: TRAINER_PIC_SWIMMER_F_FRLG
 Gender: Female
-Music: Swimmer
+Music: Female
 Double Battle: No
 AI: Basic Trainer
 
@@ -10600,7 +10600,7 @@ Name: PAIGE
 Class: TRAINER_CLASS_SWIMMER_F
 Pic: TRAINER_PIC_SWIMMER_F_FRLG
 Gender: Female
-Music: Swimmer
+Music: Female
 Double Battle: No
 AI: Basic Trainer
 
@@ -10637,7 +10637,7 @@ Name: CRYSTAL
 Class: TRAINER_CLASS_SWIMMER_F
 Pic: TRAINER_PIC_SWIMMER_F_FRLG
 Gender: Female
-Music: Swimmer
+Music: Female
 Double Battle: No
 AI: Basic Trainer
 
@@ -10669,7 +10669,7 @@ Name: CASSANDRA
 Class: TRAINER_CLASS_SWIMMER_F
 Pic: TRAINER_PIC_SWIMMER_F_FRLG
 Gender: Female
-Music: Swimmer
+Music: Female
 Double Battle: No
 AI: Basic Trainer
 
@@ -10684,7 +10684,7 @@ Name: GABRIELLE
 Class: TRAINER_CLASS_SWIMMER_F
 Pic: TRAINER_PIC_SWIMMER_F_FRLG
 Gender: Female
-Music: Swimmer
+Music: Female
 Double Battle: No
 AI: Basic Trainer
 
@@ -10803,7 +10803,7 @@ Name: ZACHARIAH
 Class: TRAINER_CLASS_SAILOR
 Pic: TRAINER_PIC_SAILOR_FRLG
 Gender: Male
-Music: Male
+Music: Serious
 Double Battle: No
 AI: Basic Trainer
 
@@ -10874,7 +10874,7 @@ Name: ARMANDO
 Class: TRAINER_CLASS_VETERAN
 Pic: TRAINER_PIC_EXPERT_M
 Gender: Male
-Music: Intense
+Music: Cool
 Double Battle: No
 AI: Basic Trainer
 
@@ -10947,7 +10947,7 @@ Name: HAYDEN
 Class: TRAINER_CLASS_DRAGON_TAMER
 Pic: TRAINER_PIC_SINNOH_DRAGON_TAMER
 Gender: Male
-Music: Intense
+Music: Cool
 Double Battle: No
 AI: Basic Trainer
 
@@ -11013,7 +11013,7 @@ Name: JOHN
 Class: TRAINER_CLASS_CYCLIST
 Pic: TRAINER_PIC_SINNOH_CYCLIST_M
 Gender: Male
-Music: Cool
+Music: Swimmer
 Double Battle: No
 AI: Basic Trainer
 
@@ -11029,7 +11029,7 @@ Name: JOHN
 Class: TRAINER_CLASS_CYCLIST
 Pic: TRAINER_PIC_SINNOH_CYCLIST_M
 Gender: Male
-Music: Cool
+Music: Swimmer
 Double Battle: No
 AI: Basic Trainer
 
@@ -11045,7 +11045,7 @@ Name: JOHN
 Class: TRAINER_CLASS_CYCLIST
 Pic: TRAINER_PIC_SINNOH_CYCLIST_M
 Gender: Male
-Music: Cool
+Music: Swimmer
 Double Battle: No
 AI: Basic Trainer
 
@@ -11064,7 +11064,7 @@ Name: KAYLA
 Class: TRAINER_CLASS_CYCLIST
 Pic: TRAINER_PIC_CYCLING_TRIATHLETE_F
 Gender: Female
-Music: Cool
+Music: Swimmer
 Double Battle: No
 AI: Basic Trainer
 
@@ -11077,7 +11077,7 @@ Name: AUDREY
 Class: TRAINER_CLASS_BIRD_KEEPER
 Pic: TRAINER_PIC_SINNOH_BIRD_KEEPER
 Gender: Female
-Music: Cool
+Music: Swimmer
 Double Battle: No
 AI: Basic Trainer
 
@@ -11182,7 +11182,7 @@ Name: LYDIA
 Class: TRAINER_CLASS_SWIMMER_F
 Pic: TRAINER_PIC_SWIMMER_F_FRLG
 Gender: Female
-Music: Swimmer
+Music: Female
 Double Battle: No
 AI: Basic Trainer
 
@@ -11232,7 +11232,7 @@ Name: STANLEY
 Class: TRAINER_CLASS_DRAGON_TAMER
 Pic: TRAINER_PIC_SINNOH_DRAGON_TAMER
 Gender: Male
-Music: Intense
+Music: Cool
 Double Battle: No
 AI: Basic Trainer
 
@@ -11442,7 +11442,7 @@ Name: KAYLA
 Class: TRAINER_CLASS_CYCLIST
 Pic: TRAINER_PIC_CYCLING_TRIATHLETE_F
 Gender: Female
-Music: Cool
+Music: Swimmer
 Double Battle: No
 AI: Basic Trainer
 
@@ -11455,7 +11455,7 @@ Name: KEEGAN
 Class: TRAINER_CLASS_DRAGON_TAMER
 Pic: TRAINER_PIC_SINNOH_DRAGON_TAMER
 Gender: Male
-Music: Intense
+Music: Cool
 Double Battle: No
 AI: Basic Trainer
 
@@ -11485,7 +11485,7 @@ Name: KAYLA
 Class: TRAINER_CLASS_CYCLIST
 Pic: TRAINER_PIC_CYCLING_TRIATHLETE_F
 Gender: Female
-Music: Cool
+Music: Swimmer
 Double Battle: No
 AI: Basic Trainer
 
@@ -11504,7 +11504,7 @@ Name: GEOFFREY
 Class: TRAINER_CLASS_DRAGON_TAMER
 Pic: TRAINER_PIC_SINNOH_DRAGON_TAMER
 Gender: Male
-Music: Intense
+Music: Cool
 Double Battle: No
 AI: Basic Trainer
 
@@ -11522,7 +11522,7 @@ Name: HAYDEN
 Class: TRAINER_CLASS_DRAGON_TAMER
 Pic: TRAINER_PIC_SINNOH_DRAGON_TAMER
 Gender: Male
-Music: Intense
+Music: Cool
 Double Battle: No
 AI: Basic Trainer
 
@@ -11540,7 +11540,7 @@ Name: PATRICK
 Class: TRAINER_CLASS_DRAGON_TAMER
 Pic: TRAINER_PIC_SINNOH_DRAGON_TAMER
 Gender: Male
-Music: Intense
+Music: Cool
 Double Battle: No
 AI: Basic Trainer
 
@@ -11554,7 +11554,7 @@ Name: PATRICK
 Class: TRAINER_CLASS_DRAGON_TAMER
 Pic: TRAINER_PIC_SINNOH_DRAGON_TAMER
 Gender: Male
-Music: Intense
+Music: Cool
 Double Battle: No
 AI: Basic Trainer
 
@@ -11617,7 +11617,7 @@ Name: ALEC
 Class: TRAINER_CLASS_FISHERMAN
 Pic: TRAINER_PIC_FISHERMAN_FRLG
 Gender: Male
-Music: Hiker
+Music: Serious
 Double Battle: No
 AI: Basic Trainer
 
@@ -11633,7 +11633,7 @@ Name: JOSEPH
 Class: TRAINER_CLASS_FISHERMAN
 Pic: TRAINER_PIC_FISHERMAN_FRLG
 Gender: Male
-Music: Hiker
+Music: Serious
 Double Battle: No
 AI: Basic Trainer
 
@@ -11646,7 +11646,7 @@ Name: JOSEPH
 Class: TRAINER_CLASS_FISHERMAN
 Pic: TRAINER_PIC_FISHERMAN_FRLG
 Gender: Male
-Music: Hiker
+Music: Serious
 Double Battle: No
 AI: Basic Trainer
 
@@ -11659,7 +11659,7 @@ Name: MIGUEL
 Class: TRAINER_CLASS_FISHERMAN
 Pic: TRAINER_PIC_FISHERMAN_FRLG
 Gender: Male
-Music: Hiker
+Music: Serious
 Double Battle: No
 AI: Basic Trainer
 
@@ -11869,7 +11869,7 @@ Name: CRAIG
 Class: TRAINER_CLASS_JOGGER
 Pic: TRAINER_PIC_RUNNING_TRIATHLETE_M
 Gender: Male
-Music: Male
+Music: Swimmer
 Double Battle: No
 AI: Basic Trainer
 
@@ -11885,7 +11885,7 @@ Name: CRAIG
 Class: TRAINER_CLASS_JOGGER
 Pic: TRAINER_PIC_RUNNING_TRIATHLETE_M
 Gender: Male
-Music: Male
+Music: Swimmer
 Double Battle: No
 AI: Basic Trainer
 
@@ -11948,7 +11948,7 @@ Name: JOANNA
 Class: TRAINER_CLASS_SWIMMER_F
 Pic: TRAINER_PIC_SWIMMER_F_FRLG
 Gender: Female
-Music: Swimmer
+Music: Female
 Double Battle: No
 AI: Basic Trainer
 
@@ -12082,7 +12082,7 @@ Name: SOPHIA
 Class: TRAINER_CLASS_SWIMMER_F
 Pic: TRAINER_PIC_SWIMMER_F_FRLG
 Gender: Female
-Music: Swimmer
+Music: Female
 Double Battle: No
 AI: Basic Trainer
 
@@ -12112,7 +12112,7 @@ Name: MALLORY
 Class: TRAINER_CLASS_SWIMMER_F
 Pic: TRAINER_PIC_SWIMMER_F_FRLG
 Gender: Female
-Music: Swimmer
+Music: Female
 Double Battle: No
 AI: Basic Trainer
 
@@ -12356,7 +12356,7 @@ Name: JAMES
 Class: TRAINER_CLASS_CYCLIST
 Pic: TRAINER_PIC_SINNOH_CYCLIST_M
 Gender: Male
-Music: Male
+Music: Swimmer
 Double Battle: No
 AI: Basic Trainer
 
@@ -12409,7 +12409,7 @@ Name: NICOLE
 Class: TRAINER_CLASS_CYCLIST
 Pic: TRAINER_PIC_CYCLING_TRIATHLETE_F
 Gender: Female
-Music: Female
+Music: Swimmer
 Double Battle: No
 AI: Basic Trainer
 
@@ -12540,7 +12540,7 @@ Name: GEOFFREY
 Class: TRAINER_CLASS_DRAGON_TAMER
 Pic: TRAINER_PIC_SINNOH_DRAGON_TAMER
 Gender: Male
-Music: Intense
+Music: Cool
 Double Battle: No
 AI: Basic Trainer
 
@@ -12573,7 +12573,7 @@ Name: ZACH
 Class: TRAINER_CLASS_NINJA_BOY
 Pic: TRAINER_PIC_NINJA_BOY
 Gender: Male
-Music: Suspicious
+Music: Twins
 Double Battle: No
 AI: Basic Trainer
 
@@ -12592,7 +12592,7 @@ Name: ZACH
 Class: TRAINER_CLASS_NINJA_BOY
 Pic: TRAINER_PIC_NINJA_BOY
 Gender: Male
-Music: Suspicious
+Music: Twins
 Double Battle: No
 AI: Basic Trainer
 
@@ -12611,7 +12611,7 @@ Name: ZACH
 Class: TRAINER_CLASS_NINJA_BOY
 Pic: TRAINER_PIC_NINJA_BOY
 Gender: Male
-Music: Suspicious
+Music: Twins
 Double Battle: No
 AI: Basic Trainer
 
@@ -12714,7 +12714,7 @@ Name: GENEVA
 Class: TRAINER_CLASS_BIRD_KEEPER
 Pic: TRAINER_PIC_SINNOH_BIRD_KEEPER
 Gender: Female
-Music: Cool
+Music: Swimmer
 Double Battle: No
 AI: Basic Trainer
 
@@ -12770,7 +12770,7 @@ Name: CARLOS
 Class: TRAINER_CLASS_PI
 Pic: TRAINER_PIC_GENTLEMAN_FRLG
 Gender: Male
-Music: Suspicious
+Music: Rich
 Double Battle: No
 AI: Basic Trainer
 
@@ -12786,7 +12786,7 @@ Name: CARLOS
 Class: TRAINER_CLASS_PI
 Pic: TRAINER_PIC_GENTLEMAN_FRLG
 Gender: Male
-Music: Suspicious
+Music: Rich
 Double Battle: No
 AI: Basic Trainer
 
@@ -12853,7 +12853,7 @@ Name: DANIELLE
 Class: TRAINER_CLASS_POKE_KID
 Pic: TRAINER_PIC_SINNOH_POKE_KID
 Gender: Female
-Music: Girl
+Music: Twins
 Double Battle: No
 AI: Basic Trainer
 
@@ -12866,7 +12866,7 @@ Name: DANIELLE
 Class: TRAINER_CLASS_POKE_KID
 Pic: TRAINER_PIC_SINNOH_POKE_KID
 Gender: Female
-Music: Girl
+Music: Twins
 Double Battle: No
 AI: Basic Trainer
 
@@ -12879,7 +12879,7 @@ Name: DANIELLE
 Class: TRAINER_CLASS_POKE_KID
 Pic: TRAINER_PIC_SINNOH_POKE_KID
 Gender: Female
-Music: Girl
+Music: Twins
 Double Battle: No
 AI: Basic Trainer
 
@@ -12892,7 +12892,7 @@ Name: DANNY
 Class: TRAINER_CLASS_POLICEMAN
 Pic: TRAINER_PIC_SINNOH_POLICEMAN
 Gender: Male
-Music: Suspicious
+Music: Intense
 Double Battle: No
 AI: Basic Trainer
 
@@ -12908,7 +12908,7 @@ Name: DANNY
 Class: TRAINER_CLASS_POLICEMAN
 Pic: TRAINER_PIC_SINNOH_POLICEMAN
 Gender: Male
-Music: Suspicious
+Music: Intense
 Double Battle: No
 AI: Basic Trainer
 
@@ -12924,7 +12924,7 @@ Name: DANNY
 Class: TRAINER_CLASS_POLICEMAN
 Pic: TRAINER_PIC_SINNOH_POLICEMAN
 Gender: Male
-Music: Suspicious
+Music: Intense
 Double Battle: No
 AI: Basic Trainer
 
@@ -13818,7 +13818,7 @@ Name: MARC
 Class: TRAINER_CLASS_SAILOR
 Pic: TRAINER_PIC_SAILOR_FRLG
 Gender: Male
-Music: Male
+Music: Serious
 Double Battle: No
 AI: Basic Trainer
 
@@ -13834,7 +13834,7 @@ Name: MARC
 Class: TRAINER_CLASS_SAILOR
 Pic: TRAINER_PIC_SAILOR_FRLG
 Gender: Male
-Music: Male
+Music: Serious
 Double Battle: No
 AI: Basic Trainer
 
@@ -13853,7 +13853,7 @@ Name: ZACHARIAH
 Class: TRAINER_CLASS_SAILOR
 Pic: TRAINER_PIC_SAILOR_FRLG
 Gender: Male
-Music: Male
+Music: Serious
 Double Battle: No
 AI: Basic Trainer
 
@@ -13923,7 +13923,7 @@ Name: ANDREA
 Class: TRAINER_CLASS_SKIER
 Pic: TRAINER_PIC_SINNOH_SKIER_F
 Gender: Female
-Music: Cool
+Music: Swimmer
 Double Battle: No
 AI: Basic Trainer
 
@@ -13936,7 +13936,7 @@ Name: ANDREA
 Class: TRAINER_CLASS_SKIER
 Pic: TRAINER_PIC_SINNOH_SKIER_F
 Gender: Female
-Music: Cool
+Music: Swimmer
 Double Battle: No
 AI: Basic Trainer
 
@@ -13949,7 +13949,7 @@ Name: BJORN
 Class: TRAINER_CLASS_SKIER
 Pic: TRAINER_PIC_SINNOH_SKIER_M
 Gender: Male
-Music: Cool
+Music: Swimmer
 Double Battle: No
 AI: Basic Trainer
 
@@ -13965,7 +13965,7 @@ Name: BJORN
 Class: TRAINER_CLASS_SKIER
 Pic: TRAINER_PIC_SINNOH_SKIER_M
 Gender: Male
-Music: Cool
+Music: Swimmer
 Double Battle: No
 AI: Basic Trainer
 
@@ -13984,7 +13984,7 @@ Name: EDWARD
 Class: TRAINER_CLASS_SKIER
 Pic: TRAINER_PIC_SINNOH_SKIER_M
 Gender: Male
-Music: Cool
+Music: Swimmer
 Double Battle: No
 AI: Basic Trainer
 
@@ -13997,7 +13997,7 @@ Name: EDWARD
 Class: TRAINER_CLASS_SKIER
 Pic: TRAINER_PIC_SINNOH_SKIER_M
 Gender: Male
-Music: Cool
+Music: Swimmer
 Double Battle: No
 AI: Basic Trainer
 
@@ -14010,7 +14010,7 @@ Name: MADISON
 Class: TRAINER_CLASS_SKIER
 Pic: TRAINER_PIC_SINNOH_SKIER_F
 Gender: Female
-Music: Cool
+Music: Swimmer
 Double Battle: No
 AI: Basic Trainer
 
@@ -14023,7 +14023,7 @@ Name: MADISON
 Class: TRAINER_CLASS_SKIER
 Pic: TRAINER_PIC_SINNOH_SKIER_F
 Gender: Female
-Music: Cool
+Music: Swimmer
 Double Battle: No
 AI: Basic Trainer
 
@@ -14064,7 +14064,7 @@ Name: CRYSTAL
 Class: TRAINER_CLASS_SWIMMER_F
 Pic: TRAINER_PIC_SWIMMER_F_FRLG
 Gender: Female
-Music: Swimmer
+Music: Female
 Double Battle: No
 AI: Basic Trainer
 
@@ -14118,7 +14118,7 @@ Name: JOANNA
 Class: TRAINER_CLASS_SWIMMER_F
 Pic: TRAINER_PIC_SWIMMER_F_FRLG
 Gender: Female
-Music: Swimmer
+Music: Female
 Double Battle: No
 AI: Basic Trainer
 
@@ -14137,7 +14137,7 @@ Name: MIRANDA
 Class: TRAINER_CLASS_SWIMMER_F
 Pic: TRAINER_PIC_SWIMMER_F_FRLG
 Gender: Female
-Music: Swimmer
+Music: Female
 Double Battle: No
 AI: Basic Trainer
 
@@ -14172,7 +14172,7 @@ Name: CHELSEA
 Class: TRAINER_CLASS_TUBER_F
 Pic: TRAINER_PIC_TUBER_F_FRLG
 Gender: Female
-Music: Girl
+Music: Twins
 Double Battle: No
 AI: Basic Trainer
 
@@ -14185,7 +14185,7 @@ Name: CHELSEA
 Class: TRAINER_CLASS_TUBER_F
 Pic: TRAINER_PIC_TUBER_F_FRLG
 Gender: Female
-Music: Girl
+Music: Twins
 Double Battle: No
 AI: Basic Trainer
 
@@ -14198,7 +14198,7 @@ Name: JARED
 Class: TRAINER_CLASS_TUBER_M
 Pic: TRAINER_PIC_TUBER_M
 Gender: Male
-Music: Male
+Music: Twins
 Double Battle: No
 AI: Basic Trainer
 
@@ -14217,7 +14217,7 @@ Name: JARED
 Class: TRAINER_CLASS_TUBER_M
 Pic: TRAINER_PIC_TUBER_M
 Gender: Male
-Music: Male
+Music: Twins
 Double Battle: No
 AI: Basic Trainer
 
@@ -14268,7 +14268,7 @@ Name: ARMANDO
 Class: TRAINER_CLASS_VETERAN
 Pic: TRAINER_PIC_EXPERT_M
 Gender: Male
-Music: Intense
+Music: Cool
 Double Battle: No
 AI: Basic Trainer
 
@@ -14302,7 +14302,7 @@ Name: BRIAN
 Class: TRAINER_CLASS_VETERAN
 Pic: TRAINER_PIC_EXPERT_M
 Gender: Male
-Music: Intense
+Music: Cool
 Double Battle: No
 AI: Basic Trainer
 
@@ -14336,7 +14336,7 @@ Name: BRIAN
 Class: TRAINER_CLASS_VETERAN
 Pic: TRAINER_PIC_EXPERT_M
 Gender: Male
-Music: Intense
+Music: Cool
 Double Battle: No
 AI: Basic Trainer
 
@@ -15624,7 +15624,7 @@ Name: BELINDA
 Class: TRAINER_CLASS_MAID
 Pic: TRAINER_PIC_SINNOH_WAITRESS
 Gender: Female
-Music: Female
+Music: Interviewer
 Double Battle: No
 AI: Basic Trainer
 
@@ -15661,7 +15661,7 @@ Name: SOPHIE
 Class: TRAINER_CLASS_MAID
 Pic: TRAINER_PIC_SINNOH_WAITRESS
 Gender: Female
-Music: Female
+Music: Interviewer
 Double Battle: No
 AI: Basic Trainer
 
@@ -15677,7 +15677,7 @@ Name: EMILY
 Class: TRAINER_CLASS_MAID
 Pic: TRAINER_PIC_SINNOH_WAITRESS
 Gender: Female
-Music: Female
+Music: Interviewer
 Double Battle: No
 AI: Basic Trainer
 
@@ -15693,7 +15693,7 @@ Name: ELENA
 Class: TRAINER_CLASS_MAID
 Pic: TRAINER_PIC_SINNOH_WAITRESS
 Gender: Female
-Music: Female
+Music: Interviewer
 Double Battle: No
 AI: Basic Trainer
 
@@ -15709,7 +15709,7 @@ Name: CLARE
 Class: TRAINER_CLASS_MAID
 Pic: TRAINER_PIC_SINNOH_WAITRESS
 Gender: Female
-Music: Female
+Music: Interviewer
 Double Battle: No
 AI: Basic Trainer
 
@@ -15866,7 +15866,7 @@ Name: KENDRICK
 Class: TRAINER_CLASS_PI
 Pic: TRAINER_PIC_GENTLEMAN_FRLG
 Gender: Male
-Music: Suspicious
+Music: Rich
 Double Battle: No
 AI: Basic Trainer
 
@@ -15924,7 +15924,7 @@ Name: EMANUEL
 Class: TRAINER_CLASS_VETERAN
 Pic: TRAINER_PIC_EXPERT_M
 Gender: Male
-Music: Intense
+Music: Cool
 Double Battle: No
 AI: Basic Trainer
 
@@ -15947,7 +15947,7 @@ Name: MEREDITH
 Class: TRAINER_CLASS_POKEFAN
 Pic: TRAINER_PIC_SINNOH_POKEFAN_F
 Gender: Female
-Music: Twins
+Music: Interviewer
 Double Battle: No
 AI: Basic Trainer
 
@@ -15962,7 +15962,7 @@ Name: ISMAEL
 Class: TRAINER_CLASS_ARTIST
 Pic: TRAINER_PIC_SINNOH_ARTIST
 Gender: Male
-Music: Male
+Music: Interviewer
 Double Battle: No
 AI: Basic Trainer
 

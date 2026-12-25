@@ -88,6 +88,20 @@ LakeVerity_Text_Barry:
 	.string "First one to the professor’s lab in\n"
 	.string "Sandgem Town rules!$"
 
+Sinnoh_EventScript_PlayCounterpartMusic::
+	checkplayergender
+	call_if_eq VAR_RESULT, MALE, Sinnoh_EventScript_PlayDawnMusic
+	call_if_eq VAR_RESULT, FEMALE, Sinnoh_EventScript_PlayLucasMusic
+	return
+
+Sinnoh_EventScript_PlayDawnMusic:
+	playbgm MUS_DP_DAWN, FALSE
+	return
+
+Sinnoh_EventScript_PlayLucasMusic:
+	playbgm MUS_DP_LUCAS, FALSE
+	return
+
 Sinnoh_EventScript_BufferCounterpartName::
 	checkplayergender
 	goto_if_eq VAR_RESULT, MALE, Sinnoh_EventScript_BufferDawn

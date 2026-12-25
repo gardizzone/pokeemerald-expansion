@@ -356,12 +356,13 @@ gSongTable::
 	song dummy_song_header, MUSIC_PLAYER_BGM, 0
 	song dummy_song_header, MUSIC_PLAYER_BGM, 0
 	song dummy_song_header, MUSIC_PLAYER_BGM, 0
+@ The slots of the Emerald tracks that also exist in Diamond, Pearl and Platinum play the Sinnoh version.
 	song mus_littleroot_test, MUSIC_PLAYER_BGM, 0
 	song mus_gsc_route38, MUSIC_PLAYER_BGM, 0
-	song mus_caught, MUSIC_PLAYER_BGM, 0
-	song mus_victory_wild, MUSIC_PLAYER_BGM, 0
-	song mus_victory_gym_leader, MUSIC_PLAYER_BGM, 0
-	song mus_victory_league, MUSIC_PLAYER_BGM, 0
+	song mus_dp_victory_wild, MUSIC_PLAYER_BGM, 0
+	song mus_dp_victory_wild, MUSIC_PLAYER_BGM, 0
+	song mus_dp_victory_gym_leader, MUSIC_PLAYER_BGM, 0
+	song mus_dp_victory_champion, MUSIC_PLAYER_BGM, 0
 	song mus_c_comm_center, MUSIC_PLAYER_BGM, 0
 	song mus_gsc_pewter, MUSIC_PLAYER_BGM, 0
 	song mus_c_vs_legend_beast, MUSIC_PLAYER_BGM, 0
@@ -370,30 +371,30 @@ gSongTable::
 	song mus_route120, MUSIC_PLAYER_BGM, 0
 	song mus_petalburg, MUSIC_PLAYER_BGM, 0
 	song mus_oldale, MUSIC_PLAYER_BGM, 0
-	song mus_gym, MUSIC_PLAYER_BGM, 0
-	song mus_surf, MUSIC_PLAYER_BGM, 0
+	song mus_dp_gym, MUSIC_PLAYER_BGM, 0
+	song mus_dp_surf, MUSIC_PLAYER_BGM, 0
 	song mus_petalburg_woods, MUSIC_PLAYER_BGM, 0
-	song mus_level_up, MUSIC_PLAYER_SE2, 2
-	song mus_heal, MUSIC_PLAYER_SE2, 2
-	song mus_obtain_badge, MUSIC_PLAYER_SE2, 2
-	song mus_obtain_item, MUSIC_PLAYER_SE2, 2
-	song mus_evolved, MUSIC_PLAYER_SE2, 2
-	song mus_obtain_tmhm, MUSIC_PLAYER_SE2, 2
+	song mus_dp_level_up, MUSIC_PLAYER_SE2, 2
+	song mus_dp_heal, MUSIC_PLAYER_SE2, 2
+	song mus_dp_obtain_badge, MUSIC_PLAYER_SE2, 2
+	song mus_dp_obtain_item, MUSIC_PLAYER_SE2, 2
+	song mus_dp_evolved, MUSIC_PLAYER_SE2, 2
+	song mus_dp_obtain_tmhm, MUSIC_PLAYER_SE2, 2
 	song mus_lilycove_museum, MUSIC_PLAYER_BGM, 0
 	song mus_route122, MUSIC_PLAYER_BGM, 0
 	song mus_oceanic_museum, MUSIC_PLAYER_BGM, 0
 	song mus_evolution_intro, MUSIC_PLAYER_SE2, 2
-	song mus_evolution, MUSIC_PLAYER_BGM, 0
-	song mus_move_deleted, MUSIC_PLAYER_SE2, 2
-	song mus_encounter_girl, MUSIC_PLAYER_BGM, 0
-	song mus_encounter_male, MUSIC_PLAYER_BGM, 0
+	song mus_dp_evolution, MUSIC_PLAYER_BGM, 0
+	song mus_dp_move_deleted, MUSIC_PLAYER_SE2, 2
+	song mus_dp_encounter_girl, MUSIC_PLAYER_BGM, 0
+	song mus_dp_encounter_boy, MUSIC_PLAYER_BGM, 0
 	song mus_abandoned_ship, MUSIC_PLAYER_BGM, 0
 	song mus_fortree, MUSIC_PLAYER_BGM, 0
 	song mus_birch_lab, MUSIC_PLAYER_BGM, 0
 	song mus_b_tower_rs, MUSIC_PLAYER_BGM, 0
-	song mus_encounter_swimmer, MUSIC_PLAYER_BGM, 0
+	song mus_dp_encounter_cyclist, MUSIC_PLAYER_BGM, 0
 	song mus_cave_of_origin, MUSIC_PLAYER_BGM, 0
-	song mus_obtain_berry, MUSIC_PLAYER_SE2, 2
+	song mus_dp_obtain_berry, MUSIC_PLAYER_SE2, 2
 	song mus_awaken_legend, MUSIC_PLAYER_SE2, 2
 	song mus_slots_jackpot, MUSIC_PLAYER_SE2, 2
 	song mus_slots_win, MUSIC_PLAYER_SE2, 2
@@ -403,70 +404,70 @@ gSongTable::
 	song mus_link_contest_p2, MUSIC_PLAYER_BGM, 0
 	song mus_link_contest_p3, MUSIC_PLAYER_BGM, 0
 	song mus_link_contest_p4, MUSIC_PLAYER_BGM, 0
-	song mus_encounter_rich, MUSIC_PLAYER_BGM, 0
+	song mus_dp_encounter_rich, MUSIC_PLAYER_BGM, 0
 	song mus_verdanturf, MUSIC_PLAYER_BGM, 0
 	song mus_rustboro, MUSIC_PLAYER_BGM, 0
-	song mus_poke_center, MUSIC_PLAYER_BGM, 0
+	song mus_dp_poke_center_day, MUSIC_PLAYER_BGM, 0
 	song mus_route104, MUSIC_PLAYER_BGM, 0
 	song mus_route119, MUSIC_PLAYER_BGM, 0
-	song mus_cycling, MUSIC_PLAYER_BGM, 0
-	song mus_poke_mart, MUSIC_PLAYER_BGM, 0
+	song mus_dp_cycling, MUSIC_PLAYER_BGM, 0
+	song mus_dp_poke_mart, MUSIC_PLAYER_BGM, 0
 	song mus_littleroot, MUSIC_PLAYER_BGM, 0
 	song mus_mt_chimney, MUSIC_PLAYER_BGM, 0
-	song mus_encounter_female, MUSIC_PLAYER_BGM, 0
+	song mus_dp_encounter_lady, MUSIC_PLAYER_BGM, 0
 	song mus_lilycove, MUSIC_PLAYER_BGM, 0
 	song mus_route111, MUSIC_PLAYER_BGM, 0
 	song mus_help, MUSIC_PLAYER_BGM, 0
 	song mus_underwater, MUSIC_PLAYER_BGM, 0
-	song mus_victory_trainer, MUSIC_PLAYER_BGM, 0
+	song mus_dp_victory_trainer, MUSIC_PLAYER_BGM, 0
 	song mus_title, MUSIC_PLAYER_BGM, 0
 	song mus_intro, MUSIC_PLAYER_BGM, 0
-	song mus_encounter_may, MUSIC_PLAYER_BGM, 0
-	song mus_encounter_intense, MUSIC_PLAYER_BGM, 0
-	song mus_encounter_cool, MUSIC_PLAYER_BGM, 0
+	song mus_dp_dawn, MUSIC_PLAYER_BGM, 0
+	song mus_dp_encounter_intense, MUSIC_PLAYER_BGM, 0
+	song mus_dp_encounter_ace_trainer, MUSIC_PLAYER_BGM, 0
 	song mus_route113, MUSIC_PLAYER_BGM, 0
-	song mus_encounter_aqua, MUSIC_PLAYER_BGM, 0
-	song mus_follow_me, MUSIC_PLAYER_BGM, 0
-	song mus_encounter_brendan, MUSIC_PLAYER_BGM, 0
+	song mus_dp_encounter_galactic, MUSIC_PLAYER_BGM, 0
+	song mus_dp_follow_me, MUSIC_PLAYER_BGM, 0
+	song mus_dp_lucas, MUSIC_PLAYER_BGM, 0
 	song mus_ever_grande, MUSIC_PLAYER_BGM, 0
-	song mus_encounter_suspicious, MUSIC_PLAYER_BGM, 0
-	song mus_victory_aqua_magma, MUSIC_PLAYER_BGM, 0
+	song mus_dp_encounter_suspicious, MUSIC_PLAYER_BGM, 0
+	song mus_dp_victory_galactic, MUSIC_PLAYER_BGM, 0
 	song mus_cable_car, MUSIC_PLAYER_BGM, 0
-	song mus_game_corner, MUSIC_PLAYER_BGM, 0
+	song mus_dp_game_corner, MUSIC_PLAYER_BGM, 0
 	song mus_dewford, MUSIC_PLAYER_BGM, 0
 	song mus_safari_zone, MUSIC_PLAYER_BGM, 0
-	song mus_victory_road, MUSIC_PLAYER_BGM, 0
+	song mus_dp_victory_road, MUSIC_PLAYER_BGM, 0
 	song mus_aqua_magma_hideout, MUSIC_PLAYER_BGM, 0
 	song mus_sailing, MUSIC_PLAYER_BGM, 0
 	song mus_mt_pyre, MUSIC_PLAYER_BGM, 0
 	song mus_slateport, MUSIC_PLAYER_BGM, 0
 	song mus_mt_pyre_exterior, MUSIC_PLAYER_BGM, 0
 	song mus_school, MUSIC_PLAYER_BGM, 0
-	song mus_hall_of_fame, MUSIC_PLAYER_BGM, 0
+	song mus_dp_hall_of_fame, MUSIC_PLAYER_BGM, 0
 	song mus_fallarbor, MUSIC_PLAYER_BGM, 0
 	song mus_sealed_chamber, MUSIC_PLAYER_BGM, 0
 	song mus_contest_winner, MUSIC_PLAYER_BGM, 0
 	song mus_contest, MUSIC_PLAYER_BGM, 0
-	song mus_encounter_magma, MUSIC_PLAYER_BGM, 0
+	song mus_dp_encounter_galactic, MUSIC_PLAYER_BGM, 0
 	song mus_intro_battle, MUSIC_PLAYER_BGM, 0
 	song mus_abnormal_weather, MUSIC_PLAYER_BGM, 0
 	song mus_weather_groudon, MUSIC_PLAYER_BGM, 0
 	song mus_sootopolis, MUSIC_PLAYER_BGM, 0
 	song mus_contest_results, MUSIC_PLAYER_BGM, 0
-	song mus_hall_of_fame_room, MUSIC_PLAYER_BGM, 0
+	song mus_dp_hall_of_fame_room, MUSIC_PLAYER_BGM, 0
 	song mus_trick_house, MUSIC_PLAYER_BGM, 0
-	song mus_encounter_twins, MUSIC_PLAYER_BGM, 0
-	song mus_encounter_elite_four, MUSIC_PLAYER_BGM, 0
-	song mus_encounter_hiker, MUSIC_PLAYER_BGM, 0
-	song mus_contest_lobby, MUSIC_PLAYER_BGM, 0
-	song mus_encounter_interviewer, MUSIC_PLAYER_BGM, 0
-	song mus_encounter_champion, MUSIC_PLAYER_BGM, 0
-	song mus_credits, MUSIC_PLAYER_BGM, 0
+	song mus_dp_encounter_twins, MUSIC_PLAYER_BGM, 0
+	song mus_dp_encounter_elite_four, MUSIC_PLAYER_BGM, 0
+	song mus_dp_encounter_hiker, MUSIC_PLAYER_BGM, 0
+	song mus_dp_contest_lobby, MUSIC_PLAYER_BGM, 0
+	song mus_dp_encounter_artist, MUSIC_PLAYER_BGM, 0
+	song mus_dp_encounter_champion, MUSIC_PLAYER_BGM, 0
+	song mus_dp_credits, MUSIC_PLAYER_BGM, 0
 	song mus_end, MUSIC_PLAYER_BGM, 0
 	song mus_b_frontier, MUSIC_PLAYER_BGM, 0
 	song mus_b_arena, MUSIC_PLAYER_BGM, 0
-	song mus_obtain_b_points, MUSIC_PLAYER_SE2, 2
-	song mus_register_match_call, MUSIC_PLAYER_SE2, 2
+	song mus_pl_obtain_b_points, MUSIC_PLAYER_SE2, 2
+	song mus_dp_poketch, MUSIC_PLAYER_SE2, 2
 	song mus_b_pyramid, MUSIC_PLAYER_BGM, 0
 	song mus_b_pyramid_top, MUSIC_PLAYER_BGM, 0
 	song mus_b_palace, MUSIC_PLAYER_BGM, 0
@@ -477,19 +478,19 @@ gSongTable::
 	song mus_b_pike, MUSIC_PLAYER_BGM, 0
 	song mus_b_factory, MUSIC_PLAYER_BGM, 0
 	song mus_vs_rayquaza, MUSIC_PLAYER_BGM, 0
-	song mus_vs_frontier_brain, MUSIC_PLAYER_BGM, 0
+	song mus_pl_vs_frontier_brain, MUSIC_PLAYER_BGM, 0
 	song mus_vs_mew, MUSIC_PLAYER_BGM, 0
 	song mus_b_dome_lobby, MUSIC_PLAYER_BGM, 0
-	song mus_vs_wild, MUSIC_PLAYER_BGM, 0
-	song mus_vs_aqua_magma, MUSIC_PLAYER_BGM, 0
-	song mus_vs_trainer, MUSIC_PLAYER_BGM, 0
-	song mus_vs_gym_leader, MUSIC_PLAYER_BGM, 0
-	song mus_vs_champion, MUSIC_PLAYER_BGM, 0
-	song mus_vs_regi, MUSIC_PLAYER_BGM, 0
+	song mus_dp_vs_wild, MUSIC_PLAYER_BGM, 0
+	song mus_dp_vs_galactic, MUSIC_PLAYER_BGM, 0
+	song mus_dp_vs_trainer, MUSIC_PLAYER_BGM, 0
+	song mus_dp_vs_gym_leader, MUSIC_PLAYER_BGM, 0
+	song mus_dp_vs_champion, MUSIC_PLAYER_BGM, 0
+	song mus_pl_vs_regi, MUSIC_PLAYER_BGM, 0
 	song mus_vs_kyogre_groudon, MUSIC_PLAYER_BGM, 0
-	song mus_vs_rival, MUSIC_PLAYER_BGM, 0
-	song mus_vs_elite_four, MUSIC_PLAYER_BGM, 0
-	song mus_vs_aqua_magma_leader, MUSIC_PLAYER_BGM, 0
+	song mus_dp_vs_rival, MUSIC_PLAYER_BGM, 0
+	song mus_dp_vs_elite_four, MUSIC_PLAYER_BGM, 0
+	song mus_dp_vs_galactic_boss, MUSIC_PLAYER_BGM, 0
 	song mus_rg_follow_me, MUSIC_PLAYER_BGM, 0
 	song mus_rg_game_corner, MUSIC_PLAYER_BGM, 0
 	song mus_rg_rocket_hideout, MUSIC_PLAYER_BGM, 0
@@ -535,8 +536,8 @@ gSongTable::
 	song mus_rg_pewter, MUSIC_PLAYER_BGM, 0
 	song mus_rg_encounter_rival, MUSIC_PLAYER_BGM, 0
 	song mus_rg_rival_exit, MUSIC_PLAYER_BGM, 0
-	song mus_rg_dex_rating, MUSIC_PLAYER_SE2, 2
-	song mus_rg_obtain_key_item, MUSIC_PLAYER_SE2, 2
+	song mus_dp_dex_rating, MUSIC_PLAYER_SE2, 2
+	song mus_dp_obtain_key_item, MUSIC_PLAYER_SE2, 2
 	song mus_rg_caught_intro, MUSIC_PLAYER_SE2, 2
 	song mus_rg_photo, MUSIC_PLAYER_SE2, 2
 	song mus_rg_game_freak, MUSIC_PLAYER_BGM, 0
@@ -616,53 +617,177 @@ gSongTable::
 	song ph_nurse_blend, MUSIC_PLAYER_SE2, 2
 	song ph_nurse_held, MUSIC_PLAYER_SE2, 2
 	song ph_nurse_solo, MUSIC_PLAYER_SE2, 2
-	song mus_dpp_twinleaf, MUSIC_PLAYER_BGM, 0
-	song mus_dpp_lake, MUSIC_PLAYER_BGM, 0
-	song mus_dpp_route201, MUSIC_PLAYER_BGM, 0
-	song mus_dpp_jubilife, MUSIC_PLAYER_BGM, 0
-	song mus_dpp_lab, MUSIC_PLAYER_BGM, 0
-	song mus_dpp_pokecenter, MUSIC_PLAYER_BGM, 0
-	song mus_dpp_route203, MUSIC_PLAYER_BGM, 0
-	song mus_dpp_oreburgh, MUSIC_PLAYER_BGM, 0
-	song mus_dpp_floaroma, MUSIC_PLAYER_BGM, 0
-	song mus_dpp_route205, MUSIC_PLAYER_BGM, 0
-	song mus_dpp_eterna_forest, MUSIC_PLAYER_BGM, 0
-	song mus_dpp_eterna, MUSIC_PLAYER_BGM, 0
-	song mus_dpp_old_chateau, MUSIC_PLAYER_BGM, 0
-	song mus_dpp_mt_coronet, MUSIC_PLAYER_BGM, 0
-	song mus_dpp_hearthome, MUSIC_PLAYER_BGM, 0
-	song mus_dpp_veilstone, MUSIC_PLAYER_BGM, 0
-	song mus_dpp_galactic_hq, MUSIC_PLAYER_BGM, 0
-	song mus_dpp_canalave, MUSIC_PLAYER_BGM, 0
-	song mus_dpp_snowpoint, MUSIC_PLAYER_BGM, 0
-	song mus_dpp_sunyshore, MUSIC_PLAYER_BGM, 0
-	song mus_dpp_route216, MUSIC_PLAYER_BGM, 0
-	song mus_dpp_route210, MUSIC_PLAYER_BGM, 0
-	song mus_dpp_route213, MUSIC_PLAYER_BGM, 0
-	song mus_dpp_victory_road, MUSIC_PLAYER_BGM, 0
-	song mus_dpp_league_outside, MUSIC_PLAYER_BGM, 0
-	song mus_dpp_league_inside, MUSIC_PLAYER_BGM, 0
-	song mus_dpp_battle_hall, MUSIC_PLAYER_BGM, 0
-	song mus_dpp_cycling, MUSIC_PLAYER_BGM, 0
-	song mus_dpp_credits, MUSIC_PLAYER_BGM, 0
-	song mus_dpp_vs_wild, MUSIC_PLAYER_BGM, 0
-	song mus_dpp_victory_wild, MUSIC_PLAYER_BGM, 0
-	song mus_dpp_vs_galactic, MUSIC_PLAYER_BGM, 0
-	song mus_dpp_victory_galactic, MUSIC_PLAYER_BGM, 0
-	song mus_dpp_encounter_galactic, MUSIC_PLAYER_BGM, 0
-	song mus_dpp_vs_cyrus, MUSIC_PLAYER_BGM, 0
-	song mus_dpp_vs_dialga_palkia, MUSIC_PLAYER_BGM, 0
-	song mus_dpp_vs_cynthia, MUSIC_PLAYER_BGM, 0
-	song mus_dpp_sandgem, MUSIC_PLAYER_BGM, 0
-	song mus_dpp_pastoria, MUSIC_PLAYER_BGM, 0
-	song mus_dpp_route206, MUSIC_PLAYER_BGM, 0
-	song mus_dpp_route209, MUSIC_PLAYER_BGM, 0
-	song mus_dpp_route225, MUSIC_PLAYER_BGM, 0
-	song mus_dpp_route228, MUSIC_PLAYER_BGM, 0
-	song mus_dpp_intro, MUSIC_PLAYER_BGM, 0
-	song mus_dpp_tv, MUSIC_PLAYER_BGM, 0
-	song mus_dpp_opening, MUSIC_PLAYER_BGM, 0
-	song mus_dpp_title, MUSIC_PLAYER_BGM, 0
+	song mus_dp_twinleaf_day, MUSIC_PLAYER_BGM, 0
+	song mus_dp_lake, MUSIC_PLAYER_BGM, 0
+	song mus_dp_route201_day, MUSIC_PLAYER_BGM, 0
+	song mus_dp_jubilife_day, MUSIC_PLAYER_BGM, 0
+	song mus_dp_rowan_lab, MUSIC_PLAYER_BGM, 0
+	song mus_dp_poke_center_day, MUSIC_PLAYER_BGM, 0
+	song mus_dp_route203_day, MUSIC_PLAYER_BGM, 0
+	song mus_dp_oreburgh_day, MUSIC_PLAYER_BGM, 0
+	song mus_dp_floaroma_day, MUSIC_PLAYER_BGM, 0
+	song mus_dp_route205_day, MUSIC_PLAYER_BGM, 0
+	song mus_dp_eterna_forest, MUSIC_PLAYER_BGM, 0
+	song mus_dp_eterna_day, MUSIC_PLAYER_BGM, 0
+	song mus_dp_old_chateau, MUSIC_PLAYER_BGM, 0
+	song mus_dp_mt_coronet, MUSIC_PLAYER_BGM, 0
+	song mus_dp_hearthome_day, MUSIC_PLAYER_BGM, 0
+	song mus_dp_veilstone_day, MUSIC_PLAYER_BGM, 0
+	song mus_dp_galactic_hq, MUSIC_PLAYER_BGM, 0
+	song mus_dp_canalave_day, MUSIC_PLAYER_BGM, 0
+	song mus_dp_snowpoint_day, MUSIC_PLAYER_BGM, 0
+	song mus_dp_sunyshore_day, MUSIC_PLAYER_BGM, 0
+	song mus_dp_route216_day, MUSIC_PLAYER_BGM, 0
+	song mus_dp_route210_day, MUSIC_PLAYER_BGM, 0
+	song mus_dp_valor_lakefront_day, MUSIC_PLAYER_BGM, 0
+	song mus_dp_victory_road, MUSIC_PLAYER_BGM, 0
+	song mus_dp_pokemon_league_day, MUSIC_PLAYER_BGM, 0
+	song mus_dp_inside_pokemon_league, MUSIC_PLAYER_BGM, 0
+	song mus_pl_b_hall, MUSIC_PLAYER_BGM, 0
+	song mus_dp_cycling, MUSIC_PLAYER_BGM, 0
+	song mus_dp_credits, MUSIC_PLAYER_BGM, 0
+	song mus_dp_vs_wild, MUSIC_PLAYER_BGM, 0
+	song mus_dp_victory_wild, MUSIC_PLAYER_BGM, 0
+	song mus_dp_vs_galactic, MUSIC_PLAYER_BGM, 0
+	song mus_dp_victory_galactic, MUSIC_PLAYER_BGM, 0
+	song mus_dp_encounter_galactic, MUSIC_PLAYER_BGM, 0
+	song mus_dp_vs_galactic_boss, MUSIC_PLAYER_BGM, 0
+	song mus_dp_vs_dialga_palkia, MUSIC_PLAYER_BGM, 0
+	song mus_dp_vs_champion, MUSIC_PLAYER_BGM, 0
+	song mus_dp_sandgem_day, MUSIC_PLAYER_BGM, 0
+	song mus_dp_solaceon_day, MUSIC_PLAYER_BGM, 0
+	song mus_dp_route206_day, MUSIC_PLAYER_BGM, 0
+	song mus_dp_route209_day, MUSIC_PLAYER_BGM, 0
+	song mus_dp_route225_day, MUSIC_PLAYER_BGM, 0
+	song mus_dp_route228_day, MUSIC_PLAYER_BGM, 0
+	song mus_dp_rowan, MUSIC_PLAYER_BGM, 0
+	song mus_pl_tv_broadcast, MUSIC_PLAYER_BGM, 0
+	song mus_pl_intro, MUSIC_PLAYER_BGM, 0
+	song mus_pl_title, MUSIC_PLAYER_BGM, 0
+	song mus_dp_fight_area_day, MUSIC_PLAYER_BGM, 0
+	song mus_dp_tv_broadcast, MUSIC_PLAYER_BGM, 0
+	song mus_dp_twinleaf_night, MUSIC_PLAYER_BGM, 0
+	song mus_dp_sandgem_night, MUSIC_PLAYER_BGM, 0
+	song mus_dp_floaroma_night, MUSIC_PLAYER_BGM, 0
+	song mus_dp_solaceon_night, MUSIC_PLAYER_BGM, 0
+	song mus_dp_route225_night, MUSIC_PLAYER_BGM, 0
+	song mus_dp_valor_lakefront_night, MUSIC_PLAYER_BGM, 0
+	song mus_dp_jubilife_night, MUSIC_PLAYER_BGM, 0
+	song mus_dp_canalave_night, MUSIC_PLAYER_BGM, 0
+	song mus_dp_oreburgh_night, MUSIC_PLAYER_BGM, 0
+	song mus_dp_eterna_night, MUSIC_PLAYER_BGM, 0
+	song mus_dp_hearthome_night, MUSIC_PLAYER_BGM, 0
+	song mus_dp_veilstone_night, MUSIC_PLAYER_BGM, 0
+	song mus_dp_sunyshore_night, MUSIC_PLAYER_BGM, 0
+	song mus_dp_snowpoint_night, MUSIC_PLAYER_BGM, 0
+	song mus_dp_pokemon_league_night, MUSIC_PLAYER_BGM, 0
+	song mus_dp_fight_area_night, MUSIC_PLAYER_BGM, 0
+	song mus_dp_route201_night, MUSIC_PLAYER_BGM, 0
+	song mus_dp_route203_night, MUSIC_PLAYER_BGM, 0
+	song mus_dp_route205_night, MUSIC_PLAYER_BGM, 0
+	song mus_dp_route206_night, MUSIC_PLAYER_BGM, 0
+	song mus_dp_route209_night, MUSIC_PLAYER_BGM, 0
+	song mus_dp_route210_night, MUSIC_PLAYER_BGM, 0
+	song mus_dp_route216_night, MUSIC_PLAYER_BGM, 0
+	song mus_dp_route228_night, MUSIC_PLAYER_BGM, 0
+	song mus_dp_lake_caverns, MUSIC_PLAYER_BGM, 0
+	song mus_dp_amity_square, MUSIC_PLAYER_BGM, 0
+	song mus_dp_galactic_eterna_building, MUSIC_PLAYER_BGM, 0
+	song mus_dp_great_marsh, MUSIC_PLAYER_BGM, 0
+	song mus_dp_spear_pillar, MUSIC_PLAYER_BGM, 0
+	song mus_dp_stark_mountain, MUSIC_PLAYER_BGM, 0
+	song mus_dp_oreburgh_gate, MUSIC_PLAYER_BGM, 0
+	song mus_dp_oreburgh_mine, MUSIC_PLAYER_BGM, 0
+	song mus_dp_hall_of_fame_room, MUSIC_PLAYER_BGM, 0
+	song mus_dp_poke_center_night, MUSIC_PLAYER_BGM, 0
+	song mus_dp_gym, MUSIC_PLAYER_BGM, 0
+	song mus_dp_contest_lobby, MUSIC_PLAYER_BGM, 0
+	song mus_dp_poke_mart, MUSIC_PLAYER_BGM, 0
+	song mus_dp_game_corner, MUSIC_PLAYER_BGM, 0
+	song mus_dp_b_tower, MUSIC_PLAYER_BGM, 0
+	song mus_dp_tv_station, MUSIC_PLAYER_BGM, 0
+	song mus_dp_galactic_hq_basement, MUSIC_PLAYER_BGM, 0
+	song mus_dp_azure_flute, MUSIC_PLAYER_BGM, 0
+	song mus_dp_hall_of_origin, MUSIC_PLAYER_BGM, 0
+	song mus_dp_gts, MUSIC_PLAYER_BGM, 0
+	song mus_dp_encounter_boy, MUSIC_PLAYER_BGM, 0
+	song mus_dp_encounter_twins, MUSIC_PLAYER_BGM, 0
+	song mus_dp_encounter_intense, MUSIC_PLAYER_BGM, 0
+	song mus_dp_encounter_lady, MUSIC_PLAYER_BGM, 0
+	song mus_dp_encounter_hiker, MUSIC_PLAYER_BGM, 0
+	song mus_dp_encounter_rich, MUSIC_PLAYER_BGM, 0
+	song mus_dp_encounter_sailor, MUSIC_PLAYER_BGM, 0
+	song mus_dp_encounter_suspicious, MUSIC_PLAYER_BGM, 0
+	song mus_dp_encounter_ace_trainer, MUSIC_PLAYER_BGM, 0
+	song mus_dp_encounter_girl, MUSIC_PLAYER_BGM, 0
+	song mus_dp_encounter_cyclist, MUSIC_PLAYER_BGM, 0
+	song mus_dp_encounter_artist, MUSIC_PLAYER_BGM, 0
+	song mus_dp_encounter_elite_four, MUSIC_PLAYER_BGM, 0
+	song mus_dp_encounter_champion, MUSIC_PLAYER_BGM, 0
+	song mus_dp_vs_gym_leader, MUSIC_PLAYER_BGM, 0
+	song mus_dp_vs_uxie_mesprit_azelf, MUSIC_PLAYER_BGM, 0
+	song mus_dp_vs_trainer, MUSIC_PLAYER_BGM, 0
+	song mus_dp_vs_rival, MUSIC_PLAYER_BGM, 0
+	song mus_dp_vs_arceus, MUSIC_PLAYER_BGM, 0
+	song mus_dp_vs_legend, MUSIC_PLAYER_BGM, 0
+	song mus_dp_victory_trainer, MUSIC_PLAYER_BGM, 0
+	song mus_dp_victory_gym_leader, MUSIC_PLAYER_BGM, 0
+	song mus_dp_victory_champion, MUSIC_PLAYER_BGM, 0
+	song mus_dp_victory_elite_four, MUSIC_PLAYER_BGM, 0
+	song mus_dp_vs_galactic_commander, MUSIC_PLAYER_BGM, 0
+	song mus_dp_contest, MUSIC_PLAYER_BGM, 0
+	song mus_dp_vs_elite_four, MUSIC_PLAYER_BGM, 0
+	song mus_dp_follow_me, MUSIC_PLAYER_BGM, 0
+	song mus_dp_rival, MUSIC_PLAYER_BGM, 0
+	song mus_dp_lake_event, MUSIC_PLAYER_BGM, 0
+	song mus_dp_evolution, MUSIC_PLAYER_BGM, 0
+	song mus_dp_lucas, MUSIC_PLAYER_BGM, 0
+	song mus_dp_dawn, MUSIC_PLAYER_BGM, 0
+	song mus_dp_legend_appears, MUSIC_PLAYER_BGM, 0
+	song mus_dp_catastrophe, MUSIC_PLAYER_BGM, 0
+	song mus_dp_poke_radar, MUSIC_PLAYER_BGM, 0
+	song mus_dp_surf, MUSIC_PLAYER_BGM, 0
+	song mus_dp_lets_go_together, MUSIC_PLAYER_SE2, 2
+	song mus_dp_tv_end, MUSIC_PLAYER_SE2, 2
+	song mus_dp_level_up, MUSIC_PLAYER_SE2, 2
+	song mus_dp_evolved, MUSIC_PLAYER_SE2, 2
+	song mus_dp_obtain_key_item, MUSIC_PLAYER_SE2, 2
+	song mus_dp_obtain_item, MUSIC_PLAYER_SE2, 2
+	song mus_dp_caught_intro, MUSIC_PLAYER_SE2, 2
+	song mus_dp_dex_rating, MUSIC_PLAYER_SE2, 2
+	song mus_dp_obtain_badge, MUSIC_PLAYER_SE2, 2
+	song mus_dp_poketch, MUSIC_PLAYER_SE2, 2
+	song mus_dp_obtain_tmhm, MUSIC_PLAYER_SE2, 2
+	song mus_dp_obtain_accessory, MUSIC_PLAYER_SE2, 2
+	song mus_dp_move_deleted, MUSIC_PLAYER_SE2, 2
+	song mus_dp_heal, MUSIC_PLAYER_SE2, 2
+	song mus_dp_obtain_berry, MUSIC_PLAYER_SE2, 2
+	song mus_dp_hall_of_fame, MUSIC_PLAYER_BGM, 0
+	song mus_dp_intro, MUSIC_PLAYER_BGM, 0
+	song mus_dp_title, MUSIC_PLAYER_BGM, 0
+	song mus_dp_mystery_gift, MUSIC_PLAYER_BGM, 0
+	song mus_dp_slots_win, MUSIC_PLAYER_BGM, 0
+	song mus_dp_slots_jackpot, MUSIC_PLAYER_BGM, 0
+	song mus_pl_fight_area_day, MUSIC_PLAYER_BGM, 0
+	song mus_pl_tv_end, MUSIC_PLAYER_SE2, 2
+	song mus_pl_distortion_world, MUSIC_PLAYER_BGM, 0
+	song mus_pl_b_arcade, MUSIC_PLAYER_BGM, 0
+	song mus_pl_b_castle, MUSIC_PLAYER_BGM, 0
+	song mus_pl_b_factory, MUSIC_PLAYER_BGM, 0
+	song mus_pl_global_terminal, MUSIC_PLAYER_BGM, 0
+	song mus_pl_lilycove_bossa_nova, MUSIC_PLAYER_BGM, 0
+	song mus_pl_looker, MUSIC_PLAYER_BGM, 0
+	song mus_pl_vs_giratina, MUSIC_PLAYER_BGM, 0
+	song mus_pl_vs_frontier_brain, MUSIC_PLAYER_BGM, 0
+	song mus_pl_victory_frontier_brain, MUSIC_PLAYER_BGM, 0
+	song mus_pl_vs_regi, MUSIC_PLAYER_BGM, 0
+	song mus_pl_giratina_appears_1, MUSIC_PLAYER_BGM, 0
+	song mus_pl_giratina_appears_2, MUSIC_PLAYER_BGM, 0
+	song mus_pl_twinleaf_music_box, MUSIC_PLAYER_BGM, 0
+	song mus_pl_obtain_arcade_points, MUSIC_PLAYER_SE2, 2
+	song mus_pl_obtain_castle_points, MUSIC_PLAYER_SE2, 2
+	song mus_pl_obtain_b_points, MUSIC_PLAYER_SE2, 2
+	song mus_pl_win_minigame, MUSIC_PLAYER_BGM, 0
 
 	.align 2
 dummy_song_header:

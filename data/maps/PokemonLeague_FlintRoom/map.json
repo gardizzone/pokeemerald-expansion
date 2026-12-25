@@ -2,7 +2,7 @@
   "id": "MAP_POKEMON_LEAGUE_FLINT_ROOM",
   "name": "PokemonLeague_FlintRoom",
   "layout": "LAYOUT_POKEMON_LEAGUE_FLINT_ROOM",
-  "music": "MUS_DPP_LEAGUE_INSIDE",
+  "music": "MUS_DP_INSIDE_POKEMON_LEAGUE",
   "region_map_section": "MAPSEC_POKEMON_LEAGUE",
   "requires_flash": false,
   "weather": "WEATHER_NONE",

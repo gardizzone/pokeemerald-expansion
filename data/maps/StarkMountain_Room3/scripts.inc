@@ -352,7 +352,7 @@ StarkMountain_Room3_EventScript_KRocketsBoss::
 	msgbox StarkMountain_Room3_Text_KRockets15, MSGBOX_DEFAULT
 	closemessage
 	closemessage
-	playbgm MUS_ENCOUNTER_AQUA, FALSE
+	playbgm MUS_RG_ENCOUNTER_ROCKET, FALSE
 	sn_walkto LOCALID_KANTO_ST_ARCHER, 4, 11, SN_SPEED_FAST, DIR_EAST, 0, 0
 	sn_walkto LOCALID_KANTO_ST_ARIANA, 8, 11, SN_SPEED_FAST, DIR_WEST, 0, 0
 	waitmovement 0

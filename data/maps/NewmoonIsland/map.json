@@ -2,7 +2,7 @@
   "id": "MAP_NEWMOON_ISLAND",
   "name": "NewmoonIsland",
   "layout": "LAYOUT_NEWMOON_ISLAND",
-  "music": "MUS_DPP_ROUTE213",
+  "music": "MUS_DP_OLD_CHATEAU",
   "region_map_section": "MAPSEC_NEWMOON_ISLAND",
   "requires_flash": false,
   "weather": "WEATHER_NONE",

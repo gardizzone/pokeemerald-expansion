@@ -175,6 +175,7 @@ GalacticHQ_4F_EventScript_KArcherTalk::
 GalacticHQ_4F_EventScript_KArcher::
 	applymovement LOCALID_KANTO_HQ_CYRUS, Common_Movement_FaceRight
 	waitmovement 0
+	playbgm MUS_RG_ENCOUNTER_ROCKET, FALSE
 	msgbox GalacticHQ_4F_Text_KArcher1, MSGBOX_DEFAULT
 	msgbox GalacticHQ_4F_Text_KArcher2, MSGBOX_DEFAULT
 	msgbox GalacticHQ_4F_Text_KArcher3, MSGBOX_DEFAULT
@@ -192,6 +193,7 @@ GalacticHQ_4F_EventScript_KArcher::
 	sn_walkto LOCALID_KANTO_HQ_ARCHER, 10, 13, SN_SPEED_FAST, 0, 0, 0
 	waitmovement LOCALID_KANTO_HQ_ARCHER
 	removeobject LOCALID_KANTO_HQ_ARCHER
+	fadedefaultbgm
 	return
 
 GalacticHQ_4F_Text_KArcher1:

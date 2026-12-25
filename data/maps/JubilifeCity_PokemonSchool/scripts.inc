@@ -82,6 +82,7 @@ JubilifeCity_PokemonSchool_Text_PtNpc6:
 JubilifeCity_PokemonSchool_EventScript_Barry::
 JubilifeCity_PokemonSchool_EventScript_BarryScene::
 	lockall
+	playbgm MUS_DP_RIVAL, FALSE
 	applymovement LOCALID_SCHOOL_BARRY, Common_Movement_ExclamationMark
 	waitmovement 0
 	sn_walktoplayer LOCALID_SCHOOL_BARRY, SN_SPEED_FAST, 0, 0
@@ -104,6 +105,7 @@ JubilifeCity_PokemonSchool_EventScript_BarryScene::
 	removeobject LOCALID_SCHOOL_BARRY
 	setflag FLAG_HIDE_SCHOOL_BARRY
 	setvar VAR_SINNOH_STORY, 14
+	fadedefaultbgm
 	releaseall
 	end
 

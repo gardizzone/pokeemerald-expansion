@@ -2,7 +2,7 @@
   "id": "MAP_SOLACEON_RUINS_MANIAC_TUNNEL_ROOM",
   "name": "SolaceonRuins_ManiacTunnelRoom",
   "layout": "LAYOUT_SOLACEON_RUINS_MANIAC_TUNNEL_ROOM",
-  "music": "MUS_RG_SEVII_CAVE",
+  "music": "MUS_DP_ETERNA_FOREST",
   "region_map_section": "MAPSEC_SOLACEON_RUINS",
   "requires_flash": false,
   "weather": "WEATHER_NONE",

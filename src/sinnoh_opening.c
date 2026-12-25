@@ -822,7 +822,7 @@ void StartSinnohOpening(u8 taskId)
     ShowBg(3);
     SetLayers(0);
     SetVBlankCallback(VBlankCB_SinnohOpening);
-    PlayBGM(MUS_DPP_OPENING);
+    PlayBGM(MUS_PL_INTRO);
     gTasks[taskId].func = Task_SinnohOpening;
 }
 

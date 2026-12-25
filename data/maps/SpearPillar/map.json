@@ -2,7 +2,7 @@
   "id": "MAP_SPEAR_PILLAR",
   "name": "SpearPillar",
   "layout": "LAYOUT_SPEAR_PILLAR",
-  "music": "MUS_DPP_MT_CORONET",
+  "music": "MUS_DP_SPEAR_PILLAR",
   "region_map_section": "MAPSEC_SPEAR_PILLAR",
   "requires_flash": false,
   "weather": "WEATHER_NONE",
