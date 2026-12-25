@@ -179,23 +179,32 @@ void SinnohTrophyGardenPick(void)
     StringCopy(gStringVar1, GetSpeciesName(VarGet(VAR_SN_TROPHY_SPECIES)));
 }
 
+// Starters of the other regions: one region a day, rare, once the National Pokédex is active.
+#define TROPHY_STARTER_CHANCE 9
+static const u16 sTrophyGardenStarters[][3] = {
+    {SPECIES_BULBASAUR, SPECIES_CHARMANDER, SPECIES_SQUIRTLE},
+    {SPECIES_CHIKORITA, SPECIES_CYNDAQUIL, SPECIES_TOTODILE},
+    {SPECIES_TREECKO, SPECIES_TORCHIC, SPECIES_MUDKIP},
+};
+
 // Especie que aparece en el Jardín Trofeo en lugar de la normal (o SPECIES_NONE).
 u16 SinnohTrophyGardenOverride(void)
 {
-    u16 sp = VarGet(VAR_SN_TROPHY_SPECIES);
-    if (sp == SPECIES_NONE
-     || gSaveBlock1Ptr->location.mapGroup != MAP_GROUP(MAP_TROPHY_GARDEN)
+    u16 species = VarGet(VAR_SN_TROPHY_SPECIES);
+    if (gSaveBlock1Ptr->location.mapGroup != MAP_GROUP(MAP_TROPHY_GARDEN)
      || gSaveBlock1Ptr->location.mapNum != MAP_NUM(MAP_TROPHY_GARDEN))
         return SPECIES_NONE;
-    if (Random() % 100 < 25)
-        return sp;
+    if (FlagGet(FLAG_SYS_NATIONAL_DEX) && Random() % 100 < TROPHY_STARTER_CHANCE)
+        return sTrophyGardenStarters[VarGet(VAR_DAYS) % ARRAY_COUNT(sTrophyGardenStarters)][Random() % 3];
+    if (species != SPECIES_NONE && Random() % 100 < 25)
+        return species;
     return SPECIES_NONE;
 }
 
 // Árbol de miel: VAR_0x8004 = especie que aparece (tabla de Platino), VAR_0x8005 = nivel.
 static const u16 sHoneyMons[] = {
-    SPECIES_WURMPLE, SPECIES_WURMPLE, SPECIES_SILCOON, SPECIES_CASCOON, SPECIES_BURMY, SPECIES_COMBEE,
-    SPECIES_COMBEE, SPECIES_AIPOM, SPECIES_AIPOM, SPECIES_HERACROSS, SPECIES_BURMY, SPECIES_COMBEE,
+    SPECIES_WURMPLE, SPECIES_CHERUBI, SPECIES_SILCOON, SPECIES_CASCOON, SPECIES_BURMY, SPECIES_COMBEE,
+    SPECIES_COMBEE, SPECIES_AIPOM, SPECIES_AIPOM, SPECIES_HERACROSS, SPECIES_BURMY, SPECIES_CHERUBI,
 };
 void SinnohHoneyTreeMon(void)
 {

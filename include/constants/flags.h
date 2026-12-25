@@ -1767,6 +1767,9 @@
 #define FLAG_SN_HIDE_K_STARK_FAKE                           (SINNOH_FLAGS_START + 0x7B)
 #define FLAG_SN_HIDE_K_STARK_PROTON                         (SINNOH_FLAGS_START + 0x7C)
 #define FLAG_SN_K_RED_BEATEN                                (SINNOH_FLAGS_START + 0x7D)
+#define FLAG_SN_GIFT_KANTO                                  (SINNOH_FLAGS_START + 0x7E)
+#define FLAG_SN_GIFT_JOHTO                                  (SINNOH_FLAGS_START + 0x7F)
+#define FLAG_SN_GIFT_HOENN                                  (SINNOH_FLAGS_START + 0x80)
 // Add new flags here, up to SINNOH_FLAGS_END
 #define SINNOH_FLAGS_END                            (SINNOH_FLAGS_START + 255)
 

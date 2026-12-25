@@ -43,16 +43,64 @@ VeilstoneCity_DepartmentStore_2F_EventScript_PtNpc4::
 VeilstoneCity_DepartmentStore_2F_EventScript_PtNpc5::
 	lock
 	faceplayer
-	goto Sinnoh_EventScript_GenericMart
+	message gText_HowMayIServeYou
+	waitmessage
+	pokemart VeilstoneCity_DepartmentStore_2F_Pokemart_5
+	msgbox gText_PleaseComeAgain, MSGBOX_DEFAULT
 	release
 	end
+
+	.align 2
+VeilstoneCity_DepartmentStore_2F_Pokemart_5:
+	.2byte ITEM_X_SPEED
+	.2byte ITEM_X_ATTACK
+	.2byte ITEM_X_DEFENSE
+	.2byte ITEM_GUARD_SPEC
+	.2byte ITEM_DIRE_HIT
+	.2byte ITEM_X_ACCURACY
+	.2byte ITEM_X_SP_ATK
+	.2byte ITEM_X_SP_DEF
+	pokemartlistend
 
 VeilstoneCity_DepartmentStore_2F_EventScript_PtNpc6::
 	lock
 	faceplayer
-	goto Sinnoh_EventScript_GenericMart
+	message gText_HowMayIServeYou
+	waitmessage
+	goto_if_set FLAG_BADGE07_GET, VeilstoneCity_DepartmentStore_2F_EventScript_PtNpc6_Evolution
+	pokemart VeilstoneCity_DepartmentStore_2F_Pokemart_6
+	msgbox gText_PleaseComeAgain, MSGBOX_DEFAULT
 	release
 	end
+
+VeilstoneCity_DepartmentStore_2F_EventScript_PtNpc6_Evolution:
+	pokemart VeilstoneCity_DepartmentStore_2F_Pokemart_6_Evolution
+	msgbox gText_PleaseComeAgain, MSGBOX_DEFAULT
+	release
+	end
+
+	.align 2
+VeilstoneCity_DepartmentStore_2F_Pokemart_6:
+	.2byte ITEM_PROTEIN
+	.2byte ITEM_IRON
+	.2byte ITEM_CALCIUM
+	.2byte ITEM_ZINC
+	.2byte ITEM_CARBOS
+	.2byte ITEM_HP_UP
+	pokemartlistend
+
+	.align 2
+VeilstoneCity_DepartmentStore_2F_Pokemart_6_Evolution:
+	.2byte ITEM_PROTEIN
+	.2byte ITEM_IRON
+	.2byte ITEM_CALCIUM
+	.2byte ITEM_ZINC
+	.2byte ITEM_CARBOS
+	.2byte ITEM_HP_UP
+	.2byte ITEM_LINKING_CORD
+	.2byte ITEM_METAL_COAT
+	.2byte ITEM_PRISM_SCALE
+	pokemartlistend
 
 VeilstoneCity_DepartmentStore_2F_Text_PtNpc7_0:
 	.string "I’m getting the Carbos! I should get a\n"

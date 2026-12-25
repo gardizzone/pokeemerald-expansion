@@ -53,8 +53,20 @@ New trainers use ids from 855 in `include/constants/opponents.h`; new flags go i
   berries, Pokémon to fight that give 3 EVs for each stat).
 - Difficulty check of the whole game, with a small power up of the trainers where needed.
 
-- Operational plan for the Pokédex and the events: written, linked in the project thread.
-  Wait for Giorgio's review before building it.
+- Operational plan for the Pokédex and the events: reviewed and approved. The Battle Frontier and the
+  difficulty check come after it.
+
+## Pokédex and events (approved plan)
+- [x] Phase 1: 18 common species on the routes, Professor Oak's scene and the National Pokédex, other
+  regions' species at 40% of the encounters after it, starter gifts, evolution items, Cynthia's sprites (v0.8)
+- [ ] Phase 2: the other regions' species visible on the maps once the National Pokédex is active
+- [ ] Phase 3: Sinnoh legendaries (birds from Blue, beasts, Regirock and Regice, weather trio, Celebi, Mewtwo)
+- [ ] Phase 4: ticket islands, Jirachi, Manaphy and Phione
+- [ ] Phase 5: Arceus, the complete Pokédex prize (Shiny Charm, scene, battle with Oak), 493 species check
+
+Rules: only Bagon is wild (Shelgon and Salamence evolve). Blue, Lance and Rowan give one starter each
+(Kanto, Johto, Hoenn), the others are rare in the Trophy Garden, one region a day. Oak's scene needs only
+the League: it does not count the seen species, because the count asked by the base could not be reached.
 
 ## Choices taken without asking (easy to change)
 - Veilstone warehouse: Lance fights the second grunt outside the battle screen. Petrel is battled in the

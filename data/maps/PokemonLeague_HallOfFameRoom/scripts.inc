@@ -178,7 +178,9 @@ PokemonLeague_HallOfFameRoom_Text_SNLongTimeAgo:
 PokemonLeague_HallOfFameRoom_Text_SNStraighter:
 	.string "Rowan: No matter how many times\n"
 	.string "I come here, I always find myself\l"
-	.string "standing up straighter than usual.$"
+	.string "standing up straighter than usual.\p"
+	.string "{PLAYER}, when all this is over, come\n"
+	.string "and see me at my lab in Sandgem Town.$"
 
 PokemonLeague_HallOfFameRoom_Text_SNLegacy:
 	.string "Cynthia: It’s a natural reaction,\n"

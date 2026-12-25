@@ -152,6 +152,7 @@ SunyshoreCity_VistaLighthouse_EventScript_KLanceRematch::
 	setflag FLAG_DAILY_SN_K_LANCE
 
 SunyshoreCity_VistaLighthouse_EventScript_KLanceDone::
+	call_if_unset FLAG_SN_GIFT_JOHTO, SunyshoreCity_VistaLighthouse_EventScript_GiftJohto
 	msgbox SunyshoreCity_VistaLighthouse_Text_KLance16, MSGBOX_DEFAULT
 	msgbox SunyshoreCity_VistaLighthouse_Text_KLance17, MSGBOX_DEFAULT
 	releaseall
@@ -238,3 +239,26 @@ SunyshoreCity_VistaLighthouse_Text_KLance17:
 	.string "Come back tomorrow, if you like. My\n"
 	.string "Dragons look forward to it, and so do I.$"
 @ End of scene: Lance
+
+SunyshoreCity_VistaLighthouse_EventScript_GiftJohto:
+	msgbox SunyshoreCity_VistaLighthouse_Text_GiftJohto1, MSGBOX_DEFAULT
+	msgbox SunyshoreCity_VistaLighthouse_Text_GiftJohto2, MSGBOX_DEFAULT
+	call Sinnoh_EventScript_GiftJohto
+	goto_if_unset FLAG_SN_GIFT_JOHTO, SunyshoreCity_VistaLighthouse_EventScript_GiftJohto_Later
+	msgbox SunyshoreCity_VistaLighthouse_Text_GiftJohto3, MSGBOX_DEFAULT
+SunyshoreCity_VistaLighthouse_EventScript_GiftJohto_Later:
+	return
+
+SunyshoreCity_VistaLighthouse_Text_GiftJohto1:
+	.string "Lance: One more thing, {PLAYER}. We\n"
+	.string "rescued three young POKéMON from\p"
+	.string "Johto from the last Rocket crates.$"
+
+SunyshoreCity_VistaLighthouse_Text_GiftJohto2:
+	.string "They need a Trainer, not a Champion’s\n"
+	.string "office. Would you take one of them with\p"
+	.string "you?$"
+
+SunyshoreCity_VistaLighthouse_Text_GiftJohto3:
+	.string "Lance: I can see it likes you already.\n"
+	.string "The other two will be safe with me.$"

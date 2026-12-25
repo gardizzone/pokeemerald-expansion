@@ -66,8 +66,7 @@ PokemonMansion_Office_EventScript_SNBacklot::
 	lock
 	faceplayer
 	goto_if_set FLAG_DAILY_SN_TROPHY, PokemonMansion_Office_EventScript_SNBCute
-	special IsNationalPokedexEnabled
-	goto_if_eq VAR_RESULT, FALSE, PokemonMansion_Office_EventScript_SNBWelcome
+	goto_if_unset FLAG_SYS_NATIONAL_DEX, PokemonMansion_Office_EventScript_SNBWelcome
 	msgbox PokemonMansion_Office_Text_SNEnvious, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, PokemonMansion_Office_EventScript_SNBIKnow
 	msgbox PokemonMansion_Office_Text_SNEnvious2, MSGBOX_YESNO
@@ -92,8 +91,18 @@ PokemonMansion_Office_EventScript_SNBacklot::
 PokemonMansion_Office_EventScript_SNBCute:
 	special SinnohTrophyGardenPick
 	msgbox PokemonMansion_Office_Text_SNThereAreCute, MSGBOX_DEFAULT
+	msgbox PokemonMansion_Office_Text_Starters, MSGBOX_DEFAULT
 	release
 	end
+
+PokemonMansion_Office_Text_Starters:
+	.string "Backlot: And between you and me...\p"
+	.string "Every day my gardener sees rare young\n"
+	.string "POKéMON in there. The kind that a\l"
+	.string "Professor gives to new Trainers!\p"
+	.string "Kanto, Johto, Hoenn... The region\n"
+	.string "changes each day. Muhohoho!$"
+
 PokemonMansion_Office_EventScript_SNBWelcome:
 	msgbox PokemonMansion_Office_EventScript_SNBacklot_T1, MSGBOX_DEFAULT
 	release

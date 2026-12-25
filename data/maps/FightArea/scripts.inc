@@ -395,6 +395,7 @@ FightArea_EventScript_KBlue::
 	setflag FLAG_DAILY_SN_K_BLUE
 
 FightArea_EventScript_KBlueDone::
+	call_if_unset FLAG_SN_GIFT_KANTO, FightArea_EventScript_GiftKanto
 	goto_if_set FLAG_SN_HIDE_K_SP_RED, FightArea_EventScript_KBlueAfterRed
 	msgbox FightArea_Text_KBlue4, MSGBOX_DEFAULT
 	closemessage
@@ -452,3 +453,27 @@ FightArea_Text_KBlue8:
 	.string "Blue: Scared? You? Go on, get your team\n"
 	.string "ready. I’ve got all day.$"
 @ End of scene: Blue
+
+FightArea_EventScript_GiftKanto:
+	msgbox FightArea_Text_GiftKanto1, MSGBOX_DEFAULT
+	msgbox FightArea_Text_GiftKanto2, MSGBOX_DEFAULT
+	call Sinnoh_EventScript_GiftKanto
+	goto_if_unset FLAG_SN_GIFT_KANTO, FightArea_EventScript_GiftKanto_Later
+	msgbox FightArea_Text_GiftKanto3, MSGBOX_DEFAULT
+FightArea_EventScript_GiftKanto_Later:
+	return
+
+FightArea_Text_GiftKanto1:
+	.string "Blue: Hey, hold on. Gramps sent me three\n"
+	.string "POKéMON from Kanto. He says I should\p"
+	.string "give one to a Trainer I trust.$"
+
+FightArea_Text_GiftKanto2:
+	.string "Don’t make that face! It just means\n"
+	.string "you’re the only one around here. Go on,\p"
+	.string "pick one.$"
+
+FightArea_Text_GiftKanto3:
+	.string "Blue: Good pick. Raise it well, or I’ll\n"
+	.string "never let you forget it. The other two?\p"
+	.string "I heard about a trophy garden...$"

@@ -520,26 +520,47 @@ void CreateWildMon(enum Species species, u8 level)
 #define TRY_GET_ABILITY_INFLUENCED_WILD_MON_INDEX(wildPokemon, type, ability, ptr, count) TryGetAbilityInfluencedWildMonIndex(wildPokemon, type, ability, ptr)
 #endif
 
-// Tras ganar la Liga, en las rutas de Sinnoh también salen Pokémon de otras regiones (como con la Pokédex Nacional en Platino).
+// Con la Pokédex Nacional (escena de Oak en el laboratorio), en las rutas de Sinnoh también salen Pokémon de otras regiones (como con la Pokédex Nacional en Platino).
+#define SINNOH_FOREIGN_CHANCE 40 // % of the encounters, once the National Pokédex is active
+
+// Common species show up often, strong ones stay rare.
+static u32 SinnohForeignWeight(enum Species species)
+{
+    u32 total = gSpeciesInfo[species].baseHP + gSpeciesInfo[species].baseAttack + gSpeciesInfo[species].baseDefense
+              + gSpeciesInfo[species].baseSpeed + gSpeciesInfo[species].baseSpAttack + gSpeciesInfo[species].baseSpDefense;
+    if (total < 340)
+        return 6;
+    if (total < 440)
+        return 3;
+    return 1;
+}
+
 static u16 SinnohPostgameSpecies(enum WildPokemonArea area)
 {
     u16 map = (gSaveBlock1Ptr->location.mapGroup << 8) | gSaveBlock1Ptr->location.mapNum;
-    u32 i, n = 0, pick;
-    if (!FlagGet(FLAG_SYS_GAME_CLEAR) || Random() % 100 >= 20)
+    u32 i, j, pick = 0, total = 0;
+    if (!FlagGet(FLAG_SYS_NATIONAL_DEX) || Random() % 100 >= SINNOH_FOREIGN_CHANCE)
         return SPECIES_NONE;
-    for (i = 0; i < ARRAY_COUNT(sSinnohPostgameEncounters); i++)
-        if (sSinnohPostgameEncounters[i].map == map && sSinnohPostgameEncounters[i].area == area)
-            n++;
-    if (n == 0)
-        return SPECIES_NONE;
-    pick = Random() % (n * 4);
     for (i = 0; i < ARRAY_COUNT(sSinnohPostgameEncounters); i++)
     {
-        if (sSinnohPostgameEncounters[i].map == map && sSinnohPostgameEncounters[i].area == area)
+        if (sSinnohPostgameEncounters[i].map != map || sSinnohPostgameEncounters[i].area != area)
+            continue;
+        for (j = 0; j < ARRAY_COUNT(sSinnohPostgameEncounters[i].species); j++)
+            total += SinnohForeignWeight(sSinnohPostgameEncounters[i].species[j]);
+    }
+    if (total == 0)
+        return SPECIES_NONE;
+    pick = Random() % total;
+    for (i = 0; i < ARRAY_COUNT(sSinnohPostgameEncounters); i++)
+    {
+        if (sSinnohPostgameEncounters[i].map != map || sSinnohPostgameEncounters[i].area != area)
+            continue;
+        for (j = 0; j < ARRAY_COUNT(sSinnohPostgameEncounters[i].species); j++)
         {
-            if (pick < 4)
-                return sSinnohPostgameEncounters[i].species[pick];
-            pick -= 4;
+            u32 weight = SinnohForeignWeight(sSinnohPostgameEncounters[i].species[j]);
+            if (pick < weight)
+                return sSinnohPostgameEncounters[i].species[j];
+            pick -= weight;
         }
     }
     return SPECIES_NONE;
@@ -600,8 +621,8 @@ bool8 TryGenerateWildMon(const struct WildPokemonInfo *wildMonInfo, enum WildPok
     if (gMapHeader.mapLayoutId != LAYOUT_BATTLE_FRONTIER_BATTLE_PIKE_ROOM_WILD_MONS && flags & WILD_CHECK_KEEN_EYE && !IsAbilityAllowingEncounter(level))
         return FALSE;
 
-    if (area == WILD_AREA_LAND && SinnohTrophyGardenOverride() != SPECIES_NONE)
-        CreateWildMon(VarGet(VAR_SN_TROPHY_SPECIES), level);
+    if (area == WILD_AREA_LAND && (postgameSpecies = SinnohTrophyGardenOverride()) != SPECIES_NONE)
+        CreateWildMon(postgameSpecies, level);
     else if ((area == WILD_AREA_LAND || area == WILD_AREA_WATER) && (postgameSpecies = SinnohPostgameSpecies(area)) != SPECIES_NONE)
         CreateWildMon(postgameSpecies, level);
     else

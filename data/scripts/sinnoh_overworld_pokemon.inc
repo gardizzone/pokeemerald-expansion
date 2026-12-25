@@ -767,3 +767,51 @@ Sinnoh_EventScript_OwMon_Zubat::
 
 Sinnoh_Text_OwMon_Zubat:
 	.string "Zubat: Zuzuzu!$"
+
+Sinnoh_EventScript_OwMon_Bagon::
+	sn_owmon SPECIES_BAGON, Sinnoh_Text_OwMon_Bagon
+
+Sinnoh_Text_OwMon_Bagon:
+	.string "Bagon: Baaa-gon!$"
+
+Sinnoh_EventScript_OwMon_Cherubi::
+	sn_owmon SPECIES_CHERUBI, Sinnoh_Text_OwMon_Cherubi
+
+Sinnoh_Text_OwMon_Cherubi:
+	.string "Cherubi: Cheru-cheru!$"
+
+Sinnoh_EventScript_OwMon_Feebas::
+	sn_owmon SPECIES_FEEBAS, Sinnoh_Text_OwMon_Feebas
+
+Sinnoh_Text_OwMon_Feebas:
+	.string "Feebas: Fee... bas...$"
+
+Sinnoh_EventScript_OwMon_Glameow::
+	sn_owmon SPECIES_GLAMEOW, Sinnoh_Text_OwMon_Glameow
+
+Sinnoh_Text_OwMon_Glameow:
+	.string "Glameow: Mrreow...$"
+
+Sinnoh_EventScript_OwMon_Misdreavus::
+	sn_owmon SPECIES_MISDREAVUS, Sinnoh_Text_OwMon_Misdreavus
+
+Sinnoh_Text_OwMon_Misdreavus:
+	.string "Misdreavus: Dreaaav...$"
+
+Sinnoh_EventScript_OwMon_Murkrow::
+	sn_owmon SPECIES_MURKROW, Sinnoh_Text_OwMon_Murkrow
+
+Sinnoh_Text_OwMon_Murkrow:
+	.string "Murkrow: Kraaaw!$"
+
+Sinnoh_EventScript_OwMon_Purugly::
+	sn_owmon SPECIES_PURUGLY, Sinnoh_Text_OwMon_Purugly
+
+Sinnoh_Text_OwMon_Purugly:
+	.string "Purugly: Grrreow!$"
+
+Sinnoh_EventScript_OwMon_Stunky::
+	sn_owmon SPECIES_STUNKY, Sinnoh_Text_OwMon_Stunky
+
+Sinnoh_Text_OwMon_Stunky:
+	.string "Stunky: Stuuunk!$"
