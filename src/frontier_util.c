@@ -42,6 +42,7 @@
 #include "constants/items.h"
 #include "constants/event_objects.h"
 #include "party_menu.h"
+#include "sinnoh_frontier.h"
 #include "list_menu.h"
 
 struct FrontierBrainMon
@@ -93,29 +94,37 @@ static void Task_BannedSpeciesWindowInput(u8 taskId);
 
 // battledBit: Flags to change the conversation when the Frontier Brain is encountered for a battle
 // First bit is has battled them before and not won yet, second bit is has battled them and won (obtained a Symbol)
-const struct FrontierBrain gFrontierBrainInfo[NUM_FRONTIER_FACILITIES] =
+const struct FrontierBrain gFrontierBrainInfo[FRONTIER_FACILITIES_COUNT] =
 {
     [FRONTIER_FACILITY_TOWER] =
     {
-        .trainerId = TRAINER_ANABEL,
-        .objEventGfx = OBJ_EVENT_GFX_ANABEL,
-        .isFemale = TRUE,
+        .trainerId = TRAINER_PALMER,
+        .objEventGfx = OBJ_EVENT_GFX_SINNOH_PALMER,
+        .isFemale = FALSE,
         .lostTexts = {
-            COMPOUND_STRING("Okay, I understand…"), //Silver
-            COMPOUND_STRING("Thank you…")           //Gold
+            COMPOUND_STRING(
+                "I have no problem with losing to a\n"
+                "spectacular Trainer like you!"), //Silver
+            COMPOUND_STRING(
+                "I have no problem with losing to a\n"
+                "spectacular Trainer like you!")  //Gold
         },
         .wonTexts = {
-            COMPOUND_STRING("It's very disappointing…"), //Silver
-            COMPOUND_STRING("I'm terribly sorry…")       //Gold
+            COMPOUND_STRING(
+                "Ah, wonderful! That was fantastic! Do\n"
+                "come again!"), //Silver
+            COMPOUND_STRING(
+                "Ah, wonderful! That was fantastic! Do\n"
+                "come again!")  //Gold
         },
         .battledBit = {1 << 0, 1 << 1},
-        .streakAppearances = {35, 70, 35, 1},
+        .streakAppearances = {21, 49, 28, 1},
         .goldSymbolFlag = FLAG_SYS_TOWER_GOLD,
         .silverSymbolFlag = FLAG_SYS_TOWER_SILVER,
     },
     [FRONTIER_FACILITY_DOME] =
     {
-        .trainerId = TRAINER_TUCKER,
+        .trainerId = TRAINER_DARACH,
         .objEventGfx = OBJ_EVENT_GFX_TUCKER,
         .isFemale = FALSE,
         .lostTexts = {
@@ -139,7 +148,7 @@ const struct FrontierBrain gFrontierBrainInfo[NUM_FRONTIER_FACILITIES] =
     },
     [FRONTIER_FACILITY_PALACE] =
     {
-        .trainerId = TRAINER_SPENSER,
+        .trainerId = TRAINER_ARGENTA,
         .objEventGfx = OBJ_EVENT_GFX_SPENSER,
         .isFemale = FALSE,
         .lostTexts = {
@@ -165,7 +174,7 @@ const struct FrontierBrain gFrontierBrainInfo[NUM_FRONTIER_FACILITIES] =
     },
     [FRONTIER_FACILITY_ARENA] =
     {
-        .trainerId = TRAINER_GRETA,
+        .trainerId = TRAINER_DAHLIA,
         .objEventGfx = OBJ_EVENT_GFX_GRETA,
         .isFemale = TRUE,
         .lostTexts = {
@@ -191,25 +200,23 @@ const struct FrontierBrain gFrontierBrainInfo[NUM_FRONTIER_FACILITIES] =
     },
     [FRONTIER_FACILITY_FACTORY] =
     {
-        .trainerId = TRAINER_NOLAND,
-        .objEventGfx = OBJ_EVENT_GFX_NOLAND,
+        .trainerId = TRAINER_THORTON,
+        .objEventGfx = OBJ_EVENT_GFX_SINNOH_THORTON,
         .isFemale = FALSE,
         .lostTexts = {
             COMPOUND_STRING(
-                "Good job!\n"
-                "You know what you're doing!"),    //Silver
-            COMPOUND_STRING("What happened here?") //Gold
+                "Whoa! You sure showed me!"), //Silver
+            COMPOUND_STRING(
+                "Whoa! You sure showed me!")  //Gold
         },
         .wonTexts = {
             COMPOUND_STRING(
-                "Way to work!\n"
-                "That was a good lesson, eh?"), //Silver
+                "See? Just as analyzed."), //Silver
             COMPOUND_STRING(
-                "Hey, hey, hey!\n"
-                "You're finished already?")     //Gold
+                "See? Just as analyzed.")  //Gold
         },
         .battledBit = {1 << 8, 1 << 9},
-        .streakAppearances = {21, 42, 21, 1},
+        .streakAppearances = {21, 49, 28, 1},
         .goldSymbolFlag = FLAG_SYS_FACTORY_GOLD,
         .silverSymbolFlag = FLAG_SYS_FACTORY_SILVER,
     },
@@ -257,64 +264,143 @@ const struct FrontierBrain gFrontierBrainInfo[NUM_FRONTIER_FACILITIES] =
         .goldSymbolFlag = FLAG_SYS_PYRAMID_GOLD,
         .silverSymbolFlag = FLAG_SYS_PYRAMID_SILVER,
     },
+    [FRONTIER_FACILITY_CASTLE] =
+    {
+        .trainerId = TRAINER_DARACH,
+        .objEventGfx = OBJ_EVENT_GFX_SINNOH_DARACH,
+        .isFemale = FALSE,
+        .lostTexts = {
+            COMPOUND_STRING(
+                "My POKéMON could not be faulted in any\n"
+                "way or form. My hat’s off to you."), //Silver
+            COMPOUND_STRING(
+                "Your skills are superlative as ever! My\n"
+                "admiration knows no bounds.")  //Gold
+        },
+        .wonTexts = {
+            COMPOUND_STRING(
+                "Ah, a most valiant effort. Though I was\n"
+                "lucky enough to win this time, the next\p"
+                "time..."), //Silver
+            COMPOUND_STRING(
+                "Ah, a most valiant effort. Though I was\n"
+                "lucky enough to win this time, the next\p"
+                "time...")  //Gold
+        },
+        .battledBit = {1 << 2, 1 << 3},
+        .streakAppearances = {21, 49, 28, 1},
+        .goldSymbolFlag = FLAG_SINNOH_CASTLE_GOLD,
+        .silverSymbolFlag = FLAG_SINNOH_CASTLE_SILVER,
+    },
+    [FRONTIER_FACILITY_HALL] =
+    {
+        .trainerId = TRAINER_ARGENTA,
+        .objEventGfx = OBJ_EVENT_GFX_SINNOH_ARGENTA,
+        .isFemale = TRUE,
+        .lostTexts = {
+            COMPOUND_STRING(
+                "Oh... I detest how fun times seem to end\n"
+                "so quickly."), //Silver
+            COMPOUND_STRING(
+                "It’s so sad how the truly fun times\n"
+                "seem to last only a moment.")  //Gold
+        },
+        .wonTexts = {
+            COMPOUND_STRING(
+                "That was a most enjoyable time! Thank\n"
+                "you! Come again, please."), //Silver
+            COMPOUND_STRING(
+                "How wonderful that was! Thank you!\n"
+                "Come again, please.")  //Gold
+        },
+        .battledBit = {1 << 4, 1 << 5},
+        .streakAppearances = {50, 170, 100, 1},
+        .goldSymbolFlag = FLAG_SINNOH_HALL_GOLD,
+        .silverSymbolFlag = FLAG_SINNOH_HALL_SILVER,
+    },
+    [FRONTIER_FACILITY_ARCADE] =
+    {
+        .trainerId = TRAINER_DAHLIA,
+        .objEventGfx = OBJ_EVENT_GFX_SINNOH_DAHLIA,
+        .isFemale = TRUE,
+        .lostTexts = {
+            COMPOUND_STRING(
+                "You’re so very, very good! My POKéMON\n"
+                "had a good time, too!"), //Silver
+            COMPOUND_STRING(
+                "Battling a wonderful Trainer is always\n"
+                "a happy occasion!")  //Gold
+        },
+        .wonTexts = {
+            COMPOUND_STRING(
+                "You’re very good! I had a lot of fun!"), //Silver
+            COMPOUND_STRING(
+                "Win or lose, whenever I battle someone\n"
+                "wonderful, I am happy!")  //Gold
+        },
+        .battledBit = {1 << 6, 1 << 7},
+        .streakAppearances = {21, 49, 28, 1},
+        .goldSymbolFlag = FLAG_SINNOH_ARCADE_GOLD,
+        .silverSymbolFlag = FLAG_SINNOH_ARCADE_SILVER,
+    },
 };
 
 static const struct FrontierBrainMon sFrontierBrainsMons[][2][FRONTIER_PARTY_SIZE] =
 {
     [FRONTIER_FACILITY_TOWER] =
     {
-        // Silver Symbol.
+        // Silver Print
         {
             {
-                .species = SPECIES_ALAKAZAM,
-                .heldItem = ITEM_BRIGHT_POWDER,
-                .fixedIV = 24,
-                .nature = NATURE_MODEST,
-                .evs = {106, 0, 152, 152, 100, 0},
-                .moves = {MOVE_THUNDER_PUNCH, MOVE_FIRE_PUNCH, MOVE_ICE_PUNCH, MOVE_DISABLE},
-            },
-            {
-                .species = SPECIES_ENTEI,
-                .heldItem = ITEM_LUM_BERRY,
-                .fixedIV = 24,
-                .nature = NATURE_LONELY,
-                .evs = {100, 152, 152, 0, 100, 6},
-                .moves = {MOVE_FIRE_BLAST, MOVE_CALM_MIND, MOVE_RETURN, MOVE_ROAR},
-            },
-            {
-                .species = SPECIES_SNORLAX,
-                .heldItem = ITEM_QUICK_CLAW,
-                .fixedIV = 24,
+                .species = SPECIES_RHYPERIOR,
+                .heldItem = ITEM_FOCUS_BAND,
+                .fixedIV = MAX_PER_STAT_IVS,
                 .nature = NATURE_ADAMANT,
-                .evs = {152, 152, 0, 0, 106, 100},
-                .moves = {MOVE_BODY_SLAM, MOVE_BELLY_DRUM, MOVE_YAWN, MOVE_SHADOW_BALL},
+                .evs = {0, 252, 252, 0, 0, 0},
+                .moves = {MOVE_ROCK_WRECKER, MOVE_EARTHQUAKE, MOVE_CRUNCH, MOVE_ROAR},
+            },
+            {
+                .species = SPECIES_MILOTIC,
+                .heldItem = ITEM_SHELL_BELL,
+                .fixedIV = MAX_PER_STAT_IVS,
+                .nature = NATURE_MODEST,
+                .evs = {252, 0, 0, 0, 252, 0},
+                .moves = {MOVE_SURF, MOVE_ICE_BEAM, MOVE_ATTRACT, MOVE_HYPNOSIS},
+            },
+            {
+                .species = SPECIES_DRAGONITE,
+                .heldItem = ITEM_LUM_BERRY,
+                .fixedIV = MAX_PER_STAT_IVS,
+                .nature = NATURE_ADAMANT,
+                .evs = {0, 252, 0, 0, 0, 252},
+                .moves = {MOVE_DRAGON_CLAW, MOVE_AERIAL_ACE, MOVE_THUNDER_WAVE, MOVE_DRAGON_DANCE},
             },
         },
-        // Gold Symbol.
+        // Gold Print
         {
             {
-                .species = SPECIES_RAIKOU,
-                .heldItem = ITEM_LUM_BERRY,
+                .species = SPECIES_HEATRAN,
+                .heldItem = ITEM_FOCUS_SASH,
                 .fixedIV = MAX_PER_STAT_IVS,
-                .nature = NATURE_MODEST,
-                .evs = {158, 0, 252, 100, 0, 0},
-                .moves = {MOVE_THUNDERBOLT, MOVE_CALM_MIND, MOVE_REFLECT, MOVE_REST},
+                .nature = NATURE_QUIET,
+                .evs = {0, 252, 0, 0, 252, 0},
+                .moves = {MOVE_MAGMA_STORM, MOVE_FLASH_CANNON, MOVE_EARTH_POWER, MOVE_EXPLOSION},
             },
             {
-                .species = SPECIES_LATIOS,
-                .heldItem = ITEM_BRIGHT_POWDER,
+                .species = SPECIES_CRESSELIA,
+                .heldItem = ITEM_LEFTOVERS,
                 .fixedIV = MAX_PER_STAT_IVS,
                 .nature = NATURE_MODEST,
-                .evs = {252, 0, 252, 6, 0, 0},
-                .moves = {MOVE_PSYCHIC, MOVE_CALM_MIND, MOVE_RECOVER, MOVE_DRAGON_CLAW},
+                .evs = {168, 0, 168, 0, 0, 168},
+                .moves = {MOVE_PSYCHIC, MOVE_ICE_BEAM, MOVE_SIGNAL_BEAM, MOVE_MOONLIGHT},
             },
             {
-                .species = SPECIES_SNORLAX,
-                .heldItem = ITEM_CHESTO_BERRY,
+                .species = SPECIES_REGIGIGAS,
+                .heldItem = ITEM_BRIGHTPOWDER,
                 .fixedIV = MAX_PER_STAT_IVS,
                 .nature = NATURE_ADAMANT,
-                .evs = {252, 252, 0, 0, 6, 0},
-                .moves = {MOVE_CURSE, MOVE_RETURN, MOVE_REST, MOVE_SHADOW_BALL},
+                .evs = {252, 252, 0, 0, 0, 0},
+                .moves = {MOVE_CRUSH_GRIP, MOVE_EARTHQUAKE, MOVE_STONE_EDGE, MOVE_DRAIN_PUNCH},
             },
         },
     },
@@ -660,17 +746,132 @@ static const struct FrontierBrainMon sFrontierBrainsMons[][2][FRONTIER_PARTY_SIZ
             },
         },
     },
+    // The Hall Matron uses the species of the player, see sinnoh_frontier.c
+    [FRONTIER_FACILITY_CASTLE] =
+    {
+        // Silver Print
+        {
+            {
+                .species = SPECIES_EMPOLEON,
+                .heldItem = ITEM_RAZOR_CLAW,
+                .fixedIV = MAX_PER_STAT_IVS,
+                .nature = NATURE_ADAMANT,
+                .evs = {0, 252, 0, 0, 0, 252},
+                .moves = {MOVE_WATERFALL, MOVE_METAL_CLAW, MOVE_BRICK_BREAK, MOVE_KNOCK_OFF},
+            },
+            {
+                .species = SPECIES_STARAPTOR,
+                .heldItem = ITEM_KINGS_ROCK,
+                .fixedIV = MAX_PER_STAT_IVS,
+                .nature = NATURE_JOLLY,
+                .evs = {0, 252, 0, 252, 0, 0},
+                .moves = {MOVE_RETURN, MOVE_AERIAL_ACE, MOVE_DOUBLE_TEAM, MOVE_ROOST},
+            },
+            {
+                .species = SPECIES_HOUNDOOM,
+                .heldItem = ITEM_FOCUS_SASH,
+                .fixedIV = MAX_PER_STAT_IVS,
+                .nature = NATURE_JOLLY,
+                .evs = {0, 252, 0, 252, 0, 0},
+                .moves = {MOVE_FIRE_FANG, MOVE_CRUNCH, MOVE_ROAR, MOVE_COUNTER},
+            },
+        },
+        // Gold Print
+        {
+            {
+                .species = SPECIES_EMPOLEON,
+                .heldItem = ITEM_QUICK_CLAW,
+                .fixedIV = MAX_PER_STAT_IVS,
+                .nature = NATURE_BRAVE,
+                .evs = {0, 252, 0, 0, 252, 0},
+                .moves = {MOVE_SURF, MOVE_EARTHQUAKE, MOVE_BLIZZARD, MOVE_SIGNAL_BEAM},
+            },
+            {
+                .species = SPECIES_GALLADE,
+                .heldItem = ITEM_SCOPE_LENS,
+                .fixedIV = MAX_PER_STAT_IVS,
+                .nature = NATURE_ADAMANT,
+                .evs = {0, 252, 0, 0, 0, 252},
+                .moves = {MOVE_PSYCHO_CUT, MOVE_STONE_EDGE, MOVE_AERIAL_ACE, MOVE_X_SCISSOR},
+            },
+            {
+                .species = SPECIES_ENTEI,
+                .heldItem = ITEM_SHUCA_BERRY,
+                .fixedIV = MAX_PER_STAT_IVS,
+                .nature = NATURE_MODEST,
+                .evs = {0, 0, 0, 252, 252, 0},
+                .moves = {MOVE_FIRE_BLAST, MOVE_SOLAR_BEAM, MOVE_HYPER_BEAM, MOVE_SUNNY_DAY},
+            },
+        },
+    },
+    [FRONTIER_FACILITY_ARCADE] =
+    {
+        // Silver Print
+        {
+            {
+                .species = SPECIES_MEDICHAM,
+                .heldItem = ITEM_SALAC_BERRY,
+                .fixedIV = MAX_PER_STAT_IVS,
+                .nature = NATURE_JOLLY,
+                .evs = {0, 252, 0, 252, 0, 0},
+                .moves = {MOVE_ZEN_HEADBUTT, MOVE_REVERSAL, MOVE_ENDURE, MOVE_FAKE_OUT},
+            },
+            {
+                .species = SPECIES_LUDICOLO,
+                .heldItem = ITEM_MUSCLE_BAND,
+                .fixedIV = MAX_PER_STAT_IVS,
+                .nature = NATURE_ADAMANT,
+                .evs = {0, 252, 0, 0, 0, 252},
+                .moves = {MOVE_WATERFALL, MOVE_RAZOR_LEAF, MOVE_DRAIN_PUNCH, MOVE_SWORDS_DANCE},
+            },
+            {
+                .species = SPECIES_DUSKNOIR,
+                .heldItem = ITEM_IRON_BALL,
+                .fixedIV = MAX_PER_STAT_IVS,
+                .nature = NATURE_BRAVE,
+                .evs = {0, 252, 252, 0, 0, 0},
+                .moves = {MOVE_SHADOW_PUNCH, MOVE_FLING, MOVE_WILL_O_WISP, MOVE_TRICK_ROOM},
+            },
+        },
+        // Gold Print
+        {
+            {
+                .species = SPECIES_BLAZIKEN,
+                .heldItem = ITEM_WHITE_HERB,
+                .fixedIV = MAX_PER_STAT_IVS,
+                .nature = NATURE_ADAMANT,
+                .evs = {0, 252, 0, 252, 0, 0},
+                .moves = {MOVE_FLARE_BLITZ, MOVE_SUPERPOWER, MOVE_THUNDER_PUNCH, MOVE_NIGHT_SLASH},
+            },
+            {
+                .species = SPECIES_TOGEKISS,
+                .heldItem = ITEM_EXPERT_BELT,
+                .fixedIV = MAX_PER_STAT_IVS,
+                .nature = NATURE_MODEST,
+                .evs = {0, 0, 0, 252, 252, 0},
+                .moves = {MOVE_HYPER_BEAM, MOVE_AIR_SLASH, MOVE_AURA_SPHERE, MOVE_PSYCHIC},
+            },
+            {
+                .species = SPECIES_ZAPDOS,
+                .heldItem = ITEM_BRIGHTPOWDER,
+                .fixedIV = MAX_PER_STAT_IVS,
+                .nature = NATURE_MODEST,
+                .evs = {0, 0, 0, 252, 252, 0},
+                .moves = {MOVE_THUNDERBOLT, MOVE_AIR_CUTTER, MOVE_HEAT_WAVE, MOVE_SIGNAL_BEAM},
+            },
+        },
+    },
 };
 
-static const u8 sBattlePointAwards[NUM_FRONTIER_FACILITIES][FRONTIER_MODE_COUNT][30] =
+static const u8 sBattlePointAwards[FRONTIER_FACILITIES_COUNT][FRONTIER_MODE_COUNT][30] =
 {
     /* facility, mode, tier */
     [FRONTIER_FACILITY_TOWER] = /* Tier: 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 */
     {
-        [FRONTIER_MODE_SINGLES]     = {  1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15 },
-        [FRONTIER_MODE_DOUBLES]     = {  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15 },
-        [FRONTIER_MODE_MULTIS]      = {  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15 },
-        [FRONTIER_MODE_LINK_MULTIS] = {  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15 },
+        [FRONTIER_MODE_SINGLES]     = {  3,  3,  4,  4,  5,  5,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7 },
+        [FRONTIER_MODE_DOUBLES]     = {  3,  3,  4,  4,  5,  5,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7 },
+        [FRONTIER_MODE_MULTIS]      = {  3,  3,  4,  4,  5,  5,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7 },
+        [FRONTIER_MODE_LINK_MULTIS] = {  3,  3,  4,  4,  5,  5,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7 },
     },
     [FRONTIER_FACILITY_DOME] =
     {
@@ -688,8 +889,8 @@ static const u8 sBattlePointAwards[NUM_FRONTIER_FACILITIES][FRONTIER_MODE_COUNT]
     },
     [FRONTIER_FACILITY_FACTORY] =
     {
-        [FRONTIER_MODE_SINGLES]     = {  3,  3,  4,  4,  5,  5,  6,  6,  7,  7,  8,  8,  9,  9, 10, 10, 11, 11, 12, 12, 13, 13, 14, 14, 15, 15, 15, 15, 15, 15 },
-        [FRONTIER_MODE_DOUBLES]     = {  4,  4,  5,  5,  6,  6,  7,  7,  8,  8,  9,  9, 10, 10, 11, 11, 12, 12, 13, 13, 14, 14, 15, 15, 15, 15, 15, 15, 15, 15 },
+        [FRONTIER_MODE_SINGLES]     = {  5,  5,  5,  5,  7,  7,  8,  9,  9,  9,  9,  9,  9,  9,  9,  9,  9,  9,  9,  9,  9,  9,  9,  9,  9,  9,  9,  9,  9,  9 },
+        [FRONTIER_MODE_DOUBLES]     = {  5,  5,  5,  5,  7,  7,  8,  9,  9,  9,  9,  9,  9,  9,  9,  9,  9,  9,  9,  9,  9,  9,  9,  9,  9,  9,  9,  9,  9,  9 },
     },
     [FRONTIER_FACILITY_PIKE] =
     {
@@ -698,6 +899,21 @@ static const u8 sBattlePointAwards[NUM_FRONTIER_FACILITIES][FRONTIER_MODE_COUNT]
     [FRONTIER_FACILITY_PYRAMID] =
     {
         [FRONTIER_MODE_SINGLES]     = {  5,  5,  6,  6,  7,  7,  8,  8,  9,  9, 10, 10, 11, 11, 12, 12, 13, 13, 14, 14, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15 },
+    },
+    [FRONTIER_FACILITY_CASTLE] =
+    {
+        [FRONTIER_MODE_SINGLES]     = {  3,  3,  4,  4,  5,  5,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7 },
+        [FRONTIER_MODE_DOUBLES]     = {  3,  3,  4,  4,  5,  5,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7,  7 },
+    },
+    [FRONTIER_FACILITY_HALL] =
+    {
+        [FRONTIER_MODE_SINGLES]     = {  1,  1,  1,  2,  2,  2,  3,  3,  3,  4,  4,  6,  6,  8,  8, 10, 10, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12 },
+        [FRONTIER_MODE_DOUBLES]     = {  1,  1,  1,  2,  2,  2,  3,  3,  3,  4,  4,  6,  6,  8,  8, 10, 10, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12 },
+    },
+    [FRONTIER_FACILITY_ARCADE] =
+    {
+        [FRONTIER_MODE_SINGLES]     = {  2,  2,  2,  2,  4,  4,  5,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6 },
+        [FRONTIER_MODE_DOUBLES]     = {  2,  2,  2,  2,  4,  4,  5,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6 },
     },
 };
 
@@ -799,26 +1015,26 @@ static const u8 *const sHallFacilityToRecordsText[] =
 // Trainers are scaled by difficulty, so higher trainer IDs have better teams
 static const u16 sFrontierTrainerIdRanges[][2] =
 {
-    {FRONTIER_TRAINER_BRADY,   FRONTIER_TRAINER_JILL},   //   0 -  99
-    {FRONTIER_TRAINER_TREVIN,  FRONTIER_TRAINER_CHLOE},  //  80 - 119
-    {FRONTIER_TRAINER_ERIK,    FRONTIER_TRAINER_SOFIA},  // 100 - 139
-    {FRONTIER_TRAINER_NORTON,  FRONTIER_TRAINER_JAZLYN}, // 120 - 159
-    {FRONTIER_TRAINER_BRADEN,  FRONTIER_TRAINER_ALISON}, // 140 - 179
-    {FRONTIER_TRAINER_ZACHERY, FRONTIER_TRAINER_LAMAR},  // 160 - 199
-    {FRONTIER_TRAINER_HANK,    FRONTIER_TRAINER_TESS},   // 180 - 219
-    {FRONTIER_TRAINER_JAXON,   FRONTIER_TRAINER_GRETEL}, // 200 - 299
+    {FRONTIER_TRAINER_YOUNGSTER_JIM, FRONTIER_TRAINER_REPORTER_GINGHAM}, //   0 -  99
+    {FRONTIER_TRAINER_HIKER_RAIDEN, FRONTIER_TRAINER_SOCIALITE_CARMEN}, //  80 - 119
+    {FRONTIER_TRAINER_CYCLIST_GASPAR, FRONTIER_TRAINER_CLOWN_PRESCOT}, // 100 - 139
+    {FRONTIER_TRAINER_PSYCHIC_ALPHA, FRONTIER_TRAINER_ACE_TRAINER_DANIELA}, // 120 - 159
+    {FRONTIER_TRAINER_ACE_TRAINER_YARDLEY, FRONTIER_TRAINER_IDOL_UTAH}, // 140 - 179
+    {FRONTIER_TRAINER_YOUNGSTER_KADEN, FRONTIER_TRAINER_PI_SERGEI}, // 160 - 199
+    {FRONTIER_TRAINER_JOGGER_COLT, FRONTIER_TRAINER_BREEDER_ANTONIA}, // 180 - 219
+    {FRONTIER_TRAINER_CAMPER_FREDDY, FRONTIER_TRAINER_IDOL_NISSA}, // 200 - 299
 };
 
 static const u16 sFrontierTrainerIdRangesHard[][2] =
 {
-    {FRONTIER_TRAINER_ERIK,    FRONTIER_TRAINER_CHLOE},  // 100 - 119
-    {FRONTIER_TRAINER_NORTON,  FRONTIER_TRAINER_SOFIA},  // 120 - 139
-    {FRONTIER_TRAINER_BRADEN,  FRONTIER_TRAINER_JAZLYN}, // 140 - 159
-    {FRONTIER_TRAINER_ZACHERY, FRONTIER_TRAINER_ALISON}, // 160 - 179
-    {FRONTIER_TRAINER_HANK,    FRONTIER_TRAINER_LAMAR},  // 180 - 199
-    {FRONTIER_TRAINER_JAXON,   FRONTIER_TRAINER_TESS},   // 200 - 219
-    {FRONTIER_TRAINER_LEON,    FRONTIER_TRAINER_RAUL},   // 220 - 239
-    {FRONTIER_TRAINER_JAXON,   FRONTIER_TRAINER_GRETEL}, // 200 - 299
+    {FRONTIER_TRAINER_CYCLIST_GASPAR, FRONTIER_TRAINER_SOCIALITE_CARMEN}, // 100 - 119
+    {FRONTIER_TRAINER_PSYCHIC_ALPHA, FRONTIER_TRAINER_CLOWN_PRESCOT}, // 120 - 139
+    {FRONTIER_TRAINER_ACE_TRAINER_YARDLEY, FRONTIER_TRAINER_ACE_TRAINER_DANIELA}, // 140 - 159
+    {FRONTIER_TRAINER_YOUNGSTER_KADEN, FRONTIER_TRAINER_IDOL_UTAH}, // 160 - 179
+    {FRONTIER_TRAINER_JOGGER_COLT, FRONTIER_TRAINER_PI_SERGEI}, // 180 - 199
+    {FRONTIER_TRAINER_CAMPER_FREDDY, FRONTIER_TRAINER_BREEDER_ANTONIA}, // 200 - 219
+    {FRONTIER_TRAINER_ACE_TRAINER_SAWYER, FRONTIER_TRAINER_VETERAN_ALFRED}, // 220 - 239
+    {FRONTIER_TRAINER_CAMPER_FREDDY, FRONTIER_TRAINER_IDOL_NISSA}, // 200 - 299
 };
 
 #define BANNED_SPECIES_SHOWN 6
@@ -981,6 +1197,7 @@ static void SetSelectedPartyOrder(void)
     for (i = 0; i < gSpecialVar_0x8005; i++)
         gSelectedOrderFromParty[i] = gSaveBlock2Ptr->frontier.selectedPartyMons[i];
     ReducePlayerPartyToSelectedMons();
+    SinnohFrontier_CapPartyLevels();
 }
 
 static void DoSoftReset_(void)
@@ -993,6 +1210,20 @@ static void SetFrontierTrainers(void)
     gFacilityTrainers = gBattleFrontierTrainers;
 }
 
+// The level of the party may have been lowered by SinnohFrontier_CapPartyLevels: the saved Pokémon keep their own
+static void SaveSelectedPartyMon(u32 slot, const struct Pokemon *mon)
+{
+    struct Pokemon savedMon = *mon;
+    u32 savedExp = GetMonData(GetSavedPlayerPartyMon(slot), MON_DATA_EXP);
+
+    if (savedExp > GetMonData(&savedMon, MON_DATA_EXP))
+    {
+        SetMonData(&savedMon, MON_DATA_EXP, &savedExp);
+        CalculateMonStats(&savedMon);
+    }
+    SavePlayerPartyMon(slot, &savedMon);
+}
+
 static void SaveSelectedParty(void)
 {
     u8 i;
@@ -1001,7 +1232,7 @@ static void SaveSelectedParty(void)
     {
         u16 monId = gSaveBlock2Ptr->frontier.selectedPartyMons[i] - 1;
         if (monId < PARTY_SIZE)
-            SavePlayerPartyMon(gSaveBlock2Ptr->frontier.selectedPartyMons[i] - 1, &gParties[B_TRAINER_PLAYER][i]);
+            SaveSelectedPartyMon(gSaveBlock2Ptr->frontier.selectedPartyMons[i] - 1, &gParties[B_TRAINER_PLAYER][i]);
     }
 }
 
@@ -1781,6 +2012,33 @@ u8 GetFrontierBrainStatus(void)
     return status;
 }
 
+void CopyFacilityTrainerSpeech(u16 trainerId, u8 whichText)
+{
+    const struct BattleFrontierTrainer *trainer = &gFacilityTrainers[trainerId];
+
+    switch (whichText)
+    {
+    case FRONTIER_BEFORE_TEXT:
+        if (trainer->class != NULL)
+            StringExpandPlaceholders(gStringVar4, trainer->textBefore);
+        else
+            FrontierSpeechToString(trainer->speechBefore);
+        break;
+    case FRONTIER_PLAYER_LOST_TEXT:
+        if (trainer->class != NULL)
+            StringExpandPlaceholders(gStringVar4, trainer->textWin);
+        else
+            FrontierSpeechToString(trainer->speechWin);
+        break;
+    case FRONTIER_PLAYER_WON_TEXT:
+        if (trainer->class != NULL)
+            StringExpandPlaceholders(gStringVar4, trainer->textLose);
+        else
+            FrontierSpeechToString(trainer->speechLose);
+        break;
+    }
+}
+
 void CopyFrontierTrainerText(u8 whichText, u16 trainerId)
 {
     switch (whichText)
@@ -1795,7 +2053,7 @@ void CopyFrontierTrainerText(u8 whichText, u16 trainerId)
     #endif //FREE_BATTLE_TOWER_E_READER
             CopyFrontierBrainText(FALSE);
         else if (trainerId < FRONTIER_TRAINERS_COUNT)
-            FrontierSpeechToString(gFacilityTrainers[trainerId].speechBefore);
+            CopyFacilityTrainerSpeech(trainerId, FRONTIER_BEFORE_TEXT);
         else if (trainerId < TRAINER_RECORD_MIXING_APPRENTICE)
             FrontierSpeechToString(gSaveBlock2Ptr->frontier.towerRecords[trainerId - TRAINER_RECORD_MIXING_FRIEND].greeting);
         else
@@ -1816,7 +2074,7 @@ void CopyFrontierTrainerText(u8 whichText, u16 trainerId)
         }
         else if (trainerId < FRONTIER_TRAINERS_COUNT)
         {
-            FrontierSpeechToString(gFacilityTrainers[trainerId].speechWin);
+            CopyFacilityTrainerSpeech(trainerId, FRONTIER_PLAYER_LOST_TEXT);
         }
         else if (trainerId < TRAINER_RECORD_MIXING_APPRENTICE)
         {
@@ -1846,7 +2104,7 @@ void CopyFrontierTrainerText(u8 whichText, u16 trainerId)
         }
         else if (trainerId < FRONTIER_TRAINERS_COUNT)
         {
-            FrontierSpeechToString(gFacilityTrainers[trainerId].speechLose);
+            CopyFacilityTrainerSpeech(trainerId, FRONTIER_PLAYER_WON_TEXT);
         }
         else if (trainerId < TRAINER_RECORD_MIXING_APPRENTICE)
         {
@@ -1922,6 +2180,10 @@ u32 GetCurrentFacilityWinStreak(void)
         return gSaveBlock2Ptr->frontier.pikeWinStreaks[lvlMode];
     case FRONTIER_FACILITY_PYRAMID:
         return gSaveBlock2Ptr->frontier.pyramidWinStreaks[lvlMode];
+    case FRONTIER_FACILITY_CASTLE:
+    case FRONTIER_FACILITY_HALL:
+    case FRONTIER_FACILITY_ARCADE:
+        return SinnohFrontier_GetWinStreak();
     default:
         return 0;
     }
@@ -1945,8 +2207,19 @@ static void IsTrainerFrontierBrain(void)
 
 u8 GetPlayerSymbolCountForFacility(u8 facility)
 {
-    return FlagGet(FLAG_SYS_TOWER_SILVER + facility * 2)
-         + FlagGet(FLAG_SYS_TOWER_GOLD + facility * 2);
+    if (facility >= FRONTIER_FACILITIES_COUNT)
+        return 0;
+    return FlagGet(gFrontierBrainInfo[facility].silverSymbolFlag)
+         + FlagGet(gFrontierBrainInfo[facility].goldSymbolFlag);
+}
+
+// Also buffers the number of points to gStringVar1
+void AwardBattlePoints(u32 points)
+{
+    ConvertIntToDecimalStringN(gStringVar1, points, STR_CONV_MODE_LEFT_ALIGN, 3);
+    gSaveBlock2Ptr->frontier.battlePoints = min(gSaveBlock2Ptr->frontier.battlePoints + points, MAX_BATTLE_FRONTIER_POINTS);
+    gSaveBlock2Ptr->frontier.cardBattlePoints = min(gSaveBlock2Ptr->frontier.cardBattlePoints + points, 0xFFFF);
+    IncrementDailyBattlePoints(points);
 }
 
 static void GiveBattlePoints(void)
@@ -1980,6 +2253,13 @@ static void GiveBattlePoints(void)
     case FRONTIER_FACILITY_PYRAMID:
         challengeNum = gSaveBlock2Ptr->frontier.pyramidWinStreaks[lvlMode] / FRONTIER_STAGES_PER_CHALLENGE;
         break;
+    case FRONTIER_FACILITY_CASTLE:
+    case FRONTIER_FACILITY_ARCADE:
+        challengeNum = SinnohFrontier_GetWinStreak() / FRONTIER_STAGES_PER_CHALLENGE;
+        break;
+    case FRONTIER_FACILITY_HALL:
+        challengeNum = SinnohFrontier_GetWinStreak() / HALL_STAGES_PER_CHALLENGE;
+        break;
     }
 
     if (challengeNum != 0)
@@ -1989,23 +2269,8 @@ static void GiveBattlePoints(void)
 
     points = sBattlePointAwards[facility][battleMode][challengeNum];
     if (TRAINER_BATTLE_PARAM.opponentA == TRAINER_FRONTIER_BRAIN)
-        points += 10;
-    gSaveBlock2Ptr->frontier.battlePoints += points;
-    ConvertIntToDecimalStringN(gStringVar1, points, STR_CONV_MODE_LEFT_ALIGN, 2);
-    if (gSaveBlock2Ptr->frontier.battlePoints > MAX_BATTLE_FRONTIER_POINTS)
-        gSaveBlock2Ptr->frontier.battlePoints = MAX_BATTLE_FRONTIER_POINTS;
-
-    points = gSaveBlock2Ptr->frontier.cardBattlePoints;
-    points += sBattlePointAwards[facility][battleMode][challengeNum];
-    IncrementDailyBattlePoints(sBattlePointAwards[facility][battleMode][challengeNum]);
-    if (TRAINER_BATTLE_PARAM.opponentA == TRAINER_FRONTIER_BRAIN)
-    {
-        points += 10;
-        IncrementDailyBattlePoints(10);
-    }
-    if (points > 0xFFFF)
-        points = 0xFFFF;
-    gSaveBlock2Ptr->frontier.cardBattlePoints = points;
+        points += FRONTIER_BRAIN_BATTLE_POINTS;
+    AwardBattlePoints(points);
 }
 
 static void GetFacilitySymbolCount(void)
@@ -2018,9 +2283,9 @@ static void GiveFacilitySymbol(void)
 {
     s32 facility = VarGet(VAR_FRONTIER_FACILITY);
     if (GetPlayerSymbolCountForFacility(facility) == 0)
-        FlagSet(FLAG_SYS_TOWER_SILVER + facility * 2);
+        FlagSet(gFrontierBrainInfo[facility].silverSymbolFlag);
     else
-        FlagSet(FLAG_SYS_TOWER_GOLD + facility * 2);
+        FlagSet(gFrontierBrainInfo[facility].goldSymbolFlag);
 }
 
 static void CheckBattleTypeFlag(void)
@@ -2054,15 +2319,13 @@ static void AppendIfValid(enum Species species, enum Item heldItem, u16 hp, enum
         return;
     if (gSpeciesInfo[species].isFrontierBanned)
         return;
-    if (lvlMode == FRONTIER_LVL_50 && monLevel > FRONTIER_MAX_LEVEL_50)
-        return;
-
     for (i = 0; i < *count && speciesArray[i] != species; i++)
         ;
     if (i != *count)
         return;
 
-    if (heldItem != 0)
+    // The Castle and the Arcade keep the held items during the challenge
+    if (heldItem != 0 && !SinnohFrontier_IsFacility(VarGet(VAR_FRONTIER_FACILITY)))
     {
         for (i = 0; i < *count && itemsArray[i] != heldItem; i++)
             ;
@@ -2309,7 +2572,7 @@ static void ResetSketchedMoves(void)
                 if (k == MAX_MON_MOVES)
                     SetMonMoveSlot(&gParties[B_TRAINER_PLAYER][i], MOVE_SKETCH, j);
             }
-            SavePlayerPartyMon(gSaveBlock2Ptr->frontier.selectedPartyMons[i] - 1, &gParties[B_TRAINER_PLAYER][i]);
+            SaveSelectedPartyMon(gSaveBlock2Ptr->frontier.selectedPartyMons[i] - 1, &gParties[B_TRAINER_PLAYER][i]);
         }
     }
 }
@@ -2767,6 +3030,8 @@ bool8 IsFrontierTrainerFemale(u16 trainerId)
     }
     else if (trainerId < FRONTIER_TRAINERS_COUNT)
     {
+        if (gFacilityTrainers[trainerId].class != NULL)
+            return gFacilityTrainers[trainerId].class->isFemale;
         facilityClass = gFacilityTrainers[trainerId].facilityClass;
     }
     else if (trainerId < TRAINER_RECORD_MIXING_APPRENTICE)
@@ -2796,19 +3061,19 @@ u8 GetFrontierTrainerFixedIvs(u16 trainerId)
 {
     u8 fixedIv;
 
-    if (trainerId <= FRONTIER_TRAINER_JILL)         // 0 - 99
+    if (trainerId <= FRONTIER_TRAINER_REPORTER_GINGHAM)         // 0 - 99
         fixedIv = 3;
-    else if (trainerId <= FRONTIER_TRAINER_CHLOE)   // 100 - 119
+    else if (trainerId <= FRONTIER_TRAINER_SOCIALITE_CARMEN)   // 100 - 119
         fixedIv = 6;
-    else if (trainerId <= FRONTIER_TRAINER_SOFIA)   // 120 - 139
+    else if (trainerId <= FRONTIER_TRAINER_CLOWN_PRESCOT)   // 120 - 139
         fixedIv = 9;
-    else if (trainerId <= FRONTIER_TRAINER_JAZLYN)  // 140 - 159
+    else if (trainerId <= FRONTIER_TRAINER_ACE_TRAINER_DANIELA)  // 140 - 159
         fixedIv = 12;
-    else if (trainerId <= FRONTIER_TRAINER_ALISON)  // 160 - 179
+    else if (trainerId <= FRONTIER_TRAINER_IDOL_UTAH)  // 160 - 179
         fixedIv = 15;
-    else if (trainerId <= FRONTIER_TRAINER_LAMAR)   // 180 - 199
+    else if (trainerId <= FRONTIER_TRAINER_PI_SERGEI)   // 180 - 199
         fixedIv = 18;
-    else if (trainerId <= FRONTIER_TRAINER_TESS)    // 200 - 219
+    else if (trainerId <= FRONTIER_TRAINER_BREEDER_ANTONIA)    // 200 - 219
         fixedIv = 21;
     else                                            // 220+ (- 299)
         fixedIv = MAX_PER_STAT_IVS;
@@ -2876,96 +3141,26 @@ static void UNUSED GetRandomScaledFrontierTrainerIdRange(u8 challengeNum, u8 bat
 
 void SetBattleFacilityTrainerGfxId(u16 trainerId, u8 tempVarId)
 {
-    u32 i;
-    u8 facilityClass;
-    u8 trainerObjectGfxId;
+    u16 trainerObjectGfxId;
 
-    SetFacilityPtrsGetLevel();
-#if FREE_BATTLE_TOWER_E_READER == FALSE
-    if (trainerId == TRAINER_EREADER)
-    {
-        facilityClass = gSaveBlock2Ptr->frontier.ereaderTrainer.facilityClass;
-    }
-    else if (trainerId == TRAINER_FRONTIER_BRAIN)
-#else
     if (trainerId == TRAINER_FRONTIER_BRAIN)
-#endif //FREE_BATTLE_TOWER_E_READER
     {
         SetFrontierBrainObjEventGfx_2();
         return;
     }
-    else if (trainerId < FRONTIER_TRAINERS_COUNT)
-    {
-        facilityClass = gFacilityTrainers[trainerId].facilityClass;
-    }
-    else if (trainerId < TRAINER_RECORD_MIXING_APPRENTICE)
-    {
-        facilityClass = gSaveBlock2Ptr->frontier.towerRecords[trainerId - TRAINER_RECORD_MIXING_FRIEND].facilityClass;
-    }
-    else
-    {
-        facilityClass = gApprentices[gSaveBlock2Ptr->apprentices[trainerId - TRAINER_RECORD_MIXING_APPRENTICE].id].facilityClass;
-    }
 
-    // Search male classes.
-    for (i = 0; i < ARRAY_COUNT(gTowerMaleFacilityClasses); i++)
-    {
-        if (gTowerMaleFacilityClasses[i].class == facilityClass)
-            break;
-    }
-    if (i != ARRAY_COUNT(gTowerMaleFacilityClasses))
-    {
-        trainerObjectGfxId = gTowerMaleFacilityClasses[i].gfxId;
-        switch (tempVarId)
-        {
-        case 0:
-        default:
-            VarSet(VAR_OBJ_GFX_ID_0, trainerObjectGfxId);
-            return;
-        case 1:
-            VarSet(VAR_OBJ_GFX_ID_1, trainerObjectGfxId);
-            return;
-        case 15:
-            VarSet(VAR_OBJ_GFX_ID_E, trainerObjectGfxId);
-            return;
-        }
-    }
-
-    // Search female classes.
-    for (i = 0; i < ARRAY_COUNT(gTowerFemaleFacilityClasses); i++)
-    {
-        if (gTowerFemaleFacilityClasses[i].class == facilityClass)
-            break;
-    }
-    if (i != ARRAY_COUNT(gTowerFemaleFacilityClasses))
-    {
-        trainerObjectGfxId = gTowerFemaleFacilityClasses[i].gfxId;
-        switch (tempVarId)
-        {
-        case 0:
-        default:
-            VarSet(VAR_OBJ_GFX_ID_0, trainerObjectGfxId);
-            return;
-        case 1:
-            VarSet(VAR_OBJ_GFX_ID_1, trainerObjectGfxId);
-            return;
-        case 15:
-            VarSet(VAR_OBJ_GFX_ID_E, trainerObjectGfxId);
-            return;
-        }
-    }
-
+    trainerObjectGfxId = GetBattleFacilityTrainerGfxId(trainerId);
     switch (tempVarId)
     {
     case 0:
     default:
-        VarSet(VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_BOY_1);
+        VarSet(VAR_OBJ_GFX_ID_0, trainerObjectGfxId);
         return;
     case 1:
-        VarSet(VAR_OBJ_GFX_ID_1, OBJ_EVENT_GFX_BOY_1);
+        VarSet(VAR_OBJ_GFX_ID_1, trainerObjectGfxId);
         return;
     case 15:
-        VarSet(VAR_OBJ_GFX_ID_E, OBJ_EVENT_GFX_BOY_1);
+        VarSet(VAR_OBJ_GFX_ID_E, trainerObjectGfxId);
         return;
     }
 }
@@ -2987,6 +3182,8 @@ u16 GetBattleFacilityTrainerGfxId(u16 trainerId)
     if (trainerId < FRONTIER_TRAINERS_COUNT)
 #endif //FREE_BATTLE_TOWER_E_READER
     {
+        if (gFacilityTrainers[trainerId].class != NULL)
+            return gFacilityTrainers[trainerId].class->objEventGfx;
         facilityClass = gFacilityTrainers[trainerId].facilityClass;
     }
     else if (trainerId < TRAINER_RECORD_MIXING_APPRENTICE)
@@ -3027,7 +3224,7 @@ u16 GetBattleFacilityTrainerGfxId(u16 trainerId)
     }
 }
 
-u8 GetFrontierTrainerFrontSpriteId(u16 trainerId)
+enum TrainerPicID GetFrontierTrainerFrontSpriteId(u16 trainerId)
 {
     SetFacilityPtrsGetLevel();
 
@@ -3045,6 +3242,8 @@ u8 GetFrontierTrainerFrontSpriteId(u16 trainerId)
     }
     else if (trainerId < FRONTIER_TRAINERS_COUNT)
     {
+        if (gFacilityTrainers[trainerId].class != NULL)
+            return gFacilityTrainers[trainerId].class->trainerPic;
         return gFacilityClassToPicIndex[gFacilityTrainers[trainerId].facilityClass];
     }
     else if (trainerId < TRAINER_RECORD_MIXING_APPRENTICE)
@@ -3082,6 +3281,8 @@ enum TrainerClassID GetFrontierOpponentClass(u16 trainerId)
     }
     else if (trainerId < FRONTIER_TRAINERS_COUNT)
     {
+        if (gFacilityTrainers[trainerId].class != NULL)
+            return gFacilityTrainers[trainerId].class->trainerClass;
         trainerClass = gFacilityClassToTrainerClass[gFacilityTrainers[trainerId].facilityClass];
     }
     else if (trainerId < TRAINER_RECORD_MIXING_APPRENTICE)
@@ -3125,6 +3326,9 @@ u8 GetFrontierTrainerFacilityClass(u16 trainerId)
     }
     else if (trainerId < FRONTIER_TRAINERS_COUNT)
     {
+        // The facility class is only read to pick the partners' speeches in multi battles
+        if (gFacilityTrainers[trainerId].class != NULL)
+            return gFacilityTrainers[trainerId].class->isFemale ? FACILITY_CLASS_BEAUTY : FACILITY_CLASS_YOUNGSTER;
         facilityClass = gFacilityTrainers[trainerId].facilityClass;
     }
     else if (trainerId < TRAINER_RECORD_MIXING_APPRENTICE)

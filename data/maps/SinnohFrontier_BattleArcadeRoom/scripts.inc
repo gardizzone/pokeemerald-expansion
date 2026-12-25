@@ -1,0 +1,5 @@
+SinnohFrontier_BattleArcadeRoom_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, SinnohFrontier_Room_OnTransition
+	map_script MAP_SCRIPT_ON_FRAME_TABLE, SinnohFrontier_Room_OnFrame
+	map_script MAP_SCRIPT_ON_WARP_INTO_MAP_TABLE, SinnohFrontier_Room_OnWarp
+	.byte 0

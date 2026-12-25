@@ -809,11 +809,11 @@
 #define TRAINER_ANGELO                      802
 #define TRAINER_DARIUS                      803
 #define TRAINER_STEVEN                      804
-#define TRAINER_ANABEL                      805
-#define TRAINER_TUCKER                      806
-#define TRAINER_SPENSER                     807
-#define TRAINER_GRETA                       808
-#define TRAINER_NOLAND                      809
+#define TRAINER_PALMER              805
+#define TRAINER_DARACH              806
+#define TRAINER_ARGENTA             807
+#define TRAINER_DAHLIA              808
+#define TRAINER_THORTON             809
 #define TRAINER_LUCY                        810
 #define TRAINER_BRANDON                     811
 #define TRAINER_ANDRES_2                    812
@@ -902,7 +902,16 @@
 #define TRAINER_KANTO_RED                   876
 // End of the Kanto list
 
-#define TRAINERS_COUNT_EMERALD     877
+// Sinnoh Frontier, EV training
+#define TRAINER_DOJO_HP                     877
+#define TRAINER_DOJO_ATTACK                 878
+#define TRAINER_DOJO_DEFENSE                879
+#define TRAINER_DOJO_SP_ATK                 880
+#define TRAINER_DOJO_SP_DEF                 881
+#define TRAINER_DOJO_SPEED                  882
+// End of the Sinnoh Frontier list
+
+#define TRAINERS_COUNT_EMERALD     883
 #define MAX_TRAINERS_COUNT_EMERALD 960
 
 #if IS_FRLG

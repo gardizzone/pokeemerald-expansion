@@ -534,6 +534,10 @@ enum
     OBJ_EVENT_GFX_KANTO_GIOVANNI,
     OBJ_EVENT_GFX_KANTO_ROCKET_M,
     OBJ_EVENT_GFX_KANTO_ROCKET_F,
+    // Sinnoh Frontier
+    OBJ_EVENT_GFX_SINNOH_THORTON,
+    OBJ_EVENT_GFX_SINNOH_DAHLIA,
+    OBJ_EVENT_GFX_SINNOH_CAITLIN,
     NUM_OBJ_EVENT_GFX,
 };
 
@@ -859,6 +863,10 @@ enum
 #define OBJ_EVENT_PAL_TAG_WHITE                   (OBJ_EVENT_PAL_TAG_NONE - 1)
 #define OBJ_EVENT_PAL_TAG_NONE                    0x11FF
 #define OBJ_EVENT_PAL_TAG_SN_EMOTE                0x1F00 // Proyecto Sinnoh: paleta original para !, flechas, Surf y Vuelo
+// Sinnoh Frontier
+#define OBJ_EVENT_PAL_TAG_SINNOH_THORTON          0x1F10
+#define OBJ_EVENT_PAL_TAG_SINNOH_DAHLIA           0x1F11
+#define OBJ_EVENT_PAL_TAG_SINNOH_CAITLIN          0x1F12
 
 // This + localId is used as the tileTag
 // for compressed graphicsInfos

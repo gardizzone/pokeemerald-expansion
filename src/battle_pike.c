@@ -1452,12 +1452,12 @@ static void BufferTrainerIntro(void)
     if (gSpecialVar_0x8005 == 0)
     {
         if (TRAINER_BATTLE_PARAM.opponentA < FRONTIER_TRAINERS_COUNT)
-            FrontierSpeechToString(gFacilityTrainers[TRAINER_BATTLE_PARAM.opponentA].speechBefore);
+            CopyFacilityTrainerSpeech(TRAINER_BATTLE_PARAM.opponentA, FRONTIER_BEFORE_TEXT);
     }
     else if (gSpecialVar_0x8005 == 1)
     {
         if (TRAINER_BATTLE_PARAM.opponentB < FRONTIER_TRAINERS_COUNT)
-            FrontierSpeechToString(gFacilityTrainers[TRAINER_BATTLE_PARAM.opponentB].speechBefore);
+            CopyFacilityTrainerSpeech(TRAINER_BATTLE_PARAM.opponentB, FRONTIER_BEFORE_TEXT);
     }
 }
 

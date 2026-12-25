@@ -5,6 +5,7 @@
 
 void CallFrontierUtilFunc(void);
 u8 GetFrontierBrainStatus(void);
+void CopyFacilityTrainerSpeech(u16 trainerId, u8 whichText);
 void CopyFrontierTrainerText(u8 whichText, u16 trainerId);
 void ResetWinStreaks(void);
 u32 GetCurrentFacilityWinStreak(void);
@@ -20,6 +21,7 @@ void CopyFrontierBrainTrainerName(u8 *dst);
 bool8 IsFrontierBrainFemale(void);
 void SetFrontierBrainObjEventGfx_2(void);
 void CreateFrontierBrainPokemon(void);
+void AwardBattlePoints(u32 points);
 enum Species GetFrontierBrainMonSpecies(u8 monId);
 void SetFrontierBrainObjEventGfx(u8 facility);
 u16 GetFrontierBrainMonMove(u8 monId, enum MoveSlot moveSlotId);
@@ -32,7 +34,7 @@ u8 GetFrontierTrainerFixedIvs(u16 trainerId);
 u16 GetRandomScaledFrontierTrainerId(u8 challengeNum, u8 battleNum);
 void SetBattleFacilityTrainerGfxId(u16 trainerId, u8 tempVarId);
 u16 GetBattleFacilityTrainerGfxId(u16 trainerId);
-u8 GetFrontierTrainerFrontSpriteId(u16 trainerId);
+enum TrainerPicID GetFrontierTrainerFrontSpriteId(u16 trainerId);
 enum TrainerClassID GetFrontierOpponentClass(u16 trainerId);
 u8 GetFrontierTrainerFacilityClass(u16 trainerId);
 void GetFrontierTrainerName(u8 *dst, u16 trainerId);
@@ -47,7 +49,7 @@ void ShowBattleFrontierCaughtBannedSpecies(void);
 struct FrontierBrain
 {
     u16 trainerId;
-    u8 objEventGfx;
+    u16 objEventGfx;
     u8 isFemale;
     const u8 *lostTexts[2];
     const u8 *wonTexts[2];

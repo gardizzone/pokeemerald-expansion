@@ -1928,3 +1928,26 @@ const struct Tileset gTileset_HnsChampion =
     .metatileAttributes = gMetatileAttributes_HnsChampion,
     .callback = NULL,
 };
+
+const struct Tileset gTileset_SinnohArcade =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_BattleFactory,
+    .palettes = gTilesetPalettes_SinnohArcade,
+    .metatiles = gMetatiles_BattleFactory,
+    .metatileAttributes = gMetatileAttributes_BattleFactory,
+    .callback = NULL,
+};
+
+// The flags are at the same place as in gTileset_BattleFrontierOutsideWest
+const struct Tileset gTileset_SinnohFrontierOutside =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_SinnohFrontierOutside,
+    .palettes = gTilesetPalettes_SinnohFrontierOutside,
+    .metatiles = gMetatiles_SinnohFrontierOutside,
+    .metatileAttributes = gMetatileAttributes_SinnohFrontierOutside,
+    .callback = InitTilesetAnim_BattleFrontierOutsideWest,
+};

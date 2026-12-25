@@ -5164,6 +5164,10 @@ u16 GetBattleBGM(void)
         case TRAINER_CLASS_FACTORY_HEAD:
         case TRAINER_CLASS_PIKE_QUEEN:
         case TRAINER_CLASS_PYRAMID_KING:
+        case TRAINER_CLASS_TOWER_TYCOON:
+        case TRAINER_CLASS_CASTLE_VALET:
+        case TRAINER_CLASS_HALL_MATRON:
+        case TRAINER_CLASS_ARCADE_STAR:
             return MUS_VS_FRONTIER_BRAIN;
         default:
             if (GetCurrentRegion() == REGION_KANTO)

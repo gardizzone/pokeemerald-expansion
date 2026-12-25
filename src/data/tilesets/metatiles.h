@@ -507,3 +507,6 @@ const u16 gMetatileAttributes_HnsLeague[] = INCBIN_U16("data/tilesets/secondary/
 
 const u16 gMetatiles_HnsChampion[] = INCBIN_U16("data/tilesets/secondary/hns_champion/metatiles.bin");
 const u16 gMetatileAttributes_HnsChampion[] = INCBIN_U16("data/tilesets/secondary/hns_champion/metatile_attributes.bin");
+
+const u16 gMetatiles_SinnohFrontierOutside[] = INCBIN_U16("data/tilesets/secondary/sinnoh_frontier_outside/metatiles.bin");
+const u16 gMetatileAttributes_SinnohFrontierOutside[] = INCBIN_U16("data/tilesets/secondary/sinnoh_frontier_outside/metatile_attributes.bin");
