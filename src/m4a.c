@@ -932,9 +932,13 @@ void CgbSound(void)
 #if HALF_SPEED_AUDIO
     // Envelopes move every other frame. The mixer reads this too.
     bool32 holdEnvelopes = (soundInfo->gap[0] ^= 1);
-    if (!holdEnvelopes)
+#else
+    const bool32 holdEnvelopes = FALSE;
 #endif
-    if (soundInfo->c15)
+
+    if (holdEnvelopes)
+        ; // The counter below counts the envelope steps
+    else if (soundInfo->c15)
         soundInfo->c15--;
     else
         soundInfo->c15 = 14;
@@ -977,11 +981,7 @@ void CgbSound(void)
             break;
         }
 
-        prevC15 = soundInfo->c15;
-#if HALF_SPEED_AUDIO
-        if (holdEnvelopes)
-            prevC15 = 1;
-#endif
+        prevC15 = holdEnvelopes ? 1 : soundInfo->c15;
         envelopeStepTimeAndDir = *nrx2ptr;
 
         /* 2. calculate envelope volume */
@@ -1045,14 +1045,12 @@ void CgbSound(void)
                 goto oscillator_off;
             }
         }
-#if HALF_SPEED_AUDIO
         else if (holdEnvelopes && !((channels->statusFlags & SOUND_CHANNEL_SF_STOP)
                                  && !(channels->statusFlags & SOUND_CHANNEL_SF_IEC)
                                  && (channels->statusFlags & SOUND_CHANNEL_SF_ENV)))
         {
             goto envelope_complete;
         }
-#endif
         else if (channels->statusFlags & SOUND_CHANNEL_SF_IEC)
         {
             channels->pseudoEchoLength--;

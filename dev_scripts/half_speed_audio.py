@@ -17,6 +17,7 @@ only used for that build:
 Samples that a song uses too, such as drums, are left alone. Needs numpy.
 """
 import glob
+import os
 import struct
 import sys
 
@@ -25,7 +26,7 @@ import numpy as np
 FACTOR = 2
 SAMPLE_DIR = "sound/direct_sound_samples/"
 # Sounds that no music uses. Looping ones are skipped when they are read.
-EFFECTS = ["bicycle_bell", "register_noise", "unknown_synth_snare"] + [f"unknown_{i}" for i in range(1, 18)]
+EFFECTS = ["bicycle_bell", "register_noise", "unknown_synth_snare"] + [f"unknown_{i:02d}" for i in range(1, 18)]
 
 
 def stretch(x, rate):
@@ -97,13 +98,16 @@ def convert(path):
 
 
 def main():
+    cries = sorted(glob.glob(SAMPLE_DIR + "cries/*.wav"))
+    effects = [f"{SAMPLE_DIR}{name}.wav" for name in EFFECTS]
+    missing = [path for path in effects if not os.path.exists(path)]
+    if missing or not cries:
+        sys.exit("Run this from the top of the repository. Missing: " + ", ".join(missing or ["cries"]))
     marker = SAMPLE_DIR + ".half_speed_audio"
     try:
         open(marker, "x").close()
     except FileExistsError:
         sys.exit("The samples in this folder have already been stretched.")
-    cries = sorted(glob.glob(SAMPLE_DIR + "cries/*.wav"))
-    effects = [f"{SAMPLE_DIR}{name}.wav" for name in EFFECTS]
     done = sum(convert(path) for path in cries + effects)
     print(f"Stretched {done} of {len(cries) + len(effects)} samples.")
 
