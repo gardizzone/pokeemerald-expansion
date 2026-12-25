@@ -36,10 +36,8 @@ int GameClear(void)
 
     SetContinueGameWarpStatus();
 
-    if (gSaveBlock2Ptr->playerGender == MALE)
-        SetContinueGameWarpToHealLocation(HEAL_LOCATION_LITTLEROOT_TOWN_BRENDANS_HOUSE_2F);
-    else
-        SetContinueGameWarpToHealLocation(HEAL_LOCATION_LITTLEROOT_TOWN_MAYS_HOUSE_2F);
+    // The player wakes up in their room in Twinleaf Town after the credits.
+    SetContinueGameWarpToHealLocation(HEAL_LOCATION_TWINLEAF_TOWN_MAIN_HOUSE_2F);
 
     ribbonGet = FALSE;
 

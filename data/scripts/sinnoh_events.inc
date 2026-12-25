@@ -486,3 +486,13 @@ Sinnoh_EventScript_CheckDexPrize::
 	specialvar VAR_RESULT, SinnohIsDexComplete
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_NopReturn
 	goto LittlerootTown_ProfessorBirchsLab_EventScript_KDexPrize
+
+@ Saves made after the credits of the first versions woke the player in the Hoenn town: bring them back to Twinleaf Town
+Sinnoh_EventScript_ReturnToTwinleaf::
+	lockall
+	setvar VAR_TEMP_F, 1
+	setrespawn HEAL_LOCATION_TWINLEAF_TOWN
+	warp MAP_TWINLEAF_TOWN_MAIN_HOUSE_2F, 4, 4
+	waitstate
+	releaseall
+	end

@@ -656,6 +656,14 @@
       "elevation": 3,
       "item": "ITEM_PEARL",
       "flag": "FLAG_HIDDEN_ITEM_ROUTE_111_STARDUST"
+    },
+    {
+      "type": "hidden_item",
+      "x": 41,
+      "y": 41,
+      "elevation": 3,
+      "item": "ITEM_HEART_SCALE",
+      "flag": "FLAG_HIDDEN_ITEM_OREBURGHCITY_HEART_SCALE"
     }
   ]
 }

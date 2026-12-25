@@ -267,6 +267,22 @@
       "elevation": 4,
       "item": "ITEM_MOON_STONE",
       "flag": "FLAG_HIDDEN_ITEM_MTCORONET_OUTSIDE_NORTH_MOON_STONE"
+    },
+    {
+      "type": "hidden_item",
+      "x": 32,
+      "y": 14,
+      "elevation": 4,
+      "item": "ITEM_REVIVAL_HERB",
+      "flag": "FLAG_HIDDEN_ITEM_MTCORONET_OUTSIDE_NORTH_REVIVAL_HERB"
+    },
+    {
+      "type": "hidden_item",
+      "x": 7,
+      "y": 15,
+      "elevation": 3,
+      "item": "ITEM_ENERGY_ROOT",
+      "flag": "FLAG_HIDDEN_ITEM_MTCORONET_OUTSIDE_NORTH_ENERGY_ROOT"
     }
   ]
 }

@@ -99,7 +99,8 @@
       "y": 11,
       "elevation": 3,
       "item": "ITEM_HONEY",
-      "flag": "FLAG_HIDDEN_ITEM_LOSTTOWER_2F_HONEY"
+      "flag": "FLAG_HIDDEN_ITEM_LOSTTOWER_2F_HONEY",
+      "quantity": 3
     }
   ]
 }

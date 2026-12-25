@@ -340,10 +340,18 @@
     {
       "type": "hidden_item",
       "x": 18,
-      "y": 74,
+      "y": 76,
       "elevation": 3,
       "item": "ITEM_ULTRA_BALL",
       "flag": "FLAG_HIDDEN_ITEM_STARKMOUNTAIN_ROOM2_ULTRA_BALL"
+    },
+    {
+      "type": "hidden_item",
+      "x": 14,
+      "y": 15,
+      "elevation": 3,
+      "item": "ITEM_FIRE_STONE",
+      "flag": "FLAG_HIDDEN_ITEM_STARKMOUNTAIN_ROOM2_WEST_FIRE_STONE"
     }
   ]
 }

@@ -74,11 +74,10 @@ VeilstoneCity_DepartmentStore_2F_EventScript_PtNpc6::
 	end
 
 VeilstoneCity_DepartmentStore_2F_EventScript_PtNpc6_Evolution:
-	dynmultichoice 0, 0, FALSE, 4, 0, DYN_MULTICHOICE_CB_NONE, VeilstoneCity_DepartmentStore_2F_Text_Vitamins, VeilstoneCity_DepartmentStore_2F_Text_Stones, VeilstoneCity_DepartmentStore_2F_Text_EvolutionItems, gText_Cancel
+	dynmultichoice 0, 0, FALSE, 4, 0, DYN_MULTICHOICE_CB_NONE, VeilstoneCity_DepartmentStore_2F_Text_Vitamins, VeilstoneCity_DepartmentStore_2F_Text_Stones, gText_Cancel
 	switch VAR_RESULT
 	case 0, VeilstoneCity_DepartmentStore_2F_EventScript_PtNpc6_Vitamins
 	case 1, VeilstoneCity_DepartmentStore_2F_EventScript_PtNpc6_Stones
-	case 2, VeilstoneCity_DepartmentStore_2F_EventScript_PtNpc6_EvolutionItems
 	goto VeilstoneCity_DepartmentStore_2F_EventScript_PtNpc6_End
 
 VeilstoneCity_DepartmentStore_2F_EventScript_PtNpc6_Vitamins:
@@ -89,8 +88,6 @@ VeilstoneCity_DepartmentStore_2F_EventScript_PtNpc6_Stones:
 	pokemart VeilstoneCity_DepartmentStore_2F_Pokemart_6_Stones
 	goto VeilstoneCity_DepartmentStore_2F_EventScript_PtNpc6_End
 
-VeilstoneCity_DepartmentStore_2F_EventScript_PtNpc6_EvolutionItems:
-	pokemart VeilstoneCity_DepartmentStore_2F_Pokemart_6_Evolution
 VeilstoneCity_DepartmentStore_2F_EventScript_PtNpc6_End:
 	msgbox gText_PleaseComeAgain, MSGBOX_DEFAULT
 	release
@@ -100,10 +97,7 @@ VeilstoneCity_DepartmentStore_2F_Text_Vitamins:
 	.string "Vitamins$"
 
 VeilstoneCity_DepartmentStore_2F_Text_Stones:
-	.string "Evolution stones$"
-
-VeilstoneCity_DepartmentStore_2F_Text_EvolutionItems:
-	.string "Rare evolution items$"
+	.string "Evolution items$"
 
 	.align 2
 VeilstoneCity_DepartmentStore_2F_Pokemart_6:
@@ -116,27 +110,8 @@ VeilstoneCity_DepartmentStore_2F_Pokemart_6:
 	pokemartlistend
 
 	.align 2
-VeilstoneCity_DepartmentStore_2F_Pokemart_6_Evolution:
-	.2byte ITEM_LINKING_CORD
-	.2byte ITEM_METAL_COAT
-	.2byte ITEM_KINGS_ROCK
-	.2byte ITEM_DRAGON_SCALE
-	.2byte ITEM_UPGRADE
-	.2byte ITEM_DUBIOUS_DISC
-	.2byte ITEM_PROTECTOR
-	.2byte ITEM_ELECTIRIZER
-	.2byte ITEM_MAGMARIZER
-	.2byte ITEM_REAPER_CLOTH
-	.2byte ITEM_DEEP_SEA_TOOTH
-	.2byte ITEM_DEEP_SEA_SCALE
-	.2byte ITEM_PRISM_SCALE
-	.2byte ITEM_RAZOR_CLAW
-	.2byte ITEM_RAZOR_FANG
-	.2byte ITEM_OVAL_STONE
-	pokemartlistend
-
-	.align 2
 VeilstoneCity_DepartmentStore_2F_Pokemart_6_Stones:
+	.2byte ITEM_LINKING_CORD
 	.2byte ITEM_FIRE_STONE
 	.2byte ITEM_WATER_STONE
 	.2byte ITEM_THUNDER_STONE

@@ -410,9 +410,9 @@
     },
     {
       "type": "hidden_item",
-      "x": 63,
-      "y": 50,
-      "elevation": 3,
+      "x": 62,
+      "y": 41,
+      "elevation": 4,
       "item": "ITEM_ZAP_PLATE",
       "flag": "FLAG_HIDDEN_ITEM_SUNYSHORECITY_ZAP_PLATE"
     }

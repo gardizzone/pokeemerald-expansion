@@ -501,6 +501,14 @@
       "y": 19,
       "respawn_map": "MAP_TWINLEAF_TOWN_MAIN_HOUSE_1F",
       "respawn_npc": "LOCALID_TWINLEAF_MOM"
+    },
+    {
+      "id": "HEAL_LOCATION_TWINLEAF_TOWN_MAIN_HOUSE_2F",
+      "map": "MAP_TWINLEAF_TOWN_MAIN_HOUSE_2F",
+      "x": 4,
+      "y": 4,
+      "respawn_map": "MAP_TWINLEAF_TOWN_MAIN_HOUSE_1F",
+      "respawn_npc": "LOCALID_TWINLEAF_MOM"
     }
   ]
 }

@@ -272,6 +272,22 @@
       "elevation": 3,
       "item": "ITEM_MAX_POTION",
       "flag": "FLAG_HIDDEN_ITEM_MTCORONET_OUTSIDE_SOUTH_MAX_POTION"
+    },
+    {
+      "type": "hidden_item",
+      "x": 15,
+      "y": 26,
+      "elevation": 3,
+      "item": "ITEM_REVIVAL_HERB",
+      "flag": "FLAG_HIDDEN_ITEM_MTCORONET_OUTSIDE_SOUTH_REVIVAL_HERB"
+    },
+    {
+      "type": "hidden_item",
+      "x": 39,
+      "y": 21,
+      "elevation": 3,
+      "item": "ITEM_ENERGY_ROOT",
+      "flag": "FLAG_HIDDEN_ITEM_MTCORONET_OUTSIDE_SOUTH_ENERGY_ROOT"
     }
   ]
 }
