@@ -750,36 +750,36 @@ static const struct DoorGraphics sDoorAnimGraphicsTable[] =
         .palettes = sDoorAnimPalettes_BattleTowerElevator
     },
     {
-        .metatileNum = 0x2AC,
-        .tileset = &gTileset_SinnohFrontierOutside,
+        .metatileNum = 0x4A,
+        .tileset = &gTileset_SinnohFrontierOutsidePrimary,
         .sound = DOOR_SOUND_SLIDING,
         .size = DOOR_SIZE_1x1,
         .tiles = sDoorAnimTiles_BattleTower,
         .palettes = sDoorAnimPalettes_BattleTower
     },
     {
-        .metatileNum = 0x2F5,
-        .tileset = &gTileset_SinnohFrontierOutside,
-        .sound = DOOR_SOUND_SLIDING,
-        .size = DOOR_SIZE_1x1,
-        .tiles = sDoorAnimTiles_BattleDome,
-        .palettes = sDoorAnimPalettes_BattleDome
-    },
-    {
-        .metatileNum = 0x2FE,
-        .tileset = &gTileset_SinnohFrontierOutside,
+        .metatileNum = 0x16A,
+        .tileset = &gTileset_SinnohFrontierOutsidePrimary,
         .sound = DOOR_SOUND_SLIDING,
         .size = DOOR_SIZE_1x1,
         .tiles = sDoorAnimTiles_BattleFactory,
         .palettes = sDoorAnimPalettes_BattleFactory
     },
     {
-        .metatileNum = 0x3D3,
+        .metatileNum = 0x301,
         .tileset = &gTileset_SinnohFrontierOutside,
         .sound = DOOR_SOUND_NORMAL,
         .size = DOOR_SIZE_1x1,
         .tiles = sDoorAnimTiles_BattleFrontier,
         .palettes = sDoorAnimPalettes_BattleFrontier
+    },
+    {
+        .metatileNum = 0x306,
+        .tileset = &gTileset_SinnohFrontierOutside,
+        .sound = DOOR_SOUND_SLIDING,
+        .size = DOOR_SIZE_1x1,
+        .tiles = sDoorAnimTiles_PokeCenter,
+        .palettes = sDoorAnimPalettes_PokeCenter
     },
     {
         .metatileNum = METATILE_BattleFrontierOutsideWest_Door_BattleDome,

@@ -16,7 +16,13 @@ Reached from the Fight Area gate. Everything is played at Lv. 50 with third gene
 - **Exchange Service Corner**: Platinum prizes and prices in Battle Points.
 - The Tower has no Multi or Link Battles.
 
+- **Grounds**: 81x90 map after the Platinum one, with canals, four stalls that sell drinks, sweets, Balls and
+  battle items, practice fields, statues, 38 people and 17 Pokémon. No screen has more than 9 of them at once
+  (the limit is 16 with the player and the follower).
+
 ## Code
+- `data/tilesets/primary|secondary/sinnoh_frontier_outside`: both tilesets belong to the grounds only. The water
+  and flower tiles must stay where they are in `gTileset_General`, because their animations are shared.
 - `src/sinnoh_frontier.c`: Castle, Hall and Arcade rules, boards, prizes, EV judge.
 - `data/scripts/sinnoh_frontier.inc`: scripts shared by the lobbies and rooms of those three facilities.
 - `src/frontier_util.c`, `src/battle_tower.c`, `src/battle_factory.c`: Tower and Factory, shared streaks and brains.
