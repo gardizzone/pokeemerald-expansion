@@ -22,6 +22,7 @@
 #include "fieldmap.h"
 #include "metatile_behavior.h"
 #include "wild_encounter.h"
+#include "roamer.h"
 
 // Proyecto Sinnoh: specials propios para eventos de Platino.
 
@@ -594,4 +595,68 @@ void SinnohGetTalkedMonSpecies(void)
 {
     gSpecialVar_0x8004 = gObjectEvents[gSelectedObjectEvent].graphicsId & OBJ_EVENT_MON_SPECIES_MASK;
     StringCopy(gStringVar1, GetSpeciesName(gSpecialVar_0x8004));
+}
+
+// Legendary Pokémon that were defeated instead of caught come back after a League victory.
+static const struct { u16 species; u16 flag; } sSinnohStaticLegends[] = {
+    {SPECIES_UXIE, FLAG_SN_DONE_UXIE},
+    {SPECIES_AZELF, FLAG_SN_DONE_AZELF},
+    {SPECIES_DIALGA, FLAG_SN_DONE_DIALGA},
+    {SPECIES_PALKIA, FLAG_SN_DONE_PALKIA},
+    {SPECIES_GIRATINA, FLAG_SN_DONE_GIRATINA},
+    {SPECIES_HEATRAN, FLAG_SN_DONE_HEATRAN},
+    {SPECIES_REGIGIGAS, FLAG_SN_DONE_REGIGIGAS},
+    {SPECIES_REGIROCK, FLAG_SN_DONE_REGIROCK},
+    {SPECIES_REGICE, FLAG_SN_DONE_REGICE},
+    {SPECIES_REGISTEEL, FLAG_SN_DONE_REGISTEEL},
+    {SPECIES_DARKRAI, FLAG_SN_DONE_DARKRAI},
+    {SPECIES_SHAYMIN, FLAG_SN_DONE_SHAYMIN},
+    {SPECIES_ARTICUNO, FLAG_SN_DONE_ARTICUNO},
+    {SPECIES_ZAPDOS, FLAG_SN_DONE_ZAPDOS},
+    {SPECIES_MOLTRES, FLAG_SN_DONE_MOLTRES},
+    {SPECIES_MEWTWO, FLAG_SN_DONE_MEWTWO},
+    {SPECIES_GROUDON, FLAG_SN_DONE_GROUDON},
+    {SPECIES_KYOGRE, FLAG_SN_DONE_KYOGRE},
+    {SPECIES_RAYQUAZA, FLAG_SN_DONE_RAYQUAZA},
+};
+
+// The flag says that the Pokémon already started to roam.
+static const struct { u16 species; u16 flag; } sSinnohRoamingLegends[] = {
+    {SPECIES_MESPRIT, FLAG_SN_DONE_MESPRIT},
+    {SPECIES_CRESSELIA, FLAG_SN_DONE_CRESSELIA},
+    {SPECIES_RAIKOU, FLAG_SN_BEASTS_AWAY},
+    {SPECIES_ENTEI, FLAG_SN_BEASTS_AWAY},
+    {SPECIES_SUICUNE, FLAG_SN_BEASTS_AWAY},
+};
+
+static bool32 IsSpeciesCaught(u16 species)
+{
+    return GetSetPokedexFlag(SpeciesToNationalPokedexNum(species), FLAG_GET_CAUGHT);
+}
+
+static bool32 IsSpeciesRoaming(u16 species)
+{
+    u32 i;
+    for (i = 0; i < ROAMER_COUNT; i++)
+        if (gSaveBlock1Ptr->roamer[i].active && gSaveBlock1Ptr->roamer[i].species == species)
+            return TRUE;
+    return FALSE;
+}
+
+void SinnohReviveLegendaries(void)
+{
+    u32 i;
+    for (i = 0; i < ARRAY_COUNT(sSinnohStaticLegends); i++)
+        if (FlagGet(sSinnohStaticLegends[i].flag) && !IsSpeciesCaught(sSinnohStaticLegends[i].species))
+            FlagClear(sSinnohStaticLegends[i].flag);
+    for (i = 0; i < ARRAY_COUNT(sSinnohRoamingLegends); i++)
+        if (FlagGet(sSinnohRoamingLegends[i].flag) && !IsSpeciesCaught(sSinnohRoamingLegends[i].species) && !IsSpeciesRoaming(sSinnohRoamingLegends[i].species))
+            TryAddRoamer(sSinnohRoamingLegends[i].species, 50);
+}
+
+void SinnohReleaseBeasts(void)
+{
+    TryAddRoamer(SPECIES_RAIKOU, 50);
+    TryAddRoamer(SPECIES_ENTEI, 50);
+    TryAddRoamer(SPECIES_SUICUNE, 50);
 }

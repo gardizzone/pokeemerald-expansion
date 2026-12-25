@@ -21,6 +21,7 @@ StarkMountain_Text_DarienPost:
 	.string "to be humiliated again!$"
 
 StarkMountain_OnTransitionSN:
+	call Sinnoh_EventScript_LegendVis_MOLTRES
 	call StarkMountain_EventScript_SNVis_STARK_OUT_GRUNTS
 	call StarkMountain_EventScript_SNVis_STARK_FAREWELL
 	goto_if_unset FLAG_SN_HIDE_STARK_FAREWELL, StarkMountain_OnTransitionSN_End

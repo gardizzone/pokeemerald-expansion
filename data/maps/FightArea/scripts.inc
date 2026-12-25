@@ -385,6 +385,7 @@ FightArea_EventScript_KBlue::
 	lockall
 	sn_playerface LOCALID_KANTO_FA_BLUE
 	waitmovement 0
+	call_if_set FLAG_SYS_NATIONAL_DEX, FightArea_EventScript_KBirds
 	goto_if_set FLAG_DAILY_SN_K_BLUE, FightArea_EventScript_KBlueDone
 	msgbox FightArea_Text_KBlue1, MSGBOX_DEFAULT
 	msgbox FightArea_Text_KBlue2, MSGBOX_YESNO
@@ -477,3 +478,97 @@ FightArea_Text_GiftKanto3:
 	.string "Blue: Good pick. Raise it well, or I’ll\n"
 	.string "never let you forget it. The other two?\p"
 	.string "I heard about a trophy garden...$"
+
+@ Kanto scene: Birds
+
+FightArea_EventScript_KBirds::
+	goto_if_eq VAR_SN_K_BIRDS, 1, FightArea_EventScript_KBirds_One
+	goto_if_eq VAR_SN_K_BIRDS, 2, FightArea_EventScript_KBirds_Two
+	goto_if_ge VAR_SN_K_BIRDS, 3, FightArea_EventScript_KBirds_Three
+	msgbox FightArea_Text_KBirds1, MSGBOX_DEFAULT
+	msgbox FightArea_Text_KBirds2, MSGBOX_DEFAULT
+	setvar VAR_SN_K_BIRDS, 1
+	closemessage
+	closemessage
+	return
+
+FightArea_EventScript_KBirds_One::
+	goto_if_unset FLAG_SN_DONE_ARTICUNO, FightArea_EventScript_KBirds_OneWait
+	msgbox FightArea_Text_KBirds3, MSGBOX_DEFAULT
+	setvar VAR_SN_K_BIRDS, 2
+	closemessage
+	closemessage
+	return
+
+FightArea_EventScript_KBirds_OneWait::
+	msgbox FightArea_Text_KBirds4, MSGBOX_DEFAULT
+	closemessage
+	closemessage
+	return
+
+FightArea_EventScript_KBirds_Two::
+	goto_if_unset FLAG_SN_DONE_ZAPDOS, FightArea_EventScript_KBirds_TwoWait
+	msgbox FightArea_Text_KBirds5, MSGBOX_DEFAULT
+	setvar VAR_SN_K_BIRDS, 3
+	closemessage
+	closemessage
+	return
+
+FightArea_EventScript_KBirds_TwoWait::
+	msgbox FightArea_Text_KBirds6, MSGBOX_DEFAULT
+	closemessage
+	closemessage
+	return
+
+FightArea_EventScript_KBirds_Three::
+	goto_if_unset FLAG_SN_DONE_MOLTRES, FightArea_EventScript_KBirds_ThreeWait
+	return
+
+FightArea_EventScript_KBirds_ThreeWait::
+	msgbox FightArea_Text_KBirds7, MSGBOX_DEFAULT
+	closemessage
+	closemessage
+	return
+
+FightArea_Text_KBirds1:
+	.string "Blue: Gramps told you about the birds,\n"
+	.string "right? I’m not seeing things. I’ve got a\p"
+	.string "photo and everything!\p"
+	.string "Articuno, Zapdos and Moltres. Someone\n"
+	.string "must have let them out of a Rocket\p"
+	.string "cargo.$"
+
+FightArea_Text_KBirds2:
+	.string "I tracked the first one. ARTICUNO, on\n"
+	.string "Route 217, in the open snow south of\p"
+	.string "the cabins. I froze my socks off, so\n"
+	.string "you go this time!$"
+
+FightArea_Text_KBirds3:
+	.string "Blue: You met ARTICUNO?! Ha! I knew you\n"
+	.string "had it in you.\p"
+	.string "Next one: ZAPDOS. The people at the\n"
+	.string "Valley Windworks say their meters go\p"
+	.string "crazy every night. Guess why.$"
+
+FightArea_Text_KBirds4:
+	.string "Blue: ARTICUNO is still on Route 217, in\n"
+	.string "the open snow. Take a coat!$"
+
+FightArea_Text_KBirds5:
+	.string "Blue: Two down! You’re almost as good as\n"
+	.string "me.\p"
+	.string "The last one is close to here: MOLTRES.\n"
+	.string "It’s bathing in the lava outside Stark\p"
+	.string "Mountain. Don’t let it burn your cap!$"
+
+FightArea_Text_KBirds6:
+	.string "Blue: ZAPDOS is by the Valley Windworks.\n"
+	.string "Follow the noise, and don’t touch the\p"
+	.string "fence!$"
+
+FightArea_Text_KBirds7:
+	.string "Blue: MOLTRES likes the lava pool\n"
+	.string "outside Stark Mountain. You can’t miss\p"
+	.string "it. It’s on fire.$"
+@ End of scene: Birds

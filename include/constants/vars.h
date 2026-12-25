@@ -298,6 +298,7 @@
 #define VAR_SN_K_STARK                           (SINNOH_VARS_START + 0x0C)
 #define VAR_SN_K_STARK_PETREL                    (SINNOH_VARS_START + 0x0D)
 #define VAR_SN_K_STARK_PROTON                    (SINNOH_VARS_START + 0x0E)
+#define VAR_SN_K_BIRDS                           (SINNOH_VARS_START + 0x0F)
 // Add new vars here
 #define VARS_END                                         0x413F
 #define VARS_COUNT                                       (VARS_END - VARS_START + 1)

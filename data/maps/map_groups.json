@@ -452,7 +452,8 @@
     "GalacticHQ_B2F",
     "GalacticHQ_Laboratory",
     "GalacticHQ_ControlRoom",
-    "GalacticHQ_Hall"
+    "GalacticHQ_Hall",
+    "RocketLab"
   ],
   "gMapGroup_IndoorPastoria": [
     "PastoriaCity_House1",

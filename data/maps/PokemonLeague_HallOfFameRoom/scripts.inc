@@ -82,6 +82,7 @@ PokemonLeague_HallOfFameRoom_EventScript_SNWelcome:
 	delay 40
 	setvar VAR_TEMP_1, 1
 	call EverGrandeCity_HallOfFame_EventScript_SetGameClearFlags
+	special SinnohReviveLegendaries
 	checkplayergender
 	goto_if_eq VAR_RESULT, MALE, PokemonLeague_HallOfFameRoom_EventScript_GameClearMale
 	goto_if_eq VAR_RESULT, FEMALE, PokemonLeague_HallOfFameRoom_EventScript_GameClearFemale

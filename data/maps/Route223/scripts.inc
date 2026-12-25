@@ -1,5 +1,10 @@
 Route223_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, Route223_OnTransitionLegend
 	.byte 0
+
+Route223_OnTransitionLegend:
+	call Sinnoh_EventScript_LegendVis_KYOGRE
+	end
 
 Route223_EventScript_Wesley::
 	trainerbattle_single TRAINER_CAROL, Route223_Text_WesleyIntro, Route223_Text_WesleyDefeat

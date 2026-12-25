@@ -1770,6 +1770,16 @@
 #define FLAG_SN_GIFT_KANTO                                  (SINNOH_FLAGS_START + 0x7E)
 #define FLAG_SN_GIFT_JOHTO                                  (SINNOH_FLAGS_START + 0x7F)
 #define FLAG_SN_GIFT_HOENN                                  (SINNOH_FLAGS_START + 0x80)
+#define FLAG_SN_DONE_ARTICUNO                               (SINNOH_FLAGS_START + 0x81)
+#define FLAG_SN_DONE_ZAPDOS                                 (SINNOH_FLAGS_START + 0x82)
+#define FLAG_SN_DONE_MOLTRES                                (SINNOH_FLAGS_START + 0x83)
+#define FLAG_SN_DONE_MEWTWO                                 (SINNOH_FLAGS_START + 0x84)
+#define FLAG_SN_DONE_GROUDON                                (SINNOH_FLAGS_START + 0x85)
+#define FLAG_SN_DONE_KYOGRE                                 (SINNOH_FLAGS_START + 0x86)
+#define FLAG_SN_DONE_RAYQUAZA                               (SINNOH_FLAGS_START + 0x87)
+#define FLAG_SN_ORBS                                        (SINNOH_FLAGS_START + 0x88)
+#define FLAG_SN_ROCKET_LAB_OPEN                             (SINNOH_FLAGS_START + 0x89)
+#define FLAG_SN_BEASTS_AWAY                                 (SINNOH_FLAGS_START + 0x8A)
 // Add new flags here, up to SINNOH_FLAGS_END
 #define SINNOH_FLAGS_END                            (SINNOH_FLAGS_START + 255)
 

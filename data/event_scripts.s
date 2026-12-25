@@ -2026,6 +2026,7 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 	.include "data/maps/GalacticHQ_B1F/scripts.inc"
 	.include "data/maps/GalacticHQ_B2F/scripts.inc"
 	.include "data/maps/GalacticHQ_Laboratory/scripts.inc"
+	.include "data/maps/RocketLab/scripts.inc"
 	.include "data/maps/GalacticHQ_ControlRoom/scripts.inc"
 	.include "data/maps/GalacticHQ_Hall/scripts.inc"
 	.include "data/maps/PastoriaCity_House1/scripts.inc"
@@ -2269,3 +2270,4 @@ Sinnoh_Text_ForeignOwMon3:
 	.string "{STR_VAR_1} greets you with a loud\n"
 	.string "cry!$"
 	.include "data/scripts/sinnoh_starter_gifts.inc"
+	.include "data/scripts/sinnoh_legends.inc"

@@ -3,6 +3,7 @@ LostTower_5F_MapScripts::
 	.byte 0
 
 LostTower_5F_OnTransitionSN:
+	call LostTower_5F_EventScript_BeastsVis
 	goto_if_unset FLAG_BADGE03_GET, LostTower_5F_OnTransitionSN_End
 	setflag FLAG_SN_USED_DEFOG_IN_ROUTE_209_LOST_TOWER_5F
 LostTower_5F_OnTransitionSN_End:
@@ -168,3 +169,74 @@ LostTower_5F_Text_KProton7:
 	.string "The Gastly circles around you happily\n"
 	.string "and fades into the wall.$"
 @ End of scene: Proton
+
+@ Kanto scene: Beasts
+
+LostTower_5F_EventScript_BeastsVis::
+	setflag FLAG_TEMP_1C
+	goto_if_unset FLAG_SYS_NATIONAL_DEX, LostTower_5F_EventScript_KBeasts_VisEnd
+	goto_if_set FLAG_SN_BEASTS_AWAY, LostTower_5F_EventScript_KBeasts_VisEnd
+	setvar VAR_TEMP_E, 2
+
+LostTower_5F_EventScript_KBeasts_VisEnd::
+	return
+
+LostTower_5F_EventScript_KBeasts::
+	lockall
+	setvar VAR_TEMP_E, 0
+	setflag FLAG_SN_BEASTS_AWAY
+	playse SE_THUNDERSTORM
+	setvar VAR_0x8004, 1
+	setvar VAR_0x8005, 1
+	setvar VAR_0x8006, 8
+	setvar VAR_0x8007, 5
+	special ShakeCamera
+	waitstate
+	clearflag FLAG_TEMP_1C
+	addobject LOCALID_SN_BEAST_RAIKOU
+	addobject LOCALID_SN_BEAST_ENTEI
+	addobject LOCALID_SN_BEAST_SUICUNE
+	applymovement LOCALID_PLAYER, Common_Movement_ExclamationMark
+	waitmovement 0
+	applymovement LOCALID_PLAYER, Common_Movement_FaceDown
+	waitmovement 0
+	playmoncry SPECIES_RAIKOU, CRY_MODE_ENCOUNTER
+	waitmoncry
+	playmoncry SPECIES_ENTEI, CRY_MODE_ENCOUNTER
+	waitmoncry
+	playmoncry SPECIES_SUICUNE, CRY_MODE_ENCOUNTER
+	waitmoncry
+	msgbox LostTower_5F_Text_KBeasts1, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_SN_BEAST_RAIKOU, LostTower_5F_Movement_BeastRun
+	applymovement LOCALID_SN_BEAST_ENTEI, LostTower_5F_Movement_BeastRun
+	applymovement LOCALID_SN_BEAST_SUICUNE, LostTower_5F_Movement_BeastRun
+	playse SE_M_BATON_PASS
+	waitmovement 0
+	removeobject LOCALID_SN_BEAST_RAIKOU
+	removeobject LOCALID_SN_BEAST_ENTEI
+	removeobject LOCALID_SN_BEAST_SUICUNE
+	setflag FLAG_TEMP_1C
+	special SinnohReleaseBeasts
+	msgbox LostTower_5F_Text_KBeasts2, MSGBOX_DEFAULT
+	releaseall
+	closemessage
+	end
+
+LostTower_5F_Movement_BeastRun::
+	jump_2_right
+	walk_faster_right
+	walk_faster_right
+	set_invisible
+	step_end
+
+LostTower_5F_Text_KBeasts1:
+	.string "Three great beasts stand between the\n"
+	.string "graves. They came to pay their\p"
+	.string "respects, too.\p"
+	.string "One after the other, they look at you.$"
+
+LostTower_5F_Text_KBeasts2:
+	.string "RAIKOU, ENTEI and SUICUNE ran off to\n"
+	.string "roam all over Sinnoh!$"
+@ End of scene: Beasts

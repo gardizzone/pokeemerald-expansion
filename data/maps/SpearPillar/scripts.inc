@@ -54,6 +54,7 @@ SpearPillar_EventScript_PtNpc4::
 	end
 
 SpearPillar_OnTransitionSN:
+	call Sinnoh_EventScript_LegendVis_RAYQUAZA
 	call SpearPillar_EventScript_SNVis_SP_BARRY
 	call SpearPillar_EventScript_SNVis_SP_GRUNT1
 	call SpearPillar_EventScript_SNVis_SP_GRUNT2
@@ -846,6 +847,7 @@ SpearPillar_EventScript_KRed::
 	closemessage
 	delay 30
 	call_if_unset FLAG_SN_K_RED_BEATEN, SpearPillar_EventScript_KRedGift
+	call_if_set FLAG_SYS_NATIONAL_DEX, SpearPillar_EventScript_KRedCard
 	playmoncry SPECIES_PIKACHU, CRY_MODE_NORMAL
 	waitmoncry
 	msgbox SpearPillar_Text_KRed5, MSGBOX_DEFAULT
@@ -886,3 +888,33 @@ SpearPillar_Text_KRed6:
 	.string "Red holds out his hand. There is\n"
 	.string "something in it, still warm.$"
 @ End of scene: Red
+
+@ Kanto scene: RedCard
+
+SpearPillar_EventScript_KRedCard::
+	checkitem ITEM_CARD_KEY
+	goto_if_eq VAR_RESULT, TRUE, SpearPillar_EventScript_KRedCard_End
+	goto_if_set FLAG_SN_ROCKET_LAB_OPEN, SpearPillar_EventScript_KRedCard_End
+	msgbox SpearPillar_Text_KRedCard1, MSGBOX_DEFAULT
+	closemessage
+	giveitem ITEM_CARD_KEY
+	msgbox SpearPillar_Text_KRedCard2, MSGBOX_DEFAULT
+	closemessage
+	closemessage
+
+SpearPillar_EventScript_KRedCard_End::
+	return
+
+SpearPillar_Text_KRedCard1:
+	.string "Red gives you a black card with a red R\n"
+	.string "on it. There is a note on the back.$"
+
+SpearPillar_Text_KRedCard2:
+	.string "Red. If you are reading this, I have\n"
+	.string "really quit.\p"
+	.string "Behind the cliff in the south of Route\n"
+	.string "228 is what we started on Cinnabar. I\p"
+	.string "never dared to open that door again.\p"
+	.string "Whoever goes in must not go in as its\n"
+	.string "master. G.$"
+@ End of scene: RedCard

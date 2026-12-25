@@ -61,8 +61,10 @@ New trainers use ids from 855 in `include/constants/opponents.h`; new flags go i
   regions' species at 40% of the encounters after it, starter gifts, evolution items, Cynthia's sprites (v0.8)
 - [x] Phase 2: wild species visible in 64 caves and ruins too; with the National Pokédex, half of the visible
   Pokémon of every map become species of other regions, different at each visit (`SinnohPlaceForeignOwMons`)
-- [ ] Phase 3: Sinnoh legendaries (birds from Blue, beasts, Regirock and Regice, weather trio, Celebi, Mewtwo)
-- [ ] Phase 4: ticket islands, Jirachi, Manaphy and Phione
+- [x] Phase 3: birds from Blue, beasts at the Lost Tower, Regirock (Route 228) and Regice (Mt. Coronet), orbs in the
+  Solaceon Ruins for Groudon, Kyogre and Rayquaza, Mewtwo in a hidden lab under Route 228 (card from Red).
+  Defeated ones come back after a League victory (`SinnohReviveLegendaries`)
+- [ ] Phase 4: ticket islands, Celebi (GS Ball from Lance), Jirachi, Manaphy and Phione
 - [ ] Phase 5: Arceus, the complete Pokédex prize (Shiny Charm, scene, battle with Oak), 493 species check
 
 Rules: only Bagon is wild (Shelgon and Salamence evolve). Blue, Lance and Rowan give one starter each
@@ -81,3 +83,10 @@ the League: it does not count the seen species, because the count asked by the b
 - Lance (lighthouse) and Blue (Fight Area) can be battled again once a day after Stark Mountain. Red comes
   back to Spear Pillar each time the title is defended.
 - Back pictures of Blue and Lance are recoloured from Steven's: Heart & Soul has none for them.
+
+## Requests for version 0.9
+- [ ] Sinnoh music everywhere
+- [ ] Every trade evolution possible in the game, by level or item, and every item obtainable (Milotic too)
+- [ ] HMs usable from the bag with the badge and a party Pokémon able to learn them
+- [ ] The first Pokémon of the party follows the player
+- Battle Frontier: built in its own thread and branch
