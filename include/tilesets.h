@@ -38,6 +38,7 @@ extern const struct Tileset gTileset_Dewford;
 extern const struct Tileset gTileset_BattleFrontier;
 extern const struct Tileset gTileset_BattleFrontierOutsideWest;
 extern const struct Tileset gTileset_SinnohFrontierOutside;
+extern const struct Tileset gTileset_SinnohFrontierOutsidePrimary;
 extern const struct Tileset gTileset_BattleFrontierOutsideEast;
 extern const struct Tileset gTileset_BattleArena;
 extern const struct Tileset gTileset_BattleDome;

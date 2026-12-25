@@ -13406,9 +13406,9 @@
     {
       "id": "LAYOUT_SINNOH_FRONTIER_OUTSIDE",
       "name": "SinnohFrontier_Outside_Layout",
-      "width": 56,
-      "height": 64,
-      "primary_tileset": "gTileset_General",
+      "width": 81,
+      "height": 90,
+      "primary_tileset": "gTileset_SinnohFrontierOutsidePrimary",
       "secondary_tileset": "gTileset_SinnohFrontierOutside",
       "border_filepath": "data/layouts/SinnohFrontier_Outside/border.bin",
       "blockdata_filepath": "data/layouts/SinnohFrontier_Outside/map.bin"
