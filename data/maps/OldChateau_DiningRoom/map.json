@@ -88,7 +88,7 @@
     {
       "type": "hidden_item",
       "x": 2,
-      "y": 0,
+      "y": 2,
       "elevation": 3,
       "item": "ITEM_HONEY",
       "flag": "FLAG_HIDDEN_ITEM_UNDERWATER_127_STAR_PIECE",

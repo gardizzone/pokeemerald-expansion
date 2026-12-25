@@ -344,6 +344,14 @@
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "CelesticTown_EventScript_PtSign1"
+    },
+    {
+      "type": "hidden_item",
+      "x": 12,
+      "y": 14,
+      "elevation": 4,
+      "item": "ITEM_KINGS_ROCK",
+      "flag": "FLAG_HIDDEN_ITEM_CELESTICTOWN_KINGS_ROCK"
     }
   ]
 }

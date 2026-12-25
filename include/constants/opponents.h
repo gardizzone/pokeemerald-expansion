@@ -903,6 +903,15 @@
 #define TRAINER_KANTO_OAK                   883
 // End of the Kanto list
 
+// Third League teams, after the Mewtwo story, and the battle for the complete Pokédex
+#define TRAINER_AARON_3                     884
+#define TRAINER_BERTHA_3                    885
+#define TRAINER_FLINT_3                     886
+#define TRAINER_LUCIAN_3                    887
+#define TRAINER_CYNTHIA_3                   888
+#define TRAINER_SN_CLAUDE                   889
+// End of the third League list
+
 // Sinnoh Frontier, EV training
 #define TRAINER_DOJO_HP                     877
 #define TRAINER_DOJO_ATTACK                 878
@@ -912,7 +921,7 @@
 #define TRAINER_DOJO_SPEED                  882
 // End of the Sinnoh Frontier list
 
-#define TRAINERS_COUNT_EMERALD     884
+#define TRAINERS_COUNT_EMERALD     890
 #define MAX_TRAINERS_COUNT_EMERALD 960
 
 #if IS_FRLG

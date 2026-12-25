@@ -97,6 +97,18 @@ PokemonLeague_AaronRoom_Text_PostBattleSpeech:
 	.string "who can’t be outclassed with\p"
 	.string "my beautiful and tough bug POKéMON!$"
 
+@ The teams grow after Stark Mountain and once more after the Mewtwo story
 PokemonLeague_AaronRoom_EventScript_SNRematchBattle:
+	goto_if_set FLAG_SN_MEWTWO_STORY_DONE, PokemonLeague_AaronRoom_EventScript_SNThirdBattle
+	goto_if_set FLAG_SN_DONE_MEWTWO, PokemonLeague_AaronRoom_EventScript_SNThirdBattle
+	goto_if_ge VAR_SN_K_STARK, 2, PokemonLeague_AaronRoom_EventScript_SNSecondBattle
+	trainerbattle_no_intro TRAINER_SIDNEY, PokemonLeague_AaronRoom_Text_Defeat
+	goto PokemonLeague_AaronRoom_EventScript_SNAfterBattle
+
+PokemonLeague_AaronRoom_EventScript_SNSecondBattle:
 	trainerbattle_no_intro TRAINER_NICOLAS_2, PokemonLeague_AaronRoom_Text_Defeat
+	goto PokemonLeague_AaronRoom_EventScript_SNAfterBattle
+
+PokemonLeague_AaronRoom_EventScript_SNThirdBattle:
+	trainerbattle_no_intro TRAINER_AARON_3, PokemonLeague_AaronRoom_Text_Defeat
 	goto PokemonLeague_AaronRoom_EventScript_SNAfterBattle

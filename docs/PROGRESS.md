@@ -99,7 +99,7 @@ the League: it does not count the seen species, because the count asked by the b
 - [x] Diamond, Pearl and Platinum music everywhere, with day and night versions. Kanto characters, Team Rocket and
   the legendaries of other regions keep the themes of their own games
 - [x] Trade evolutions: use the item on the Pokémon (`I_USE_EVO_HELD_ITEMS_FROM_BAG`), Linking Cord for those without
-  one. All of them and every stone are sold on 2F of the Veilstone Department Store after the fifth badge.
+  one, sold with the stones on 2F of the Veilstone Department Store after the fifth badge (see version 1.1).
   Lickitung, Tangela, Yanma, Piloswine and Aipom learn the move they need to evolve
 - [x] HMs from the bag (`src/field_move.c`): machine in the bag, badge, party Pokémon able to learn it. Fly, Flash and
   Defog are in the party menu, the others work by facing the obstacle. HMs can be forgotten. HM08 is Rock Climb
@@ -107,3 +107,19 @@ the League: it does not count the seen species, because the count asked by the b
   not enter the Battle Frontier buildings
 - [x] Affection, critical captures, running from Trainers and thunderstorm terrain are off (not third generation)
 - [x] Battle Frontier: merged from its own thread, with the Platinum music
+
+## Requests for version 1.1
+- [x] Items on the ground compared with Platinum's (pokeplatinum data): 28 hidden items and 12 item balls added, 27 TMs that
+  the base had placed twice removed, 21 items that nobody could reach moved to the nearest free spot. The three lakes
+  share one TM each between their normal and drained maps, as in Platinum
+- [x] Veilstone Department Store: Linking Cord and stones only. Every other evolution item is found on the way, with at
+  least one copy for each species that needs it (King's Rock and Metal Coat 2, Prism Scale 2)
+- [x] Rock Climb works outside battle (`OW_ROCK_CLIMB_FIELD_MOVE`), with 24 walls placed where Platinum has them
+- [x] The League has three sets of teams: 49-62, 65-78 after Stark Mountain, 81-92 after the Mewtwo story
+  (`FLAG_SN_MEWTWO_STORY_DONE`). Oak has level 89-92
+- [x] EVs for leaders, rivals, commanders, Kanto characters and the League: 80 in all at level 32, 380 at level 62, the full 510
+  from level 65. None for ordinary Trainers
+- [x] Claude lives with the game director at Valor Lakefront, who gives the diploma. Battle with the complete Pokédex, 92-95
+- [x] After the credits the player wakes up in Twinleaf Town. Before, the game used Emerald's house in Littleroot Town;
+  a save made there is brought back
+- [x] The new Battle Frontier grounds come from their own thread. A save made on the old grounds restarts at the entrance

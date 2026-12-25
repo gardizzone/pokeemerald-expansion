@@ -468,7 +468,7 @@ EventScript_UseRockClimb::
 	msgbox Text_MonUsedRockClimb, MSGBOX_DEFAULT
 	closemessage
 	dofieldeffect FLDEFF_USE_ROCK_CLIMB
-	waitstate
+	waitfieldeffect FLDEFF_USE_ROCK_CLIMB
 	goto EventScript_EndRockClimb
 	end
 

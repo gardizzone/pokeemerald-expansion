@@ -76,6 +76,18 @@ PokemonLeague_FlintRoom_Text_PostBattleSpeech:
 	.string "... ...\p"
 	.string "...Keep going...$"
 
+@ The teams grow after Stark Mountain and once more after the Mewtwo story
 PokemonLeague_FlintRoom_EventScript_SNRematchBattle:
+	goto_if_set FLAG_SN_MEWTWO_STORY_DONE, PokemonLeague_FlintRoom_EventScript_SNThirdBattle
+	goto_if_set FLAG_SN_DONE_MEWTWO, PokemonLeague_FlintRoom_EventScript_SNThirdBattle
+	goto_if_ge VAR_SN_K_STARK, 2, PokemonLeague_FlintRoom_EventScript_SNSecondBattle
+	trainerbattle_no_intro TRAINER_GLACIA, PokemonLeague_FlintRoom_Text_Defeat
+	goto PokemonLeague_FlintRoom_EventScript_SNAfterBattle
+
+PokemonLeague_FlintRoom_EventScript_SNSecondBattle:
 	trainerbattle_no_intro TRAINER_NICOLAS_4, PokemonLeague_FlintRoom_Text_Defeat
+	goto PokemonLeague_FlintRoom_EventScript_SNAfterBattle
+
+PokemonLeague_FlintRoom_EventScript_SNThirdBattle:
+	trainerbattle_no_intro TRAINER_FLINT_3, PokemonLeague_FlintRoom_Text_Defeat
 	goto PokemonLeague_FlintRoom_EventScript_SNAfterBattle

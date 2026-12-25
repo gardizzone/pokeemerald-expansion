@@ -499,8 +499,8 @@
     },
     {
       "type": "hidden_item",
-      "x": 32,
-      "y": 40,
+      "x": 31,
+      "y": 39,
       "elevation": 3,
       "item": "ITEM_BIG_MUSHROOM",
       "flag": "FLAG_HIDDEN_ITEM_ROUTE_117_REPEL"

@@ -7659,6 +7659,24 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SinnohAceTrainerM 
     .images = sPicTable_SinnohAceTrainerM,
 };
 
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SinnohClaude = {
+    .tileTag = TAG_NONE,
+    .paletteTag = OBJ_EVENT_PAL_TAG_SINNOH_CLAUDE,
+    .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
+    .size = 256,
+    .width = 16,
+    .height = 32,
+    .paletteSlot = PALSLOT_NPC_1,
+    .shadowSize = SHADOW_SIZE_M,
+    .inanimate = FALSE,
+    .compressionMode = OBJECT_EVENT_COMPRESSION_NONE,
+    .tracks = TRACKS_FOOT,
+    .oam = &gObjectEventBaseOam_16x32,
+    .subspriteTables = sOamTables_16x32,
+    .anims = sAnimTable_Standard,
+    .images = sPicTable_SinnohClaude,
+};
+
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SinnohAceTrainerSnowF = {
     .tileTag = TAG_NONE,
     .paletteTag = OBJ_EVENT_PAL_TAG_SINNOH_ACE_TRAINER_SNOW_F,

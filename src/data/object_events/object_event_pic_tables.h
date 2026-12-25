@@ -2592,6 +2592,10 @@ static const struct SpriteFrameImage sPicTable_SinnohAceTrainerM[] = {
     overworld_ascending_frames(gObjectEventPic_SinnohAceTrainerM, 2, 4),
 };
 
+static const struct SpriteFrameImage sPicTable_SinnohClaude[] = {
+    overworld_ascending_frames(gObjectEventPic_SinnohClaude, 2, 4),
+};
+
 static const struct SpriteFrameImage sPicTable_SinnohAceTrainerSnowF[] = {
     overworld_ascending_frames(gObjectEventPic_SinnohAceTrainerSnowF, 2, 4),
 };

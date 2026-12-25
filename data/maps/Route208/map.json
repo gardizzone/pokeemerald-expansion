@@ -497,9 +497,9 @@
     },
     {
       "type": "hidden_item",
-      "x": 5,
-      "y": 15,
-      "elevation": 3,
+      "x": 22,
+      "y": 21,
+      "elevation": 4,
       "item": "ITEM_STAR_PIECE",
       "flag": "FLAG_HIDDEN_ITEM_ROUTE_104_POTION"
     },

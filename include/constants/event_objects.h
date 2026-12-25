@@ -534,6 +534,7 @@ enum
     OBJ_EVENT_GFX_KANTO_GIOVANNI,
     OBJ_EVENT_GFX_KANTO_ROCKET_M,
     OBJ_EVENT_GFX_KANTO_ROCKET_F,
+    OBJ_EVENT_GFX_SINNOH_CLAUDE,
     // Sinnoh Frontier
     OBJ_EVENT_GFX_SINNOH_THORTON,
     OBJ_EVENT_GFX_SINNOH_DAHLIA,
@@ -863,6 +864,7 @@ enum
 #define OBJ_EVENT_PAL_TAG_WHITE                   (OBJ_EVENT_PAL_TAG_NONE - 1)
 #define OBJ_EVENT_PAL_TAG_NONE                    0x11FF
 #define OBJ_EVENT_PAL_TAG_SN_EMOTE                0x1F00 // Proyecto Sinnoh: paleta original para !, flechas, Surf y Vuelo
+#define OBJ_EVENT_PAL_TAG_SINNOH_CLAUDE           0x1F0F
 // Sinnoh Frontier
 #define OBJ_EVENT_PAL_TAG_SINNOH_THORTON          0x1F10
 #define OBJ_EVENT_PAL_TAG_SINNOH_DAHLIA           0x1F11

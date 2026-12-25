@@ -49,6 +49,7 @@
 #include "berry_powder.h"
 #include "mystery_gift.h"
 #include "union_room_chat.h"
+#include "constants/heal_locations.h"
 #include "constants/map_groups.h"
 #include "constants/items.h"
 #include "difficulty.h"
@@ -138,6 +139,7 @@ static void WarpToTruck(void)
 {
     SetWarpDestination(MAP_GROUP(MAP_TWINLEAF_TOWN_MAIN_HOUSE_2F), MAP_NUM(MAP_TWINLEAF_TOWN_MAIN_HOUSE_2F), WARP_ID_NONE, -1, -1);
     WarpIntoMap();
+    SetLastHealLocationWarp(HEAL_LOCATION_TWINLEAF_TOWN);
 }
 
 void Sav2_ClearSetDefault(void)

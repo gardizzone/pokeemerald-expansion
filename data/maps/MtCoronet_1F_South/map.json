@@ -230,6 +230,14 @@
       "elevation": 3,
       "item": "ITEM_STARDUST",
       "flag": "FLAG_HIDDEN_ITEM_MTCORONET_1F_SOUTH_STARDUST"
+    },
+    {
+      "type": "hidden_item",
+      "x": 11,
+      "y": 26,
+      "elevation": 3,
+      "item": "ITEM_REVIVE",
+      "flag": "FLAG_HIDDEN_ITEM_MTCORONET_1F_SOUTH_REVIVE"
     }
   ]
 }
