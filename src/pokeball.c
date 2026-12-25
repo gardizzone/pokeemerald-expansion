@@ -974,7 +974,7 @@ static void SpriteCB_BallThrow_CaptureMon(struct Sprite *sprite)
         m4aMPlayAllStop();
         PlaySE(MUS_EVOLVED);
     }
-    else if (sprite->data[4] == 315)
+    else if (sprite->data[4] == 95 + SOUND_FRAMES(220))
     {
         FreeOamMatrix(gSprites[gBattlerSpriteIds[battler]].oam.matrixNum);
         DestroySprite(&gSprites[gBattlerSpriteIds[battler]]);

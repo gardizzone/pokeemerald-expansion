@@ -3,6 +3,9 @@
 
 #include "constants/sound.h"
 
+// Converts a number of frames that was measured on a sound playing at its normal tempo.
+#define SOUND_FRAMES(frames) ((frames) * (HALF_SPEED_AUDIO ? 2 : 1))
+
 void InitMapMusic(void);
 void MapMusicMain(void);
 void ResetMapMusic(void);

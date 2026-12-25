@@ -604,7 +604,7 @@ bool8 IsBattleSEPlaying(enum BattlerId battler)
     if (IsSEPlaying())
     {
         gBattleSpritesDataPtr->healthBoxesData[battler].soundTimer++;
-        if (gBattleSpritesDataPtr->healthBoxesData[battler].soundTimer < 30)
+        if (gBattleSpritesDataPtr->healthBoxesData[battler].soundTimer < SOUND_FRAMES(30))
             return TRUE;
 
         m4aMPlayStop(&gMPlayInfo_SE1);

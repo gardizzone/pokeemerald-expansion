@@ -1266,7 +1266,7 @@ static void SpriteCB_Ball_Capture_Step(struct Sprite *sprite)
         m4aMPlayAllStop();
         PlaySE(MUS_RG_CAUGHT_INTRO);
     }
-    else if (sprite->sTimer == 315)
+    else if (sprite->sTimer == 95 + SOUND_FRAMES(220))
     {
         FreeOamMatrix(gSprites[gBattlerSpriteIds[*battler]].oam.matrixNum);
         DestroySprite(&gSprites[gBattlerSpriteIds[*battler]]);

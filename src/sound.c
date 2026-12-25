@@ -186,7 +186,7 @@ void PlayFanfareByFanfareNum(u8 fanfareNum)
     u16 songNum;
     m4aMPlayStop(&gMPlayInfo_BGM);
     songNum = sFanfares[fanfareNum].songNum;
-    sFanfareCounter = sFanfares[fanfareNum].duration;
+    sFanfareCounter = SOUND_FRAMES(sFanfares[fanfareNum].duration);
     m4aSongNumStart(songNum);
 }
 

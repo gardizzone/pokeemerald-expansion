@@ -77,6 +77,12 @@
 #define EXPANSION_INTRO              TRUE    // If TRUE, a custom RHH intro will play after the vanilla copyright screen.
 #define PHONEMES_SHARED              FALSE   // If TRUE, bard phonemes all reference the same sound (sound/direct_sound_samples/phonemes/shared.bin) to save ROM space.
 
+// If TRUE, music, sound effects and cries play at half their tempo with their pitch unchanged, so that they sound right on an emulator that is kept at 2x speed.
+// Do not change it here: build with `make HALF_SPEED_AUDIO=1`, which also covers the assembly half of the sound engine.
+#ifndef HALF_SPEED_AUDIO
+#define HALF_SPEED_AUDIO             FALSE
+#endif
+
 // Measurement system constants to be used for UNITS
 #define UNITS_IMPERIAL               0       // Inches, feet, pounds
 #define UNITS_METRIC                 1       // meters, kilograms

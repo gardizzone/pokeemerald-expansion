@@ -4,6 +4,9 @@
 
 extern const u8 gCgb3Vol[];
 
+// Fades step once every so many frames.
+#define FADE_SPEED_FACTOR (HALF_SPEED_AUDIO ? 2 : 1)
+
 #define BSS_CODE __attribute__((section(".bss.code")))
 
 COMMON_DATA struct SoundInfo gSoundInfo = {0};
@@ -59,8 +62,8 @@ void MPlayFadeOut(struct MusicPlayerInfo *mplayInfo, u16 speed)
     if (mplayInfo->ident == ID_NUMBER)
     {
         mplayInfo->ident++;
-        mplayInfo->fadeOC = speed;
-        mplayInfo->fadeOI = speed;
+        mplayInfo->fadeOC = speed * FADE_SPEED_FACTOR;
+        mplayInfo->fadeOI = speed * FADE_SPEED_FACTOR;
         mplayInfo->fadeOV = (64 << FADE_VOL_SHIFT);
         mplayInfo->ident = ID_NUMBER;
     }
@@ -195,8 +198,8 @@ void m4aMPlayFadeOutTemporarily(struct MusicPlayerInfo *mplayInfo, u16 speed)
     if (mplayInfo->ident == ID_NUMBER)
     {
         mplayInfo->ident++;
-        mplayInfo->fadeOC = speed;
-        mplayInfo->fadeOI = speed;
+        mplayInfo->fadeOC = speed * FADE_SPEED_FACTOR;
+        mplayInfo->fadeOI = speed * FADE_SPEED_FACTOR;
         mplayInfo->fadeOV = (64 << FADE_VOL_SHIFT) | TEMPORARY_FADE;
         mplayInfo->ident = ID_NUMBER;
     }
@@ -207,8 +210,8 @@ void m4aMPlayFadeIn(struct MusicPlayerInfo *mplayInfo, u16 speed)
     if (mplayInfo->ident == ID_NUMBER)
     {
         mplayInfo->ident++;
-        mplayInfo->fadeOC = speed;
-        mplayInfo->fadeOI = speed;
+        mplayInfo->fadeOC = speed * FADE_SPEED_FACTOR;
+        mplayInfo->fadeOI = speed * FADE_SPEED_FACTOR;
         mplayInfo->fadeOV = (0 << FADE_VOL_SHIFT) | FADE_IN;
         mplayInfo->status &= ~MUSICPLAYER_STATUS_PAUSE;
         mplayInfo->ident = ID_NUMBER;
@@ -581,7 +584,11 @@ void MPlayStart(struct MusicPlayerInfo *mplayInfo, struct SongHeader *songHeader
         mplayInfo->tempoD = 150;
         mplayInfo->tempoI = 150;
         mplayInfo->tempoU = 0x100;
+#if HALF_SPEED_AUDIO
+        mplayInfo->tempoC = 150; // The first tick still happens on the first frame
+#else
         mplayInfo->tempoC = 0;
+#endif
         mplayInfo->fadeOI = 0;
 
         i = 0;
@@ -869,6 +876,43 @@ void CgbModVol(struct CgbChannel *chan)
     chan->pan &= chan->panMask;
 }
 
+#if HALF_SPEED_AUDIO
+// The hardware moves an envelope once every 1 to 7 periods. Periods that are
+// too long to be doubled are stepped by software instead, with the hardware
+// envelope off.
+static u32 CgbEnvStepTime(u32 stepTime)
+{
+    return stepTime <= 3 ? stepTime * 2 : 0;
+}
+
+static bool32 CgbEnvIsStepped(struct CgbChannel *chan)
+{
+    switch (chan->statusFlags & SOUND_CHANNEL_SF_ENV)
+    {
+    case SOUND_CHANNEL_SF_ENV_ATTACK:
+        return chan->attack > 3;
+    case SOUND_CHANNEL_SF_ENV_DECAY:
+        return chan->decay > 3;
+    case SOUND_CHANNEL_SF_ENV_RELEASE:
+        return chan->release > 3;
+    default:
+        return FALSE;
+    }
+}
+
+// Doubles the period of a sweep, up to the longest one that the hardware has.
+static u32 CgbSweep(u32 sweep)
+{
+    u32 period = (sweep >> 4) & 7;
+
+    return (sweep & ~0x70) | (min(period * 2, 7) << 4);
+}
+#else
+#define CgbEnvStepTime(stepTime) (stepTime)
+#define CgbEnvIsStepped(chan) FALSE
+#define CgbSweep(sweep) (sweep)
+#endif
+
 void CgbSound(void)
 {
     s32 ch;
@@ -885,7 +929,16 @@ void CgbSound(void)
     // Most comparision operations that cast to s8 perform 'and' by 0xFF.
     int mask = 0xff;
 
-    if (soundInfo->c15)
+#if HALF_SPEED_AUDIO
+    // Envelopes move every other frame. The mixer reads this too.
+    bool32 holdEnvelopes = (soundInfo->gap[0] ^= 1);
+#else
+    const bool32 holdEnvelopes = FALSE;
+#endif
+
+    if (holdEnvelopes)
+        ; // The counter below counts the envelope steps
+    else if (soundInfo->c15)
         soundInfo->c15--;
     else
         soundInfo->c15 = 14;
@@ -928,7 +981,7 @@ void CgbSound(void)
             break;
         }
 
-        prevC15 = soundInfo->c15;
+        prevC15 = holdEnvelopes ? 1 : soundInfo->c15;
         envelopeStepTimeAndDir = *nrx2ptr;
 
         /* 2. calculate envelope volume */
@@ -942,7 +995,7 @@ void CgbSound(void)
                 switch (ch)
                 {
                 case 1:
-                    *nrx0ptr = channels->sweep;
+                    *nrx0ptr = CgbSweep(channels->sweep);
                     [[fallthrough]];
                 case 2:
                     *nrx1ptr = ((u32)channels->wavePointer << 6) + channels->length;
@@ -968,7 +1021,7 @@ void CgbSound(void)
                     *nrx1ptr = channels->length;
                     *nrx3ptr = (u32)channels->wavePointer << 3;
                 init_env_step_time_dir:
-                    envelopeStepTimeAndDir = channels->attack + CGB_NRx2_ENV_DIR_INC;
+                    envelopeStepTimeAndDir = CgbEnvStepTime(channels->attack) + CGB_NRx2_ENV_DIR_INC;
                     if (channels->length)
                         channels->n4 = 0x40;
                     else
@@ -992,6 +1045,12 @@ void CgbSound(void)
                 goto oscillator_off;
             }
         }
+        else if (holdEnvelopes && !((channels->statusFlags & SOUND_CHANNEL_SF_STOP)
+                                 && !(channels->statusFlags & SOUND_CHANNEL_SF_IEC)
+                                 && (channels->statusFlags & SOUND_CHANNEL_SF_ENV)))
+        {
+            goto envelope_complete;
+        }
         else if (channels->statusFlags & SOUND_CHANNEL_SF_IEC)
         {
             channels->pseudoEchoLength--;
@@ -1012,7 +1071,7 @@ void CgbSound(void)
             {
                 channels->modify |= CGB_CHANNEL_MO_VOL;
                 if (ch != 3)
-                    envelopeStepTimeAndDir = channels->release | CGB_NRx2_ENV_DIR_DEC;
+                    envelopeStepTimeAndDir = CgbEnvStepTime(channels->release) | CGB_NRx2_ENV_DIR_DEC;
                 goto envelope_step_complete;
             }
             else
@@ -1025,7 +1084,7 @@ void CgbSound(void)
         envelope_step_repeat:
             if (channels->envelopeCounter == 0)
             {
-                if (ch == 3)
+                if (ch == 3 || CgbEnvIsStepped(channels))
                     channels->modify |= CGB_CHANNEL_MO_VOL;
 
                 CgbModVol(channels);
@@ -1102,7 +1161,7 @@ void CgbSound(void)
                             channels->modify |= CGB_CHANNEL_MO_VOL;
                             channels->envelopeVolume = channels->envelopeGoal;
                             if (ch != 3)
-                                envelopeStepTimeAndDir = channels->decay | CGB_NRx2_ENV_DIR_DEC;
+                                envelopeStepTimeAndDir = CgbEnvStepTime(channels->decay) | CGB_NRx2_ENV_DIR_DEC;
                         }
                         else
                         {
