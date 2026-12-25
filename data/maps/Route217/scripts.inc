@@ -196,6 +196,7 @@ Route217_EventScript_PtNpc1::
 	end
 
 Route217_OnTransitionSN:
+	call Sinnoh_EventScript_LegendVis_ARTICUNO
 	call Route217_EventScript_SNVis_MAYLENE
 	end
 

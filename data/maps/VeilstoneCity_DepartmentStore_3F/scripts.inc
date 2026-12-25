@@ -38,16 +38,43 @@ VeilstoneCity_DepartmentStore_3F_EventScript_PtNpc3::
 VeilstoneCity_DepartmentStore_3F_EventScript_PtNpc4::
 	lock
 	faceplayer
-	goto Sinnoh_EventScript_GenericMart
+	message gText_HowMayIServeYou
+	waitmessage
+	pokemart VeilstoneCity_DepartmentStore_3F_Pokemart_4
+	msgbox gText_PleaseComeAgain, MSGBOX_DEFAULT
 	release
 	end
+
+	.align 2
+VeilstoneCity_DepartmentStore_3F_Pokemart_4:
+	.2byte ITEM_TM83
+	.2byte ITEM_TM17
+	.2byte ITEM_TM54
+	.2byte ITEM_TM20
+	.2byte ITEM_TM33
+	.2byte ITEM_TM16
+	.2byte ITEM_TM70
+	pokemartlistend
 
 VeilstoneCity_DepartmentStore_3F_EventScript_PtNpc5::
 	lock
 	faceplayer
-	goto Sinnoh_EventScript_GenericMart
+	message gText_HowMayIServeYou
+	waitmessage
+	pokemart VeilstoneCity_DepartmentStore_3F_Pokemart_5
+	msgbox gText_PleaseComeAgain, MSGBOX_DEFAULT
 	release
 	end
+
+	.align 2
+VeilstoneCity_DepartmentStore_3F_Pokemart_5:
+	.2byte ITEM_TM38
+	.2byte ITEM_TM25
+	.2byte ITEM_TM14
+	.2byte ITEM_TM22
+	.2byte ITEM_TM52
+	.2byte ITEM_TM15
+	pokemartlistend
 
 VeilstoneCity_DepartmentStore_3F_Text_PtNpc6_0:
 	.string "I would love to buy up all the\n"

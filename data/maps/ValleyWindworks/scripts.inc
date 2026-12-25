@@ -114,6 +114,7 @@ ValleyWindworks_Text_Sign1:
 	.string "VALLEY WINDWORKS$"
 
 ValleyWindworks_OnTransitionSN:
+	call Sinnoh_EventScript_LegendVis_ZAPDOS
 	call ValleyWindworks_EventScript_SNVis_DRIFLOON
 	call Sinnoh_EventScript_RotateOwMons
 	end
