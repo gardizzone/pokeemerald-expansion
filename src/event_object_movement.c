@@ -177,6 +177,8 @@ static bool8 MovementType_Buried_Callback(struct ObjectEvent *, struct Sprite *)
 static void CreateReflectionEffectSprites(void);
 static u8 GetObjectEventIdByLocalIdAndMapInternal(u8, u8, u8);
 static u32 GetAvailableObjectEventId(u16, u8, u8);
+static bool32 AreAllObjectEventsActive(void);
+static bool32 TryFreeFollowerForObject(u32 localId);
 static void SetObjectEventDynamicGraphicsId(struct ObjectEvent *);
 static void RemoveObjectEventInternal(struct ObjectEvent *);
 static u16 GetObjectEventFlagIdByObjectEventId(u8);
@@ -1707,6 +1709,8 @@ static u8 InitObjectEventStateFromTemplate(const struct ObjectEventTemplate *tem
     }
 
     objectEventId = GetAvailableObjectEventId(template->localId, mapNum, mapGroup);
+    if (objectEventId == OBJECT_EVENTS_COUNT && AreAllObjectEventsActive() && TryFreeFollowerForObject(template->localId))
+        objectEventId = GetAvailableObjectEventId(template->localId, mapNum, mapGroup);
     if (objectEventId == OBJECT_EVENTS_COUNT)
         return OBJECT_EVENTS_COUNT;
 
@@ -1764,6 +1768,16 @@ static u8 InitObjectEventStateFromTemplate(const struct ObjectEventTemplate *tem
             objectEvent->range.rangeY++;
     }
     return objectEventId;
+}
+
+static bool32 AreAllObjectEventsActive(void)
+{
+    for (u32 i = 0; i < OBJECT_EVENTS_COUNT; i++)
+    {
+        if (!gObjectEvents[i].active)
+            return FALSE;
+    }
+    return TRUE;
 }
 
 static u32 GetAvailableObjectEventId(u16 localId, u8 mapNum, u8 mapGroup)
@@ -1968,6 +1982,8 @@ static u8 TrySetupObjectEventSprite(const struct ObjectEventTemplate *objectEven
 
     objectEvent = &gObjectEvents[objectEventId];
     graphicsInfo = GetObjectEventGraphicsInfo(objectEvent->graphicsId);
+    if (CountFreePaletteSlots() == 0)
+        TryFreeFollowerForObject(objectEvent->localId);
     if (spriteTemplate->paletteTag != TAG_NONE && spriteTemplate->paletteTag != OBJ_EVENT_PAL_TAG_DYNAMIC)
         LoadObjectEventPalette(spriteTemplate->paletteTag);
 
@@ -2491,6 +2507,42 @@ bool8 GetFollowerInfo(enum Species *species, bool32 *shiny, bool32 *female)
     return GetMonInfo(GetFirstLiveMon(), species, shiny, female);
 }
 
+// The Battle Frontier lends or restricts Pokémon, so nobody follows the player inside its buildings.
+static bool32 IsFollowerBannedFromMap(void)
+{
+    return gMapHeader.regionMapSectionId == MAPSEC_BATTLE_FRONTIER && gMapHeader.mapType == MAP_TYPE_INDOOR;
+}
+
+#define FOLLOWER_SPARE_SLOTS 2 // Object events and palettes that must be free for a follower to appear
+
+static bool32 IsThereRoomForFollower(void)
+{
+    u32 freeObjects = 0;
+
+    for (u32 i = 0; i < OBJECT_EVENTS_COUNT; i++)
+    {
+        if (!gObjectEvents[i].active)
+            freeObjects++;
+    }
+    return freeObjects >= FOLLOWER_SPARE_SLOTS && CountFreePaletteSlots() >= FOLLOWER_SPARE_SLOTS;
+}
+
+// A crowded map takes the follower's object event back. Returns TRUE if there was one to take.
+static bool32 TryFreeFollowerForObject(u32 localId)
+{
+    if (localId == OBJ_EVENT_ID_FOLLOWER || GetFollowerObject() == NULL)
+        return FALSE;
+    RemoveFollowingPokemon();
+    return TRUE;
+}
+
+// Bring back a follower that had to make room for others
+void TryRestoreFollowingPokemon(void)
+{
+    if (GetFollowerObject() == NULL && !ArePlayerFieldControlsLocked())
+        UpdateFollowingPokemon();
+}
+
 // Update following Pokémon if any
 void UpdateFollowingPokemon(void)
 {
@@ -2504,6 +2556,8 @@ void UpdateFollowingPokemon(void)
     // 2. Map is indoors and gfx is larger than 32x32
     // 3. flag is set
     // 4. a follower NPC is present
+    // 5. the map does not allow followers
+    // 6. there is no room to spare for its sprite
     if (OW_POKEMON_OBJECT_EVENTS == FALSE
      || OW_FOLLOWERS_ENABLED == FALSE
      || FlagGet(B_FLAG_FOLLOWERS_DISABLED)
@@ -2512,9 +2566,7 @@ void UpdateFollowingPokemon(void)
      || (gMapHeader.mapType == MAP_TYPE_INDOOR && SpeciesToGraphicsInfo(species, shiny, female)->oam->size > ST_OAM_SIZE_2)
      || FlagGet(FLAG_TEMP_HIDE_FOLLOWER)
      || PlayerHasFollowerNPC()
-     // Proyecto Sinnoh: como en Platino, los Pokémon solo te siguen en la Plaza Amistad
-     || gSaveBlock1Ptr->location.mapGroup != MAP_GROUP(MAP_AMITY_SQUARE)
-     || gSaveBlock1Ptr->location.mapNum != MAP_NUM(MAP_AMITY_SQUARE)
+     || IsFollowerBannedFromMap()
      )
     {
         RemoveFollowingPokemon();
@@ -2525,6 +2577,10 @@ void UpdateFollowingPokemon(void)
     {
         // Spawn follower
         u32 objId = gPlayerAvatar.objectEventId;
+
+        if (!IsThereRoomForFollower())
+            return;
+
         struct ObjectEventTemplate template =
         {
             .localId = OBJ_EVENT_ID_FOLLOWER,

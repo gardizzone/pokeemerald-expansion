@@ -562,12 +562,10 @@ static void Task_EggHatchPlayBGM(u8 taskId)
     }
 
     if (gTasks[taskId].tTimer == 1)
-        PlayBGM(MUS_EVOLUTION_INTRO);
-
-    if (gTasks[taskId].tTimer > 60)
     {
-        PlayBGM(MUS_EVOLUTION);
+        PlayBGM(MUS_EVOLUTION); // The Sinnoh track includes the intro
         DestroyTask(taskId);
+        return;
     }
     gTasks[taskId].tTimer++;
 }

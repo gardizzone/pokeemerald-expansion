@@ -14,6 +14,7 @@ AcuityLakefront_OnTransition_End:
 AcuityLakefront_EventScript_SNBarryScene::
 	goto_if_set FLAG_SN_HIDE_ACUITYFRONT_BARRY, AcuityLakefront_EventScript_SNBarryScene_End
 	lockall
+	playbgm MUS_DP_RIVAL, FALSE
 	applymovement LOCALID_SN_ACUITYFRONT_BARRY, Common_Movement_ExclamationMark
 	waitmovement 0
 	sn_walktoplayer LOCALID_SN_ACUITYFRONT_BARRY, SN_SPEED_FAST, 0, 0
@@ -27,6 +28,7 @@ AcuityLakefront_EventScript_SNBarryScene::
 	waitmovement LOCALID_SN_ACUITYFRONT_BARRY
 	removeobject LOCALID_SN_ACUITYFRONT_BARRY
 	setflag FLAG_SN_HIDE_ACUITYFRONT_BARRY
+	fadedefaultbgm
 	releaseall
 AcuityLakefront_EventScript_SNBarryScene_End:
 	end

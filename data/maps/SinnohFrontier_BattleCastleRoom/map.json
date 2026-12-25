@@ -2,7 +2,7 @@
   "id": "MAP_SINNOH_FRONTIER_BATTLE_CASTLE_ROOM",
   "name": "SinnohFrontier_BattleCastleRoom",
   "layout": "LAYOUT_SINNOH_FRONTIER_BATTLE_CASTLE_ROOM",
-  "music": "MUS_B_PALACE",
+  "music": "MUS_PL_B_CASTLE",
   "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_BATTLE_FRONTIER",
   "requires_flash": false,

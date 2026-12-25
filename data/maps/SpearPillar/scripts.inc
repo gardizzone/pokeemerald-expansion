@@ -393,7 +393,7 @@ SpearPillar_EventScript_SNSPCommanders::
 	msgbox SpearPillar_EventScript_SNSPCommanders_T1, MSGBOX_DEFAULT
 	msgbox SpearPillar_EventScript_SNSPCommanders_T2, MSGBOX_DEFAULT
 	closemessage
-	playbgm MUS_RG_ENCOUNTER_RIVAL, FALSE
+	playbgm MUS_DP_RIVAL, FALSE
 	msgbox SpearPillar_EventScript_SNSPCommanders_T3, MSGBOX_DEFAULT
 	closemessage
 	clearflag FLAG_SN_HIDE_SP_BARRY
@@ -569,6 +569,7 @@ SpearPillar_EventScript_KRiftVisibleEnd::
 SpearPillar_EventScript_KRiftOpens::
 	playmoncry SPECIES_HOUNDOOM, CRY_MODE_ENCOUNTER
 	addobject LOCALID_KANTO_SP_ARCHER
+	playbgm MUS_RG_ENCOUNTER_ROCKET, FALSE
 	msgbox SpearPillar_Text_KRift1, MSGBOX_DEFAULT
 	closemessage
 	waitmoncry
@@ -607,6 +608,7 @@ SpearPillar_EventScript_KRiftOpens::
 	fadescreen FADE_TO_WHITE
 	addobject LOCALID_KANTO_SP_DIALGA
 	addobject LOCALID_KANTO_SP_PALKIA
+	playbgm MUS_DP_LEGEND_APPEARS, FALSE
 	fadescreen FADE_FROM_WHITE
 	playmoncry SPECIES_DIALGA, CRY_MODE_ENCOUNTER
 	waitmoncry
@@ -616,6 +618,7 @@ SpearPillar_EventScript_KRiftOpens::
 	closemessage
 	closemessage
 	fadescreen FADE_TO_BLACK
+	playbgm MUS_PL_GIRATINA_APPEARS_1, FALSE
 	playmoncry SPECIES_GIRATINA, CRY_MODE_ENCOUNTER
 	waitmoncry
 	fadescreen FADE_FROM_BLACK
@@ -636,6 +639,7 @@ SpearPillar_EventScript_KRiftOpens::
 	closemessage
 	setobjectxyperm LOCALID_KANTO_SP_CYNTHIA, 14, 21
 	addobject LOCALID_KANTO_SP_CYNTHIA
+	fadedefaultbgm
 	msgbox SpearPillar_Text_KRift8, MSGBOX_DEFAULT
 	closemessage
 	sn_walktoplayer LOCALID_KANTO_SP_CYNTHIA, SN_SPEED_FAST, 0, 0

@@ -816,6 +816,7 @@ VeilstoneCity_GameCorner_Text_SNNothingGoingMyWay:
 
 VeilstoneCity_GameCorner_EventScript_KPetrel::
 	lockall
+	playbgm MUS_RG_ENCOUNTER_ROCKET, FALSE
 	applymovement LOCALID_KANTO_GC_FAKE, Common_Movement_ExclamationMark
 	waitmovement 0
 	sn_walktoplayer LOCALID_KANTO_GC_FAKE, SN_SPEED_NORMAL, 0, 0

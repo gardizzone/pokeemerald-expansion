@@ -36,7 +36,7 @@ TwinleafTown_MainHouse_2F_EventScript_Barry::
 	addobject LOCALID_PLAYER_ROOM_BARRY
 	applymovement LOCALID_PLAYER_ROOM_BARRY, TwinleafTown_MainHouse_2F_Movement_EnterRoom
 	waitmovement 0
-	playbgm MUS_RG_ENCOUNTER_RIVAL, 0
+	playbgm MUS_DP_RIVAL, 0
 	msgbox TwinleafTown_MainHouse_2F_Text_ThereYouAre, MSGBOX_DEFAULT
 	closemessage
 	sn_playerface LOCALID_PLAYER_ROOM_BARRY

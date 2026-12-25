@@ -431,7 +431,7 @@ CanalaveCity_EventScript_SNCANALAVECITYBARRY_T2_P:
 
 CanalaveCity_EventScript_SNGymBarry::
 	lockall
-	playbgm MUS_RG_ENCOUNTER_RIVAL, 0
+	playbgm MUS_DP_RIVAL, 0
 	sn_walktoplayer LOCALID_SN_CANAL_GYM_BARRY, SN_SPEED_FAST, SN_MOVE_EMOTE
 	waitmovement 0
 	sn_playerface LOCALID_SN_CANAL_GYM_BARRY
@@ -456,6 +456,7 @@ CanalaveCity_EventScript_SNExplosion::
 	closemessage
 	clearflag FLAG_SN_HIDE_CANAL_SAILOR
 	addobject LOCALID_SN_CANAL_SAILOR
+	playbgm MUS_DP_CATASTROPHE, FALSE
 	sn_walkto LOCALID_SN_CANAL_SAILOR, 8, 21, SN_SPEED_FAST, DIR_WEST
 	waitmovement 0
 	msgbox CanalaveCity_Text_SNExplosion, MSGBOX_DEFAULT
@@ -483,6 +484,7 @@ CanalaveCity_EventScript_SNExplosion::
 	call_if_eq VAR_RESULT, FEMALE, CanalaveCity_EventScript_SNLucasWonder
 	closemessage
 	setflag FLAG_SN_CANAL_EXPLOSION_DONE
+	fadedefaultbgm
 	releaseall
 	end
 

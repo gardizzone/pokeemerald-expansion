@@ -115,6 +115,7 @@ VeilstoneCity_GalacticWarehouse_EventScript_KPetrel::
 	setobjectxyperm LOCALID_KANTO_WH_PETREL, VAR_0x8008, VAR_0x8009
 	removeobject LOCALID_KANTO_WH_FAKE
 	addobject LOCALID_KANTO_WH_PETREL
+	playbgm MUS_RG_ENCOUNTER_ROCKET, FALSE
 	fadescreenswapbuffers FADE_FROM_BLACK
 	sn_walktoplayer LOCALID_KANTO_WH_PETREL, SN_SPEED_NORMAL, 0, 0
 	waitmovement 0

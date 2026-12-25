@@ -85,8 +85,14 @@ the League: it does not count the seen species, because the count asked by the b
 - Back pictures of Blue and Lance are recoloured from Steven's: Heart & Soul has none for them.
 
 ## Requests for version 0.9
-- [ ] Sinnoh music everywhere
-- [ ] Every trade evolution possible in the game, by level or item, and every item obtainable (Milotic too)
-- [ ] HMs usable from the bag with the badge and a party Pokémon able to learn them
-- [ ] The first Pokémon of the party follows the player
+- [x] Diamond, Pearl and Platinum music everywhere, with day and night versions. Kanto characters, Team Rocket and
+  the legendaries of other regions keep the themes of their own games
+- [x] Trade evolutions: use the item on the Pokémon (`I_USE_EVO_HELD_ITEMS_FROM_BAG`), Linking Cord for those without
+  one. All of them and every stone are sold on 2F of the Veilstone Department Store after the fifth badge.
+  Lickitung, Tangela, Yanma, Piloswine and Aipom learn the move they need to evolve
+- [x] HMs from the bag (`src/field_move.c`): machine in the bag, badge, party Pokémon able to learn it. Fly, Flash and
+  Defog are in the party menu, the others work by facing the obstacle. HMs can be forgotten. HM08 is Rock Climb
+- [x] The first Pokémon follows the player (`UpdateFollowingPokemon`). It gives its place back on crowded maps and does
+  not enter the Battle Frontier buildings
+- [x] Affection, critical captures, running from Trainers and thunderstorm terrain are off (not third generation)
 - Battle Frontier: built in its own thread and branch

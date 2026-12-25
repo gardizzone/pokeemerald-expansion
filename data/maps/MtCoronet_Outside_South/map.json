@@ -2,7 +2,7 @@
   "id": "MAP_MT_CORONET_OUTSIDE_SOUTH",
   "name": "MtCoronet_Outside_South",
   "layout": "LAYOUT_MT_CORONET_OUTSIDE_SOUTH",
-  "music": "MUS_DPP_MT_CORONET",
+  "music": "MUS_DP_MT_CORONET",
   "region_map_section": "MAPSEC_MT_CORONET",
   "requires_flash": false,
   "weather": "WEATHER_SNOW",

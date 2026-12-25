@@ -83,7 +83,7 @@ static bool32 IsBlocked(struct ObjectEvent *mover, s16 x, s16 y)
     for (i = 0; i < OBJECT_EVENTS_COUNT; i++)
     {
         struct ObjectEvent *o = &gObjectEvents[i];
-        if (!o->active || o == mover || o->invisible)
+        if (!o->active || o == mover || o->invisible || o->localId == OBJ_EVENT_ID_FOLLOWER) // the follower steps aside
             continue;
         if ((o->currentCoords.x == x && o->currentCoords.y == y)
          || (o->previousCoords.x == x && o->previousCoords.y == y && o->singleMovementActive))

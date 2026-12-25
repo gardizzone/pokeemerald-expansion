@@ -2,7 +2,7 @@
   "id": "MAP_STARK_MOUNTAIN_ROOM2_WEST",
   "name": "StarkMountain_Room2_West",
   "layout": "LAYOUT_STARK_MOUNTAIN_ROOM2_WEST",
-  "music": "MUS_RG_MT_MOON",
+  "music": "MUS_DP_STARK_MOUNTAIN",
   "region_map_section": "MAPSEC_MT_STARK",
   "requires_flash": false,
   "weather": "WEATHER_NONE",

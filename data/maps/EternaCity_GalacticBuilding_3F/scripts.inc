@@ -61,6 +61,7 @@ EternaCity_GalacticBuilding_3F_EventScript_KAriana::
 	lockall
 	msgbox EternaCity_GalacticBuilding_3F_Text_KAriana1, MSGBOX_DEFAULT
 	closemessage
+	playbgm MUS_RG_ENCOUNTER_ROCKET, FALSE
 	applymovement LOCALID_KANTO_ETERNA_ARIANA, Common_Movement_ExclamationMark
 	waitmovement 0
 	sn_walktoplayer LOCALID_KANTO_ETERNA_ARIANA, SN_SPEED_NORMAL, 0, 0

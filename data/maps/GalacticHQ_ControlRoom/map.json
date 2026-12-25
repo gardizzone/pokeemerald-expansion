@@ -2,7 +2,7 @@
   "id": "MAP_GALACTIC_HQ_CONTROL_ROOM",
   "name": "GalacticHQ_ControlRoom",
   "layout": "LAYOUT_GALACTIC_HQ_CONTROL_ROOM",
-  "music": "MUS_DPP_GALACTIC_HQ",
+  "music": "MUS_DP_GALACTIC_HQ_BASEMENT",
   "region_map_section": "MAPSEC_GALACTIC_HQ",
   "requires_flash": false,
   "weather": "WEATHER_NONE",

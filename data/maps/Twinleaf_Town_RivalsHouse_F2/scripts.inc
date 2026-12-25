@@ -8,7 +8,7 @@ Twinleaf_Town_RivalsHouse_F2_EventScript_Barry::
 	closemessage
 	applymovement LOCALID_RIVAL_ROOM_BARRY, Twinleaf_Town_RivalsHouse_F2_Movement_SNNotice
 	waitmovement 0
-	playbgm MUS_RG_ENCOUNTER_RIVAL, 0
+	playbgm MUS_DP_RIVAL, 0
 	msgbox Twinleaf_Town_RivalsHouse_F2_Text_Barry, MSGBOX_DEFAULT
 	closemessage
 	getplayerxy VAR_0x8008, VAR_0x8009

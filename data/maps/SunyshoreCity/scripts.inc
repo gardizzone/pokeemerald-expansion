@@ -215,6 +215,7 @@ SunyshoreCity_EventScript_SNVis_SUNY_BARRY_End:
 SunyshoreCity_EventScript_SNBadge8Scene::
 	lockall
 	setvar VAR_TEMP_3, 0
+	playbgm MUS_DP_RIVAL, FALSE
 	applymovement LOCALID_SN_SUNY_BARRY, Common_Movement_ExclamationMark
 	waitmovement 0
 	sn_walktoplayer LOCALID_SN_SUNY_BARRY, SN_SPEED_FAST, 0, 0
@@ -232,6 +233,7 @@ SunyshoreCity_EventScript_SNBadge8Scene::
 	sn_walkto LOCALID_SN_SUNY_BARRY, 26, 28, SN_SPEED_FAST, 0, 0, 0
 	waitmovement LOCALID_SN_SUNY_BARRY
 	removeobject LOCALID_SN_SUNY_BARRY
+	fadedefaultbgm
 	setflag FLAG_SN_HIDE_SUNY_BARRY
 	goto_if_set FLAG_SN_RECEIVED_HM_WATERFALL, SunyshoreCity_EventScript_SNBadge8Scene_End
 	sn_walktoplayer LOCALID_SN_SUNY_JASMINE, SN_SPEED_NORMAL, 0, 0

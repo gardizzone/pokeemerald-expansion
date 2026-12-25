@@ -252,6 +252,7 @@ Route217_EventScript_SNIceRock_Text:
 Route217_EventScript_KAriana::
 	goto_if_lt VAR_SINNOH_STORY, 31, Route217_EventScript_KArianaNo
 	lockall
+	playbgm MUS_RG_ENCOUNTER_ROCKET, FALSE
 	applymovement LOCALID_KANTO_R217_ARIANA, Common_Movement_ExclamationMark
 	waitmovement 0
 	msgbox Route217_Text_KAriana1, MSGBOX_DEFAULT

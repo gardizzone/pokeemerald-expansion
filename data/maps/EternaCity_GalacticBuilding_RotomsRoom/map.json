@@ -2,7 +2,7 @@
   "id": "MAP_ETERNA_CITY_GALACTIC_BUILDING_ROTOMS_ROOM",
   "name": "EternaCity_GalacticBuilding_RotomsRoom",
   "layout": "LAYOUT_ETERNA_CITY_GALACTIC_BUILDING_ROTOMS_ROOM",
-  "music": "MUS_DPP_GALACTIC_HQ",
+  "music": "MUS_DP_GALACTIC_HQ",
   "region_map_section": "MAPSEC_ETERNA_CITY",
   "requires_flash": false,
   "weather": "WEATHER_NONE",

@@ -4,6 +4,7 @@ Route203_MapScripts::
 Route203_EventScript_Barry::
 Route203_EventScript_BarryScene::
 	lockall
+	playbgm MUS_DP_RIVAL, FALSE
 	applymovement LOCALID_ROUTE203_BARRY, Common_Movement_ExclamationMark
 	waitmovement 0
 	sn_walktoplayer LOCALID_ROUTE203_BARRY, SN_SPEED_FAST, 0, 0

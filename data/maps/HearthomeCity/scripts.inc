@@ -416,6 +416,7 @@ HearthomeCity_EventScript_KBlue::
 	msgbox HearthomeCity_Text_KBlue2, MSGBOX_DEFAULT
 	msgbox HearthomeCity_Text_KBlue3, MSGBOX_DEFAULT
 	closemessage
+	playbgm MUS_RG_ENCOUNTER_RIVAL, FALSE
 	applymovement LOCALID_KANTO_HH_BLUE, Common_Movement_ExclamationMark
 	waitmovement 0
 	sn_walkto LOCALID_KANTO_HH_BLUE, 16, 43, SN_SPEED_NORMAL, DIR_WEST, 0, 0

@@ -67,7 +67,7 @@ extern const u8 gText_RowanIntro_RivalChoiceRoy[];
 extern const u8 gText_RowanIntro_RivalChoiceGavin[];
 extern const u8 gText_RowanIntro_Tv[];
 
-#define INTRO_MUSIC MUS_DPP_INTRO
+#define INTRO_MUSIC MUS_DP_ROWAN
 
 // Fondos
 #define BG_TEXT     0
@@ -1390,7 +1390,7 @@ static void Task_RowanIntro(u8 taskId)
             break;
         if (sRI.timer == 30)
         {
-            PlayBGM(MUS_DPP_TV);
+            PlayBGM(MUS_PL_TV_BROADCAST);
             LoadTvScene();
             BlendPalettes(PALETTES_ALL, 16, RGB_BLACK);
         }

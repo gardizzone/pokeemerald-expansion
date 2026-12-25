@@ -10,6 +10,7 @@ EternaCity_OnFrame:
 EternaCity_EventScript_Barry::
 	lockall
 	goto_if_ne VAR_SINNOH_STORY, 24, EternaCity_EventScript_BarryEnd
+	playbgm MUS_DP_RIVAL, FALSE
 	applymovement LOCALID_ETERNA_BARRY, Common_Movement_ExclamationMark
 	waitmovement 0
 	msgbox EternaCity_Text_Barry, MSGBOX_DEFAULT

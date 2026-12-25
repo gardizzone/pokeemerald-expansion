@@ -2,7 +2,7 @@
   "id": "MAP_ICEBERG_RUINS",
   "name": "IcebergRuins",
   "layout": "LAYOUT_ICEBERG_RUINS",
-  "music": "MUS_RG_SEVII_CAVE",
+  "music": "MUS_DP_ETERNA_FOREST",
   "region_map_section": "MAPSEC_ICEBERG_RUINS",
   "requires_flash": false,
   "weather": "WEATHER_NONE",

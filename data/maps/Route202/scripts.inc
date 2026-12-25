@@ -26,6 +26,7 @@ Route202_EventScript_SetLucasGfx:
 Route202_EventScript_Dawn::
 Route202_EventScript_DawnScene::
 	lockall
+	call Sinnoh_EventScript_PlayCounterpartMusic
 	applymovement LOCALID_ROUTE202_DAWN, Common_Movement_ExclamationMark
 	waitmovement 0
 	sn_walktoplayer LOCALID_ROUTE202_DAWN, SN_SPEED_NORMAL

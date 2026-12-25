@@ -33,6 +33,7 @@ SandgemTown_EventScript_Escort::
 	call_if_eq VAR_RESULT, MALE, SandgemTown_Text_Dawn_ScrD
 	call_if_eq VAR_RESULT, FEMALE, SandgemTown_Text_Dawn_ScrL
 	closemessage
+	playbgm MUS_DP_FOLLOW_ME, FALSE
 	applymovement LOCALID_SANDGEM_DAWN, SandgemTown_Movement_DawnToLab
 	waitmovement 0
 	getplayerxy VAR_0x8004, VAR_0x8005
@@ -66,6 +67,7 @@ SandgemTown_EventScript_Escort::
 	removeobject LOCALID_SANDGEM_DAWN
 	setflag FLAG_HIDE_SANDGEM_DAWN
 	setvar VAR_SINNOH_STORY, 8
+	fadedefaultbgm
 SandgemTown_EventScript_EscortEnd::
 	releaseall
 	end
@@ -101,6 +103,7 @@ SandgemTown_EventScript_Rowan::
 	call Sinnoh_EventScript_BufferCounterpartName
 	applymovement LOCALID_PLAYER, SandgemTown_Movement_PlayerStepBack
 	waitmovement 0
+	playbgm MUS_DP_ROWAN, FALSE
 	clearflag FLAG_HIDE_SANDGEM_ROWAN
 	addobject LOCALID_SANDGEM_ROWAN
 	playse SE_DOOR
@@ -134,6 +137,7 @@ SandgemTown_EventScript_Rowan::
 	removeobject LOCALID_SANDGEM_DAWN2
 	setflag FLAG_HIDE_SANDGEM_ROWAN
 	setvar VAR_SINNOH_STORY, 10
+	fadedefaultbgm
 SandgemTown_EventScript_RowanEnd::
 	releaseall
 	end

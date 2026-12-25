@@ -11,6 +11,7 @@ OreburghCity_EventScript_GymClosed::
 	clearflag FLAG_SN_HIDE_ORE_BARRY
 	addobject LOCALID_SN_ORE_BARRY
 	playse SE_M_STRENGTH
+	playbgm MUS_DP_RIVAL, FALSE
 	applymovement LOCALID_PLAYER, OreburghCity_Movement_SNKnockBack
 	applymovement LOCALID_SN_ORE_BARRY, OreburghCity_Movement_SNBarryOut
 	waitmovement 0
@@ -20,6 +21,7 @@ OreburghCity_EventScript_GymClosed::
 	msgbox OreburghCity_Text_SNThud, MSGBOX_DEFAULT
 	msgbox OreburghCity_Text_GymClosed, MSGBOX_DEFAULT
 	setflag FLAG_SN_ORE_BARRY_MET
+	fadedefaultbgm
 	releaseall
 	end
 

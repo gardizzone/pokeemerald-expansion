@@ -25,7 +25,7 @@ Route201_EventScript_Barry::
 	call Sinnoh_EventScript_BufferCounterpartName
 	applymovement LOCALID_ROUTE201_BARRY, Common_Movement_ExclamationMark
 	waitmovement 0
-	playbgm MUS_RG_ENCOUNTER_RIVAL, 0
+	playbgm MUS_DP_RIVAL, 0
 	msgbox Route201_Text_PtTooSlow, MSGBOX_DEFAULT
 	closemessage
 	sn_playerface LOCALID_ROUTE201_BARRY

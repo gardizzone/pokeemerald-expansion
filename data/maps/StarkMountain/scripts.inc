@@ -113,6 +113,7 @@ StarkMountain_EventScript_SNFarewell::
 	waitmovement 0
 	playse SE_EXIT
 	removeobject LOCALID_SN_STARK_BUCK
+	playbgm MUS_PL_LOOKER, FALSE
 	applymovement LOCALID_SN_STARK_LOOKER, Common_Movement_FacePlayer
 	waitmovement 0
 	msgbox StarkMountain_EventScript_SNFarewell_T4, MSGBOX_DEFAULT
@@ -135,6 +136,7 @@ StarkMountain_EventScript_SNFarewell::
 	setflag FLAG_SN_HIDE_STARK_FAREWELL
 	setflag FLAG_SN_STARK_FAREWELL
 	fadescreen FADE_FROM_BLACK
+	fadedefaultbgm
 	releaseall
 StarkMountain_EventScript_SNFarewell_End:
 	end
@@ -224,6 +226,7 @@ StarkMountain_OnFrameSN:
 
 StarkMountain_EventScript_KPetrel::
 	lockall
+	playbgm MUS_RG_ENCOUNTER_ROCKET, FALSE
 	applymovement LOCALID_KANTO_STARK_FAKE, Common_Movement_ExclamationMark
 	waitmovement 0
 	sn_walktoplayer LOCALID_KANTO_STARK_FAKE, SN_SPEED_NORMAL, 0, 0

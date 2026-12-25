@@ -2,7 +2,7 @@
   "id": "MAP_AMITY_SQUARE",
   "name": "AmitySquare",
   "layout": "LAYOUT_AMITY_SQUARE",
-  "music": "MUS_DPP_HEARTHOME",
+  "music": "MUS_DP_AMITY_SQUARE",
   "region_map_section": "MAPSEC_AMITY_SQUARE",
   "requires_flash": false,
   "weather": "WEATHER_NONE",
