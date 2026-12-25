@@ -1,9 +1,28 @@
 SinnohFrontier_Outside_MapScripts::
 	map_script MAP_SCRIPT_ON_TRANSITION, SinnohFrontier_Outside_OnTransition
+	map_script MAP_SCRIPT_ON_FRAME_TABLE, SinnohFrontier_Outside_OnFrame
 	.byte 0
 
 SinnohFrontier_Outside_OnTransition:
 	setflag FLAG_SINNOH_FRONTIER_VISITED
+	setvar VAR_TEMP_F, 1
+	setflag FLAG_SN_NEW_FRONTIER_MAP
+	end
+
+SinnohFrontier_Outside_OnFrame:
+	map_script_2 VAR_TEMP_F, 0, SinnohFrontier_Outside_EventScript_OldSave
+	.2byte 0
+
+@ OnTransition doesn't run when a save is continued. A save made on the smaller grounds of version 1.0 could be inside
+@ a wall now, so that the player starts again from the entrance.
+SinnohFrontier_Outside_EventScript_OldSave::
+	setvar VAR_TEMP_F, 1
+	goto_if_set FLAG_SN_NEW_FRONTIER_MAP, SinnohFrontier_Outside_EventScript_OldSaveEnd
+	lockall
+	warp MAP_SINNOH_FRONTIER_OUTSIDE, 40, 84
+	waitstate
+	releaseall
+SinnohFrontier_Outside_EventScript_OldSaveEnd:
 	end
 
 SinnohFrontier_Outside_EventScript_SignHall::

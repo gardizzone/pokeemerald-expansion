@@ -1839,6 +1839,7 @@
 #define FLAG_HIDDEN_ITEM_MTCORONET_B1F_PRISM_SCALE          (SINNOH_FLAGS_START + 0xF4)
 #define FLAG_SN_MEWTWO_STORY_DONE                           (SINNOH_FLAGS_START + 0xF5) // Never cleared: the strongest League teams
 #define FLAG_SN_DIPLOMA                                     (SINNOH_FLAGS_START + 0xF6)
+#define FLAG_SN_NEW_FRONTIER_MAP                            (SINNOH_FLAGS_START + 0xF7)
 // Add new flags here, up to SINNOH_FLAGS_START + 0xFE
 
 // Sinnoh Battle Frontier, up to SINNOH_FLAGS_START + 0xFE
