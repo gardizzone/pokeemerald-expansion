@@ -271,6 +271,7 @@ EternaForest_EventScript_SNHoneyTree_End:
 	end
 
 EternaForest_OnTransitionSN:
+	setflag FLAG_TEMP_1D
 	call EternaForest_EventScript_SNVis_CHATEAU_GARDENIA
 	end
 
@@ -309,6 +310,9 @@ EternaForest_Text_SNGardenia2:
 	.string "investigation!$"
 
 EternaForest_EventScript_SNMossRock::
+	goto Sinnoh_EventScript_ForestRock
+
+EternaForest_EventScript_SNMossRock_Plain::
 	msgbox EternaForest_EventScript_SNMossRock_Text, MSGBOX_SIGN
 	end
 

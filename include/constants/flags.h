@@ -1780,6 +1780,21 @@
 #define FLAG_SN_ORBS                                        (SINNOH_FLAGS_START + 0x88)
 #define FLAG_SN_ROCKET_LAB_OPEN                             (SINNOH_FLAGS_START + 0x89)
 #define FLAG_SN_BEASTS_AWAY                                 (SINNOH_FLAGS_START + 0x8A)
+#define FLAG_SN_EON_TICKET                                  (SINNOH_FLAGS_START + 0xC9)
+#define FLAG_SN_GS_BALL                                     (SINNOH_FLAGS_START + 0xCA)
+#define FLAG_SN_MYSTIC_TICKET                               (SINNOH_FLAGS_START + 0xCB)
+#define FLAG_SN_AURORA_TICKET                               (SINNOH_FLAGS_START + 0xCC)
+#define FLAG_SN_OLD_SEA_MAP                                 (SINNOH_FLAGS_START + 0xCD)
+#define FLAG_SN_AZURE_FLUTE                                 (SINNOH_FLAGS_START + 0xCE)
+#define FLAG_SN_MANAPHY_EGG                                 (SINNOH_FLAGS_START + 0xCF)
+#define FLAG_SN_DEX_PRIZE                                   (SINNOH_FLAGS_START + 0xD0)
+#define FLAG_SN_DONE_LATIAS                                 (SINNOH_FLAGS_START + 0xD1)
+#define FLAG_SN_DONE_LATIOS                                 (SINNOH_FLAGS_START + 0xD2)
+#define FLAG_SN_DONE_CELEBI                                 (SINNOH_FLAGS_START + 0xD3)
+#define FLAG_SN_DONE_JIRACHI                                (SINNOH_FLAGS_START + 0xD4)
+#define FLAG_SN_HIDE_LUGIA                                  (SINNOH_FLAGS_START + 0xD5)
+#define FLAG_SN_HIDE_HO_OH                                  (SINNOH_FLAGS_START + 0xD6)
+#define FLAG_SN_HIDE_DEOXYS_ROCK                            (SINNOH_FLAGS_START + 0xD7)
 // Add new flags here, up to SINNOH_FLAGS_START + 0xBF
 
 // Sinnoh Battle Frontier, up to SINNOH_FLAGS_START + 0xFE

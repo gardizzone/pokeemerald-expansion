@@ -48,6 +48,7 @@
 #include "constants/event_objects.h"
 #include "constants/field_effects.h"
 #include "constants/items.h"
+#include "constants/layouts.h"
 #include "constants/mauville_old_man.h"
 #include "constants/metatile_behaviors.h"
 #include "constants/rgb.h"
@@ -2510,6 +2511,18 @@ bool8 GetFollowerInfo(enum Species *species, bool32 *shiny, bool32 *female)
 // The Battle Frontier lends or restricts Pokémon, so nobody follows the player inside its buildings.
 static bool32 IsFollowerBannedFromMap(void)
 {
+    // A follower would get in the way of Mew and of the Deoxys rock
+    if (gMapHeader.mapLayoutId == LAYOUT_FARAWAY_ISLAND_INTERIOR || gMapHeader.mapLayoutId == LAYOUT_BIRTH_ISLAND_EXTERIOR)
+        return TRUE;
+    // A follower would get in the way of Mew and of the Deoxys rock
+    if (gMapHeader.mapLayoutId == LAYOUT_FARAWAY_ISLAND_INTERIOR || gMapHeader.mapLayoutId == LAYOUT_BIRTH_ISLAND_EXTERIOR)
+        return TRUE;
+    // A follower would get in the way of Mew and of the Deoxys rock
+    if (gMapHeader.mapLayoutId == LAYOUT_FARAWAY_ISLAND_INTERIOR || gMapHeader.mapLayoutId == LAYOUT_BIRTH_ISLAND_EXTERIOR)
+        return TRUE;
+    // A follower would get in the way of Mew and of the Deoxys rock
+    if (gMapHeader.mapLayoutId == LAYOUT_FARAWAY_ISLAND_INTERIOR || gMapHeader.mapLayoutId == LAYOUT_BIRTH_ISLAND_EXTERIOR)
+        return TRUE;
     return gMapHeader.regionMapSectionId == MAPSEC_BATTLE_FRONTIER && gMapHeader.mapType == MAP_TYPE_INDOOR;
 }
 

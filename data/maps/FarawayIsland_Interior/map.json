@@ -2,7 +2,7 @@
   "id": "MAP_FARAWAY_ISLAND_INTERIOR",
   "name": "FarawayIsland_Interior",
   "layout": "LAYOUT_FARAWAY_ISLAND_INTERIOR",
-  "music": "MUS_ABANDONED_SHIP",
+  "music": "MUS_DP_ETERNA_FOREST",
   "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_FARAWAY_ISLAND",
   "requires_flash": false,
@@ -32,14 +32,14 @@
   ],
   "warp_events": [
     {
-      "x": 12,
+      "x": 13,
       "y": 19,
       "elevation": 0,
       "dest_map": "MAP_FARAWAY_ISLAND_ENTRANCE",
       "dest_warp_id": "0"
     },
     {
-      "x": 13,
+      "x": 14,
       "y": 19,
       "elevation": 0,
       "dest_map": "MAP_FARAWAY_ISLAND_ENTRANCE",

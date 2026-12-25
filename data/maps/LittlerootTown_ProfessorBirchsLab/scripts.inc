@@ -1204,7 +1204,8 @@ LittlerootTown_ProfessorBirchsLab_Text_PtNpc2:
 
 LittlerootTown_ProfessorBirchsLab_EventScript_SNVis_LAB_OAK:
 	setflag FLAG_SN_HIDE_LAB_OAK
-	goto LittlerootTown_ProfessorBirchsLab_EventScript_SNVis_LAB_OAK_End
+	goto_if_unset FLAG_SN_DEX_PRIZE, LittlerootTown_ProfessorBirchsLab_EventScript_SNVis_LAB_OAK_End
+	setobjectxyperm LOCALID_SN_LAB_OAK, 7, 6
 	clearflag FLAG_SN_HIDE_LAB_OAK
 LittlerootTown_ProfessorBirchsLab_EventScript_SNVis_LAB_OAK_End:
 	return
@@ -1218,6 +1219,7 @@ SandgemLab_EventScript_SNRowanDex::
 	msgbox SandgemLab_EventScript_SNRowanDex_T2, MSGBOX_DEFAULT
 	goto SandgemLab_EventScript_SNRowanDex_Oak
 SandgemLab_EventScript_SNRowanDex_HasNational:
+	call Sinnoh_EventScript_CheckDexPrize
 	call SandgemLab_EventScript_SNGiveRadar
 	call_if_unset FLAG_SN_GIFT_HOENN, SandgemLab_EventScript_GiftHoenn
 	msgbox SandgemLab_EventScript_SNRowanDex_Many, MSGBOX_DEFAULT
@@ -1261,7 +1263,7 @@ SandgemLab_EventScript_SNRowanDex_Oak:
 	end
 
 SandgemLab_EventScript_SNOakTalk::
-	msgbox SandgemLab_EventScript_SNRowanDex_O6, MSGBOX_NPC
+	goto LittlerootTown_ProfessorBirchsLab_EventScript_KDexPrizeOak
 	end
 
 SandgemLab_EventScript_SNRowanDex_OakIn:
@@ -1695,3 +1697,153 @@ SandgemLab_Text_GiftHoenn3:
 	.string "Rowan: Hm! I expect a report on its\n"
 	.string "evolution. The other two will help me\p"
 	.string "here.$"
+
+@ Kanto scene: DexPrize
+
+LittlerootTown_ProfessorBirchsLab_EventScript_KDexPrize::
+	lockall
+	sn_playerface LOCALID_SANDGEM_LAB_ROWAN
+	waitmovement 0
+	msgbox LittlerootTown_ProfessorBirchsLab_Text_KDexPrize1, MSGBOX_DEFAULT
+	msgbox LittlerootTown_ProfessorBirchsLab_Text_KDexPrize2, MSGBOX_DEFAULT
+	clearflag FLAG_SN_HIDE_LAB_OAK
+	closemessage
+	addobject LOCALID_SN_LAB_OAK
+	addobject LOCALID_KANTO_LAB_RED
+	sn_walkto LOCALID_KANTO_LAB_RED, 5, 5, SN_SPEED_NORMAL, DIR_NORTH, 0, 0
+	sn_walkto LOCALID_SN_LAB_OAK, 7, 5, SN_SPEED_NORMAL, DIR_NORTH, 0, 0
+	waitmovement 0
+	sn_playerface LOCALID_SN_LAB_OAK
+	waitmovement 0
+	msgbox LittlerootTown_ProfessorBirchsLab_Text_KDexPrize3, MSGBOX_DEFAULT
+	msgbox LittlerootTown_ProfessorBirchsLab_Text_KDexPrize4, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_KANTO_LAB_RED, Common_Movement_FacePlayer
+	waitmovement 0
+	msgbox LittlerootTown_ProfessorBirchsLab_Text_KDexPrize5, MSGBOX_DEFAULT
+	closemessage
+	giveitem ITEM_SHINY_CHARM
+	goto_if_eq VAR_RESULT, FALSE, LittlerootTown_ProfessorBirchsLab_EventScript_KDexPrizeBag
+	setflag FLAG_SN_DEX_PRIZE
+	msgbox LittlerootTown_ProfessorBirchsLab_Text_KDexPrize6, MSGBOX_DEFAULT
+	closemessage
+	sn_walkto LOCALID_KANTO_LAB_RED, 6, 11, SN_SPEED_NORMAL, 0, 0, 0
+	waitmovement LOCALID_KANTO_LAB_RED
+	removeobject LOCALID_KANTO_LAB_RED
+	setflag FLAG_SN_HIDE_KANTO_ACTORS
+	msgbox LittlerootTown_ProfessorBirchsLab_Text_KDexPrize7, MSGBOX_DEFAULT
+	closemessage
+	goto LittlerootTown_ProfessorBirchsLab_EventScript_KDexPrizeAsk
+
+LittlerootTown_ProfessorBirchsLab_EventScript_KDexPrizeBag::
+	msgbox LittlerootTown_ProfessorBirchsLab_Text_KDexPrize8, MSGBOX_DEFAULT
+	closemessage
+	closemessage
+	removeobject LOCALID_KANTO_LAB_RED
+	removeobject LOCALID_SN_LAB_OAK
+	setflag FLAG_SN_HIDE_KANTO_ACTORS
+	releaseall
+	end
+
+LittlerootTown_ProfessorBirchsLab_EventScript_KDexPrizeOak::
+	lockall
+	sn_playerface LOCALID_SN_LAB_OAK
+	waitmovement 0
+	goto_if_unset FLAG_SN_DEX_PRIZE, LittlerootTown_ProfessorBirchsLab_EventScript_KDexPrizeOakOld
+
+LittlerootTown_ProfessorBirchsLab_EventScript_KDexPrizeAsk::
+	msgbox LittlerootTown_ProfessorBirchsLab_Text_KDexPrize9, MSGBOX_YESNO
+	closemessage
+	goto_if_eq VAR_RESULT, NO, LittlerootTown_ProfessorBirchsLab_EventScript_KDexPrizeNo
+	msgbox LittlerootTown_ProfessorBirchsLab_Text_KDexPrize10, MSGBOX_DEFAULT
+	closemessage
+	closemessage
+	trainerbattle_no_intro TRAINER_KANTO_OAK, LittlerootTown_ProfessorBirchsLab_EventScript_KDexPrizeLose
+	special HealPlayerParty
+	msgbox LittlerootTown_ProfessorBirchsLab_Text_KDexPrize11, MSGBOX_DEFAULT
+	closemessage
+	closemessage
+	releaseall
+	end
+
+LittlerootTown_ProfessorBirchsLab_EventScript_KDexPrizeNo::
+	msgbox LittlerootTown_ProfessorBirchsLab_Text_KDexPrize12, MSGBOX_DEFAULT
+	closemessage
+	closemessage
+	releaseall
+	end
+
+LittlerootTown_ProfessorBirchsLab_EventScript_KDexPrizeOakOld::
+	msgbox SandgemLab_EventScript_SNRowanDex_O6, MSGBOX_DEFAULT
+	closemessage
+	releaseall
+	end
+
+LittlerootTown_ProfessorBirchsLab_Text_KDexPrize1:
+	.string "Rowan: ...Let me see your POKéDEX,\n"
+	.string "{PLAYER}.\p"
+	.string "Four hundred and ninety-three. Every\n"
+	.string "single page. In all my years I have\p"
+	.string "never seen this.$"
+
+LittlerootTown_ProfessorBirchsLab_Text_KDexPrize2:
+	.string "Rowan: I made a call when I heard you\n"
+	.string "were coming. There are two people who\p"
+	.string "had to see it with their own eyes.$"
+
+LittlerootTown_ProfessorBirchsLab_Text_KDexPrize3:
+	.string "Oak: So it’s true! When I was young I\n"
+	.string "dreamed of a book with every POKéMON\p"
+	.string "in it. I grew old, and I asked children\n"
+	.string "to dream it for me.\p"
+	.string "You finished it, {PLAYER}!$"
+
+LittlerootTown_ProfessorBirchsLab_Text_KDexPrize4:
+	.string "Oak: Red started that journey the same\n"
+	.string "way you did, with one POKéMON and an\p"
+	.string "empty POKéDEX. He came all the way down\n"
+	.string "from the mountain for this.$"
+
+LittlerootTown_ProfessorBirchsLab_Text_KDexPrize5:
+	.string "Red: ......\p"
+	.string "Red holds out his hand. There is\n"
+	.string "something shining in it.$"
+
+LittlerootTown_ProfessorBirchsLab_Text_KDexPrize6:
+	.string "Oak: It’s a SHINY CHARM. With it you’ll\n"
+	.string "meet POKéMON of a rare color more\p"
+	.string "often. A completed POKéDEX is not the\n"
+	.string "end. There’s always something you\p"
+	.string "haven’t seen!$"
+
+LittlerootTown_ProfessorBirchsLab_Text_KDexPrize7:
+	.string "Oak: Now then. People forget that I was\n"
+	.string "a TRAINER once, and not a bad one.$"
+
+LittlerootTown_ProfessorBirchsLab_Text_KDexPrize8:
+	.string "Oak: Oh dear, your BAG is full. Make some\n"
+	.string "room, we’ll wait for you.$"
+
+LittlerootTown_ProfessorBirchsLab_Text_KDexPrize9:
+	.string "Oak: Would you do an old professor the\n"
+	.string "honor of a battle?$"
+
+LittlerootTown_ProfessorBirchsLab_Text_KDexPrize10:
+	.string "Oak: Ho ho! Come, my friends, one more\n"
+	.string "time!$"
+
+LittlerootTown_ProfessorBirchsLab_Text_KDexPrize11:
+	.string "Oak: Wonderful, simply wonderful. I\n"
+	.string "haven’t had this much fun in forty\p"
+	.string "years.\p"
+	.string "I’ll be here with Rowan for a while. Come\n"
+	.string "and see us whenever you like!$"
+
+LittlerootTown_ProfessorBirchsLab_Text_KDexPrize12:
+	.string "Oak: Another day, then. I’m not going\n"
+	.string "anywhere!$"
+
+LittlerootTown_ProfessorBirchsLab_EventScript_KDexPrizeLose:
+	.string "Oak: Ho! So this is what a real CHAMPION\n"
+	.string "feels like!$"
+@ End of scene: DexPrize

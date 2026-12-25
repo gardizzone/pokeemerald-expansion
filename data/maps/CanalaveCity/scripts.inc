@@ -209,18 +209,31 @@ CanalaveCity_EventScript_SNEldritchWoke:
 	setflag FLAG_SN_ELDRITCH_THANKED
 	msgbox CanalaveCity_Text_SNComeSailWithMe, MSGBOX_DEFAULT
 CanalaveCity_EventScript_SNEldritchMenu:
+	call_if_set FLAG_SN_ELDRITCH_THANKED, Sinnoh_EventScript_ManaphyEgg
 	msgbox CanalaveCity_Text_DoYouWannaSetSail, MSGBOX_DEFAULT
 	dynmultipush CanalaveCity_Text_DestIronIsland, 0
 	goto_if_unset FLAG_SYS_GAME_CLEAR, CanalaveCity_EventScript_SailorMenu
 	dynmultipush CanalaveCity_Text_DestFullmoon, 1
 	dynmultipush CanalaveCity_Text_DestNewmoon, 2
+	checkitem ITEM_EON_TICKET
+	call_if_eq VAR_RESULT, TRUE, CanalaveCity_EventScript_PushEON
+	checkitem ITEM_MYSTIC_TICKET
+	call_if_eq VAR_RESULT, TRUE, CanalaveCity_EventScript_PushMYSTIC
+	checkitem ITEM_AURORA_TICKET
+	call_if_eq VAR_RESULT, TRUE, CanalaveCity_EventScript_PushAURORA
+	checkitem ITEM_OLD_SEA_MAP
+	call_if_eq VAR_RESULT, TRUE, CanalaveCity_EventScript_PushOLDSEA
 CanalaveCity_EventScript_SailorMenu:
-	dynmultipush CanalaveCity_Text_DestCancel, 3
-	dynmultistack 0, 0, FALSE, 4, FALSE, 0, DYN_MULTICHOICE_CB_NONE
+	dynmultipush CanalaveCity_Text_DestCancel, 9
+	dynmultistack 0, 0, FALSE, 6, FALSE, 0, DYN_MULTICHOICE_CB_NONE
 	switch VAR_RESULT
 	case 0, CanalaveCity_EventScript_SailIronIsland
 	case 1, CanalaveCity_EventScript_SailFullmoon
 	case 2, CanalaveCity_EventScript_SailNewmoon
+	case 3, CanalaveCity_EventScript_SailEON
+	case 4, CanalaveCity_EventScript_SailMYSTIC
+	case 5, CanalaveCity_EventScript_SailAURORA
+	case 6, CanalaveCity_EventScript_SailOLDSEA
 	msgbox CanalaveCity_Text_TellWheneverSetSail, MSGBOX_DEFAULT
 	release
 	end
@@ -248,6 +261,66 @@ CanalaveCity_EventScript_SailNewmoon:
 	waitstate
 	release
 	end
+
+CanalaveCity_EventScript_PushEON:
+	dynmultipush CanalaveCity_Text_DestEON, 3
+	return
+
+CanalaveCity_EventScript_SailEON:
+	msgbox CanalaveCity_Text_SailorAllAboard, MSGBOX_DEFAULT
+	closemessage
+	warp MAP_SOUTHERN_ISLAND_EXTERIOR, 16, 23
+	waitstate
+	release
+	end
+
+CanalaveCity_Text_DestEON:
+	.string "SOUTHERN ISLAND$"
+
+CanalaveCity_EventScript_PushMYSTIC:
+	dynmultipush CanalaveCity_Text_DestMYSTIC, 4
+	return
+
+CanalaveCity_EventScript_SailMYSTIC:
+	msgbox CanalaveCity_Text_SailorAllAboard, MSGBOX_DEFAULT
+	closemessage
+	warp MAP_NAVEL_ROCK_HARBOR, 8, 4
+	waitstate
+	release
+	end
+
+CanalaveCity_Text_DestMYSTIC:
+	.string "NAVEL ROCK$"
+
+CanalaveCity_EventScript_PushAURORA:
+	dynmultipush CanalaveCity_Text_DestAURORA, 5
+	return
+
+CanalaveCity_EventScript_SailAURORA:
+	msgbox CanalaveCity_Text_SailorAllAboard, MSGBOX_DEFAULT
+	closemessage
+	warp MAP_BIRTH_ISLAND_HARBOR, 8, 4
+	waitstate
+	release
+	end
+
+CanalaveCity_Text_DestAURORA:
+	.string "BIRTH ISLAND$"
+
+CanalaveCity_EventScript_PushOLDSEA:
+	dynmultipush CanalaveCity_Text_DestOLDSEA, 6
+	return
+
+CanalaveCity_EventScript_SailOLDSEA:
+	msgbox CanalaveCity_Text_SailorAllAboard, MSGBOX_DEFAULT
+	closemessage
+	warp MAP_FARAWAY_ISLAND_ENTRANCE, 16, 22
+	waitstate
+	release
+	end
+
+CanalaveCity_Text_DestOLDSEA:
+	.string "FARAWAY ISLAND$"
 
 CanalaveCity_Text_DestIronIsland:
 	.string "IRON ISLAND$"

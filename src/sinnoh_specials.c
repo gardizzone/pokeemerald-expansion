@@ -618,6 +618,15 @@ static const struct { u16 species; u16 flag; } sSinnohStaticLegends[] = {
     {SPECIES_GROUDON, FLAG_SN_DONE_GROUDON},
     {SPECIES_KYOGRE, FLAG_SN_DONE_KYOGRE},
     {SPECIES_RAYQUAZA, FLAG_SN_DONE_RAYQUAZA},
+    {SPECIES_LATIAS, FLAG_SN_DONE_LATIAS},
+    {SPECIES_LATIOS, FLAG_SN_DONE_LATIOS},
+    {SPECIES_CELEBI, FLAG_SN_DONE_CELEBI},
+    {SPECIES_JIRACHI, FLAG_SN_DONE_JIRACHI},
+    {SPECIES_ARCEUS, FLAG_SN_DONE_ARCEUS},
+    {SPECIES_LUGIA, FLAG_DEFEATED_LUGIA},
+    {SPECIES_HO_OH, FLAG_DEFEATED_HO_OH},
+    {SPECIES_MEW, FLAG_DEFEATED_MEW},
+    {SPECIES_DEOXYS, FLAG_DEFEATED_DEOXYS},
 };
 
 // The flag says that the Pokémon already started to roam.
@@ -632,6 +641,21 @@ static const struct { u16 species; u16 flag; } sSinnohRoamingLegends[] = {
 static bool32 IsSpeciesCaught(u16 species)
 {
     return GetSetPokedexFlag(SpeciesToNationalPokedexNum(species), FLAG_GET_CAUGHT);
+}
+
+// VAR_0x8004: species
+u16 SinnohIsSpeciesCaught(void)
+{
+    return IsSpeciesCaught(gSpecialVar_0x8004);
+}
+
+u16 SinnohIsDexComplete(void)
+{
+    u32 i;
+    for (i = 1; i <= NATIONAL_DEX_ARCEUS; i++)
+        if (!GetSetPokedexFlag(i, FLAG_GET_CAUGHT))
+            return FALSE;
+    return TRUE;
 }
 
 static bool32 IsSpeciesRoaming(u16 species)

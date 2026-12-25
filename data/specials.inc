@@ -314,6 +314,8 @@ gSpecials::
 	def_special InitRoamer
 	def_special SinnohAddRoamer
 	def_special SinnohReviveLegendaries
+	def_special SinnohIsSpeciesCaught
+	def_special SinnohIsDexComplete
 	def_special SinnohReleaseBeasts
 	def_special SinnohGetTalkedMonSpecies
 	def_special SinnohRotomAppliance

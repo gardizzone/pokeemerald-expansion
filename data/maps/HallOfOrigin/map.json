@@ -2,7 +2,7 @@
   "id": "MAP_HALL_OF_ORIGIN",
   "name": "HallOfOrigin",
   "layout": "LAYOUT_HALL_OF_ORIGIN",
-  "music": "MUS_DP_MT_CORONET",
+  "music": "MUS_DP_HALL_OF_ORIGIN",
   "region_map_section": "MAPSEC_HALL_OF_ORIGIN",
   "requires_flash": false,
   "weather": "WEATHER_NONE",
@@ -16,7 +16,7 @@
   "object_events": [
     {
       "graphics_id": "OBJ_EVENT_GFX_SINNOH_MON_ARCEUS",
-      "x": 11,
+      "x": 8,
       "y": 4,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
@@ -33,7 +33,7 @@
       "x": 8,
       "y": 31,
       "elevation": 0,
-      "dest_map": "MAP_MT_CORONET_6F",
+      "dest_map": "MAP_SPEAR_PILLAR",
       "dest_warp_id": "1"
     }
   ],
