@@ -57,6 +57,10 @@ static inline u32 FieldMove_GetPartyMsgID(enum FieldMove fieldMove)
     return gFieldMoveInfo[fieldMove].partyMsgID;
 }
 
+bool32 CanMonUseFieldMove(struct Pokemon *mon, enum FieldMove fieldMove);
+bool32 IsFieldMoveUsableFromBag(struct Pokemon *mon, enum FieldMove fieldMove);
+u32 GetFieldMovePartySlot(enum FieldMove fieldMove);
+
 static inline bool32 FieldMove_IsVisible(enum FieldMove fieldMove)
 {
     return !gFieldMoveInfo[fieldMove].hideIfLocked || IsFieldMoveUnlocked(fieldMove);

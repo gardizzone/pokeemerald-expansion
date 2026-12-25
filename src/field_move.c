@@ -1,11 +1,14 @@
 #include "global.h"
 #include "event_data.h"
 #include "field_move.h"
+#include "item.h"
+#include "pokemon.h"
 #include "fldeff.h"
 #include "fldeff_misc.h"
 #include "party_menu.h"
 #include "strings.h"
 #include "constants/field_move.h"
+#include "constants/items.h"
 #include "constants/moves.h"
 #include "constants/party_menu.h"
 
@@ -170,7 +173,8 @@ const struct FieldMoveInfo gFieldMoveInfo[FIELD_MOVES_COUNT] =
     {
         .fieldMoveFunc = SetUpFieldMove_RockClimb,
 #if OW_ROCK_CLIMB_FIELD_MOVE
-        .unlockType = ALWAYS_UNLOCKED,
+        .unlockType = BADGE_UNLOCK,
+        .arg = FLAG_TO_BADGE(FLAG_BADGE07_GET),
 #else
         .unlockType = CANT_UNLOCK,
 #endif
@@ -182,7 +186,8 @@ const struct FieldMoveInfo gFieldMoveInfo[FIELD_MOVES_COUNT] =
     {
         .fieldMoveFunc = SetUpFieldMove_Defog,
 #if OW_DEFOG_FIELD_MOVE
-        .unlockType = ALWAYS_UNLOCKED,
+        .unlockType = BADGE_UNLOCK,
+        .arg = FLAG_TO_BADGE(FLAG_BADGE04_GET),
 #else
         .unlockType = CANT_UNLOCK,
 #endif
@@ -191,3 +196,68 @@ const struct FieldMoveInfo gFieldMoveInfo[FIELD_MOVES_COUNT] =
         .hideIfLocked = TRUE,
     },
 };
+
+// The machine that lets a Pokémon use a field move without having been taught it.
+static enum Item GetFieldMoveMachine(enum FieldMove fieldMove)
+{
+    switch (fieldMove)
+    {
+    case FIELD_MOVE_CUT:
+        return ITEM_HM_CUT;
+    case FIELD_MOVE_FLASH:
+        return ITEM_TM_FLASH;
+    case FIELD_MOVE_ROCK_SMASH:
+        return ITEM_HM_ROCK_SMASH;
+    case FIELD_MOVE_STRENGTH:
+        return ITEM_HM_STRENGTH;
+    case FIELD_MOVE_SURF:
+        return ITEM_HM_SURF;
+    case FIELD_MOVE_FLY:
+        return ITEM_HM_FLY;
+    case FIELD_MOVE_WATERFALL:
+        return ITEM_HM_WATERFALL;
+    case FIELD_MOVE_ROCK_CLIMB:
+        return ITEM_HM_ROCK_CLIMB;
+    case FIELD_MOVE_DEFOG:
+        return ITEM_HM_DEFOG;
+    default:
+        return ITEM_NONE;
+    }
+}
+
+// TRUE if the player owns the machine and its badge, and mon could be taught the move.
+bool32 IsFieldMoveUsableFromBag(struct Pokemon *mon, enum FieldMove fieldMove)
+{
+    enum Item machine = GetFieldMoveMachine(fieldMove);
+
+    return machine != ITEM_NONE
+        && IsFieldMoveUnlocked(fieldMove)
+        && CheckBagHasItem(machine, 1)
+        && CanLearnTeachableMove(GetMonData(mon, MON_DATA_SPECIES_OR_EGG), FieldMove_GetMoveId(fieldMove));
+}
+
+bool32 CanMonUseFieldMove(struct Pokemon *mon, enum FieldMove fieldMove)
+{
+    if (GetMonData(mon, MON_DATA_SPECIES) == SPECIES_NONE || GetMonData(mon, MON_DATA_IS_EGG))
+        return FALSE;
+
+    return MonKnowsMove(mon, FieldMove_GetMoveId(fieldMove)) || IsFieldMoveUsableFromBag(mon, fieldMove);
+}
+
+// Pokémon that know the move come before those that rely on the machine. PARTY_SIZE if there are none.
+u32 GetFieldMovePartySlot(enum FieldMove fieldMove)
+{
+    struct Pokemon *party = gParties[B_TRAINER_PLAYER];
+
+    for (u32 i = 0; i < PARTY_SIZE; i++)
+    {
+        if (!GetMonData(&party[i], MON_DATA_IS_EGG) && MonKnowsMove(&party[i], FieldMove_GetMoveId(fieldMove)))
+            return i;
+    }
+    for (u32 i = 0; i < PARTY_SIZE; i++)
+    {
+        if (CanMonUseFieldMove(&party[i], fieldMove))
+            return i;
+    }
+    return PARTY_SIZE;
+}

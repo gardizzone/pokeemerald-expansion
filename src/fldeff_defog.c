@@ -32,6 +32,7 @@ bool32 SetUpFieldMove_Defog(void)
 static void FieldCallback_Defog(void)
 {
     gFieldEffectArguments[0] = GetCursorSelectionMonId();
+    gSpecialVar_Result = GetCursorSelectionMonId(); // The script names the Pokémon in this slot
     ScriptContext_SetupScript(EventScript_UseDefog);
 }
 

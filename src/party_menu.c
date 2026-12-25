@@ -2961,6 +2961,8 @@ static void SetPartyMonSelectionActions(struct Pokemon *mons, u8 slotId, u8 acti
     }
 }
 
+static const u8 sFieldMovesFromBag[] = {FIELD_MOVE_FLY, FIELD_MOVE_FLASH, FIELD_MOVE_DEFOG};
+
 static void SetPartyMonFieldSelectionActions(struct Pokemon *mons, u8 slotId)
 {
     u8 i, j;
@@ -2982,6 +2984,15 @@ static void SetPartyMonFieldSelectionActions(struct Pokemon *mons, u8 slotId)
                 break;
             }
         }
+    }
+
+    // Then the ones this Pokémon could be taught with a machine from the bag. The others are used by facing their obstacle.
+    for (i = 0; i < ARRAY_COUNT(sFieldMovesFromBag); i++)
+    {
+        if (sPartyMenuInternal->numActions > MAX_MON_MOVES)
+            break;
+        if (!MonKnowsMove(&mons[slotId], FieldMove_GetMoveId(sFieldMovesFromBag[i])) && IsFieldMoveUsableFromBag(&mons[slotId], sFieldMovesFromBag[i]))
+            AppendToList(sPartyMenuInternal->actions, &sPartyMenuInternal->numActions, sFieldMovesFromBag[i] + MENU_FIELD_MOVES);
     }
 
     if (!InBattlePike())

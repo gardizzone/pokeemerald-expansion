@@ -104,7 +104,7 @@
     F(DEFOG) /* Proyecto Sinnoh: MO05 Despejar (Destello es la MT70) */ \
     F(ROCK_SMASH) \
     F(WATERFALL) \
-    F(DIVE)
+    F(ROCK_CLIMB) /* Sinnoh: HM08 is Rock Climb, as in Platinum */
 
 #define FOREACH_TMHM(F) \
     FOREACH_TM(F) \

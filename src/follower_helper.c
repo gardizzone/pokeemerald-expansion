@@ -74,7 +74,7 @@ static const u8* const sDayTexts[] = {sCondMsg43, sCondMsg44, NULL};
 static const u8 sCondMsg45[] = _("Your POKéMON is staring spellbound\nat the night sky!");
 static const u8 sCondMsg46[] = _("Your POKéMON is happily gazing at\nthe beautiful, starry sky!");
 static const u8* const sNightTexts[] = {sCondMsg45, sCondMsg46, NULL};
-static const u8 sCondMsg50[] = _("{STR_VAR_1} is disturbed by the\nabnormal weather!");
+static const u8 sCondMsg50[] = _("{STR_VAR_1} is disturbed by the\nstrange air of this place!");
 
 // See the struct definition in follower_helper.h for more info
 const struct FollowerMsgInfoExtended gFollowerConditionalMessages[COND_MSG_COUNT] =
@@ -107,7 +107,7 @@ const struct FollowerMsgInfoExtended gFollowerConditionalMessages[COND_MSG_COUNT
         .emotion = FOLLOWER_EMOTION_HAPPY,
         .conditions =
         {
-            MATCH_MAP(MAP_EVER_GRANDE_CITY),
+            MATCH_MAP(MAP_POKMON_LEAGUE),
         },
     },
     [COND_MSG_ROUTE_112] =
@@ -116,7 +116,8 @@ const struct FollowerMsgInfoExtended gFollowerConditionalMessages[COND_MSG_COUNT
         .emotion = FOLLOWER_EMOTION_HAPPY,
         .conditions =
         {
-            MATCH_MAP(MAP_ROUTE112),
+            MATCH_MAP(MAP_ROUTE211_WEST),
+            MATCH_MAP(MAP_ROUTE211_EAST),
         },
     },
     [COND_MSG_DAY_CARE] =
@@ -126,7 +127,7 @@ const struct FollowerMsgInfoExtended gFollowerConditionalMessages[COND_MSG_COUNT
         .emotion = FOLLOWER_EMOTION_NEUTRAL,
         .conditions =
         {
-            MATCH_MAP(MAP_ROUTE117_POKEMON_DAY_CARE)
+            MATCH_MAP(MAP_SOLACEON_TOWN_DAY_CARE)
         },
     },
     [COND_MSG_MART] =
@@ -137,7 +138,7 @@ const struct FollowerMsgInfoExtended gFollowerConditionalMessages[COND_MSG_COUNT
         .emotion = FOLLOWER_EMOTION_NEUTRAL,
         .conditions =
         {
-            MATCH_MUSIC(MUS_POKE_MART)
+            MATCH_MUSIC(MUS_DP_POKE_MART)
         },
     },
     [COND_MSG_VICTORY_ROAD] =
@@ -146,7 +147,7 @@ const struct FollowerMsgInfoExtended gFollowerConditionalMessages[COND_MSG_COUNT
         .emotion = FOLLOWER_EMOTION_PENSIVE,
         .conditions =
         {
-            MATCH_MUSIC(MUS_VICTORY_ROAD)
+            MATCH_MUSIC(MUS_DP_VICTORY_ROAD)
         },
     },
     [COND_MSG_BIKE_SHOP] =
@@ -155,7 +156,7 @@ const struct FollowerMsgInfoExtended gFollowerConditionalMessages[COND_MSG_COUNT
         .emotion = FOLLOWER_EMOTION_PENSIVE,
         .conditions =
         {
-            MATCH_MAP(MAP_MAUVILLE_CITY_BIKE_SHOP)
+            MATCH_MAP(MAP_ETERNA_CITY_CYCLE_SHOP)
         },
     },
     [COND_MSG_MACHINES] =
@@ -166,9 +167,9 @@ const struct FollowerMsgInfoExtended gFollowerConditionalMessages[COND_MSG_COUNT
         .orFlag = 1, // match any of these maps
         .conditions =
         {
-            MATCH_MAP(MAP_NEW_MAUVILLE_INSIDE),
-            MATCH_MAP(MAP_SLATEPORT_CITY_STERNS_SHIPYARD_1F),
-            MATCH_MAP(MAP_SLATEPORT_CITY_STERNS_SHIPYARD_2F),
+            MATCH_MAP(MAP_FUEGO_IRONWORKS_INSIDE),
+            MATCH_MAP(MAP_GALACTIC_HQ_1F),
+            MATCH_MAP(MAP_GALACTIC_HQ_B2F),
         },
     },
     [COND_MSG_SAILING] =
@@ -236,7 +237,7 @@ const struct FollowerMsgInfoExtended gFollowerConditionalMessages[COND_MSG_COUNT
         .emotion = FOLLOWER_EMOTION_SURPRISE,
         .conditions =
         {
-            MATCH_MAP(MAP_SHOAL_CAVE_LOW_TIDE_ICE_ROOM),
+            MATCH_MAP(MAP_SNOWPOINT_TEMPLE_B5F),
         },
     },
     [COND_MSG_ROUTE_117] =
@@ -245,7 +246,7 @@ const struct FollowerMsgInfoExtended gFollowerConditionalMessages[COND_MSG_COUNT
         .emotion = FOLLOWER_EMOTION_SURPRISE,
         .conditions =
         {
-            MATCH_MAP(MAP_ROUTE117),
+            MATCH_MAP(MAP_FLOAROMA_MEADOW),
         },
     },
     [COND_MSG_DRAGON_GROWL] =
@@ -255,7 +256,7 @@ const struct FollowerMsgInfoExtended gFollowerConditionalMessages[COND_MSG_COUNT
         .conditions =
         {
             MATCH_TYPES(TYPE_DRAGON, TYPE_DRAGON),
-            MATCH_MAPSEC(MAPSEC_SKY_PILLAR),
+            MATCH_MAPSEC(MAPSEC_SPEAR_PILLAR),
         },
     },
     [COND_MSG_FEAR] =
@@ -266,8 +267,8 @@ const struct FollowerMsgInfoExtended gFollowerConditionalMessages[COND_MSG_COUNT
         .conditions =
         {
             MATCH_NOT_TYPES(TYPE_GHOST, TYPE_GHOST),
-            MATCH_MAPSEC(MAPSEC_MT_PYRE),
-            MATCH_MUSIC(MUS_MT_PYRE),
+            MATCH_MAPSEC(MAPSEC_LOST_TOWER),
+            MATCH_MUSIC(MUS_DP_OLD_CHATEAU),
         },
     },
     [COND_MSG_FIRE_RAIN] =
@@ -336,7 +337,7 @@ const struct FollowerMsgInfoExtended gFollowerConditionalMessages[COND_MSG_COUNT
         .emotion = FOLLOWER_EMOTION_PENSIVE,
         .conditions =
         {
-            MATCH_MAPSEC(MAPSEC_PETALBURG_WOODS),
+            MATCH_MAPSEC(MAPSEC_ETERNA_FOREST),
         },
     },
     [COND_MSG_ICE] =
@@ -385,7 +386,7 @@ const struct FollowerMsgInfoExtended gFollowerConditionalMessages[COND_MSG_COUNT
         .emotion = FOLLOWER_EMOTION_SURPRISE,
         .conditions =
         {
-            MATCH_MUSIC(MUS_ABNORMAL_WEATHER),
+            MATCH_MUSIC(MUS_DP_SPEAR_PILLAR),
             MATCH_NOT_SPECIES(SPECIES_KYOGRE),
             MATCH_NOT_SPECIES(SPECIES_GROUDON),
             MATCH_NOT_SPECIES(SPECIES_RAYQUAZA),
