@@ -280,6 +280,32 @@ struct PokeblockFeeder
 #include "constants/items.h"
 #define ITEM_FLAGS_COUNT ((ITEMS_COUNT / 8) + ((ITEMS_COUNT % 8) ? 1 : 0))
 
+#define HALL_TYPES_COUNT 17
+
+// Battle Castle, Battle Hall and Battle Arcade. The first index of the streaks is the facility,
+// all of the other ones with two elements are for the single and double battles.
+struct SinnohFrontierSave
+{
+    u16 winStreaks[3][2];
+    u16 recordStreaks[3][2];
+    u16 castlePoints[2];
+    u16 hallSpecies[2];
+    struct
+    {
+        u32 status;
+        u16 hp;
+        u16 heldItem;
+        u8 pp[MAX_MON_MOVES];
+        bool8 isSet;
+    } castleMons[MAX_FRONTIER_PARTY_SIZE - 1];
+    u8 activeFlags;
+    u8 castleRanks[2][3];
+    u8 hallRanks[2][HALL_TYPES_COUNT];
+    u8 hallMilestone;
+    u8 arcadePerformance;
+    u8 hallRecords[494]; // Best streak of each species, by National Dex number
+};
+
 struct SaveBlock3
 {
 #if OW_USE_FAKE_RTC
@@ -308,6 +334,7 @@ struct SaveBlock3
     struct PokeblockFeeder pokeblockFeeders[NUM_POKEBLOCK_FEEDERS];
 #endif // !OW_DISABLE_POKEFEEDERS
 #endif // OW_ALLOW_SAFARI_SAVING
+    struct SinnohFrontierSave sinnohFrontier;
 }; /* max size 1624 bytes */
 
 extern struct SaveBlock3 *gSaveBlock3Ptr;

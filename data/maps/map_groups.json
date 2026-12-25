@@ -181,7 +181,16 @@
     "StarkMountain",
     "FlowerParadise",
     "SeabreakPath_North",
-    "SeabreakPath_South"
+    "SeabreakPath_South",
+    "SinnohFrontier_BattleCastleLobby",
+    "SinnohFrontier_BattleCastleRoom",
+    "SinnohFrontier_BattleHallLobby",
+    "SinnohFrontier_BattleHallRoom",
+    "SinnohFrontier_BattleArcadeLobby",
+    "SinnohFrontier_BattleArcadeRoom",
+    "SinnohFrontier_Outside",
+    "SinnohFrontier_TrainingDojo",
+    "SinnohFrontier_ExchangeCorner"
   ],
   "gMapGroup_DungeonsSinnoh": [
     "OreburghGate_1F",

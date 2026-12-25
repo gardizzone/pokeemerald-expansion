@@ -77,6 +77,7 @@
 #include "constants/weather.h"
 #include "constants/speaker_names.h"
 #include "constants/bxpy.h" 
+#include "constants/sinnoh_frontier.h"
 #include "constants/sinnoh_scene.h"
 	.include "asm/macros.inc"
 	.include "asm/macros/event.inc"
@@ -2271,3 +2272,15 @@ Sinnoh_Text_ForeignOwMon3:
 	.string "cry!$"
 	.include "data/scripts/sinnoh_starter_gifts.inc"
 	.include "data/scripts/sinnoh_legends.inc"
+
+@ Sinnoh Frontier
+	.include "data/maps/SinnohFrontier_BattleCastleLobby/scripts.inc"
+	.include "data/maps/SinnohFrontier_BattleCastleRoom/scripts.inc"
+	.include "data/maps/SinnohFrontier_BattleHallLobby/scripts.inc"
+	.include "data/maps/SinnohFrontier_BattleHallRoom/scripts.inc"
+	.include "data/maps/SinnohFrontier_BattleArcadeLobby/scripts.inc"
+	.include "data/maps/SinnohFrontier_BattleArcadeRoom/scripts.inc"
+	.include "data/maps/SinnohFrontier_Outside/scripts.inc"
+	.include "data/maps/SinnohFrontier_TrainingDojo/scripts.inc"
+	.include "data/maps/SinnohFrontier_ExchangeCorner/scripts.inc"
+	.include "data/scripts/sinnoh_frontier.inc"

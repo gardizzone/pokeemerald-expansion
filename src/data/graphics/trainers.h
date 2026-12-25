@@ -714,6 +714,42 @@ const u32 gTrainerFrontPic_SinnohChampionCynthia[] = INCGFX_U32("graphics/traine
 const u16 gTrainerPalette_SinnohChampionCynthia[] = INCGFX_U16("graphics/trainers/front_pics/sinnoh/champion_cynthia.png", ".gbapal");
 const u32 gTrainerFrontPic_SinnohTowerTycoonPalmer[] = INCGFX_U32("graphics/trainers/front_pics/sinnoh/tower_tycoon_palmer.png", ".4bpp.smol");
 const u16 gTrainerPalette_SinnohTowerTycoonPalmer[] = INCGFX_U16("graphics/trainers/front_pics/sinnoh/tower_tycoon_palmer.png", ".gbapal");
+
+const u32 gTrainerFrontPic_SinnohFactoryHeadThorton[] = INCGFX_U32("graphics/trainers/front_pics/sinnoh/factory_head_thorton.png", ".4bpp.smol");
+const u16 gTrainerPalette_SinnohFactoryHeadThorton[] = INCGFX_U16("graphics/trainers/front_pics/sinnoh/factory_head_thorton.png", ".gbapal");
+
+const u32 gTrainerFrontPic_SinnohHallMatronArgenta[] = INCGFX_U32("graphics/trainers/front_pics/sinnoh/hall_matron_argenta.png", ".4bpp.smol");
+const u16 gTrainerPalette_SinnohHallMatronArgenta[] = INCGFX_U16("graphics/trainers/front_pics/sinnoh/hall_matron_argenta.png", ".gbapal");
+
+const u32 gTrainerFrontPic_SinnohCastleValetDarach[] = INCGFX_U32("graphics/trainers/front_pics/sinnoh/castle_valet_darach.png", ".4bpp.smol");
+const u16 gTrainerPalette_SinnohCastleValetDarach[] = INCGFX_U16("graphics/trainers/front_pics/sinnoh/castle_valet_darach.png", ".gbapal");
+
+const u32 gTrainerFrontPic_SinnohArcadeStarDahlia[] = INCGFX_U32("graphics/trainers/front_pics/sinnoh/arcade_star_dahlia.png", ".4bpp.smol");
+const u16 gTrainerPalette_SinnohArcadeStarDahlia[] = INCGFX_U16("graphics/trainers/front_pics/sinnoh/arcade_star_dahlia.png", ".gbapal");
+
+const u32 gTrainerFrontPic_SinnohIdol[] = INCGFX_U32("graphics/trainers/front_pics/sinnoh/idol.png", ".4bpp.smol");
+const u16 gTrainerPalette_SinnohIdol[] = INCGFX_U16("graphics/trainers/front_pics/sinnoh/idol.png", ".gbapal");
+
+const u32 gTrainerFrontPic_SinnohReporter[] = INCGFX_U32("graphics/trainers/front_pics/sinnoh/reporter.png", ".4bpp.smol");
+const u16 gTrainerPalette_SinnohReporter[] = INCGFX_U16("graphics/trainers/front_pics/sinnoh/reporter.png", ".gbapal");
+
+const u32 gTrainerFrontPic_SinnohCameraman[] = INCGFX_U32("graphics/trainers/front_pics/sinnoh/cameraman.png", ".4bpp.smol");
+const u16 gTrainerPalette_SinnohCameraman[] = INCGFX_U16("graphics/trainers/front_pics/sinnoh/cameraman.png", ".gbapal");
+
+const u32 gTrainerFrontPic_SinnohCowgirl[] = INCGFX_U32("graphics/trainers/front_pics/sinnoh/cowgirl.png", ".4bpp.smol");
+const u16 gTrainerPalette_SinnohCowgirl[] = INCGFX_U16("graphics/trainers/front_pics/sinnoh/cowgirl.png", ".gbapal");
+
+const u32 gTrainerFrontPic_SinnohRancher[] = INCGFX_U32("graphics/trainers/front_pics/sinnoh/rancher.png", ".4bpp.smol");
+const u16 gTrainerPalette_SinnohRancher[] = INCGFX_U16("graphics/trainers/front_pics/sinnoh/rancher.png", ".gbapal");
+
+const u32 gTrainerFrontPic_SinnohRoughneck[] = INCGFX_U32("graphics/trainers/front_pics/sinnoh/roughneck.png", ".4bpp.smol");
+const u16 gTrainerPalette_SinnohRoughneck[] = INCGFX_U16("graphics/trainers/front_pics/sinnoh/roughneck.png", ".gbapal");
+
+const u32 gTrainerFrontPic_SinnohPi[] = INCGFX_U32("graphics/trainers/front_pics/sinnoh/pi.png", ".4bpp.smol");
+const u16 gTrainerPalette_SinnohPi[] = INCGFX_U16("graphics/trainers/front_pics/sinnoh/pi.png", ".gbapal");
+
+const u32 gTrainerFrontPic_SinnohJogger[] = INCGFX_U32("graphics/trainers/front_pics/sinnoh/jogger.png", ".4bpp.smol");
+const u16 gTrainerPalette_SinnohJogger[] = INCGFX_U16("graphics/trainers/front_pics/sinnoh/jogger.png", ".gbapal");
 const u32 gTrainerFrontPic_SinnohGalacticGruntM[] = INCGFX_U32("graphics/trainers/front_pics/sinnoh/galactic_grunt_m.png", ".4bpp.smol");
 const u16 gTrainerPalette_SinnohGalacticGruntM[] = INCGFX_U16("graphics/trainers/front_pics/sinnoh/galactic_grunt_m.png", ".gbapal");
 const u32 gTrainerFrontPic_SinnohGalacticGruntF[] = INCGFX_U32("graphics/trainers/front_pics/sinnoh/galactic_grunt_f.png", ".4bpp.smol");
@@ -1613,6 +1649,54 @@ const struct TrainerPicInfo gTrainerPicInfo[TRAINER_PIC_COUNT] =
     [TRAINER_PIC_SINNOH_TOWER_TYCOON_PALMER] =
     {
         .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_SinnohTowerTycoonPalmer, gTrainerPalette_SinnohTowerTycoonPalmer),
+    },
+    [TRAINER_PIC_SINNOH_FACTORY_HEAD_THORTON] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_SinnohFactoryHeadThorton, gTrainerPalette_SinnohFactoryHeadThorton),
+    },
+    [TRAINER_PIC_SINNOH_HALL_MATRON_ARGENTA] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_SinnohHallMatronArgenta, gTrainerPalette_SinnohHallMatronArgenta),
+    },
+    [TRAINER_PIC_SINNOH_CASTLE_VALET_DARACH] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_SinnohCastleValetDarach, gTrainerPalette_SinnohCastleValetDarach),
+    },
+    [TRAINER_PIC_SINNOH_ARCADE_STAR_DAHLIA] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_SinnohArcadeStarDahlia, gTrainerPalette_SinnohArcadeStarDahlia),
+    },
+    [TRAINER_PIC_SINNOH_IDOL] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_SinnohIdol, gTrainerPalette_SinnohIdol),
+    },
+    [TRAINER_PIC_SINNOH_REPORTER] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_SinnohReporter, gTrainerPalette_SinnohReporter),
+    },
+    [TRAINER_PIC_SINNOH_CAMERAMAN] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_SinnohCameraman, gTrainerPalette_SinnohCameraman),
+    },
+    [TRAINER_PIC_SINNOH_COWGIRL] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_SinnohCowgirl, gTrainerPalette_SinnohCowgirl),
+    },
+    [TRAINER_PIC_SINNOH_RANCHER] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_SinnohRancher, gTrainerPalette_SinnohRancher),
+    },
+    [TRAINER_PIC_SINNOH_ROUGHNECK] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_SinnohRoughneck, gTrainerPalette_SinnohRoughneck),
+    },
+    [TRAINER_PIC_SINNOH_PI] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_SinnohPi, gTrainerPalette_SinnohPi),
+    },
+    [TRAINER_PIC_SINNOH_JOGGER] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_SinnohJogger, gTrainerPalette_SinnohJogger),
     },
     [TRAINER_PIC_SINNOH_GALACTIC_GRUNT_M] =
     {

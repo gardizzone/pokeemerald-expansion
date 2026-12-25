@@ -69,7 +69,7 @@ BattleFrontier_BattleTowerBattleRoom_EventScript_DefeatedOpponent::
 BattleFrontier_BattleTowerBattleRoom_EventScript_AskReadyForOpponent::
 	frontier_getbrainstatus
 	copyvar VAR_TEMP_F, VAR_RESULT
-	goto_if_ne VAR_RESULT, FRONTIER_BRAIN_NOT_READY, BattleFrontier_BattleTowerBattleRoom_EventScript_MaidenUpNext
+	goto_if_ne VAR_RESULT, FRONTIER_BRAIN_NOT_READY, BattleFrontier_BattleTowerBattleRoom_EventScript_TycoonUpNext
 	frontier_get FRONTIER_DATA_BATTLE_NUM
 	call BattleFrontier_BattleTowerBattleRoom_EventScript_ReadyForOpponent
 	call BattleFrontier_EventScript_GetCantRecordBattle
@@ -205,32 +205,32 @@ BattleFrontier_BattleTowerBattleRoom_EventScript_SecondAttendantEnter::
 	waitmovement 0
 	return
 
-BattleFrontier_BattleTowerBattleRoom_EventScript_MaidenUpNext::
-	goto_if_eq VAR_TEMP_2, 1, BattleFrontier_BattleTowerBattleRoom_EventScript_AskReadyForMaiden
-	msgbox BattleFrontier_BattleTowerBattleRoom_Text_SalonMaidenOnHerWay, MSGBOX_DEFAULT
+BattleFrontier_BattleTowerBattleRoom_EventScript_TycoonUpNext::
+	goto_if_eq VAR_TEMP_2, 1, BattleFrontier_BattleTowerBattleRoom_EventScript_AskReadyForTycoon
+	msgbox BattleFrontier_BattleTowerBattleRoom_Text_TowerTycoonOnHisWay, MSGBOX_DEFAULT
 	setvar VAR_TEMP_2, 1
-BattleFrontier_BattleTowerBattleRoom_EventScript_AskReadyForMaiden::
-	message BattleFrontier_BattleTowerBattleRoom_Text_ReadyForSalonMaiden
+BattleFrontier_BattleTowerBattleRoom_EventScript_AskReadyForTycoon::
+	message BattleFrontier_BattleTowerBattleRoom_Text_ReadyForTowerTycoon
 	waitmessage
 	call BattleFrontier_EventScript_GetCantRecordBattle
-	goto_if_eq VAR_RESULT, TRUE, BattleFrontier_BattleTowerBattleRoom_EventScript_AskReadyForMaidenNoRecord
+	goto_if_eq VAR_RESULT, TRUE, BattleFrontier_BattleTowerBattleRoom_EventScript_AskReadyForTycoonNoRecord
 	multichoice 19, 4, MULTI_GO_ON_RECORD_REST_RETIRE, TRUE
 	switch VAR_RESULT
-	case 0, BattleFrontier_BattleTowerBattleRoom_EventScript_BattleAnabel
+	case 0, BattleFrontier_BattleTowerBattleRoom_EventScript_BattlePalmer
 	case 1, BattleFrontier_BattleTowerBattleRoom_EventScript_AskRecordBattle
 	case 2, BattleFrontier_BattleTowerBattleRoom_EventScript_AskPauseChallenge
 	case 3, BattleFrontier_BattleTowerBattleRoom_EventScript_AskRetireChallenge
-	case MULTI_B_PRESSED, BattleFrontier_BattleTowerBattleRoom_EventScript_AskReadyForMaiden
+	case MULTI_B_PRESSED, BattleFrontier_BattleTowerBattleRoom_EventScript_AskReadyForTycoon
 
-BattleFrontier_BattleTowerBattleRoom_EventScript_AskReadyForMaidenNoRecord::
+BattleFrontier_BattleTowerBattleRoom_EventScript_AskReadyForTycoonNoRecord::
 	multichoice 20, 6, MULTI_GO_ON_REST_RETIRE, TRUE
 	switch VAR_RESULT
-	case 0, BattleFrontier_BattleTowerBattleRoom_EventScript_BattleAnabel
+	case 0, BattleFrontier_BattleTowerBattleRoom_EventScript_BattlePalmer
 	case 1, BattleFrontier_BattleTowerBattleRoom_EventScript_AskPauseChallenge
 	case 2, BattleFrontier_BattleTowerBattleRoom_EventScript_AskRetireChallenge
-	case MULTI_B_PRESSED, BattleFrontier_BattleTowerBattleRoom_EventScript_AskReadyForMaiden
+	case MULTI_B_PRESSED, BattleFrontier_BattleTowerBattleRoom_EventScript_AskReadyForTycoon
 
-BattleFrontier_BattleTowerBattleRoom_EventScript_BattleAnabel::
+BattleFrontier_BattleTowerBattleRoom_EventScript_BattlePalmer::
 	call BattleFrontier_EventScript_SetBrainObjectGfx
 	closemessage
 	applymovement LOCALID_PLAYER, BattleFrontier_BattleTowerBattleRoom_Movement_PlayerFaceBattle
@@ -238,53 +238,53 @@ BattleFrontier_BattleTowerBattleRoom_EventScript_BattleAnabel::
 	applymovement LOCALID_TOWER_BATTLE_ATTENDANT_1, BattleFrontier_BattleTowerBattleRoom_Movement_AttendantReturnToPos
 	waitmovement 0
 	addobject LOCALID_TOWER_BATTLE_OPPONENT
-	applymovement LOCALID_TOWER_BATTLE_OPPONENT, BattleFrontier_BattleTowerBattleRoom_Movement_AnabelEnter
+	applymovement LOCALID_TOWER_BATTLE_OPPONENT, BattleFrontier_BattleTowerBattleRoom_Movement_PalmerEnter
 	waitmovement 0
 	switch VAR_TEMP_F
-	case FRONTIER_BRAIN_GOLD, BattleFrontier_BattleTowerBattleRoom_EventScript_AnabelGoldIntro
-	case FRONTIER_BRAIN_STREAK, BattleFrontier_BattleTowerBattleRoom_EventScript_BattleAnabelSilver
-	case FRONTIER_BRAIN_STREAK_LONG, BattleFrontier_BattleTowerBattleRoom_EventScript_BattleAnabelGold
+	case FRONTIER_BRAIN_GOLD, BattleFrontier_BattleTowerBattleRoom_EventScript_PalmerGoldIntro
+	case FRONTIER_BRAIN_STREAK, BattleFrontier_BattleTowerBattleRoom_EventScript_BattlePalmerSilver
+	case FRONTIER_BRAIN_STREAK_LONG, BattleFrontier_BattleTowerBattleRoom_EventScript_BattlePalmerGold
 	frontier_get FRONTIER_DATA_HEARD_BRAIN_SPEECH
-	goto_if_ne VAR_RESULT, FALSE, BattleFrontier_BattleTowerBattleRoom_EventScript_BattleAnabelSilver
-	msgbox BattleFrontier_BattleTowerBattleRoom_Text_GreetingsImAnabel, MSGBOX_DEFAULT
+	goto_if_ne VAR_RESULT, FALSE, BattleFrontier_BattleTowerBattleRoom_EventScript_BattlePalmerSilver
+	msgbox BattleFrontier_BattleTowerBattleRoom_Text_PalmerIntro, MSGBOX_DEFAULT
 	frontier_set FRONTIER_DATA_HEARD_BRAIN_SPEECH
-BattleFrontier_BattleTowerBattleRoom_EventScript_BattleAnabelSilver::
+BattleFrontier_BattleTowerBattleRoom_EventScript_BattlePalmerSilver::
 	msgbox BattleFrontier_BattleTowerBattleRoom_Text_LetMeSeeYourTalent, MSGBOX_DEFAULT
 	call BattleFrontier_BattleTowerBattleRoom_EventScript_DoTowerBattle
-	goto_if_eq VAR_RESULT, B_OUTCOME_WON, BattleFrontier_BattleTowerBattleRoom_EventScript_DefeatedAnabelSilver
+	goto_if_eq VAR_RESULT, B_OUTCOME_WON, BattleFrontier_BattleTowerBattleRoom_EventScript_DefeatedPalmerSilver
 	goto BattleFrontier_BattleTower_EventScript_WarpToLobbyLost
 
-BattleFrontier_BattleTowerBattleRoom_EventScript_DefeatedAnabelSilver::
+BattleFrontier_BattleTowerBattleRoom_EventScript_DefeatedPalmerSilver::
 	call BattleFrontier_EventScript_IncrementWinStreak
 	frontier_getsymbols
 	goto_if_ne VAR_RESULT, 0, BattleFrontier_BattleTowerBattleRoom_EventScript_WarpToLobbyWon
-	msgbox BattleFrontier_BattleTowerBattleRoom_Text_AnabelTalentShallBeRecognized, MSGBOX_DEFAULT
+	msgbox BattleFrontier_BattleTowerBattleRoom_Text_PalmerDefeated, MSGBOX_DEFAULT
 	playfanfare MUS_OBTAIN_SYMBOL
-	message BattleFrontier_BattleTowerBattleRoom_Text_ReceivedAbilitySymbol
+	message BattleFrontier_BattleTowerBattleRoom_Text_ReceivedSilverPrint
 	waitmessage
 	waitfanfare
 	frontier_givesymbol
 	msgbox BattleFrontier_BattleTowerBattleRoom_Text_UntilNextTime, MSGBOX_DEFAULT
 	goto BattleFrontier_BattleTowerBattleRoom_EventScript_WarpToLobbyWon
 
-BattleFrontier_BattleTowerBattleRoom_EventScript_AnabelGoldIntro::
+BattleFrontier_BattleTowerBattleRoom_EventScript_PalmerGoldIntro::
 	frontier_get FRONTIER_DATA_HEARD_BRAIN_SPEECH
-	goto_if_ne VAR_RESULT, FALSE, BattleFrontier_BattleTowerBattleRoom_EventScript_BattleAnabelGold
-	msgbox BattleFrontier_BattleTowerBattleRoom_Text_AnabelYouCameBack, MSGBOX_DEFAULT
+	goto_if_ne VAR_RESULT, FALSE, BattleFrontier_BattleTowerBattleRoom_EventScript_BattlePalmerGold
+	msgbox BattleFrontier_BattleTowerBattleRoom_Text_PalmerIntroGold, MSGBOX_DEFAULT
 	frontier_set FRONTIER_DATA_HEARD_BRAIN_SPEECH
-BattleFrontier_BattleTowerBattleRoom_EventScript_BattleAnabelGold::
+BattleFrontier_BattleTowerBattleRoom_EventScript_BattlePalmerGold::
 	msgbox BattleFrontier_BattleTowerBattleRoom_Text_LetsBeginShallWe, MSGBOX_DEFAULT
 	call BattleFrontier_BattleTowerBattleRoom_EventScript_DoTowerBattle
-	goto_if_eq VAR_RESULT, B_OUTCOME_WON, BattleFrontier_BattleTowerBattleRoom_EventScript_DefeatedAnabelGold
+	goto_if_eq VAR_RESULT, B_OUTCOME_WON, BattleFrontier_BattleTowerBattleRoom_EventScript_DefeatedPalmerGold
 	goto BattleFrontier_BattleTower_EventScript_WarpToLobbyLost
 
-BattleFrontier_BattleTowerBattleRoom_EventScript_DefeatedAnabelGold::
+BattleFrontier_BattleTowerBattleRoom_EventScript_DefeatedPalmerGold::
 	call BattleFrontier_EventScript_IncrementWinStreak
 	frontier_getsymbols
 	goto_if_eq VAR_RESULT, 2, BattleFrontier_BattleTowerBattleRoom_EventScript_WarpToLobbyWon
-	msgbox BattleFrontier_BattleTowerBattleRoom_Text_AnabelCongratsYourPassPlease, MSGBOX_DEFAULT
+	msgbox BattleFrontier_BattleTowerBattleRoom_Text_PalmerDefeatedGold, MSGBOX_DEFAULT
 	playfanfare MUS_OBTAIN_SYMBOL
-	message BattleFrontier_BattleTowerBattleRoom_Text_AbilitySymbolTookGoldenShine
+	message BattleFrontier_BattleTowerBattleRoom_Text_ReceivedGoldPrint
 	waitmessage
 	waitfanfare
 	frontier_givesymbol
@@ -393,7 +393,7 @@ BattleFrontier_BattleTowerBattleRoom_Movement_AttendantFaceSecondAttendant:
 	walk_in_place_right
 	step_end
 
-BattleFrontier_BattleTowerBattleRoom_Movement_AnabelEnter:
+BattleFrontier_BattleTowerBattleRoom_Movement_PalmerEnter:
 	walk_slow_down
 	walk_slow_down
 	walk_slow_down
@@ -488,74 +488,83 @@ BattleFrontier_BattleTowerBattleRoom_Text_RecordCouldntBeSaved::
 	.string "There was an error of some sort.\n"
 	.string "Your record could not be saved.$"
 
-BattleFrontier_BattleTowerBattleRoom_Text_SalonMaidenOnHerWay:
-	.string "Excuse me, but…\p"
-	.string "Our leader, the SALON MAIDEN, is on\n"
-	.string "her way here in hopes of battling you.\p"
-	.string "She should be arriving very shortly.$"
+BattleFrontier_BattleTowerBattleRoom_Text_TowerTycoonOnHisWay:
+	.string "Congratulations on your winning\n"
+	.string "streak, challenger!\p"
+	.string "The Frontier Brain has sent word that\n"
+	.string "he is impressed with you. He recognizes\p"
+	.string "your skill, and he’d like to challenge\n"
+	.string "you to a battle!$"
 
-BattleFrontier_BattleTowerBattleRoom_Text_ReadyForSalonMaiden:
-	.string "You will be facing the SALON MAIDEN.\n"
-	.string "Are you prepared?$"
+BattleFrontier_BattleTowerBattleRoom_Text_ReadyForTowerTycoon:
+	.string "Are you ready to battle the Tower\n"
+	.string "Tycoon?$"
 
-BattleFrontier_BattleTowerBattleRoom_Text_GreetingsImAnabel:
-	.string "Greetings…\n"
-	.string "My name is ANABEL.\p"
-	.string "I am the SALON MAIDEN, and I am in\n"
-	.string "charge of running the BATTLE TOWER…\p"
-	.string "I have heard several rumors\n"
-	.string "about you…\p"
-	.string "In all honesty, what I have heard does\n"
-	.string "not seem attractive in any way…\p"
-	.string "The reason I've come to see you…\n"
-	.string "Well, there is but one reason…$"
+BattleFrontier_BattleTowerBattleRoom_Text_PalmerIntro:
+	.string "Hi! My name’s Palmer.\p"
+	.string "I remember you from when you were in\n"
+	.string "Twinleaf, {PLAYER}.\p"
+	.string "You were always playing with my son {RIVAL},\n"
+	.string "right?\p"
+	.string "You’ve grown up since then, and most\n"
+	.string "impressively, too!\p"
+	.string "So, I’d like you to show me.$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_LetMeSeeYourTalent:
-	.string "Let me see your talent in\n"
-	.string "its entirety…$"
+	.string "Show me the bond you’ve built with your\n"
+	.string "POKéMON. Show me the skill you’ve\p"
+	.string "acquired as a Trainer!$"
 
-BattleFrontier_BattleTowerBattleRoom_Text_AnabelTalentShallBeRecognized:
-	.string "ANABEL: Fufufu, nicely done…\p"
-	.string "Your FRONTIER PASS, please…\n"
-	.string "Your talent shall be recognized.$"
+BattleFrontier_BattleTowerBattleRoom_Text_PalmerDefeated:
+	.string "Palmer: Bravo!\p"
+	.string "I imagine many great Trainers will come\n"
+	.string "to challenge me as you have just done.\p"
+	.string "That’s something I look forward to a\n"
+	.string "great deal.$"
 
-BattleFrontier_BattleTowerBattleRoom_Text_ReceivedAbilitySymbol:
-	.string "The Ability Symbol was embossed on\n"
-	.string "the FRONTIER PASS!$"
+BattleFrontier_BattleTowerBattleRoom_Text_ReceivedSilverPrint:
+	.string "{PLAYER} received the Silver Print of\n"
+	.string "the Battle Tower!$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_UntilNextTime:
-	.string "… … … … … …\p"
-	.string "You have confidence in your POKéMON\n"
-	.string "battling talent, don't you?\p"
-	.string "I urge you to keep battling and\n"
-	.string "keep on winning.\p"
-	.string "I will be waiting for you.\n"
-	.string "Until the next time we meet…$"
+	.string "You will become even more skilled, the\n"
+	.string "very same way your father did.\p"
+	.string "Keep battling Trainers from around the\n"
+	.string "world and keep growing greater in\p"
+	.string "stature!$"
 
-BattleFrontier_BattleTowerBattleRoom_Text_AnabelYouCameBack:
-	.string "ANABEL: You really did come back to\n"
-	.string "see me…\p"
-	.string "… … … … … …\p"
-	.string "You've won straight matches to see me…\n"
-	.string "I won't have to hold back against you…\p"
-	.string "It's been too long now…\p"
-	.string "Too long since I've been able to battle\n"
-	.string "without thinking about anything…$"
+BattleFrontier_BattleTowerBattleRoom_Text_PalmerIntroGold:
+	.string "Palmer: So, you’ve come this far!\p"
+	.string "As the Tower Tycoon, I’ll have to give\n"
+	.string "you my best effort.\p"
+	.string "That’s how the best Trainers show\n"
+	.string "respect to each other.$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_LetsBeginShallWe:
-	.string "Let's begin, shall we?$"
+	.string "By battling all out as dedicated\n"
+	.string "students of POKéMON!$"
 
-BattleFrontier_BattleTowerBattleRoom_Text_AnabelCongratsYourPassPlease:
-	.string "ANABEL: Fufu, congratulations…\n"
-	.string "Your FRONTIER PASS, please…$"
+BattleFrontier_BattleTowerBattleRoom_Text_PalmerDefeatedGold:
+	.string "Palmer: Bravo! I feel inspired in my\n"
+	.string "heart!\p"
+	.string "It brings back a memory of that day\n"
+	.string "long ago as a child...\p"
+	.string "I went out to the lake with your father\n"
+	.string "that day... We were attacked by a wild\p"
+	.string "POKéMON.\p"
+	.string "We fended it off, but I don’t recall how.\n"
+	.string "It was that desperate. That was my\p"
+	.string "first step as a Trainer.$"
 
-BattleFrontier_BattleTowerBattleRoom_Text_AbilitySymbolTookGoldenShine:
-	.string "The Ability Symbol took on\n"
-	.string "a golden shine!$"
+BattleFrontier_BattleTowerBattleRoom_Text_ReceivedGoldPrint:
+	.string "{PLAYER} received the Gold Print of the\n"
+	.string "Battle Tower!$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_WishICouldBattleYouAgain:
-	.string "That was fun…\p"
-	.string "I have never had a POKéMON battle\n"
-	.string "so enjoyable before…\p"
-	.string "I wish I could battle with you again…$"
+	.string "I wonder if the professor is doing well?\p"
+	.string "...That’s enough reminiscing.\p"
+	.string "My young friend, the world and your\n"
+	.string "future hold infinite promise.\p"
+	.string "Go on, you can be all that you desire!\n"
+	.string "There is no limit to where you can go!$"
 

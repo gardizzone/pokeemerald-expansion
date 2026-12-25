@@ -18,6 +18,11 @@
 #define FACILITY_LINK_CONTEST      7
 #define FACILITY_UNION_ROOM        8
 #define FACILITY_MULTI_OR_EREADER  9  // Direct Corner multi battles, multi battle with Steven, and e-Reader battles
+// Facilities of the Sinnoh Battle Frontier. The Tower and the Factory use the ids above.
+#define FRONTIER_FACILITY_CASTLE   10
+#define FRONTIER_FACILITY_HALL     11
+#define FRONTIER_FACILITY_ARCADE   12
+#define FRONTIER_FACILITIES_COUNT  13
 
 // Battle Frontier battle modes.
 #define FRONTIER_MODE_SINGLES      0
@@ -47,6 +52,7 @@
 #define FACILITY_BATTLE_PIKE_DOUBLE     6
 #define FACILITY_BATTLE_PYRAMID         7
 #define FACILITY_BATTLE_TRAINER_HILL    8
+#define FACILITY_BATTLE_SINNOH          9 // Castle, Hall and Arcade
 
 #define MAX_BATTLE_FRONTIER_POINTS 9999
 #define MAX_STREAK 9999
@@ -58,6 +64,9 @@
 // This is the default number of battles (or floors, in Battle Pyramid) per challenge.
 // There are 2 facilities that differ: Battle Dome (DOME_ROUNDS_COUNT) and Battle Pike (NUM_PIKE_ROOMS).
 #define FRONTIER_STAGES_PER_CHALLENGE 7
+#define HALL_STAGES_PER_CHALLENGE     10
+
+#define FRONTIER_BRAIN_BATTLE_POINTS  10
 
 // These sets of facility ids would be redundant if the order was consistent
 // The order is important for this set so that all the non-link records can be continuous

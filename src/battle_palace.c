@@ -160,7 +160,7 @@ static void SetPalaceOpponent(void)
 static void BufferOpponentIntroSpeech(void)
 {
     if (TRAINER_BATTLE_PARAM.opponentA < FRONTIER_TRAINERS_COUNT)
-        FrontierSpeechToString(gFacilityTrainers[TRAINER_BATTLE_PARAM.opponentA].speechBefore);
+        CopyFacilityTrainerSpeech(TRAINER_BATTLE_PARAM.opponentA, FRONTIER_BEFORE_TEXT);
 }
 
 static void IncrementPalaceStreak(void)

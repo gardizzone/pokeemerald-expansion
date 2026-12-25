@@ -2971,3 +2971,16 @@ static const struct SpriteFrameImage sPicTable_SinnohJasmine[] = {
 static const struct SpriteFrameImage sPicTable_SinnohMarley[] = {
     overworld_ascending_frames(gObjectEventPic_SinnohMarley, 2, 4),
 };
+
+// Sinnoh Frontier
+static const struct SpriteFrameImage sPicTable_SinnohThorton[] = {
+    overworld_ascending_frames(gObjectEventPic_SinnohThorton, 4, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_SinnohDahlia[] = {
+    overworld_ascending_frames(gObjectEventPic_SinnohDahlia, 4, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_SinnohCaitlin[] = {
+    overworld_ascending_frames(gObjectEventPic_SinnohCaitlin, 4, 4),
+};

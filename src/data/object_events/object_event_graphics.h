@@ -876,3 +876,13 @@ const u32 gObjectEventPic_SinnohRiley[] = INCGFX_U32("graphics/object_events/pic
 const u16 gObjectEventPal_SinnohRiley[] = INCGFX_U16("graphics/object_events/palettes/sinnoh/riley.pal", ".gbapal");
 const u32 gObjectEventPic_SinnohCheryl[] = INCGFX_U32("graphics/object_events/pics/people/sinnoh/cheryl.png", ".4bpp", "-mwidth 2 -mheight 4");
 const u16 gObjectEventPal_SinnohCheryl[] = INCGFX_U16("graphics/object_events/palettes/sinnoh/cheryl.pal", ".gbapal");
+
+// Sinnoh Frontier
+const u32 gObjectEventPic_SinnohThorton[] = INCGFX_U32("graphics/object_events/pics/people/sinnoh/thorton.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u16 gObjectEventPal_SinnohThorton[] = INCGFX_U16("graphics/object_events/palettes/sinnoh/thorton.pal", ".gbapal");
+
+const u32 gObjectEventPic_SinnohDahlia[] = INCGFX_U32("graphics/object_events/pics/people/sinnoh/dahlia.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u16 gObjectEventPal_SinnohDahlia[] = INCGFX_U16("graphics/object_events/palettes/sinnoh/dahlia.pal", ".gbapal");
+
+const u32 gObjectEventPic_SinnohCaitlin[] = INCGFX_U32("graphics/object_events/pics/people/sinnoh/caitlin.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u16 gObjectEventPal_SinnohCaitlin[] = INCGFX_U16("graphics/object_events/palettes/sinnoh/caitlin.pal", ".gbapal");
