@@ -1210,6 +1210,20 @@ static void SetFrontierTrainers(void)
     gFacilityTrainers = gBattleFrontierTrainers;
 }
 
+// The level of the party may have been lowered by SinnohFrontier_CapPartyLevels: the saved Pokémon keep their own
+static void SaveSelectedPartyMon(u32 slot, const struct Pokemon *mon)
+{
+    struct Pokemon savedMon = *mon;
+    u32 savedExp = GetMonData(GetSavedPlayerPartyMon(slot), MON_DATA_EXP);
+
+    if (savedExp > GetMonData(&savedMon, MON_DATA_EXP))
+    {
+        SetMonData(&savedMon, MON_DATA_EXP, &savedExp);
+        CalculateMonStats(&savedMon);
+    }
+    SavePlayerPartyMon(slot, &savedMon);
+}
+
 static void SaveSelectedParty(void)
 {
     u8 i;
@@ -1218,7 +1232,7 @@ static void SaveSelectedParty(void)
     {
         u16 monId = gSaveBlock2Ptr->frontier.selectedPartyMons[i] - 1;
         if (monId < PARTY_SIZE)
-            SavePlayerPartyMon(gSaveBlock2Ptr->frontier.selectedPartyMons[i] - 1, &gParties[B_TRAINER_PLAYER][i]);
+            SaveSelectedPartyMon(gSaveBlock2Ptr->frontier.selectedPartyMons[i] - 1, &gParties[B_TRAINER_PLAYER][i]);
     }
 }
 
@@ -2558,7 +2572,7 @@ static void ResetSketchedMoves(void)
                 if (k == MAX_MON_MOVES)
                     SetMonMoveSlot(&gParties[B_TRAINER_PLAYER][i], MOVE_SKETCH, j);
             }
-            SavePlayerPartyMon(gSaveBlock2Ptr->frontier.selectedPartyMons[i] - 1, &gParties[B_TRAINER_PLAYER][i]);
+            SaveSelectedPartyMon(gSaveBlock2Ptr->frontier.selectedPartyMons[i] - 1, &gParties[B_TRAINER_PLAYER][i]);
         }
     }
 }

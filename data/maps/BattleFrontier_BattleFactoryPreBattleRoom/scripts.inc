@@ -638,17 +638,17 @@ BattleFrontier_BattleFactoryPreBattleRoom_Text_UnderstoodSirWillDo:
 	.string "Understood, sir! Will do!$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_MessageFromHeadComeRightNow:
-	.string "Oh, my…\n"
-	.string "Sorry to keep you waiting!\p"
-	.string "I have a message from this facility's\n"
-	.string "boss, the FACTORY HEAD.\p"
-	.string "He says, “We're going to do it!\n"
-	.string "Come here right now!”$"
+	.string "Congratulations to you, Trainer!\p"
+	.string "In recognition of your outstanding\n"
+	.string "winning streak, our Frontier Brain is\p"
+	.string "demanding a match with you.\p"
+	.string "So, your next match is against the\n"
+	.string "Factory Head with no right of refusal!$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_PreparedToFaceHead:
-	.string "The FACTORY HEAD is demanding you.\n"
-	.string "Are you prepared to face him?$"
+	.string "The Factory Head is waiting for you.\n"
+	.string "Are you prepared?$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_CantTellAnythingAboutHead:
-	.string "I'm terribly sorry, but I can't tell you\n"
-	.string "anything about the FACTORY HEAD.$"
+	.string "I’m terribly sorry, but I can’t tell you\n"
+	.string "anything about the Factory Head.$"

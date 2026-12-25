@@ -51,7 +51,7 @@ BattleFrontier_BattleFactoryBattleRoom_OnFrame:
 BattleFrontier_BattleFactoryBattleRoom_EventScript_EnterRoomFactoryHeadBattle::
 	msgbox BattleFrontier_BattleFactoryBattleRoom_Text_GetAMoveOn, MSGBOX_DEFAULT
 	closemessage
-	applymovement LOCALID_FACTORY_BATTLE_OPPONENT, BattleFrontier_BattleFactoryBattleRoom_Movement_NolandMoveToBattle
+	applymovement LOCALID_FACTORY_BATTLE_OPPONENT, BattleFrontier_BattleFactoryBattleRoom_Movement_ThortonMoveToBattle
 	applymovement LOCALID_FACTORY_BATTLE_PLAYER, BattleFrontier_BattleFactoryBattleRoom_Movement_PlayerEnterRoom
 	applymovement LOCALID_PLAYER, BattleFrontier_BattleFactoryBattleRoom_Movement_PlayerEnterRoom
 	waitmovement 0
@@ -72,7 +72,7 @@ BattleFrontier_BattleFactoryBattleRoom_EventScript_EnterRoom::
 	applymovement LOCALID_FACTORY_BATTLE_OPPONENT, BattleFrontier_BattleFactoryBattleRoom_Movement_OpponentEnter
 	waitmovement 0
 BattleFrontier_BattleFactoryBattleRoom_EventScript_BattleOpponent::
-	goto_if_ne VAR_TEMP_F, FRONTIER_BRAIN_NOT_READY, BattleFrontier_BattleFactoryBattleRoom_EventScript_BattleNoland
+	goto_if_ne VAR_TEMP_F, FRONTIER_BRAIN_NOT_READY, BattleFrontier_BattleFactoryBattleRoom_EventScript_BattleThorton
 	palace_getopponentintro
 	lockall
 	msgbox gStringVar4, MSGBOX_DEFAULT
@@ -109,63 +109,63 @@ BattleFrontier_BattleFactoryBattleRoom_EventScript_WarpToLobbyWon::
 	frontier_set FRONTIER_DATA_CHALLENGE_STATUS, CHALLENGE_STATUS_WON
 	goto BattleFrontier_BattleFactoryBattleRoom_EventScript_WarpToLobby
 
-BattleFrontier_BattleFactoryBattleRoom_EventScript_BattleNoland::
+BattleFrontier_BattleFactoryBattleRoom_EventScript_BattleThorton::
 	switch VAR_TEMP_F
-	case FRONTIER_BRAIN_GOLD, BattleFrontier_BattleFactoryBattleRoom_EventScript_IntroNolandGold
-	case FRONTIER_BRAIN_STREAK, BattleFrontier_BattleFactoryBattleRoom_EventScript_BattleNolandSilver
-	case FRONTIER_BRAIN_STREAK_LONG, BattleFrontier_BattleFactoryBattleRoom_EventScript_BattleNolandGold
+	case FRONTIER_BRAIN_GOLD, BattleFrontier_BattleFactoryBattleRoom_EventScript_IntroThortonGold
+	case FRONTIER_BRAIN_STREAK, BattleFrontier_BattleFactoryBattleRoom_EventScript_BattleThortonSilver
+	case FRONTIER_BRAIN_STREAK_LONG, BattleFrontier_BattleFactoryBattleRoom_EventScript_BattleThortonGold
 	frontier_get FRONTIER_DATA_HEARD_BRAIN_SPEECH
-	goto_if_ne VAR_RESULT, FALSE, BattleFrontier_BattleFactoryBattleRoom_EventScript_BattleNolandSilver
-	msgbox BattleFrontier_BattleFactoryBattleRoom_Text_NolandImFactoryHead, MSGBOX_DEFAULT
+	goto_if_ne VAR_RESULT, FALSE, BattleFrontier_BattleFactoryBattleRoom_EventScript_BattleThortonSilver
+	msgbox BattleFrontier_BattleFactoryBattleRoom_Text_ThortonIntro, MSGBOX_DEFAULT
 	frontier_set FRONTIER_DATA_HEARD_BRAIN_SPEECH
-BattleFrontier_BattleFactoryBattleRoom_EventScript_BattleNolandSilver::
+BattleFrontier_BattleFactoryBattleRoom_EventScript_BattleThortonSilver::
 	msgbox BattleFrontier_BattleFactoryBattleRoom_Text_ShakeOutKnowledgeBringItOn, MSGBOX_DEFAULT
-	call BattleFrontier_BattleFactoryBattleRoom_EventScript_DoNolandBattle
-	goto_if_eq VAR_RESULT, 1, BattleFrontier_BattleFactoryBattleRoom_EventScript_DefeatedNolandSilver
+	call BattleFrontier_BattleFactoryBattleRoom_EventScript_DoThortonBattle
+	goto_if_eq VAR_RESULT, 1, BattleFrontier_BattleFactoryBattleRoom_EventScript_DefeatedThortonSilver
 	goto BattleFrontier_BattleFactoryBattleRoom_EventScript_WarpToLobbyLost
 
-BattleFrontier_BattleFactoryBattleRoom_EventScript_DefeatedNolandSilver::
+BattleFrontier_BattleFactoryBattleRoom_EventScript_DefeatedThortonSilver::
 	frontier_getsymbols
-	goto_if_ne VAR_RESULT, 0, BattleFrontier_BattleFactoryBattleRoom_EventScript_DefeatedNoland
-	msgbox BattleFrontier_BattleFactoryBattleRoom_Text_NolandLetsSeeFrontierPass, MSGBOX_DEFAULT
+	goto_if_ne VAR_RESULT, 0, BattleFrontier_BattleFactoryBattleRoom_EventScript_DefeatedThorton
+	msgbox BattleFrontier_BattleFactoryBattleRoom_Text_ThortonDefeated, MSGBOX_DEFAULT
 	closemessage
-	applymovement LOCALID_FACTORY_BATTLE_PLAYER, BattleFrontier_BattleFactoryBattleRoom_Movement_PlayerApproachNoland
+	applymovement LOCALID_FACTORY_BATTLE_PLAYER, BattleFrontier_BattleFactoryBattleRoom_Movement_PlayerApproachThorton
 	waitmovement 0
 	playfanfare MUS_OBTAIN_SYMBOL
-	message BattleFrontier_BattleFactoryBattleRoom_Text_ReceivedKnowledgeSymbol
+	message BattleFrontier_BattleFactoryBattleRoom_Text_ReceivedSilverPrint
 	waitmessage
 	waitfanfare
 	frontier_givesymbol
 	msgbox BattleFrontier_BattleFactoryBattleRoom_Text_NextTimeNoHoldsBarred, MSGBOX_DEFAULT
-	goto BattleFrontier_BattleFactoryBattleRoom_EventScript_DefeatedNoland
+	goto BattleFrontier_BattleFactoryBattleRoom_EventScript_DefeatedThorton
 
-BattleFrontier_BattleFactoryBattleRoom_EventScript_IntroNolandGold::
+BattleFrontier_BattleFactoryBattleRoom_EventScript_IntroThortonGold::
 	frontier_get FRONTIER_DATA_HEARD_BRAIN_SPEECH
-	goto_if_ne VAR_RESULT, FALSE, BattleFrontier_BattleFactoryBattleRoom_EventScript_BattleNolandGold
-	msgbox BattleFrontier_BattleFactoryBattleRoom_Text_HarderLookThanLastTime, MSGBOX_DEFAULT
+	goto_if_ne VAR_RESULT, FALSE, BattleFrontier_BattleFactoryBattleRoom_EventScript_BattleThortonGold
+	msgbox BattleFrontier_BattleFactoryBattleRoom_Text_ThortonIntroGold, MSGBOX_DEFAULT
 	frontier_set FRONTIER_DATA_HEARD_BRAIN_SPEECH
-BattleFrontier_BattleFactoryBattleRoom_EventScript_BattleNolandGold::
+BattleFrontier_BattleFactoryBattleRoom_EventScript_BattleThortonGold::
 	msgbox BattleFrontier_BattleFactoryBattleRoom_Text_AllRightBringItOn, MSGBOX_DEFAULT
-	call BattleFrontier_BattleFactoryBattleRoom_EventScript_DoNolandBattle
-	goto_if_eq VAR_RESULT, 1, BattleFrontier_BattleFactoryBattleRoom_EventScript_DefeatedNolandGold
+	call BattleFrontier_BattleFactoryBattleRoom_EventScript_DoThortonBattle
+	goto_if_eq VAR_RESULT, 1, BattleFrontier_BattleFactoryBattleRoom_EventScript_DefeatedThortonGold
 	goto BattleFrontier_BattleFactoryBattleRoom_EventScript_WarpToLobbyLost
 
-BattleFrontier_BattleFactoryBattleRoom_EventScript_DefeatedNolandGold::
+BattleFrontier_BattleFactoryBattleRoom_EventScript_DefeatedThortonGold::
 	frontier_getsymbols
-	goto_if_eq VAR_RESULT, 2, BattleFrontier_BattleFactoryBattleRoom_EventScript_DefeatedNoland
-	msgbox BattleFrontier_BattleFactoryBattleRoom_Text_OutOfMyLeagueLetsSeePass, MSGBOX_DEFAULT
+	goto_if_eq VAR_RESULT, 2, BattleFrontier_BattleFactoryBattleRoom_EventScript_DefeatedThorton
+	msgbox BattleFrontier_BattleFactoryBattleRoom_Text_ThortonDefeatedGold, MSGBOX_DEFAULT
 	waitmessage
-	applymovement LOCALID_FACTORY_BATTLE_PLAYER, BattleFrontier_BattleFactoryBattleRoom_Movement_PlayerApproachNoland
+	applymovement LOCALID_FACTORY_BATTLE_PLAYER, BattleFrontier_BattleFactoryBattleRoom_Movement_PlayerApproachThorton
 	waitmovement 0
 	playfanfare MUS_OBTAIN_SYMBOL
-	message BattleFrontier_BattleFactoryBattleRoom_Text_KnowledgeSymbolTookGoldenShine
+	message BattleFrontier_BattleFactoryBattleRoom_Text_ReceivedGoldPrint
 	waitmessage
 	waitfanfare
 	frontier_givesymbol
 	msgbox BattleFrontier_BattleFactoryBattleRoom_Text_LastTimeILoseToYou, MSGBOX_DEFAULT
-	goto BattleFrontier_BattleFactoryBattleRoom_EventScript_DefeatedNoland
+	goto BattleFrontier_BattleFactoryBattleRoom_EventScript_DefeatedThorton
 
-BattleFrontier_BattleFactoryBattleRoom_EventScript_DoNolandBattle::
+BattleFrontier_BattleFactoryBattleRoom_EventScript_DoThortonBattle::
 	closemessage
 	frontier_set FRONTIER_DATA_RECORD_DISABLED, FALSE
 	special HealPlayerParty
@@ -173,7 +173,7 @@ BattleFrontier_BattleFactoryBattleRoom_EventScript_DoNolandBattle::
 	waitstate
 	return
 
-BattleFrontier_BattleFactoryBattleRoom_EventScript_DefeatedNoland::
+BattleFrontier_BattleFactoryBattleRoom_EventScript_DefeatedThorton::
 	factory_get FACTORY_DATA_WIN_STREAK_SWAPS
 	goto_if_eq VAR_RESULT, MAX_STREAK, BattleFrontier_BattleFactoryBattleRoom_EventScript_IncrementWinStreak
 	addvar VAR_RESULT, 1
@@ -197,7 +197,7 @@ BattleFrontier_BattleFactoryBattleRoom_Movement_PlayerEnterRoom:
 	face_right
 	step_end
 
-BattleFrontier_BattleFactoryBattleRoom_Movement_PlayerApproachNoland:
+BattleFrontier_BattleFactoryBattleRoom_Movement_PlayerApproachThorton:
 	walk_right
 	step_end
 
@@ -210,7 +210,7 @@ BattleFrontier_BattleFactoryBattleRoom_Movement_OpponentEnter:
 	face_left
 	step_end
 
-BattleFrontier_BattleFactoryBattleRoom_Movement_NolandMoveToBattle:
+BattleFrontier_BattleFactoryBattleRoom_Movement_ThortonMoveToBattle:
 	walk_up
 	walk_up
 	walk_up
@@ -240,71 +240,69 @@ BattleFrontier_BattleFactoryBattleRoom_EventScript_ScientistsFaceBattle::
 	return
 
 BattleFrontier_BattleFactoryBattleRoom_Text_GetAMoveOn:
-	.string "Hey, hey!\n"
-	.string "Get a move on!$"
+	.string "Bzweeeeep!$"
 
-BattleFrontier_BattleFactoryBattleRoom_Text_NolandImFactoryHead:
-	.string "Hey, my name's NOLAND!\n"
-	.string "I'm basically in charge of this place,\l"
-	.string "which is why I'm the FACTORY HEAD!\p"
-	.string "I had a look at your Battle Swap data.\p"
-	.string "You seem to have the right idea,\n"
-	.string "but you're still square in your head!\p"
-	.string "Listen up, okay? Knowledge isn't only\n"
-	.string "about reading books or doing desk work.\p"
-	.string "Just doing that sort of thing…\n"
-	.string "It may as well be useless!\p"
-	.string "You have to experience things with\n"
-	.string "your heart and your body, understand?\p"
-	.string "I'll take you on under the same\n"
-	.string "conditions as you.\p"
-	.string "I'll be using rental POKéMON, too!$"
+BattleFrontier_BattleFactoryBattleRoom_Text_ThortonIntro:
+	.string "Thorton: Sorry, don’t mind me.\p"
+	.string "What I’m using is an invention of mine.\n"
+	.string "It’s my data-analyzing machine.\p"
+	.string "It’s telling me what you’ve rented for\n"
+	.string "this match. I see!\p"
+	.string "I have to say, that’s a good setup.\n"
+	.string "Like, say, 87 percent? Oh, don’t let\p"
+	.string "that number concern you!$"
 
 BattleFrontier_BattleFactoryBattleRoom_Text_ShakeOutKnowledgeBringItOn:
-	.string "Shake out every last bit of your\n"
-	.string "knowledge and bring it on!$"
+	.string "All righty, let’s get going!$"
 
-BattleFrontier_BattleFactoryBattleRoom_Text_NolandLetsSeeFrontierPass:
-	.string "NOLAND: Smart going!\n"
-	.string "Let's see your FRONTIER PASS.$"
+BattleFrontier_BattleFactoryBattleRoom_Text_ThortonDefeated:
+	.string "Thorton: Hmm... I got handed the loss\n"
+	.string "here.\p"
+	.string "It’s not making me happy at all, losing.\n"
+	.string "Even though I’m not happy, I did glean\p"
+	.string "some useful data, I suppose. That\n"
+	.string "makes me glad I battled you.$"
 
-BattleFrontier_BattleFactoryBattleRoom_Text_ReceivedKnowledgeSymbol:
-	.string "The Knowledge Symbol was embossed\n"
-	.string "on the FRONTIER PASS!$"
+BattleFrontier_BattleFactoryBattleRoom_Text_ReceivedSilverPrint:
+	.string "{PLAYER} received the Silver Print of\n"
+	.string "the Battle Factory!$"
 
 BattleFrontier_BattleFactoryBattleRoom_Text_NextTimeNoHoldsBarred:
-	.string "Heh…\n"
-	.string "You're a pretty bright spark…\p"
-	.string "Next time, I'll come after you hard.\n"
-	.string "No holds barred, understand?\p"
-	.string "You keep up your studies!$"
+	.string "So, did you get to like those POKéMON\n"
+	.string "you rented? As the Factory Head, it\p"
+	.string "would sure make me happy if you did.\p"
+	.string "Next time, come back with different\n"
+	.string "rental POKéMON.$"
 
-BattleFrontier_BattleFactoryBattleRoom_Text_HarderLookThanLastTime:
-	.string "NOLAND: Hey, hey! How's it going?\n"
-	.string "You keeping up with your studies?\p"
-	.string "…Oh?\p"
-	.string "You've taken on a harder look than\n"
-	.string "the last time I saw you.\p"
-	.string "Now, this should be fun!\n"
-	.string "I'm getting excited, hey!$"
+BattleFrontier_BattleFactoryBattleRoom_Text_ThortonIntroGold:
+	.string "Thorton: Let’s see what I can see about\n"
+	.string "you through my data-analyzing machine.\p"
+	.string "I have to admit, that’s a good setup.\n"
+	.string "It’s a combination of friendship with\p"
+	.string "cooperation all around.\p"
+	.string "I’d say it’s like 96 percent? Oh, don’t\n"
+	.string "let that number concern you!$"
 
 BattleFrontier_BattleFactoryBattleRoom_Text_AllRightBringItOn:
-	.string "All right!\n"
-	.string "Bring it on!$"
+	.string "All righty, let’s get going! No losing\n"
+	.string "for me this time!$"
 
-BattleFrontier_BattleFactoryBattleRoom_Text_OutOfMyLeagueLetsSeePass:
-	.string "NOLAND: What the…\n"
-	.string "You're getting out of my league!\p"
-	.string "Sheesh!\n"
-	.string "Let's see that FRONTIER PASS!$"
+BattleFrontier_BattleFactoryBattleRoom_Text_ThortonDefeatedGold:
+	.string "Thorton: Hmm... I got handed another\n"
+	.string "loss.\p"
+	.string "It’s not making me happy at all, this. In\n"
+	.string "fact, I’m stewing here.\p"
+	.string "I thought I learned a lot about\n"
+	.string "POKéMON since I lost to you.$"
 
-BattleFrontier_BattleFactoryBattleRoom_Text_KnowledgeSymbolTookGoldenShine:
-	.string "The Knowledge Symbol took on\n"
-	.string "a golden shine!$"
+BattleFrontier_BattleFactoryBattleRoom_Text_ReceivedGoldPrint:
+	.string "{PLAYER} received the Gold Print of the\n"
+	.string "Battle Factory!$"
 
 BattleFrontier_BattleFactoryBattleRoom_Text_LastTimeILoseToYou:
-	.string "Pfft, man!\p"
-	.string "That's absolutely the last time\n"
-	.string "I lose to you!\p"
-	.string "We have to do this again, hey?$"
+	.string "But that’s all right. Some things you\n"
+	.string "learn from winning. But some things you\p"
+	.string "learn by losing.\p"
+	.string "I hope you’ll keep renting our POKéMON\n"
+	.string "and give me a chance to redeem myself!$"
 
