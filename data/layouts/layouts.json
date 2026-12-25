@@ -13372,6 +13372,16 @@
       "secondary_tileset": "gTileset_DistortionWorld",
       "border_filepath": "data/layouts/DistortionWorld/border.bin",
       "blockdata_filepath": "data/layouts/DistortionWorld/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROCKET_LAB",
+      "name": "RocketLab_Layout",
+      "width": 44,
+      "height": 19,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_Facility",
+      "border_filepath": "data/layouts/RocketLab/border.bin",
+      "blockdata_filepath": "data/layouts/RocketLab/map.bin"
     }
   ]
 }

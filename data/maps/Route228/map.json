@@ -466,6 +466,20 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Sinnoh_EventScript_OwMon_Barboach",
       "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_SN_LEGEND_GROUDON",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(GROUDON)",
+      "x": 9,
+      "y": 14,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 1,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Sinnoh_EventScript_Legend_GROUDON",
+      "flag": "FLAG_TEMP_1C"
     }
   ],
   "warp_events": [
@@ -489,6 +503,20 @@
       "elevation": 0,
       "dest_map": "MAP_ROUTE226_ACCESS",
       "dest_warp_id": "1"
+    },
+    {
+      "x": 9,
+      "y": 32,
+      "elevation": 0,
+      "dest_map": "MAP_ROCK_PEAK_RUINS",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 12,
+      "y": 84,
+      "elevation": 0,
+      "dest_map": "MAP_ROCKET_LAB",
+      "dest_warp_id": "0"
     }
   ],
   "coord_events": [],
@@ -570,6 +598,14 @@
       "y": 40,
       "elevation": 0,
       "secret_base_id": "SECRET_BASE_YELLOW_CAVE4_1"
+    },
+    {
+      "type": "sign",
+      "x": 12,
+      "y": 84,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Route228_EventScript_KLabDoor"
     }
   ]
 }

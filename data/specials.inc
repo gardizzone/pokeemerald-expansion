@@ -313,6 +313,9 @@ gSpecials::
 	def_special Script_ClearHeldMovement
 	def_special InitRoamer
 	def_special SinnohAddRoamer
+	def_special SinnohReviveLegendaries
+	def_special SinnohReleaseBeasts
+	def_special SinnohGetTalkedMonSpecies
 	def_special SinnohRotomAppliance
 	def_special SinnohPartyHasRotom
 	def_special SinnohRandomFossil

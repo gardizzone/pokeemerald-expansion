@@ -39,11 +39,12 @@ New trainers use ids from 855 in `include/constants/opponents.h`; new flags go i
 - [x] Victory Road exit: Blue battle, Barry
 - [x] League and Hall of Fame test
 - [x] Post-game: Stark Mountain, Giovanni, rematches, Red on Mt. Coronet
-- [ ] Final ROM
+- [x] Base ROM v0.7
 
 ## After the story, still part of the base ROM
 - [x] Heart & Soul caves (`cvb.py` builds the tilesets, `cvr.py` assigns them)
-- [ ] Heart & Soul look for the remaining gyms and buildings
+- [x] Pokémon League rooms; gyms and gates already shared the Heart & Soul art
+- [ ] Optional: Lost Tower, Galactic HQ, Old Chateau, lighthouse and Hall of Fame still have Emerald art
 
 ## Next phase (Giorgio's list, not to be built before the base ROM is delivered)
 - Complete Pokédex: areas of Sinnoh for every species missing from Platinum, with their sprites on the
@@ -52,7 +53,23 @@ New trainers use ids from 855 in `include/constants/opponents.h`; new flags go i
   berries, Pokémon to fight that give 3 EVs for each stat).
 - Difficulty check of the whole game, with a small power up of the trainers where needed.
 
-- First deliver the operational plan for the Pokédex and the events as a document, and wait for Giorgio.
+- Operational plan for the Pokédex and the events: reviewed and approved. The Battle Frontier and the
+  difficulty check come after it.
+
+## Pokédex and events (approved plan)
+- [x] Phase 1: 18 common species on the routes, Professor Oak's scene and the National Pokédex, other
+  regions' species at 40% of the encounters after it, starter gifts, evolution items, Cynthia's sprites (v0.8)
+- [x] Phase 2: wild species visible in 64 caves and ruins too; with the National Pokédex, half of the visible
+  Pokémon of every map become species of other regions, different at each visit (`SinnohPlaceForeignOwMons`)
+- [x] Phase 3: birds from Blue, beasts at the Lost Tower, Regirock (Route 228) and Regice (Mt. Coronet), orbs in the
+  Solaceon Ruins for Groudon, Kyogre and Rayquaza, Mewtwo in a hidden lab under Route 228 (card from Red).
+  Defeated ones come back after a League victory (`SinnohReviveLegendaries`)
+- [ ] Phase 4: ticket islands, Celebi (GS Ball from Lance), Jirachi, Manaphy and Phione
+- [ ] Phase 5: Arceus, the complete Pokédex prize (Shiny Charm, scene, battle with Oak), 493 species check
+
+Rules: only Bagon is wild (Shelgon and Salamence evolve). Blue, Lance and Rowan give one starter each
+(Kanto, Johto, Hoenn), the others are rare in the Trophy Garden, one region a day. Oak's scene needs only
+the League: it does not count the seen species, because the count asked by the base could not be reached.
 
 ## Choices taken without asking (easy to change)
 - Veilstone warehouse: Lance fights the second grunt outside the battle screen. Petrel is battled in the
@@ -66,3 +83,10 @@ New trainers use ids from 855 in `include/constants/opponents.h`; new flags go i
 - Lance (lighthouse) and Blue (Fight Area) can be battled again once a day after Stark Mountain. Red comes
   back to Spear Pillar each time the title is defended.
 - Back pictures of Blue and Lance are recoloured from Steven's: Heart & Soul has none for them.
+
+## Requests for version 0.9
+- [ ] Sinnoh music everywhere
+- [ ] Every trade evolution possible in the game, by level or item, and every item obtainable (Milotic too)
+- [ ] HMs usable from the bag with the badge and a party Pokémon able to learn them
+- [ ] The first Pokémon of the party follows the player
+- Battle Frontier: built in its own thread and branch

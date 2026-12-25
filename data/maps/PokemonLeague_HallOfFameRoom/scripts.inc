@@ -82,6 +82,7 @@ PokemonLeague_HallOfFameRoom_EventScript_SNWelcome:
 	delay 40
 	setvar VAR_TEMP_1, 1
 	call EverGrandeCity_HallOfFame_EventScript_SetGameClearFlags
+	special SinnohReviveLegendaries
 	checkplayergender
 	goto_if_eq VAR_RESULT, MALE, PokemonLeague_HallOfFameRoom_EventScript_GameClearMale
 	goto_if_eq VAR_RESULT, FEMALE, PokemonLeague_HallOfFameRoom_EventScript_GameClearFemale
@@ -178,7 +179,9 @@ PokemonLeague_HallOfFameRoom_Text_SNLongTimeAgo:
 PokemonLeague_HallOfFameRoom_Text_SNStraighter:
 	.string "Rowan: No matter how many times\n"
 	.string "I come here, I always find myself\l"
-	.string "standing up straighter than usual.$"
+	.string "standing up straighter than usual.\p"
+	.string "{PLAYER}, when all this is over, come\n"
+	.string "and see me at my lab in Sandgem Town.$"
 
 PokemonLeague_HallOfFameRoom_Text_SNLegacy:
 	.string "Cynthia: It’s a natural reaction,\n"

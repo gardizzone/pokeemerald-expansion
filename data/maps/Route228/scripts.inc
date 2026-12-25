@@ -1,5 +1,11 @@
 Route228_MapScripts::
+	map_script MAP_SCRIPT_ON_LOAD, Route228_OnLoad
+	map_script MAP_SCRIPT_ON_TRANSITION, Route228_OnTransitionLegend
 	.byte 0
+
+Route228_OnTransitionLegend:
+	call Sinnoh_EventScript_LegendVis_GROUDON
+	end
 
 Route228_EventScript_Jose::
 	trainerbattle_single TRAINER_MAY_ROUTE_119_TREECKO, Route228_Text_JoseIntro, Route228_Text_JoseDefeat
@@ -184,3 +190,53 @@ Route228_EventScript_PtSign2::
 
 Route228_Text_PtSign2:
 	.string "Rt. 228 Rt. 229$"
+
+@ Kanto scene: Lab
+
+Route228_OnLoad::
+	call_if_set FLAG_SN_ROCKET_LAB_OPEN, Route228_EventScript_KLab_Open
+	end
+
+Route228_EventScript_KLab_Open::
+	setmetatile 12, 84, 0x0A7, FALSE
+	return
+
+Route228_EventScript_KLabDoor::
+	lockall
+	goto_if_set FLAG_SN_ROCKET_LAB_OPEN, Route228_EventScript_KLab_DoorEnd
+	checkitem ITEM_CARD_KEY
+	goto_if_eq VAR_RESULT, FALSE, Route228_EventScript_KLab_NoCard
+	msgbox Route228_Text_KLab1, MSGBOX_DEFAULT
+	closemessage
+	closemessage
+	playse SE_UNLOCK
+	waitse
+	call Route228_EventScript_KLab_Open
+	special DrawWholeMapView
+	playse SE_BANG
+	waitse
+	setflag FLAG_SN_ROCKET_LAB_OPEN
+	msgbox Route228_Text_KLab2, MSGBOX_DEFAULT
+
+Route228_EventScript_KLab_DoorEnd::
+	releaseall
+	end
+
+Route228_EventScript_KLab_NoCard::
+	msgbox Route228_Text_KLab3, MSGBOX_DEFAULT
+	releaseall
+	closemessage
+	end
+
+Route228_Text_KLab1:
+	.string "There is a thin slot in the rock, just\n"
+	.string "the size of the CARD KEY.\p"
+	.string "You slide the card in...$"
+
+Route228_Text_KLab2:
+	.string "A door opened in the cliff!$"
+
+Route228_Text_KLab3:
+	.string "There is a thin slot in the rock. It\n"
+	.string "looks far too straight to be natural...$"
+@ End of scene: Lab

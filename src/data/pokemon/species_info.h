@@ -167,6 +167,7 @@ const struct SpeciesInfo gSpeciesInfo[] =
         .backPic = gMonFrontPic_Egg,
         .backPicSize = MON_COORDS_SIZE(24, 24),
         .backPicYOffset = 20,
+        .frontAnimFrames = sAnims_SingleFramePlaceHolder, // without it the Hall of Fame waits forever
         .palette = gMonPalette_Egg,
         .shinyPalette = gMonPalette_Egg,
         .iconSprite = gMonIcon_Egg,
