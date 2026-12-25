@@ -815,3 +815,93 @@ Sinnoh_EventScript_OwMon_Stunky::
 
 Sinnoh_Text_OwMon_Stunky:
 	.string "Stunky: Stuuunk!$"
+
+Sinnoh_EventScript_OwMon_Azumarill::
+	sn_owmon SPECIES_AZUMARILL, Sinnoh_Text_OwMon_Azumarill
+
+Sinnoh_Text_OwMon_Azumarill:
+	.string "Azumarill: Maaarill!$"
+
+Sinnoh_EventScript_OwMon_Bronzong::
+	sn_owmon SPECIES_BRONZONG, Sinnoh_Text_OwMon_Bronzong
+
+Sinnoh_Text_OwMon_Bronzong:
+	.string "Bronzong: Bong... bong...$"
+
+Sinnoh_EventScript_OwMon_Chimecho::
+	sn_owmon SPECIES_CHIMECHO, Sinnoh_Text_OwMon_Chimecho
+
+Sinnoh_Text_OwMon_Chimecho:
+	.string "Chimecho: Chiiii-mecho...$"
+
+Sinnoh_EventScript_OwMon_Dewgong::
+	sn_owmon SPECIES_DEWGONG, Sinnoh_Text_OwMon_Dewgong
+
+Sinnoh_Text_OwMon_Dewgong:
+	.string "Dewgong: Dew, dewgong!$"
+
+Sinnoh_EventScript_OwMon_Duskull::
+	sn_owmon SPECIES_DUSKULL, Sinnoh_Text_OwMon_Duskull
+
+Sinnoh_Text_OwMon_Duskull:
+	.string "Duskull: Skuuull...$"
+
+Sinnoh_EventScript_OwMon_Gible::
+	sn_owmon SPECIES_GIBLE, Sinnoh_Text_OwMon_Gible
+
+Sinnoh_Text_OwMon_Gible:
+	.string "Gible: Gible! Gib!$"
+
+Sinnoh_EventScript_OwMon_Golbat::
+	sn_owmon SPECIES_GOLBAT, Sinnoh_Text_OwMon_Golbat
+
+Sinnoh_Text_OwMon_Golbat:
+	.string "Golbat: Gol-bat!$"
+
+Sinnoh_EventScript_OwMon_Haunter::
+	sn_owmon SPECIES_HAUNTER, Sinnoh_Text_OwMon_Haunter
+
+Sinnoh_Text_OwMon_Haunter:
+	.string "Haunter: Hauuunt... hehehe!$"
+
+Sinnoh_EventScript_OwMon_Hippopotas::
+	sn_owmon SPECIES_HIPPOPOTAS, Sinnoh_Text_OwMon_Hippopotas
+
+Sinnoh_Text_OwMon_Hippopotas:
+	.string "Hippopotas: Hippo! Potas!$"
+
+Sinnoh_EventScript_OwMon_Jynx::
+	sn_owmon SPECIES_JYNX, Sinnoh_Text_OwMon_Jynx
+
+Sinnoh_Text_OwMon_Jynx:
+	.string "Jynx: Jyyynx!$"
+
+Sinnoh_EventScript_OwMon_Magcargo::
+	sn_owmon SPECIES_MAGCARGO, Sinnoh_Text_OwMon_Magcargo
+
+Sinnoh_Text_OwMon_Magcargo:
+	.string "Magcargo: Maaag... cargo...$"
+
+Sinnoh_EventScript_OwMon_Onix::
+	sn_owmon SPECIES_ONIX, Sinnoh_Text_OwMon_Onix
+
+Sinnoh_Text_OwMon_Onix:
+	.string "Onix: Oniiix!$"
+
+Sinnoh_EventScript_OwMon_Smoochum::
+	sn_owmon SPECIES_SMOOCHUM, Sinnoh_Text_OwMon_Smoochum
+
+Sinnoh_Text_OwMon_Smoochum:
+	.string "Smoochum: Smooo-chum!$"
+
+Sinnoh_EventScript_OwMon_Steelix::
+	sn_owmon SPECIES_STEELIX, Sinnoh_Text_OwMon_Steelix
+
+Sinnoh_Text_OwMon_Steelix:
+	.string "Steelix: Steeeeel!$"
+
+Sinnoh_EventScript_OwMon_Unown::
+	sn_owmon SPECIES_UNOWN, Sinnoh_Text_OwMon_Unown
+
+Sinnoh_Text_OwMon_Unown:
+	.string "Unown: ...?!$"

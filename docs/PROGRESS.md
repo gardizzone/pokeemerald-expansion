@@ -59,7 +59,8 @@ New trainers use ids from 855 in `include/constants/opponents.h`; new flags go i
 ## Pokédex and events (approved plan)
 - [x] Phase 1: 18 common species on the routes, Professor Oak's scene and the National Pokédex, other
   regions' species at 40% of the encounters after it, starter gifts, evolution items, Cynthia's sprites (v0.8)
-- [ ] Phase 2: the other regions' species visible on the maps once the National Pokédex is active
+- [x] Phase 2: wild species visible in 64 caves and ruins too; with the National Pokédex, half of the visible
+  Pokémon of every map become species of other regions, different at each visit (`SinnohPlaceForeignOwMons`)
 - [ ] Phase 3: Sinnoh legendaries (birds from Blue, beasts, Regirock and Regice, weather trio, Celebi, Mewtwo)
 - [ ] Phase 4: ticket islands, Jirachi, Manaphy and Phione
 - [ ] Phase 5: Arceus, the complete Pokédex prize (Shiny Charm, scene, battle with Oak), 493 species check

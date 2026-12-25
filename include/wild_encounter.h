@@ -80,4 +80,6 @@ enum TimeOfDay GetTimeOfDayForEncounters(u32 headerId, enum WildPokemonArea area
 u8 GetLandEncounterSlotForMatchCall(void);
 u8 GetWaterEncounterSlotForMatchCall(void);
 
+u16 SinnohPickForeignSpecies(u16 map, enum WildPokemonArea area);
+
 #endif // GUARD_WILD_ENCOUNTER_H

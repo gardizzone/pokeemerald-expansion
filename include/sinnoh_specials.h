@@ -32,4 +32,7 @@ enum TrainerPicID SinnohTutorialBackPic(void);
 void SinnohLoadCounterpartMon(void);
 void SinnohStartCatchTutorial(void);
 
+void SinnohPlaceForeignOwMons(void);
+void SinnohRestoreForeignOwMonScripts(void);
+
 #endif // GUARD_SINNOH_SPECIALS_H

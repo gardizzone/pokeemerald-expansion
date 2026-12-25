@@ -535,11 +535,11 @@ static u32 SinnohForeignWeight(enum Species species)
     return 1;
 }
 
-static u16 SinnohPostgameSpecies(enum WildPokemonArea area)
+// A species of another region that lives in this map, or SPECIES_NONE.
+u16 SinnohPickForeignSpecies(u16 map, enum WildPokemonArea area)
 {
-    u16 map = (gSaveBlock1Ptr->location.mapGroup << 8) | gSaveBlock1Ptr->location.mapNum;
-    u32 i, j, pick = 0, total = 0;
-    if (!FlagGet(FLAG_SYS_NATIONAL_DEX) || Random() % 100 >= SINNOH_FOREIGN_CHANCE)
+    u32 i, j, pick, total = 0;
+    if (!FlagGet(FLAG_SYS_NATIONAL_DEX))
         return SPECIES_NONE;
     for (i = 0; i < ARRAY_COUNT(sSinnohPostgameEncounters); i++)
     {
@@ -564,6 +564,13 @@ static u16 SinnohPostgameSpecies(enum WildPokemonArea area)
         }
     }
     return SPECIES_NONE;
+}
+
+static u16 SinnohPostgameSpecies(enum WildPokemonArea area)
+{
+    if (Random() % 100 >= SINNOH_FOREIGN_CHANCE)
+        return SPECIES_NONE;
+    return SinnohPickForeignSpecies((gSaveBlock1Ptr->location.mapGroup << 8) | gSaveBlock1Ptr->location.mapNum, area);
 }
 
 bool8 TryGenerateWildMon(const struct WildPokemonInfo *wildMonInfo, enum WildPokemonArea area, u8 flags)

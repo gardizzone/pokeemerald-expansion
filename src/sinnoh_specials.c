@@ -18,6 +18,10 @@
 #include "constants/map_groups.h"
 #include "pokemon_icon.h"
 #include "pokemon_storage_system.h"
+#include "event_object_movement.h"
+#include "fieldmap.h"
+#include "metatile_behavior.h"
+#include "wild_encounter.h"
 
 // Proyecto Sinnoh: specials propios para eventos de Platino.
 
@@ -187,6 +191,11 @@ static const u16 sTrophyGardenStarters[][3] = {
     {SPECIES_TREECKO, SPECIES_TORCHIC, SPECIES_MUDKIP},
 };
 
+static u16 SinnohTrophyGardenStarter(void)
+{
+    return sTrophyGardenStarters[VarGet(VAR_DAYS) % ARRAY_COUNT(sTrophyGardenStarters)][Random() % 3];
+}
+
 // Especie que aparece en el Jardín Trofeo en lugar de la normal (o SPECIES_NONE).
 u16 SinnohTrophyGardenOverride(void)
 {
@@ -195,7 +204,7 @@ u16 SinnohTrophyGardenOverride(void)
      || gSaveBlock1Ptr->location.mapNum != MAP_NUM(MAP_TROPHY_GARDEN))
         return SPECIES_NONE;
     if (FlagGet(FLAG_SYS_NATIONAL_DEX) && Random() % 100 < TROPHY_STARTER_CHANCE)
-        return sTrophyGardenStarters[VarGet(VAR_DAYS) % ARRAY_COUNT(sTrophyGardenStarters)][Random() % 3];
+        return SinnohTrophyGardenStarter();
     if (species != SPECIES_NONE && Random() % 100 < 25)
         return species;
     return SPECIES_NONE;
@@ -505,4 +514,84 @@ void SinnohGiratinaAltered(void)
                 SetBoxMonDataAt(box, pos, MON_DATA_SPECIES, &species);
         }
     }
+}
+
+// Pokémon that wander the maps: once the National Pokédex is active, half of them
+// give their place to species of other regions, different at every visit.
+extern const u8 Sinnoh_EventScript_RotateOwMons[];
+extern const u8 Sinnoh_EventScript_OwMonsEnd[];
+extern const u8 Sinnoh_EventScript_ForeignOwMon[];
+
+static bool32 IsWanderingMonTemplate(const struct ObjectEventTemplate *template)
+{
+    return template->kind == OBJ_KIND_NORMAL
+        && (template->graphicsId & OBJ_EVENT_MON)
+        && template->script >= Sinnoh_EventScript_RotateOwMons
+        && template->script < Sinnoh_EventScript_OwMonsEnd;
+}
+
+static bool32 IsTemplateOnWater(const struct ObjectEventTemplate *template)
+{
+    const struct MapLayout *layout = gMapHeader.mapLayout;
+    u32 metatile;
+    if (template->x < 0 || template->y < 0 || template->x >= layout->width || template->y >= layout->height)
+        return FALSE;
+    metatile = UNPACK_METATILE(layout->map[template->x + template->y * layout->width]);
+    return MetatileBehavior_IsSurfableWaterOrUnderwater(GetAttributeByMetatileIdAndMapLayout(metatile, METATILE_ATTRIBUTE_BEHAVIOR, layout->isFrlg));
+}
+
+static bool32 IsSpeciesAlreadyOnMap(u16 species)
+{
+    u32 i;
+    for (i = 0; i < gMapHeader.events->objectEventCount; i++)
+        if (gSaveBlock1Ptr->objectEventTemplates[i].graphicsId == species + OBJ_EVENT_MON)
+            return TRUE;
+    return FALSE;
+}
+
+void SinnohPlaceForeignOwMons(void)
+{
+    struct ObjectEventTemplate *templates = gSaveBlock1Ptr->objectEventTemplates;
+    u16 map = (gSaveBlock1Ptr->location.mapGroup << 8) | gSaveBlock1Ptr->location.mapNum;
+    u32 i, tries, turn;
+
+    if (!FlagGet(FLAG_SYS_NATIONAL_DEX))
+        return;
+    turn = Random() & 1;
+    for (i = 0; i < gMapHeader.events->objectEventCount; i++)
+    {
+        enum WildPokemonArea area;
+        if (!IsWanderingMonTemplate(&templates[i]) || (turn++ & 1))
+            continue;
+        area = IsTemplateOnWater(&templates[i]) ? WILD_AREA_WATER : WILD_AREA_LAND;
+        for (tries = 0; tries < 4; tries++)
+        {
+            u16 species = SinnohPickForeignSpecies(map, area);
+            if (map == MAP_TROPHY_GARDEN && Random() % 8 == 0)
+                species = SinnohTrophyGardenStarter();
+            if (species == SPECIES_NONE)
+                break;
+            if (IsSpeciesAlreadyOnMap(species))
+                continue;
+            templates[i].graphicsId = species + OBJ_EVENT_MON;
+            templates[i].script = Sinnoh_EventScript_ForeignOwMon;
+            break;
+        }
+    }
+}
+
+// The scripts are not kept in the save file: after loading it, give theirs back to these Pokémon.
+void SinnohRestoreForeignOwMonScripts(void)
+{
+    struct ObjectEventTemplate *templates = gSaveBlock1Ptr->objectEventTemplates;
+    u32 i;
+    for (i = 0; i < gMapHeader.events->objectEventCount; i++)
+        if (IsWanderingMonTemplate(&templates[i]) && templates[i].graphicsId != gMapHeader.events->objectEvents[i].graphicsId)
+            templates[i].script = Sinnoh_EventScript_ForeignOwMon;
+}
+
+void SinnohGetTalkedMonSpecies(void)
+{
+    gSpecialVar_0x8004 = gObjectEvents[gSelectedObjectEvent].graphicsId & OBJ_EVENT_MON_SPECIES_MASK;
+    StringCopy(gStringVar1, GetSpeciesName(gSpecialVar_0x8004));
 }

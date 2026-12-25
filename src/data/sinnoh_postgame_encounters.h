@@ -1,4 +1,4 @@
-// Proyecto Sinnoh: Pokémon de otras regiones que aparecen en Sinnoh tras ganar la Liga (20 % de los encuentros).
+// Proyecto Sinnoh: Pokémon de otras regiones que aparecen en Sinnoh con la Pokédex Nacional (40 % de los encuentros).
 // Generado según los tipos y la fuerza de los Pokémon de cada zona. Sin iniciales, fósiles ni legendarios.
 struct SinnohPostgameEncounter { u16 map; u8 area; u16 species[4]; };
 

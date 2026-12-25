@@ -2226,4 +2226,46 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 	.include "data/maps/EternaCity_GalacticBuilding_B1F/scripts.inc"
 
 	.include "data/scripts/sinnoh_overworld_pokemon.inc"
+
+Sinnoh_EventScript_OwMonsEnd::
+Sinnoh_EventScript_ForeignOwMon::
+	lock
+	faceplayer
+	special SinnohGetTalkedMonSpecies
+	waitse
+	playmoncry VAR_0x8004, CRY_MODE_NORMAL
+	random 3
+	call_if_eq VAR_RESULT, 0, Sinnoh_EventScript_ForeignOwMon1
+	call_if_eq VAR_RESULT, 1, Sinnoh_EventScript_ForeignOwMon2
+	call_if_eq VAR_RESULT, 2, Sinnoh_EventScript_ForeignOwMon3
+	waitmoncry
+	release
+	end
+
+Sinnoh_EventScript_ForeignOwMon1:
+	msgbox Sinnoh_Text_ForeignOwMon1, MSGBOX_DEFAULT
+	setvar VAR_RESULT, 3
+	return
+
+Sinnoh_EventScript_ForeignOwMon2:
+	msgbox Sinnoh_Text_ForeignOwMon2, MSGBOX_DEFAULT
+	setvar VAR_RESULT, 3
+	return
+
+Sinnoh_EventScript_ForeignOwMon3:
+	msgbox Sinnoh_Text_ForeignOwMon3, MSGBOX_DEFAULT
+	setvar VAR_RESULT, 3
+	return
+
+Sinnoh_Text_ForeignOwMon1:
+	.string "{STR_VAR_1} looks right at home in\n"
+	.string "Sinnoh!$"
+
+Sinnoh_Text_ForeignOwMon2:
+	.string "{STR_VAR_1} came here from another\n"
+	.string "region. It watches you, curious.$"
+
+Sinnoh_Text_ForeignOwMon3:
+	.string "{STR_VAR_1} greets you with a loud\n"
+	.string "cry!$"
 	.include "data/scripts/sinnoh_starter_gifts.inc"

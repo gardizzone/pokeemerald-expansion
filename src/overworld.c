@@ -60,6 +60,7 @@
 #include "script.h"
 #include "script_pokemon_util.h"
 #include "secret_base.h"
+#include "sinnoh_specials.h"
 #include "sound.h"
 #include "sprite.h"
 #include "start_menu.h"
@@ -564,6 +565,7 @@ void LoadObjEventTemplatesFromHeader(void)
             gSaveBlock1Ptr->objectEventTemplates[i] = gMapHeader.events->objectEvents[i];
         }
     }
+    SinnohPlaceForeignOwMons();
 }
 
 void LoadSaveblockObjEventScripts(void)
@@ -574,6 +576,7 @@ void LoadSaveblockObjEventScripts(void)
 
     for (i = 0; i < OBJECT_EVENT_TEMPLATES_COUNT; i++)
         savObjTemplates[i].script = mapHeaderObjTemplates[i].script;
+    SinnohRestoreForeignOwMonScripts();
 }
 
 static struct ObjectEventTemplate *GetObjectEventTemplate(u8 localId)
