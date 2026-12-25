@@ -123,3 +123,4 @@ the League: it does not count the seen species, because the count asked by the b
 - [x] After the credits the player wakes up in Twinleaf Town. Before, the game used Emerald's house in Littleroot Town;
   a save made there is brought back
 - [x] The new Battle Frontier grounds come from their own thread. A save made on the old grounds restarts at the entrance
+- [x] The game is called Pokémon Soul Platinum: title screen, internal ROM title, Claude. The game code stays BPEE, so emulators keep the save type and the clock

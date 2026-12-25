@@ -17,8 +17,8 @@ static const u32 sTi_Logo_Tiles[] = INCGFX_U32("graphics/sinnoh_title/Logo_tiles
 static const u16 sTi_Logo_Pal[] = INCGFX_U16("graphics/sinnoh_title/Logo.pal", ".gbapal");
 static const u16 sTi_Logo_Map[] = INCBIN_U16("graphics/sinnoh_title/Logo_map.bin");
 #define sTi_Logo_NUM_PALS 1
-#define sTi_Logo_NUM_TILES 192
+#define sTi_Logo_NUM_TILES 208
 #define sTi_Logo_W 20
-#define sTi_Logo_H 11
+#define sTi_Logo_H 13
 
 #endif // GUARD_DATA_SINNOH_TITLE_GFX_H

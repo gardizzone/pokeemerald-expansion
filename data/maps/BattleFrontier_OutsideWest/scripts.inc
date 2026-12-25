@@ -1,6 +1,11 @@
 BattleFrontier_OutsideWest_MapScripts::
 	map_script MAP_SCRIPT_ON_TRANSITION, BattleFrontier_OutsideWest_OnTransition
+	map_script MAP_SCRIPT_ON_FRAME_TABLE, BattleFrontier_OutsideWest_OnFrame
 	.byte 0
+
+BattleFrontier_OutsideWest_OnFrame:
+	map_script_2 VAR_TEMP_F, 0, Sinnoh_EventScript_ReturnToFrontier
+	.2byte 0
 
 BattleFrontier_OutsideWest_OnTransition:
 	setvar VAR_BRAVO_TRAINER_BATTLE_TOWER_ON, 0
