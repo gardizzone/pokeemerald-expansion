@@ -124,3 +124,7 @@ the League: it does not count the seen species, because the count asked by the b
   a save made there is brought back
 - [x] The new Battle Frontier grounds come from their own thread. A save made on the old grounds restarts at the entrance
 - [x] The game is called Pokémon Soul Platinum: title screen, internal ROM title, Claude. The game code stays BPEE, so emulators keep the save type and the clock
+- [x] Fly: the map only accepted the towns of Hoenn. `sFlyLocations` (`src/region_map.c`) now has the 17 towns of Sinnoh and
+  the League; old saves get the towns from the badges, Survival Area and Resort Area need a new visit
+- [x] No map of the game leads to Hoenn any more. The Pokémon Center of the Battle Frontier sent the player to Emerald's
+  Battle Frontier after a defeat; saves stopped there are brought back
