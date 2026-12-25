@@ -1928,3 +1928,14 @@ const struct Tileset gTileset_HnsChampion =
     .metatileAttributes = gMetatileAttributes_HnsChampion,
     .callback = NULL,
 };
+
+const struct Tileset gTileset_SinnohArcade =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_BattleFactory,
+    .palettes = gTilesetPalettes_SinnohArcade,
+    .metatiles = gMetatiles_BattleFactory,
+    .metatileAttributes = gMetatileAttributes_BattleFactory,
+    .callback = NULL,
+};

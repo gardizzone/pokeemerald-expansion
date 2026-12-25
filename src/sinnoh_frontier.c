@@ -754,6 +754,16 @@ static void LoadChallengeParty(void)
         SetPartyHeldItem(B_TRAINER_PLAYER, ITEM_NONE);
 }
 
+// Expands into gStringVar4 one of the three texts given by sf_expandtext
+void SinnohFrontier_ExpandText(struct ScriptContext *ctx)
+{
+    const u8 *texts[SINNOH_FRONTIER_FACILITIES];
+
+    for (u32 i = 0; i < SINNOH_FRONTIER_FACILITIES; i++)
+        texts[i] = (const u8 *)ScriptReadWord(ctx);
+    StringExpandPlaceholders(gStringVar4, texts[GetFacilityIndex()]);
+}
+
 // Lobby
 
 // Returns TRUE if the party has enough Pokémon for the Battle Hall
@@ -806,7 +816,7 @@ void SinnohFrontier_InitChallenge(void)
     SetStreakActive(TRUE);
 
     BATTLE_FRONTIER.lvlMode = FRONTIER_LVL_50;
-    BATTLE_FRONTIER.challengeStatus = 0;
+    BATTLE_FRONTIER.challengeStatus = CHALLENGE_STATUS_SAVING;
     BATTLE_FRONTIER.curChallengeBattleNum = 0;
     BATTLE_FRONTIER.challengePaused = FALSE;
     BATTLE_FRONTIER.disableRecordBattle = TRUE;
@@ -1282,7 +1292,6 @@ static void PushRentals(const struct CastleRental *rentals, u32 count)
 {
     u32 rank = FRONTIER_SAVE.castleRanks[GetMode()][CASTLE_RANK_RENTAL];
 
-    // The menu shows the last pushed choice first
     for (u32 i = 0; i < count; i++)
     {
         if (rentals[i].rank <= rank)
@@ -1370,6 +1379,11 @@ static bool32 HasFullPP(struct Pokemon *mon)
             return FALSE;
     }
     return TRUE;
+}
+
+void SinnohFrontier_CastlePass(void)
+{
+    TrySpendCastlePoints(CASTLE_PASS_COST);
 }
 
 // Heals the Pokémon in the slot VAR_0x8004, VAR_0x8006 is the choice made in the menu
@@ -1738,7 +1752,8 @@ static bool32 CanGetStatus(struct Pokemon *mon, u32 status)
     case STATUS1_BURN:
         return type1 != TYPE_FIRE && type2 != TYPE_FIRE && ability != ABILITY_WATER_VEIL;
     case STATUS1_PARALYSIS:
-        return ability != ABILITY_LIMBER;
+        // As in Platinum, Ground types are not affected by the board
+        return type1 != TYPE_GROUND && type2 != TYPE_GROUND && ability != ABILITY_LIMBER;
     case STATUS1_FREEZE:
         return type1 != TYPE_ICE && type2 != TYPE_ICE && ability != ABILITY_MAGMA_ARMOR;
     default: // Sleep

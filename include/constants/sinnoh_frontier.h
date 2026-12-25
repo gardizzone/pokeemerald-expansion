@@ -7,6 +7,7 @@
 #define CASTLE_MAX_POINTS           9999
 #define CASTLE_ROUND_POINTS         10 // Given at the start of each round
 #define CASTLE_PASS_ROUND           3  // Passing is allowed from the 4th round
+#define CASTLE_PASS_COST            50
 
 // Services of the Battle Castle that can be ranked up
 #define CASTLE_RANK_HEAL            0
