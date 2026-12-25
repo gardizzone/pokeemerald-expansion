@@ -174,7 +174,6 @@ ifeq ($(RELEASE),1)
 endif
 ifeq ($(HALF_SPEED_AUDIO),1)
 	override CPPFLAGS += -DHALF_SPEED_AUDIO=TRUE
-	ASFLAGS += --defsym HALF_SPEED_AUDIO=1
 endif
 ARMCC := $(PREFIX)gcc
 PATH_ARMCC := PATH="$(PATH)" $(ARMCC)
