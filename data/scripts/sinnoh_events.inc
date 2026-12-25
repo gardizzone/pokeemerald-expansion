@@ -496,3 +496,14 @@ Sinnoh_EventScript_ReturnToTwinleaf::
 	waitstate
 	releaseall
 	end
+
+@ In the first versions the Pokémon Center of the Battle Frontier sent the player to Emerald's Battle Frontier after a
+@ defeat or Teleport: bring them back to the one of Sinnoh
+Sinnoh_EventScript_ReturnToFrontier::
+	lockall
+	setvar VAR_TEMP_F, 1
+	setrespawn HEAL_LOCATION_BATTLE_FRONTIER_OUTSIDE_EAST
+	warp MAP_SINNOH_FRONTIER_OUTSIDE, 24, 66
+	waitstate
+	releaseall
+	end

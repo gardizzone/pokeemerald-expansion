@@ -1840,6 +1840,24 @@
 #define FLAG_SN_MEWTWO_STORY_DONE                           (SINNOH_FLAGS_START + 0xF5) // Never cleared: the strongest League teams
 #define FLAG_SN_DIPLOMA                                     (SINNOH_FLAGS_START + 0xF6)
 #define FLAG_SN_NEW_FRONTIER_MAP                            (SINNOH_FLAGS_START + 0xF7)
+// Towns the player can fly to. They use the flags of the towns of Hoenn, which are not part of the game
+#define FLAG_SN_VISITED_TWINLEAF_TOWN                       FLAG_VISITED_LITTLEROOT_TOWN
+#define FLAG_SN_VISITED_SANDGEM_TOWN                        FLAG_VISITED_OLDALE_TOWN
+#define FLAG_SN_VISITED_JUBILIFE_CITY                       FLAG_VISITED_DEWFORD_TOWN
+#define FLAG_SN_VISITED_OREBURGH_CITY                       FLAG_VISITED_LAVARIDGE_TOWN
+#define FLAG_SN_VISITED_FLOAROMA_TOWN                       FLAG_VISITED_FALLARBOR_TOWN
+#define FLAG_SN_VISITED_ETERNA_CITY                         FLAG_VISITED_VERDANTURF_TOWN
+#define FLAG_SN_VISITED_HEARTHOME_CITY                      FLAG_VISITED_PACIFIDLOG_TOWN
+#define FLAG_SN_VISITED_SOLACEON_TOWN                       FLAG_VISITED_PETALBURG_CITY
+#define FLAG_SN_VISITED_VEILSTONE_CITY                      FLAG_VISITED_SLATEPORT_CITY
+#define FLAG_SN_VISITED_PASTORIA_CITY                       FLAG_VISITED_MAUVILLE_CITY
+#define FLAG_SN_VISITED_CELESTIC_TOWN                       FLAG_VISITED_RUSTBORO_CITY
+#define FLAG_SN_VISITED_CANALAVE_CITY                       FLAG_VISITED_FORTREE_CITY
+#define FLAG_SN_VISITED_SNOWPOINT_CITY                      FLAG_VISITED_LILYCOVE_CITY
+#define FLAG_SN_VISITED_SUNYSHORE_CITY                      FLAG_VISITED_MOSSDEEP_CITY
+#define FLAG_SN_VISITED_FIGHT_AREA                          FLAG_VISITED_SOOTOPOLIS_CITY
+#define FLAG_SN_VISITED_SURVIVAL_AREA                       FLAG_VISITED_EVER_GRANDE_CITY
+#define FLAG_SN_VISITED_RESORT_AREA                         (SINNOH_FLAGS_START + 0xF8)
 // Add new flags here, up to SINNOH_FLAGS_START + 0xFE
 
 // Sinnoh Battle Frontier, up to SINNOH_FLAGS_START + 0xFE

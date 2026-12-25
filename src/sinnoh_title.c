@@ -1,5 +1,5 @@
 // Proyecto Sinnoh: pantalla de título de Platino.
-// Logo "Pokémon Platinum Version" (res/graphics/title_screen/logo de pokeplatinum),
+// Logo "Pokémon Soul Platinum Version" (res/graphics/title_screen/logo de pokeplatinum, with SOUL added),
 // Giratina Origen saliendo del portal del Mundo Distorsión y la música SEQ_TITLE01.
 // En Platino Giratina es un modelo 3D; aquí se usa su sprite de combate de Platino a 2x.
 #include "global.h"

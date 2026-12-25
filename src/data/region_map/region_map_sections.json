@@ -467,8 +467,8 @@
     {
       "id": "MAPSEC_BATTLE_FRONTIER",
       "name": "BATTLE FRONTIER",
-      "x": 22,
-      "y": 12,
+      "x": 16,
+      "y": 2,
       "width": 1,
       "height": 1
     },
@@ -805,7 +805,7 @@
     },
     {
       "id": "MAPSEC_SUNYSHORE_CITY",
-      "name": "SUNNYSHORE CITY",
+      "name": "SUNYSHORE CITY",
       "x": 20,
       "y": 11,
       "width": 2,

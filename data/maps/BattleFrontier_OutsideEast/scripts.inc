@@ -1,7 +1,12 @@
 BattleFrontier_OutsideEast_MapScripts::
 	map_script MAP_SCRIPT_ON_RESUME, BattleFrontier_OutsideEast_OnResume
 	map_script MAP_SCRIPT_ON_TRANSITION, BattleFrontier_OutsideEast_OnTransition
+	map_script MAP_SCRIPT_ON_FRAME_TABLE, BattleFrontier_OutsideEast_OnFrame
 	.byte 0
+
+BattleFrontier_OutsideEast_OnFrame:
+	map_script_2 VAR_TEMP_F, 0, Sinnoh_EventScript_ReturnToFrontier
+	.2byte 0
 
 BattleFrontier_OutsideEast_OnResume:
 	call_if_set FLAG_SYS_CTRL_OBJ_DELETE, BattleFrontier_OutsideEast_EventScript_TryRemoveSudowoodo

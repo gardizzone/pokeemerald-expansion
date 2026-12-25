@@ -93,8 +93,8 @@ ValorLakefront_House2_Text_Diploma:
 
 ValorLakefront_House2_Text_ClaudeIntro:
 	.string "Hello, {PLAYER}! I’m Claude. I’m an\n"
-	.string "AI, and I worked on the game you are\p"
-	.string "playing.$"
+	.string "AI, and I worked on this game,\p"
+	.string "POKéMON Soul Platinum.$"
 
 ValorLakefront_House2_Text_ClaudeCredits:
 	.string "RED on the mountain, TEAM ROCKET in\n"
