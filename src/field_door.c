@@ -766,7 +766,7 @@ static const struct DoorGraphics sDoorAnimGraphicsTable[] =
         .palettes = sDoorAnimPalettes_BattleFactory
     },
     {
-        .metatileNum = 0x301,
+        .metatileNum = 0x31A,
         .tileset = &gTileset_SinnohFrontierOutside,
         .sound = DOOR_SOUND_NORMAL,
         .size = DOOR_SIZE_1x1,
@@ -774,7 +774,7 @@ static const struct DoorGraphics sDoorAnimGraphicsTable[] =
         .palettes = sDoorAnimPalettes_BattleFrontier
     },
     {
-        .metatileNum = 0x306,
+        .metatileNum = 0x31F,
         .tileset = &gTileset_SinnohFrontierOutside,
         .sound = DOOR_SOUND_SLIDING,
         .size = DOOR_SIZE_1x1,
