@@ -809,11 +809,11 @@
 #define TRAINER_ANGELO                      802
 #define TRAINER_DARIUS                      803
 #define TRAINER_STEVEN                      804
-#define TRAINER_ANABEL                      805
-#define TRAINER_TUCKER                      806
-#define TRAINER_SPENSER                     807
-#define TRAINER_GRETA                       808
-#define TRAINER_NOLAND                      809
+#define TRAINER_PALMER              805
+#define TRAINER_DARACH              806
+#define TRAINER_ARGENTA             807
+#define TRAINER_DAHLIA              808
+#define TRAINER_THORTON             809
 #define TRAINER_LUCY                        810
 #define TRAINER_BRANDON                     811
 #define TRAINER_ANDRES_2                    812

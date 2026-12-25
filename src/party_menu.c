@@ -59,6 +59,7 @@
 #include "safari_zone.h"
 #include "scanline_effect.h"
 #include "script.h"
+#include "sinnoh_frontier.h"
 #include "sound.h"
 #include "sprite.h"
 #include "start_menu.h"
@@ -7361,6 +7362,8 @@ static bool8 GetBattleEntryEligibility(struct Pokemon *mon)
         species = GetMonData(mon, MON_DATA_SPECIES);
         if (gSpeciesInfo[species].isFrontierBanned)
             return FALSE;
+        if (VarGet(VAR_FRONTIER_FACILITY) == FRONTIER_FACILITY_HALL && GetMonData(mon, MON_DATA_LEVEL) < HALL_MIN_LEVEL)
+            return FALSE;
         return TRUE;
     }
 }
@@ -7393,8 +7396,16 @@ static u8 CheckBattleEntriesAndGetMessage(void)
         enum Item item = GetMonData(&party[order[i] - 1], MON_DATA_HELD_ITEM);
         for (j = i + 1; j < maxBattlers; j++)
         {
+            if (facility == FRONTIER_FACILITY_HALL)
+            {
+                if (species != GetMonData(&party[order[j] - 1], MON_DATA_SPECIES))
+                    return PARTY_MSG_MONS_MUST_BE_SAME;
+                continue;
+            }
             if (species == GetMonData(&party[order[j] - 1], MON_DATA_SPECIES))
                 return PARTY_MSG_MONS_CANT_BE_SAME;
+            if (SinnohFrontier_IsFacility(facility))
+                continue;
             if (item != ITEM_NONE && item == GetMonData(&party[order[j] - 1], MON_DATA_HELD_ITEM))
                 return PARTY_MSG_NO_SAME_HOLD_ITEMS;
         }
@@ -7477,8 +7488,7 @@ static u8 GetBattleEntryLevelCap(void)
     case FACILITY_UNION_ROOM:
         return UNION_ROOM_MAX_LEVEL;
     default: // Battle Frontier
-        if (gSpecialVar_0x8004 == FRONTIER_LVL_50)
-            return FRONTIER_MAX_LEVEL_50;
+        // In the level 50 mode the level of stronger Pokémon is lowered, see SinnohFrontier_CapPartyLevels
         return FRONTIER_MAX_LEVEL_OPEN;
     }
 }

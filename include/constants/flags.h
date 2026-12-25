@@ -1780,7 +1780,19 @@
 #define FLAG_SN_ORBS                                        (SINNOH_FLAGS_START + 0x88)
 #define FLAG_SN_ROCKET_LAB_OPEN                             (SINNOH_FLAGS_START + 0x89)
 #define FLAG_SN_BEASTS_AWAY                                 (SINNOH_FLAGS_START + 0x8A)
-// Add new flags here, up to SINNOH_FLAGS_END
+// Add new flags here, up to SINNOH_FLAGS_START + 0xBF
+
+// Sinnoh Battle Frontier, up to SINNOH_FLAGS_START + 0xFE
+#define FLAG_SINNOH_CASTLE_SILVER                           (SINNOH_FLAGS_START + 0xC0)
+#define FLAG_SINNOH_CASTLE_GOLD                             (SINNOH_FLAGS_START + 0xC1)
+#define FLAG_SINNOH_HALL_SILVER                             (SINNOH_FLAGS_START + 0xC2)
+#define FLAG_SINNOH_HALL_GOLD                               (SINNOH_FLAGS_START + 0xC3)
+#define FLAG_SINNOH_ARCADE_SILVER                           (SINNOH_FLAGS_START + 0xC4)
+#define FLAG_SINNOH_ARCADE_GOLD                             (SINNOH_FLAGS_START + 0xC5)
+#define FLAG_HIDE_SINNOH_FRONTIER_OPPONENT                  (SINNOH_FLAGS_START + 0xC6)
+#define FLAG_SINNOH_FRONTIER_VISITED                        (SINNOH_FLAGS_START + 0xC7)
+#define FLAG_HIDE_SINNOH_FRONTIER_CAITLIN                   (SINNOH_FLAGS_START + 0xC8)
+
 #define SINNOH_FLAGS_END                            (SINNOH_FLAGS_START + 255)
 
 #define FLAGS_COUNT (SINNOH_FLAGS_END + 1)

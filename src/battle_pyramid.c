@@ -1684,7 +1684,7 @@ void SoftResetInBattlePyramid(void)
 
 void CopyPyramidTrainerSpeechBefore(u16 trainerId)
 {
-    FrontierSpeechToString(gFacilityTrainers[trainerId].speechBefore);
+    CopyFacilityTrainerSpeech(trainerId, FRONTIER_BEFORE_TEXT);
 }
 
 u8 GetTrainerEncounterMusicIdInBattlePyramid(u16 trainerId)
