@@ -4,6 +4,7 @@ StarkMountain_Room3_MapScripts::
 	.byte 0
 
 StarkMountain_Room3_OnTransitionSN:
+	call StarkMountain_Room3_EventScript_SNVis_OLD_SEA_MAP
 	call StarkMountain_Room3_EventScript_SNVis_STARK_R3
 	call StarkMountain_Room3_EventScript_SNVis_STARK_R3_HIDDEN
 	call StarkMountain_Room3_EventScript_SNVis_HEATRAN
@@ -594,3 +595,10 @@ StarkMountain_Room3_Text_KRockets38:
 	.string "forgot all about ME! The Magma Stone is\p"
 	.string "still mine!$"
 @ End of scene: Rockets
+
+StarkMountain_Room3_EventScript_SNVis_OLD_SEA_MAP:
+	setflag FLAG_TEMP_1D
+	goto_if_unset FLAG_SN_STARK_FAREWELL, Common_EventScript_NopReturn
+	goto_if_set FLAG_SN_OLD_SEA_MAP, Common_EventScript_NopReturn
+	clearflag FLAG_TEMP_1D
+	return

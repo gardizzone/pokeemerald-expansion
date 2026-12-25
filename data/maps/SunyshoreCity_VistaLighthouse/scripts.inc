@@ -153,6 +153,7 @@ SunyshoreCity_VistaLighthouse_EventScript_KLanceRematch::
 
 SunyshoreCity_VistaLighthouse_EventScript_KLanceDone::
 	call_if_unset FLAG_SN_GIFT_JOHTO, SunyshoreCity_VistaLighthouse_EventScript_GiftJohto
+	call Sinnoh_EventScript_LanceTickets
 	msgbox SunyshoreCity_VistaLighthouse_Text_KLance16, MSGBOX_DEFAULT
 	msgbox SunyshoreCity_VistaLighthouse_Text_KLance17, MSGBOX_DEFAULT
 	releaseall

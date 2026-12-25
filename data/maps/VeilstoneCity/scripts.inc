@@ -220,6 +220,7 @@ VeilstoneCity_Text_SNHQLocked:
 	.string "need some sort of key.$"
 
 VeilstoneCity_OnTransitionSN:
+	setflag FLAG_TEMP_1D
 	call VeilstoneCity_EventScript_SNVis_GYM_CP
 	call VeilstoneCity_EventScript_SNVis_GYM_WAKE
 	call VeilstoneCity_EventScript_SNVis_WH_GRUNTS

@@ -36,6 +36,7 @@ CelesticTown_Text_PtSign1:
 
 CelesticTown_OnTransitionSN:
 	call CelesticTown_EventScript_SNVis_CEL_CYNTHIA
+	call Sinnoh_EventScript_CynthiaFluteVis
 	call CelesticTown_EventScript_SNVis_CEL_GRUNT
 	end
 
@@ -97,6 +98,7 @@ CelesticTown_EventScript_SNVis_CEL_CYNTHIA_End:
 CelesticTown_EventScript_SNCynthia::
 	lock
 	faceplayer
+	goto_if_set FLAG_SYS_GAME_CLEAR, Sinnoh_EventScript_CynthiaFlute
 	msgbox CelesticTown_EventScript_SNCynthia_T1, MSGBOX_DEFAULT
 	msgbox CelesticTown_EventScript_SNCynthia_T2, MSGBOX_DEFAULT
 	msgbox CelesticTown_EventScript_SNCynthia_T3, MSGBOX_DEFAULT

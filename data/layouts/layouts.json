@@ -3183,10 +3183,10 @@
     {
       "id": "LAYOUT_SOUTHERN_ISLAND_EXTERIOR",
       "name": "SouthernIsland_Exterior_Layout",
-      "width": 33,
+      "width": 32,
       "height": 30,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Rustboro",
+      "secondary_tileset": "gTileset_Mauville",
       "border_filepath": "data/layouts/SouthernIsland_Exterior/border.bin",
       "blockdata_filepath": "data/layouts/SouthernIsland_Exterior/map.bin",
       "layout_version": "emerald"
@@ -3194,10 +3194,10 @@
     {
       "id": "LAYOUT_SOUTHERN_ISLAND_INTERIOR",
       "name": "SouthernIsland_Interior_Layout",
-      "width": 27,
-      "height": 24,
+      "width": 20,
+      "height": 20,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Rustboro",
+      "secondary_tileset": "gTileset_Valor",
       "border_filepath": "data/layouts/SouthernIsland_Interior/border.bin",
       "blockdata_filepath": "data/layouts/SouthernIsland_Interior/map.bin",
       "layout_version": "emerald"
@@ -4415,10 +4415,10 @@
     {
       "id": "LAYOUT_FARAWAY_ISLAND_ENTRANCE",
       "name": "FarawayIsland_Entrance_Layout",
-      "width": 34,
-      "height": 46,
+      "width": 36,
+      "height": 29,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Rustboro",
+      "secondary_tileset": "gTileset_Mauville",
       "border_filepath": "data/layouts/FarawayIsland_Entrance/border.bin",
       "blockdata_filepath": "data/layouts/FarawayIsland_Entrance/map.bin",
       "layout_version": "emerald"
@@ -4429,7 +4429,7 @@
       "width": 29,
       "height": 26,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Fortree",
+      "secondary_tileset": "gTileset_Valor",
       "border_filepath": "data/layouts/FarawayIsland_Interior/border.bin",
       "blockdata_filepath": "data/layouts/FarawayIsland_Interior/map.bin",
       "layout_version": "emerald"
@@ -12479,7 +12479,7 @@
       "width": 17,
       "height": 35,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_HnsCaveGray",
+      "secondary_tileset": "gTileset_HnsCaveWhite",
       "border_filepath": "data/layouts/HallOfOrigin/border.bin",
       "blockdata_filepath": "data/layouts/HallOfOrigin/map.bin"
     },

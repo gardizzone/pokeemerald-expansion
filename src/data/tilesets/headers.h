@@ -1951,3 +1951,14 @@ const struct Tileset gTileset_SinnohFrontierOutside =
     .metatileAttributes = gMetatileAttributes_SinnohFrontierOutside,
     .callback = InitTilesetAnim_BattleFrontierOutsideWest,
 };
+
+const struct Tileset gTileset_HnsCaveWhite =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_HnsCaveGray,
+    .palettes = gTilesetPalettes_HnsCaveWhite,
+    .metatiles = gMetatiles_HnsCaveGray,
+    .metatileAttributes = gMetatileAttributes_HnsCaveGray,
+    .callback = NULL,
+};

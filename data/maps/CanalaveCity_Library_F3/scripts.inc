@@ -17,6 +17,7 @@ CanalaveCity_Library_F3_Text_PtNpc1_1:
 CanalaveCity_Library_F3_EventScript_PtNpc1::
 	lock
 	faceplayer
+	call Sinnoh_EventScript_LibraryKeeper
 	goto_if_set FLAG_SN_LAKE_VALOR_EXPLODED_3, CanalaveCity_Library_F3_EventScript_PtNpc1_WasThatAnEarthquake
 	msgbox CanalaveCity_Library_F3_Text_PtNpc1_0, MSGBOX_DEFAULT
 	release

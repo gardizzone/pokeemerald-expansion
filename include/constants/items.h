@@ -1063,6 +1063,8 @@ enum __attribute__((packed)) Item
     ITEM_LUNAR_WING = 882,
     ITEM_SUITE_KEY = 883,
     ITEM_OLD_CHARM = 884,
+    ITEM_GS_BALL = 885,
+    ITEM_AZURE_FLUTE = 886,
 
     ITEMS_COUNT,
     ITEM_FIELD_ARROW = ITEMS_COUNT,

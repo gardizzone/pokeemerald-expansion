@@ -64,8 +64,19 @@ New trainers use ids from 855 in `include/constants/opponents.h`; new flags go i
 - [x] Phase 3: birds from Blue, beasts at the Lost Tower, Regirock (Route 228) and Regice (Mt. Coronet), orbs in the
   Solaceon Ruins for Groudon, Kyogre and Rayquaza, Mewtwo in a hidden lab under Route 228 (card from Red).
   Defeated ones come back after a League victory (`SinnohReviveLegendaries`)
-- [ ] Phase 4: ticket islands, Celebi (GS Ball from Lance), Jirachi, Manaphy and Phione
-- [ ] Phase 5: Arceus, the complete Pokédex prize (Shiny Charm, scene, battle with Oak), 493 species check
+- [x] Phase 4 (`data/scripts/sinnoh_events.inc`): Eldritch sails from Canalave to the ticket islands. Eon Ticket from Lance
+  (Latias, Latios), Mystic Ticket in the Canalave library after the three beasts (Lugia, Ho-Oh), Aurora Ticket from the
+  meteorite keeper in Veilstone (Deoxys), Old Sea Map in the last room of Stark Mountain (Mew). GS Ball from Lance after
+  the two dragons, used at the moss rock of Eterna Forest (Celebi). Meteorite in Veilstone after Deoxys (Jirachi). Egg
+  from Eldritch after his son woke up (Manaphy; Phione by breeding)
+- [x] Phase 5: Azure Flute from Cynthia in Celestic Town after Dialga, Palkia and Giratina, played at Spear Pillar
+  (Arceus). With 493 species caught, Rowan calls Oak and Red: Shiny Charm and battle with Oak, who then stays in the lab
+- [x] Every species has a source. A species counts as caught through the Pokédex flag, not through the party
+
+## Difficulty check
+Estimated from the experience of all the Trainers met before each boss: a team of five stays from 0 to 5 levels below
+the strongest Pokémon of the next leader, so the levels were left alone. Barry, the commanders and Cyrus now use the
+smart AI, leaders and rivals hold items from the fourth badge on, and the rematch teams have full movesets.
 
 Rules: only Bagon is wild (Shelgon and Salamence evolve). Blue, Lance and Rowan give one starter each
 (Kanto, Johto, Hoenn), the others are rare in the Trophy Garden, one region a day. Oak's scene needs only
@@ -95,4 +106,4 @@ the League: it does not count the seen species, because the count asked by the b
 - [x] The first Pokémon follows the player (`UpdateFollowingPokemon`). It gives its place back on crowded maps and does
   not enter the Battle Frontier buildings
 - [x] Affection, critical captures, running from Trainers and thunderstorm terrain are off (not third generation)
-- Battle Frontier: built in its own thread and branch
+- [x] Battle Frontier: merged from its own thread, with the Platinum music
