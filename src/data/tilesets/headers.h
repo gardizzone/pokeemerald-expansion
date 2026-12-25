@@ -1962,3 +1962,15 @@ const struct Tileset gTileset_HnsCaveWhite =
     .metatileAttributes = gMetatileAttributes_HnsCaveGray,
     .callback = NULL,
 };
+
+// The water and the flowers are at the same place as in gTileset_General
+const struct Tileset gTileset_SinnohFrontierOutsidePrimary =
+{
+    .isCompressed = TRUE,
+    .isSecondary = FALSE,
+    .tiles = gTilesetTiles_SinnohFrontierOutsidePrimary,
+    .palettes = gTilesetPalettes_SinnohFrontierOutsidePrimary,
+    .metatiles = gMetatiles_SinnohFrontierOutsidePrimary,
+    .metatileAttributes = gMetatileAttributes_SinnohFrontierOutsidePrimary,
+    .callback = InitTilesetAnim_SinnohFrontierOutside,
+};
