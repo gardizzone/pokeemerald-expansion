@@ -13402,6 +13402,26 @@
       "secondary_tileset": "gTileset_BattlePalace",
       "border_filepath": "data/layouts/SinnohFrontier_BattleCastleRoom/border.bin",
       "blockdata_filepath": "data/layouts/BattleFrontier_BattlePalaceBattleRoom/map.bin"
+    },
+    {
+      "id": "LAYOUT_SINNOH_FRONTIER_OUTSIDE",
+      "name": "SinnohFrontier_Outside_Layout",
+      "width": 56,
+      "height": 64,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_SinnohFrontierOutside",
+      "border_filepath": "data/layouts/SinnohFrontier_Outside/border.bin",
+      "blockdata_filepath": "data/layouts/SinnohFrontier_Outside/map.bin"
+    },
+    {
+      "id": "LAYOUT_SINNOH_FRONTIER_TRAINING_DOJO",
+      "name": "SinnohFrontier_TrainingDojo_Layout",
+      "width": 20,
+      "height": 14,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_BattleArena",
+      "border_filepath": "data/layouts/BattleFrontier_BattleArenaLobby/border.bin",
+      "blockdata_filepath": "data/layouts/SinnohFrontier_TrainingDojo/map.bin"
     }
   ]
 }

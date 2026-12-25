@@ -187,7 +187,10 @@
     "SinnohFrontier_BattleHallLobby",
     "SinnohFrontier_BattleHallRoom",
     "SinnohFrontier_BattleArcadeLobby",
-    "SinnohFrontier_BattleArcadeRoom"
+    "SinnohFrontier_BattleArcadeRoom",
+    "SinnohFrontier_Outside",
+    "SinnohFrontier_TrainingDojo",
+    "SinnohFrontier_ExchangeCorner"
   ],
   "gMapGroup_DungeonsSinnoh": [
     "OreburghGate_1F",

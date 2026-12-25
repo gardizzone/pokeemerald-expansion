@@ -89,4 +89,8 @@
 #define ARCADE_EFFECT_GET_3_BP      31
 #define ARCADE_EFFECT_COUNT         32
 
+// Lists of the Exchange Service Corner
+#define FRONTIER_PRIZES_ITEMS       0
+#define FRONTIER_PRIZES_TMS         1
+
 #endif // GUARD_CONSTANTS_SINNOH_FRONTIER_H

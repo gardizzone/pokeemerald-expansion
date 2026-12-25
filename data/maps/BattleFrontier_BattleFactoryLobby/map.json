@@ -101,14 +101,14 @@
       "x": 9,
       "y": 11,
       "elevation": 0,
-      "dest_map": "MAP_BATTLE_FRONTIER_OUTSIDE_WEST",
+      "dest_map": "MAP_SINNOH_FRONTIER_OUTSIDE",
       "dest_warp_id": "2"
     },
     {
       "x": 10,
       "y": 11,
       "elevation": 0,
-      "dest_map": "MAP_BATTLE_FRONTIER_OUTSIDE_WEST",
+      "dest_map": "MAP_SINNOH_FRONTIER_OUTSIDE",
       "dest_warp_id": "2"
     }
   ],

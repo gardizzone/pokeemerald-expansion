@@ -902,7 +902,16 @@
 #define TRAINER_KANTO_RED                   876
 // End of the Kanto list
 
-#define TRAINERS_COUNT_EMERALD     877
+// Sinnoh Frontier, EV training
+#define TRAINER_DOJO_HP                     877
+#define TRAINER_DOJO_ATTACK                 878
+#define TRAINER_DOJO_DEFENSE                879
+#define TRAINER_DOJO_SP_ATK                 880
+#define TRAINER_DOJO_SP_DEF                 881
+#define TRAINER_DOJO_SPEED                  882
+// End of the Sinnoh Frontier list
+
+#define TRAINERS_COUNT_EMERALD     883
 #define MAX_TRAINERS_COUNT_EMERALD 960
 
 #if IS_FRLG

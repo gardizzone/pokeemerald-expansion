@@ -2280,4 +2280,7 @@ Sinnoh_Text_ForeignOwMon3:
 	.include "data/maps/SinnohFrontier_BattleHallRoom/scripts.inc"
 	.include "data/maps/SinnohFrontier_BattleArcadeLobby/scripts.inc"
 	.include "data/maps/SinnohFrontier_BattleArcadeRoom/scripts.inc"
+	.include "data/maps/SinnohFrontier_Outside/scripts.inc"
+	.include "data/maps/SinnohFrontier_TrainingDojo/scripts.inc"
+	.include "data/maps/SinnohFrontier_ExchangeCorner/scripts.inc"
 	.include "data/scripts/sinnoh_frontier.inc"

@@ -2050,3 +2050,110 @@ void SinnohFrontier_ResetEVs(void)
     CalculateMonStats(mon);
     GetMonNickname(mon, gStringVar1);
 }
+
+// Exchange Service Corner, with the prizes of Platinum
+
+struct FrontierPrize
+{
+    enum Item item;
+    u16 cost;
+};
+
+static const struct FrontierPrize sPrizeItems[] =
+{
+    {ITEM_PROTEIN, 1},
+    {ITEM_CALCIUM, 1},
+    {ITEM_IRON, 1},
+    {ITEM_ZINC, 1},
+    {ITEM_CARBOS, 1},
+    {ITEM_HP_UP, 1},
+    {ITEM_POWER_BRACER, 16},
+    {ITEM_POWER_BELT, 16},
+    {ITEM_POWER_LENS, 16},
+    {ITEM_POWER_BAND, 16},
+    {ITEM_POWER_ANKLET, 16},
+    {ITEM_POWER_WEIGHT, 16},
+    {ITEM_TOXIC_ORB, 16},
+    {ITEM_FLAME_ORB, 16},
+    {ITEM_WHITE_HERB, 32},
+    {ITEM_POWER_HERB, 32},
+    {ITEM_BRIGHT_POWDER, 48},
+    {ITEM_CHOICE_BAND, 48},
+    {ITEM_FOCUS_BAND, 48},
+    {ITEM_SCOPE_LENS, 48},
+    {ITEM_MUSCLE_BAND, 48},
+    {ITEM_FOCUS_SASH, 48},
+    {ITEM_CHOICE_SCARF, 48},
+    {ITEM_RAZOR_CLAW, 48},
+    {ITEM_RAZOR_FANG, 48},
+    {ITEM_RARE_CANDY, 48},
+};
+
+static const struct FrontierPrize sPrizeTMs[] =
+{
+    {ITEM_TM_TOXIC, 32},
+    {ITEM_TM_THUNDER_WAVE, 32},
+    {ITEM_TM_WILL_O_WISP, 32},
+    {ITEM_TM_ATTRACT, 32},
+    {ITEM_TM_AERIAL_ACE, 40},
+    {ITEM_TM_BRICK_BREAK, 40},
+    {ITEM_TM_BULK_UP, 48},
+    {ITEM_TM_CALM_MIND, 48},
+    {ITEM_TM_X_SCISSOR, 64},
+    {ITEM_TM_SHADOW_BALL, 64},
+    {ITEM_TM_ENERGY_BALL, 64},
+    {ITEM_TM_SLUDGE_BOMB, 80},
+    {ITEM_TM_DRAGON_PULSE, 80},
+    {ITEM_TM_STONE_EDGE, 80},
+    {ITEM_TM_EARTHQUAKE, 80},
+};
+
+// The text of the choices needs memory that is freed by the menu
+static void PushPrize(const struct FrontierPrize *prize, u32 id)
+{
+    struct ListMenuItem item;
+    u8 *name = Alloc(40);
+    u8 *end = StringCopy(name, GetItemName(prize->item));
+
+    if (gItemsInfo[prize->item].pocket == POCKET_TM_HM)
+    {
+        end = StringCopy(end, COMPOUND_STRING(" "));
+        end = StringCopy(end, GetMoveName(GetItemTMHMMoveId(prize->item)));
+    }
+    end = StringCopy(end, COMPOUND_STRING("{CLEAR_TO 100}"));
+    end = ConvertIntToDecimalStringN(end, prize->cost, STR_CONV_MODE_RIGHT_ALIGN, 2);
+    item.name = name;
+    item.id = id;
+    MultichoiceDynamic_PushElement(item);
+}
+
+// Pushes the prizes of the list VAR_0x8004, for the next dynmultistack
+void SinnohFrontier_PushPrizes(void)
+{
+    const struct FrontierPrize *prizes = sPrizeItems;
+    u32 count = ARRAY_COUNT(sPrizeItems);
+
+    if (gSpecialVar_0x8004 == FRONTIER_PRIZES_TMS)
+    {
+        prizes = sPrizeTMs;
+        count = ARRAY_COUNT(sPrizeTMs);
+    }
+    for (u32 i = 0; i < count; i++)
+        PushPrize(&prizes[i], i);
+}
+
+// Gets the prize VAR_0x8005 of the list VAR_0x8004: the item is saved in VAR_0x8005, its cost in VAR_0x8006,
+// and the question to ask before the exchange in gStringVar4
+void SinnohFrontier_BufferPrize(void)
+{
+    const struct FrontierPrize *prize = &sPrizeItems[gSpecialVar_0x8005];
+
+    if (gSpecialVar_0x8004 == FRONTIER_PRIZES_TMS)
+        prize = &sPrizeTMs[gSpecialVar_0x8005];
+
+    StringCopy(gStringVar1, GetItemName(prize->item));
+    ConvertIntToDecimalStringN(gStringVar2, prize->cost, STR_CONV_MODE_LEFT_ALIGN, 2);
+    StringExpandPlaceholders(gStringVar4, COMPOUND_STRING("The {STR_VAR_1} costs {STR_VAR_2} BP.\nWould you like to exchange them?"));
+    gSpecialVar_0x8005 = prize->item;
+    gSpecialVar_0x8006 = prize->cost;
+}
