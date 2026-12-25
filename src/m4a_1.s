@@ -4,6 +4,13 @@
 
 	.syntax unified
 
+@ Number of tempo units that make up one tick of a song.
+	.ifdef HALF_SPEED_AUDIO
+	.set TEMPO_UNITS_PER_TICK, 300
+	.else
+	.set TEMPO_UNITS_PER_TICK, 150
+	.endif
+
 	.text
 
 	thumb_func_start umul3232H32
@@ -205,6 +212,13 @@ _081DCF6A:
 	b _081DCFF8
 _081DCFA0:
 	ldrb r5, [r4, o_SoundChannel_envelopeVolume]
+	.ifdef HALF_SPEED_AUDIO
+	@ Envelopes move every other frame.
+	ldr r0, [sp, 0x18]
+	ldrb r0, [r0, o_SoundInfo_gap]
+	cmp r0, 0
+	bne _081DD006
+	.endif
 	movs r0, SOUND_CHANNEL_SF_IEC
 	tst r0, r6
 	beq _081DCFB6
@@ -1353,10 +1367,19 @@ _081DD9A4:
 _081DD9B6:
 	str r4, [r7, o_MusicPlayerInfo_status]
 	ldrh r0, [r7, o_MusicPlayerInfo_tempoC]
+	.ifdef HALF_SPEED_AUDIO
+	subs r0, 150 @ Two steps, because an immediate cannot be greater than 255.
+	.endif
 	subs r0, 150
 _081DD9BC:
 	strh r0, [r7, o_MusicPlayerInfo_tempoC]
-	cmp r0, 150
+	.ifdef HALF_SPEED_AUDIO
+	movs r1, TEMPO_UNITS_PER_TICK / 2
+	lsls r1, 1
+	cmp r0, r1
+	.else
+	cmp r0, TEMPO_UNITS_PER_TICK
+	.endif
 	bcc _081DD9C4
 	b _081DD874
 _081DD9C4:

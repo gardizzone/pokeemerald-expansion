@@ -27,6 +27,15 @@ KEEP_TEMPS  ?= 0
 
 # `File name`.gba
 FILE_NAME := poke$(BUILD_NAME)
+
+# Plays music, sound effects and cries at half their tempo without changing
+# their pitch, for players who keep their emulator at 2x speed.
+# See dev_scripts/half_speed_audio.py for the sampled sounds.
+HALF_SPEED_AUDIO ?= 0
+ifeq ($(HALF_SPEED_AUDIO),1)
+    BUILD_NAME := $(BUILD_NAME)-half-speed-audio
+    FILE_NAME  := $(FILE_NAME)-half-speed-audio
+endif
 BUILD_DIR := build
 
 # Compares the ROM to a checksum of the original - only makes sense using when non-modern
@@ -162,6 +171,10 @@ ifeq ($(RELEASE),1)
 	ifeq ($(USE_LTO_ON_RELEASE),1)
 		LTO := 1
 	endif
+endif
+ifeq ($(HALF_SPEED_AUDIO),1)
+	override CPPFLAGS += -DHALF_SPEED_AUDIO=TRUE
+	ASFLAGS += --defsym HALF_SPEED_AUDIO=1
 endif
 ARMCC := $(PREFIX)gcc
 PATH_ARMCC := PATH="$(PATH)" $(ARMCC)

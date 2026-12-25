@@ -1039,7 +1039,7 @@ static void Cmd_end(void)
     // Finish the sound effects.
     if (IsSEPlaying())
     {
-        if (++sSoundAnimFramesToWait <= 90) // Wait 90 frames, then halt the sound effect.
+        if (++sSoundAnimFramesToWait <= SOUND_FRAMES(90)) // Wait 90 frames, then halt the sound effect.
         {
             sAnimFramesToWait = 1;
             return;
@@ -2227,7 +2227,7 @@ static void Cmd_waitsound(void)
     }
     else if (IsSEPlaying())
     {
-        if (++sSoundAnimFramesToWait > 90)
+        if (++sSoundAnimFramesToWait > SOUND_FRAMES(90))
         {
             m4aMPlayStop(&gMPlayInfo_SE1);
             m4aMPlayStop(&gMPlayInfo_SE2);
