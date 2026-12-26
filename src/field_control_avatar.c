@@ -714,6 +714,11 @@ static bool8 TryStartCoordEventScript(struct MapPosition *position)
     if (!RunScriptImmediatelyUntilEffect(SCREFF_V1 | SCREFF_HARDWARE, script, &ctx))
         return FALSE;
 
+    // End the step that got the player here. A script that finishes without
+    // locking the player would otherwise find the same step still finished on the
+    // next frame and start again, forever.
+    ObjectEventClearHeldMovementIfFinished(&gObjectEvents[gPlayerAvatar.objectEventId]);
+
     ScriptContext_ContinueScript(&ctx);
     return TRUE;
 }
