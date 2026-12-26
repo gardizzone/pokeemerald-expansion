@@ -14328,9 +14328,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("Bike"),
         .price = 0,
         .description = COMPOUND_STRING(
-            "A folding bicycle\n"
-            "that is faster than\n"
-            "the Running Shoes."),
+            "A folding bicycle.\n"
+            "Press B on it to\n"
+            "shift gears."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_FIELD,

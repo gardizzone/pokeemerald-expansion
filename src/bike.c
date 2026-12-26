@@ -3,6 +3,7 @@
 #include "event_object_movement.h"
 #include "field_player_avatar.h"
 #include "fieldmap.h"
+#include "item.h"
 #include "field_specials.h"
 #include "metatile_behavior.h"
 #include "oras_dowse.h"
@@ -10,6 +11,7 @@
 #include "sound.h"
 #include "wild_encounter.h"
 #include "wild_encounter_ow.h"
+#include "constants/items.h"
 #include "constants/songs.h"
 
 // this file's functions
@@ -66,6 +68,10 @@ static u8 GetStandardBikeTransitionId(u8 *, u16, u16);
 static u8 StandardBikeInputHandler_Normal(u8 *, u16, u16);
 static u8 StandardBikeInputHandler_Turning(u8 *, u16, u16);
 static u8 StandardBikeInputHandler_Slope(u8 *, u16, u16);
+static bool32 TryShiftBikeGear(u16);
+
+// The B Button was pressed while the player was between two tiles.
+static EWRAM_DATA bool8 sGearShiftPending = FALSE;
 
 // const rom data
 
@@ -160,12 +166,58 @@ static const struct BikeHistoryInputInfo sAcroBikeTricksList[] =
 // code
 void MovePlayerOnBike(enum Direction direction, u16 newKeys, u16 heldKeys)
 {
+    if (BikeHasGears())
+    {
+        if (TryShiftBikeGear(newKeys))
+            return;
+        newKeys &= ~B_BUTTON;
+        heldKeys &= ~B_BUTTON;
+    }
+
     if ((gPlayerAvatar.flags & PLAYER_AVATAR_FLAG_MACH_BIKE) && (gPlayerAvatar.flags & PLAYER_AVATAR_FLAG_ACRO_BIKE))
         MovePlayerOnStandardBike(direction, newKeys, heldKeys);
     else if (gPlayerAvatar.flags & PLAYER_AVATAR_FLAG_MACH_BIKE)
         MovePlayerOnMachBike(direction, newKeys, heldKeys);
     else
         MovePlayerOnAcroBike(direction, newKeys, heldKeys);
+}
+
+// The Bicycle has two gears: third gear rides like the Acro Bike without its
+// tricks, and fourth gear rides like the Mach Bike.
+bool32 BikeHasGears(void)
+{
+    return !IS_FRLG && CheckBagHasItem(ITEM_BICYCLE, 1);
+}
+
+static bool32 TryShiftBikeGear(u16 newKeys)
+{
+    u32 behavior = gObjectEvents[gPlayerAvatar.objectEventId].currentMetatileBehavior;
+
+    if (newKeys & B_BUTTON)
+        sGearShiftPending = TRUE;
+
+    if (!sGearShiftPending || gPlayerAvatar.tileTransitionState == T_TILE_TRANSITION)
+        return FALSE;
+
+    sGearShiftPending = FALSE;
+    if (MetatileBehavior_IsVerticalRail(behavior) || MetatileBehavior_IsHorizontalRail(behavior)
+     || MetatileBehavior_IsIsolatedVerticalRail(behavior) || MetatileBehavior_IsIsolatedHorizontalRail(behavior)
+     || MetatileBehavior_IsMuddySlope(behavior) || MetatileBehavior_IsBumpySlope(behavior))
+        return FALSE;
+
+    ObjectEventClearHeldMovementIfFinished(&gObjectEvents[gPlayerAvatar.objectEventId]);
+    gPlayerAvatar.runningState = NOT_MOVING;
+    if (gPlayerAvatar.flags & PLAYER_AVATAR_FLAG_MACH_BIKE)
+    {
+        SetPlayerAvatarTransitionFlags(PLAYER_AVATAR_FLAG_ACRO_BIKE);
+        PlaySE(SE_CLICK);
+    }
+    else
+    {
+        SetPlayerAvatarTransitionFlags(PLAYER_AVATAR_FLAG_MACH_BIKE);
+        PlaySE(SE_SWITCH);
+    }
+    return TRUE;
 }
 
 static void MovePlayerOnStandardBike(u8 direction, u16 newKeys, u16 heldKeys)
@@ -1058,7 +1110,7 @@ static void AcroBikeTransition_WheelieLoweringMoving(enum Direction direction)
 
 void Bike_TryAcroBikeHistoryUpdate(u16 newKeys, u16 heldKeys)
 {
-    if (gPlayerAvatar.flags & PLAYER_AVATAR_FLAG_ACRO_BIKE)
+    if ((gPlayerAvatar.flags & PLAYER_AVATAR_FLAG_ACRO_BIKE) && !BikeHasGears())
         AcroBike_TryHistoryUpdate(newKeys, heldKeys);
 }
 
@@ -1309,6 +1361,7 @@ void BikeClearState(int newDirHistory, int newAbStartHistory)
     gPlayerAvatar.directionHistory = newDirHistory;
     gPlayerAvatar.abStartSelectHistory = newAbStartHistory;
     gPlayerAvatar.lastSpinTile = 0;
+    sGearShiftPending = FALSE;
 
     for (i = 0; i < ARRAY_COUNT(gPlayerAvatar.dirTimerHistory); i++)
         gPlayerAvatar.dirTimerHistory[i] = 0;
