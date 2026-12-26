@@ -68,9 +68,10 @@ static u8 GetStandardBikeTransitionId(u8 *, u16, u16);
 static u8 StandardBikeInputHandler_Normal(u8 *, u16, u16);
 static u8 StandardBikeInputHandler_Turning(u8 *, u16, u16);
 static u8 StandardBikeInputHandler_Slope(u8 *, u16, u16);
-static bool32 TryShiftBikeGear(u16);
+static bool32 TryShiftBikeGear(void);
 
-// The B Button was pressed while the player was between two tiles.
+// Set when the B Button is pressed, which can happen between two tiles, and
+// cleared once the player reaches a tile where the gear can shift.
 static EWRAM_DATA bool8 sGearShiftPending = FALSE;
 
 // const rom data
@@ -168,7 +169,7 @@ void MovePlayerOnBike(enum Direction direction, u16 newKeys, u16 heldKeys)
 {
     if (BikeHasGears())
     {
-        if (TryShiftBikeGear(newKeys))
+        if (TryShiftBikeGear())
             return;
         newKeys &= ~B_BUTTON;
         heldKeys &= ~B_BUTTON;
@@ -189,12 +190,9 @@ bool32 BikeHasGears(void)
     return !IS_FRLG && CheckBagHasItem(ITEM_BICYCLE, 1);
 }
 
-static bool32 TryShiftBikeGear(u16 newKeys)
+static bool32 TryShiftBikeGear(void)
 {
     u32 behavior = gObjectEvents[gPlayerAvatar.objectEventId].currentMetatileBehavior;
-
-    if (newKeys & B_BUTTON)
-        sGearShiftPending = TRUE;
 
     if (!sGearShiftPending || gPlayerAvatar.tileTransitionState == T_TILE_TRANSITION)
         return FALSE;
@@ -1110,8 +1108,18 @@ static void AcroBikeTransition_WheelieLoweringMoving(enum Direction direction)
 
 void Bike_TryAcroBikeHistoryUpdate(u16 newKeys, u16 heldKeys)
 {
-    if ((gPlayerAvatar.flags & PLAYER_AVATAR_FLAG_ACRO_BIKE) && !BikeHasGears())
+    if (!(gPlayerAvatar.flags & PLAYER_AVATAR_FLAG_BIKE))
+        return;
+
+    if (BikeHasGears())
+    {
+        if (newKeys & B_BUTTON)
+            sGearShiftPending = TRUE;
+    }
+    else if (gPlayerAvatar.flags & PLAYER_AVATAR_FLAG_ACRO_BIKE)
+    {
         AcroBike_TryHistoryUpdate(newKeys, heldKeys);
+    }
 }
 
 static void AcroBike_TryHistoryUpdate(u16 newKeys, u16 heldKeys) // newKeys is unused
