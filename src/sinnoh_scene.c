@@ -13,11 +13,14 @@
 #include "global.h"
 #include "event_data.h"
 #include "event_object_movement.h"
+#include "field_camera.h"
 #include "fieldmap.h"
 #include "field_player_avatar.h"
+#include "overworld.h"
 #include "sinnoh_scene.h"
 #include "constants/event_object_movement.h"
 #include "constants/event_objects.h"
+#include "constants/layouts.h"
 
 #define BUF_LEN    64
 #define GRID       48
@@ -245,4 +248,25 @@ void SinnohSelectObject(void)
         return;
     gSelectedObjectEvent = o - gObjectEvents;
     gSpecialVar_LastTalked = o->localId;
+}
+
+// Pastoria Gym: the depth of the pool (VAR_0x8004: 0 low, 1 middle, 2 high) is one layout for each state.
+// The layout id is part of the save, and entering the Gym brings the middle one back.
+static const u16 sPastoriaWaterLayouts[] =
+{
+    LAYOUT_PASTORIA_CITY_GYM_LOW,
+    LAYOUT_PASTORIA_CITY_GYM,
+    LAYOUT_PASTORIA_CITY_GYM_HIGH,
+};
+
+bool8 SinnohPastoriaWaterIsDifferent(void)
+{
+    return gSaveBlock1Ptr->mapLayoutId != sPastoriaWaterLayouts[gSpecialVar_0x8004];
+}
+
+void SinnohPastoriaSetWater(void)
+{
+    SetCurrentMapLayout(sPastoriaWaterLayouts[gSpecialVar_0x8004]);
+    InitMap();
+    DrawWholeMapView();
 }

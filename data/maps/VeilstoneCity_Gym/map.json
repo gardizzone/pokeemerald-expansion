@@ -17,9 +17,9 @@
     {
       "graphics_id": "OBJ_EVENT_GFX_BLACK_BELT_FRLG",
       "x": 2,
-      "y": 18,
+      "y": 13,
       "elevation": 3,
-      "movement_type": "MOVEMENT_TYPE_FACE_UP",
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
       "movement_range_x": 0,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NORMAL",
@@ -30,9 +30,9 @@
     {
       "graphics_id": "OBJ_EVENT_GFX_BLACK_BELT_FRLG",
       "x": 15,
-      "y": 3,
-      "elevation": 3,
-      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "y": 26,
+      "elevation": 5,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
       "movement_range_x": 0,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NORMAL",
@@ -42,10 +42,10 @@
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_BLACK_BELT_FRLG",
-      "x": 12,
-      "y": 25,
-      "elevation": 1,
-      "movement_type": "MOVEMENT_TYPE_FACE_UP",
+      "x": 11,
+      "y": 17,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 0,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NORMAL",
@@ -55,9 +55,9 @@
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_BLACK_BELT_FRLG",
-      "x": 7,
-      "y": 8,
-      "elevation": 1,
+      "x": 16,
+      "y": 17,
+      "elevation": 5,
       "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
       "movement_range_x": 1,
       "movement_range_y": 1,
@@ -68,9 +68,9 @@
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_SINNOH_MAYLENE",
-      "x": 4,
-      "y": 3,
-      "elevation": 0,
+      "x": 12,
+      "y": 7,
+      "elevation": 5,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 0,
       "movement_range_y": 0,
@@ -81,8 +81,8 @@
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_GYM_GUY",
-      "x": 5,
-      "y": 24,
+      "x": 13,
+      "y": 33,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 0,
@@ -95,15 +95,15 @@
   ],
   "warp_events": [
     {
-      "x": 5,
-      "y": 27,
+      "x": 12,
+      "y": 34,
       "elevation": 0,
       "dest_map": "MAP_VEILSTONE_CITY",
       "dest_warp_id": "11"
     },
     {
-      "x": 6,
-      "y": 27,
+      "x": 12,
+      "y": 34,
       "elevation": 0,
       "dest_map": "MAP_VEILSTONE_CITY",
       "dest_warp_id": "11"
@@ -113,32 +113,16 @@
   "bg_events": [
     {
       "type": "sign",
-      "x": 4,
-      "y": 23,
-      "elevation": 3,
-      "player_facing_dir": "BG_EVENT_PLAYER_FACING_NORTH",
-      "script": "VeilstoneCity_Gym_EventScript_PtGymStatue"
-    },
-    {
-      "type": "sign",
-      "x": 7,
-      "y": 23,
-      "elevation": 3,
-      "player_facing_dir": "BG_EVENT_PLAYER_FACING_NORTH",
-      "script": "VeilstoneCity_Gym_EventScript_PtGymStatue"
-    },
-    {
-      "type": "sign",
-      "x": 4,
-      "y": 24,
+      "x": 10,
+      "y": 33,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_NORTH",
       "script": "VeilstoneCity_Gym_EventScript_PtGymStatue"
     },
     {
       "type": "sign",
-      "x": 7,
-      "y": 24,
+      "x": 14,
+      "y": 33,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_NORTH",
       "script": "VeilstoneCity_Gym_EventScript_PtGymStatue"

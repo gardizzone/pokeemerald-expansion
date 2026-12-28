@@ -290,7 +290,37 @@ PastoriaCity_Gym_Text_SNGuideInfo:
 	.string "FLOATZEL.\p"
 	.string "Water types are weak to Electric and\n"
 	.string "Grass moves!\p"
-	.string "The whole Gym is a big pool. Follow the\n"
-	.string "walkway over the water and beat his\l"
-	.string "Trainers to reach the ring at the top!$"
+	.string "The buttons on the floor change how deep\n"
+	.string "the pool is. Orange drains it, green\l"
+	.string "fills it halfway, blue fills it up.\p"
+	.string "The wooden rafts float, so they go up\n"
+	.string "and down with the water. Use them to\l"
+	.string "reach WAKE at the far end!$"
 
+PastoriaCity_Gym_EventScript_ButtonLow::
+	setvar VAR_0x8004, 0
+	goto PastoriaCity_Gym_EventScript_Button
+
+PastoriaCity_Gym_EventScript_ButtonMid::
+	setvar VAR_0x8004, 1
+	goto PastoriaCity_Gym_EventScript_Button
+
+PastoriaCity_Gym_EventScript_ButtonHigh::
+	setvar VAR_0x8004, 2
+	goto PastoriaCity_Gym_EventScript_Button
+
+@ Changes the depth of the water, unless it is already like that.
+PastoriaCity_Gym_EventScript_Button::
+	lockall
+	specialvar VAR_RESULT, SinnohPastoriaWaterIsDifferent
+	goto_if_eq VAR_RESULT, FALSE, PastoriaCity_Gym_EventScript_ButtonEnd
+	playse SE_SWITCH
+	delay 10
+	fadescreen FADE_TO_BLACK
+	special SinnohPastoriaSetWater
+	playse SE_M_SURF
+	waitse
+	fadescreen FADE_FROM_BLACK
+PastoriaCity_Gym_EventScript_ButtonEnd::
+	releaseall
+	end

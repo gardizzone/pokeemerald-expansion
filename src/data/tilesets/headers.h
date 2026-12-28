@@ -1985,3 +1985,69 @@ const struct Tileset gTileset_JubilifeCity =
     .metatileAttributes = gMetatileAttributes_JubilifeCity,
     .callback = NULL,
 };
+
+const struct Tileset gTileset_SnowpointGymSN =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_SnowpointGymSN,
+    .palettes = gTilesetPalettes_SnowpointGymSN,
+    .metatiles = gMetatiles_SnowpointGymSN,
+    .metatileAttributes = gMetatileAttributes_SnowpointGymSN,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_OreburghGymSN =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_OreburghGymSN,
+    .palettes = gTilesetPalettes_OreburghGymSN,
+    .metatiles = gMetatiles_OreburghGymSN,
+    .metatileAttributes = gMetatileAttributes_OreburghGymSN,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_VeilstoneGymSN =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_VeilstoneGymSN,
+    .palettes = gTilesetPalettes_VeilstoneGymSN,
+    .metatiles = gMetatiles_VeilstoneGymSN,
+    .metatileAttributes = gMetatileAttributes_VeilstoneGymSN,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_EternaGymSN =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_EternaGymSN,
+    .palettes = gTilesetPalettes_EternaGymSN,
+    .metatiles = gMetatiles_EternaGymSN,
+    .metatileAttributes = gMetatileAttributes_EternaGymSN,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_CanalaveGymSN =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_CanalaveGymSN,
+    .palettes = gTilesetPalettes_CanalaveGymSN,
+    .metatiles = gMetatiles_CanalaveGymSN,
+    .metatileAttributes = gMetatileAttributes_CanalaveGymSN,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_PastoriaGymSN =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_PastoriaGymSN,
+    .palettes = gTilesetPalettes_PastoriaGymSN,
+    .metatiles = gMetatiles_PastoriaGymSN,
+    .metatileAttributes = gMetatileAttributes_PastoriaGymSN,
+    .callback = NULL,
+};

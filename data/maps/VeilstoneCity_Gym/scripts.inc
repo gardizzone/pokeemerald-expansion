@@ -1,5 +1,4 @@
 VeilstoneCity_Gym_MapScripts::
-	map_script MAP_SCRIPT_ON_TRANSITION, VeilstoneCity_Gym_OnTransition
 	.byte 0
 
 VeilstoneCity_Gym_OnTransition:
@@ -313,7 +312,7 @@ VeilstoneCity_Gym_Text_BrawlyRematchNeedTwoMons:
 	.string "with at least two POKéMON.$"
 
 VeilstoneCity_Gym_EventScript_Colby::
-	trainerbattle_single TRAINER_JACKI_1, VeilstoneCity_Gym_Text_ColbyIntro, VeilstoneCity_Gym_Text_ColbyDefeat, VeilstoneCity_Gym_EventScript_TakaoBrightenRoom
+	trainerbattle_single TRAINER_JACKI_1, VeilstoneCity_Gym_Text_ColbyIntro, VeilstoneCity_Gym_Text_ColbyDefeat
 	msgbox VeilstoneCity_Gym_Text_ColbyPost, MSGBOX_AUTOCLOSE
 	end
 
@@ -331,7 +330,7 @@ VeilstoneCity_Gym_Text_ColbyPost:
 	.string "you like a stack of bricks!$"
 
 VeilstoneCity_Gym_EventScript_Darren::
-	trainerbattle_single TRAINER_JACKI_2, VeilstoneCity_Gym_Text_DarrenIntro, VeilstoneCity_Gym_Text_DarrenDefeat, VeilstoneCity_Gym_EventScript_JocelynBrightenRoom
+	trainerbattle_single TRAINER_JACKI_2, VeilstoneCity_Gym_Text_DarrenIntro, VeilstoneCity_Gym_Text_DarrenDefeat
 	msgbox VeilstoneCity_Gym_Text_DarrenPost, MSGBOX_AUTOCLOSE
 	end
 
@@ -350,7 +349,7 @@ VeilstoneCity_Gym_Text_DarrenPost:
 	.string "POKéMON, however.$"
 
 VeilstoneCity_Gym_EventScript_Jeffery::
-	trainerbattle_single TRAINER_JACKI_3, VeilstoneCity_Gym_Text_JefferyIntro, VeilstoneCity_Gym_Text_JefferyDefeat, VeilstoneCity_Gym_EventScript_LauraBrightenRoom
+	trainerbattle_single TRAINER_JACKI_3, VeilstoneCity_Gym_Text_JefferyIntro, VeilstoneCity_Gym_Text_JefferyDefeat
 	msgbox VeilstoneCity_Gym_Text_JefferyPost, MSGBOX_AUTOCLOSE
 	end
 
@@ -370,7 +369,7 @@ VeilstoneCity_Gym_Text_JefferyPost:
 	.string "making excuses.$"
 
 VeilstoneCity_Gym_EventScript_Rafael::
-	trainerbattle_single TRAINER_JACKI_4, VeilstoneCity_Gym_Text_RafaelIntro, VeilstoneCity_Gym_Text_RafaelDefeat, VeilstoneCity_Gym_EventScript_CristianBrightenRoom
+	trainerbattle_single TRAINER_JACKI_4, VeilstoneCity_Gym_Text_RafaelIntro, VeilstoneCity_Gym_Text_RafaelDefeat
 	msgbox VeilstoneCity_Gym_Text_RafaelPost, MSGBOX_AUTOCLOSE
 	end
 
@@ -557,11 +556,11 @@ VeilstoneCity_Gym_Text_SNGuideInfo:
 	.string "trains barefoot.\p"
 	.string "She uses POKéMON like MEDITITE,\n"
 	.string "MACHOKE and her partner LUCARIO.\p"
-	.string "Fighting types are weak to Flying,\n"
-	.string "Psychic and Fairy moves!\p"
-	.string "This Gym is a pitch-dark maze. Every\n"
-	.string "Trainer you defeat makes the room a\l"
-	.string "little brighter.\p"
-	.string "Battle them all to light up the way to\n"
-	.string "MAYLENE!$"
+	.string "Fighting types are weak to Flying\n"
+	.string "and Psychic moves!\p"
+	.string "Piles of tires block the direct way.\n"
+	.string "The only road goes through the rings,\l"
+	.string "and her Trainers are waiting in them.\p"
+	.string "Climb up, win, and get out on the\n"
+	.string "other side!$"
 

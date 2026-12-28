@@ -1,5 +1,37 @@
 EternaCity_Gym_MapScripts::
+	map_script MAP_SCRIPT_ON_LOAD, EternaCity_Gym_OnLoad
 	.byte 0
+
+@ The long hand points west, then east, and at last north to Gardenia.
+EternaCity_Gym_OnLoad:
+	call EternaCity_Gym_EventScript_SetClock
+	end
+
+EternaCity_Gym_EventScript_TurnClock::
+	playse SE_SWITCH
+	call EternaCity_Gym_EventScript_SetClock
+	special DrawWholeMapView
+	waitse
+	return
+
+EternaCity_Gym_EventScript_SetClock::
+	setvar VAR_TEMP_0, 0
+	call_if_defeated TRAINER_VITO, EternaCity_Gym_EventScript_CountTrainer
+	call_if_defeated TRAINER_OWEN, EternaCity_Gym_EventScript_CountTrainer
+	call_if_defeated TRAINER_WARREN, EternaCity_Gym_EventScript_CountTrainer
+	call_if_set FLAG_BADGE02_GET, EternaCity_Gym_EventScript_AllTrainers
+	call_if_eq VAR_TEMP_0, 1, EternaCity_Gym_EventScript_ClockHandE
+	call_if_eq VAR_TEMP_0, 2, EternaCity_Gym_EventScript_ClockHandW
+	call_if_ge VAR_TEMP_0, 3, EternaCity_Gym_EventScript_ClockHandN
+	return
+
+EternaCity_Gym_EventScript_CountTrainer::
+	addvar VAR_TEMP_0, 1
+	return
+
+EternaCity_Gym_EventScript_AllTrainers::
+	setvar VAR_TEMP_0, 3
+	return
 
 EternaCity_Gym_EventScript_Gardenia::
 	goto_if_set FLAG_SYS_GAME_CLEAR, EternaCity_Gym_EventScript_SNRematch
@@ -95,8 +127,14 @@ EternaCity_Gym_Text_Guide:
 	.string "I’m the Gym guide! I help out Trainers\n"
 	.string "who come to challenge the Gym Leader.$"
 
+EternaCity_Gym_EventScript_CarolineBeaten::
+	settrainerflag TRAINER_VITO
+	call EternaCity_Gym_EventScript_TurnClock
+	msgbox EternaCity_Gym_Text_CarolinePost, MSGBOX_AUTOCLOSE
+	end
+
 EternaCity_Gym_EventScript_Caroline::
-	trainerbattle_single TRAINER_VITO, EternaCity_Gym_Text_CarolineIntro, EternaCity_Gym_Text_CarolineDefeat
+	trainerbattle_single TRAINER_VITO, EternaCity_Gym_Text_CarolineIntro, EternaCity_Gym_Text_CarolineDefeat, EternaCity_Gym_EventScript_CarolineBeaten
 	msgbox EternaCity_Gym_Text_CarolinePost, MSGBOX_AUTOCLOSE
 	end
 
@@ -110,8 +148,14 @@ EternaCity_Gym_Text_CarolinePost:
 	.string "GARDENIA loves GRASS-type POKéMON\n"
 	.string "more than anything.$"
 
+EternaCity_Gym_EventScript_JennaBeaten::
+	settrainerflag TRAINER_OWEN
+	call EternaCity_Gym_EventScript_TurnClock
+	msgbox EternaCity_Gym_Text_JennaPost, MSGBOX_AUTOCLOSE
+	end
+
 EternaCity_Gym_EventScript_Jenna::
-	trainerbattle_single TRAINER_OWEN, EternaCity_Gym_Text_JennaIntro, EternaCity_Gym_Text_JennaDefeat
+	trainerbattle_single TRAINER_OWEN, EternaCity_Gym_Text_JennaIntro, EternaCity_Gym_Text_JennaDefeat, EternaCity_Gym_EventScript_JennaBeaten
 	msgbox EternaCity_Gym_Text_JennaPost, MSGBOX_AUTOCLOSE
 	end
 
@@ -127,8 +171,14 @@ EternaCity_Gym_Text_JennaPost:
 	.string "FIRE and FLYING moves are strong\n"
 	.string "against GRASS POKéMON.$"
 
+EternaCity_Gym_EventScript_AngelaBeaten::
+	settrainerflag TRAINER_WARREN
+	call EternaCity_Gym_EventScript_TurnClock
+	msgbox EternaCity_Gym_Text_AngelaPost, MSGBOX_AUTOCLOSE
+	end
+
 EternaCity_Gym_EventScript_Angela::
-	trainerbattle_single TRAINER_WARREN, EternaCity_Gym_Text_AngelaIntro, EternaCity_Gym_Text_AngelaDefeat
+	trainerbattle_single TRAINER_WARREN, EternaCity_Gym_Text_AngelaIntro, EternaCity_Gym_Text_AngelaDefeat, EternaCity_Gym_EventScript_AngelaBeaten
 	msgbox EternaCity_Gym_Text_AngelaPost, MSGBOX_AUTOCLOSE
 	end
 
@@ -219,6 +269,113 @@ EternaCity_Gym_Text_SNGuideInfo:
 	.string "TURTWIG, CHERRIM and ROSERADE.\p"
 	.string "Grass types are weak to Fire, Flying,\n"
 	.string "Ice, Poison and Bug moves!\p"
-	.string "Her Trainers are waiting among the\n"
-	.string "trees. Beat them on your way to\l"
-	.string "GARDENIA!$"
+	.string "See the giant flower clock? Its hands\n"
+	.string "are the only bridge over the flowers.\p"
+	.string "They turn every time you beat one of\n"
+	.string "her three Trainers. Beat them all and\l"
+	.string "the long hand will point at GARDENIA!$"
+
+@ BEGIN generated clock hands
+EternaCity_Gym_EventScript_ClockHandE::
+	setmetatile 10, 10, 0x279, FALSE
+	setmetatile 10, 11, 0x286, TRUE
+	setmetatile 10, 12, 0x290, TRUE
+	setmetatile 11, 12, 0x28E, TRUE
+	setmetatile 9, 13, 0x29B, TRUE
+	setmetatile 10, 13, 0x29B, TRUE
+	setmetatile 11, 13, 0x29B, TRUE
+	setmetatile 9, 14, 0x2A5, TRUE
+	setmetatile 10, 14, 0x2A5, TRUE
+	setmetatile 11, 14, 0x2A5, TRUE
+	setmetatile 5, 15, 0x2B4, TRUE
+	setmetatile 6, 15, 0x2B3, TRUE
+	setmetatile 7, 15, 0x2B2, TRUE
+	setmetatile 8, 15, 0x2B1, TRUE
+	setmetatile 9, 15, 0x34F, TRUE
+	setmetatile 10, 15, 0x2AF, TRUE
+	setmetatile 11, 15, 0x350, TRUE
+	setmetatile 12, 15, 0x351, TRUE
+	setmetatile 13, 15, 0x352, TRUE
+	setmetatile 14, 15, 0x353, TRUE
+	setmetatile 15, 15, 0x354, TRUE
+	setmetatile 5, 16, 0x2C1, TRUE
+	setmetatile 6, 16, 0x2B4, TRUE
+	setmetatile 7, 16, 0x2B2, TRUE
+	setmetatile 8, 16, 0x2B1, TRUE
+	setmetatile 9, 16, 0x355, TRUE
+	setmetatile 11, 16, 0x356, FALSE
+	setmetatile 12, 16, 0x357, FALSE
+	setmetatile 13, 16, 0x358, FALSE
+	setmetatile 14, 16, 0x359, FALSE
+	setmetatile 15, 16, 0x35A, FALSE
+	return
+
+EternaCity_Gym_EventScript_ClockHandN::
+	setmetatile 10, 10, 0x35B, FALSE
+	setmetatile 10, 11, 0x35C, FALSE
+	setmetatile 10, 12, 0x35D, FALSE
+	setmetatile 11, 12, 0x35E, TRUE
+	setmetatile 9, 13, 0x35F, TRUE
+	setmetatile 10, 13, 0x35D, FALSE
+	setmetatile 11, 13, 0x360, TRUE
+	setmetatile 9, 14, 0x361, TRUE
+	setmetatile 10, 14, 0x35D, FALSE
+	setmetatile 11, 14, 0x362, TRUE
+	setmetatile 5, 15, 0x2B4, TRUE
+	setmetatile 6, 15, 0x2B3, TRUE
+	setmetatile 7, 15, 0x2B2, TRUE
+	setmetatile 8, 15, 0x2B1, TRUE
+	setmetatile 9, 15, 0x363, TRUE
+	setmetatile 10, 15, 0x364, FALSE
+	setmetatile 11, 15, 0x365, TRUE
+	setmetatile 12, 15, 0x2B1, TRUE
+	setmetatile 13, 15, 0x2B2, TRUE
+	setmetatile 14, 15, 0x2B3, TRUE
+	setmetatile 15, 15, 0x2B4, TRUE
+	setmetatile 5, 16, 0x2C1, TRUE
+	setmetatile 6, 16, 0x2B4, TRUE
+	setmetatile 7, 16, 0x2B2, TRUE
+	setmetatile 8, 16, 0x2B1, TRUE
+	setmetatile 9, 16, 0x355, TRUE
+	setmetatile 11, 16, 0x2C0, TRUE
+	setmetatile 12, 16, 0x2B1, TRUE
+	setmetatile 13, 16, 0x2B2, TRUE
+	setmetatile 14, 16, 0x2B4, TRUE
+	setmetatile 15, 16, 0x2C1, TRUE
+	return
+
+EternaCity_Gym_EventScript_ClockHandW::
+	setmetatile 10, 10, 0x279, FALSE
+	setmetatile 10, 11, 0x286, TRUE
+	setmetatile 10, 12, 0x290, TRUE
+	setmetatile 11, 12, 0x28E, TRUE
+	setmetatile 9, 13, 0x29B, TRUE
+	setmetatile 10, 13, 0x29B, TRUE
+	setmetatile 11, 13, 0x29B, TRUE
+	setmetatile 9, 14, 0x2A5, TRUE
+	setmetatile 10, 14, 0x2A5, TRUE
+	setmetatile 11, 14, 0x2A5, TRUE
+	setmetatile 5, 15, 0x2AA, TRUE
+	setmetatile 6, 15, 0x2AB, TRUE
+	setmetatile 7, 15, 0x2AC, TRUE
+	setmetatile 8, 15, 0x2AD, TRUE
+	setmetatile 9, 15, 0x2AE, TRUE
+	setmetatile 10, 15, 0x2AF, TRUE
+	setmetatile 11, 15, 0x2B0, TRUE
+	setmetatile 12, 15, 0x2B1, TRUE
+	setmetatile 13, 15, 0x2B2, TRUE
+	setmetatile 14, 15, 0x2B3, TRUE
+	setmetatile 15, 15, 0x2B4, TRUE
+	setmetatile 5, 16, 0x2BA, FALSE
+	setmetatile 6, 16, 0x2BB, FALSE
+	setmetatile 7, 16, 0x2BC, FALSE
+	setmetatile 8, 16, 0x2BD, FALSE
+	setmetatile 9, 16, 0x2BE, FALSE
+	setmetatile 11, 16, 0x2C0, TRUE
+	setmetatile 12, 16, 0x2B1, TRUE
+	setmetatile 13, 16, 0x2B2, TRUE
+	setmetatile 14, 16, 0x2B4, TRUE
+	setmetatile 15, 16, 0x2C1, TRUE
+	return
+
+@ END generated clock hands

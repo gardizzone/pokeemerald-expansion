@@ -48,7 +48,7 @@ HearthomeCity_Gym_Text_DonnyIntro:
 
 HearthomeCity_Gym_Text_DonnyDefeat:
 	.string "Argh! I should’ve sent you back to the\n"
-	.string "entrance with a warp panel!$"
+	.string "entrance through a wrong door!$"
 
 HearthomeCity_Gym_Text_DonnyPost:
 	.string "Just walk around and look for the blue\n"
@@ -130,8 +130,8 @@ HearthomeCity_Gym_EventScript_Catherine::
 	end
 
 HearthomeCity_Gym_Text_CatherineIntro:
-	.string "What does it feel like, stepping on one\n"
-	.string "warp panel after another without\l"
+	.string "What does it feel like, opening one\n"
+	.string "door after another without\l"
 	.string "knowing where it leads?$"
 
 HearthomeCity_Gym_Text_CatherineDefeat:
