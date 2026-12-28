@@ -301,6 +301,7 @@ Route202_Text_DawnTutorial_ScrD:
 	call_if_ne VAR_RESULT, FEMALE, Route202_Text_DawnTutorial_SNDawnCall
 	return
 Route202_Text_DawnTutorial_ScrL:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox Route202_Text_DawnTutorial_Lu, MSGBOX_DEFAULT
 	return
 
@@ -328,6 +329,7 @@ Route202_Text_DawnBye_ScrD:
 	call_if_ne VAR_RESULT, FEMALE, Route202_Text_DawnBye_SNDawnCall
 	return
 Route202_Text_DawnBye_ScrL:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox Route202_Text_DawnBye_Lu, MSGBOX_DEFAULT
 	return
 
@@ -340,10 +342,12 @@ Route202_Text_DawnBye_Lu:
 	.string "See you around!$"
 
 Route202_Text_DawnTutorial_SNDawnCall:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox Route202_Text_DawnTutorial, MSGBOX_DEFAULT
 	return
 
 Route202_Text_DawnTutorial_SNLucasCall:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox Route202_Text_DawnTutorial_SNLu, MSGBOX_DEFAULT
 	return
 
@@ -366,10 +370,12 @@ Route202_Text_DawnTutorial_SNLu:
 	.string "BALLS to get you started.$"
 
 Route202_Text_DawnBye_SNDawnCall:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox Route202_Text_DawnBye, MSGBOX_DEFAULT
 	return
 
 Route202_Text_DawnBye_SNLucasCall:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox Route202_Text_DawnBye_SNLu, MSGBOX_DEFAULT
 	return
 

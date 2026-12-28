@@ -358,7 +358,7 @@ PokemonLeague_NorthPokemonCenter_1F_EventScript_KBarryEnd::
 	return
 
 PokemonLeague_NorthPokemonCenter_1F_Text_KBarry1:
-	.string "???: Hey, blond kid. What’s your name?$"
+	.string "Blue: Hey, blond kid. What’s your name?$"
 
 PokemonLeague_NorthPokemonCenter_1F_Text_KBarry2:
 	.string "Barry: Huh? It’s {RIVAL}! And if you’re here\n"

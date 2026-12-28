@@ -93,7 +93,7 @@ EternaCity_Text_BarryBye:
 	.string "statue. See you around!$"
 
 EternaCity_Text_Cynthia:
-	.string "???: Oh, that device you have...\p"
+	.string "Cynthia: Oh, that device you have...\p"
 	.string "It is a POKéDEX? Wow, it brings back\n"
 	.string "some memories.\p"
 	.string "Pardon me, but what’s your name?\p"

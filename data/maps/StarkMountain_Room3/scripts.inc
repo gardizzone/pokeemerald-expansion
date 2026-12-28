@@ -217,14 +217,14 @@ StarkMountain_Room3_EventScript_SNCharon_T3:
 	.string "the reborn Team Galactic!$"
 
 StarkMountain_Room3_EventScript_SNCharon_T4:
-	.string "???: Go, go, go!$"
+	.string "Looker: Go, go, go!$"
 
 StarkMountain_Room3_EventScript_SNCharon_T5:
 	.string "Charon: No! The Magma Stone!\p"
 	.string "What?! What is going on?!$"
 
 StarkMountain_Room3_EventScript_SNCharon_T6:
-	.string "???: Excellent work, CROAGUNK!$"
+	.string "Looker: Excellent work, CROAGUNK!$"
 
 StarkMountain_Room3_EventScript_SNCharon_T7:
 	.string "Looker: Pah!\p"
@@ -425,7 +425,7 @@ StarkMountain_Room3_Text_KRockets1:
 	.string "You deal with this guy!$"
 
 StarkMountain_Room3_Text_KRockets2:
-	.string "???: Bravo, old man. A lovely speech.$"
+	.string "Archer: Bravo, old man. A lovely speech.$"
 
 StarkMountain_Room3_Text_KRockets3:
 	.string "Archer: But there is only one boss on\n"
@@ -448,7 +448,7 @@ StarkMountain_Room3_Text_KRockets6:
 	.string "us, and you are alone.$"
 
 StarkMountain_Room3_Text_KRockets7:
-	.string "???: Alone? Can’t you people count?$"
+	.string "Blue: Alone? Can’t you people count?$"
 
 StarkMountain_Room3_Text_KRockets8:
 	.string "Blue: Man, it’s hot in here! I leave you\n"
@@ -480,7 +480,7 @@ StarkMountain_Room3_Text_KRockets14:
 	.string "Watch out!$"
 
 StarkMountain_Room3_Text_KRockets15:
-	.string "???: Enough.$"
+	.string "Giovanni: Enough.$"
 
 StarkMountain_Room3_Text_KRockets16:
 	.string "Archer: Master Giovanni! Forgive us,\n"

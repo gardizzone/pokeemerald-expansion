@@ -257,14 +257,14 @@ DistortionWorld_Text_KCyrus2:
 	.string "the old one!$"
 
 DistortionWorld_Text_KCyrus3:
-	.string "???: Heh. Do go on. I haven’t been to\n"
+	.string "Giovanni: Heh. Do go on. I haven’t been to\n"
 	.string "the theater in three years.$"
 
 DistortionWorld_Text_KCyrus4:
 	.string "Cyrus: ...Who is there?$"
 
 DistortionWorld_Text_KCyrus5:
-	.string "???: Only a businessman who lost his\n"
+	.string "Giovanni: Only a businessman who lost his\n"
 	.string "way. I came here looking for a power\p"
 	.string "nobody else had. I found a rock to sit\n"
 	.string "on.$"
@@ -379,7 +379,7 @@ DistortionWorld_Text_KGiratina1:
 	.string "glowing!$"
 
 DistortionWorld_Text_KGiratina2:
-	.string "???: Remarkable. In three years I never\n"
+	.string "Giovanni: Remarkable. In three years I never\n"
 	.string "managed to make it blink. And you, a\p"
 	.string "child, made it bow.$"
 

@@ -472,11 +472,11 @@ JubilifeCity_Text_SNJRivalL:
 JubilifeCity_Text_SNJWHAAAT:
 	.string "WHAAAT?!$"
 JubilifeCity_Text_SNJHowDidYouUnmaskMe:
-	.string "Mysterious man: ...How did you know?\p"
+	.string "Looker: ...How did you know?\p"
 	.string "How did you unmask me as a member of\n"
 	.string "the International Police?!$"
 JubilifeCity_Text_SNJIKnowBetter:
-	.string "Shady man: ...Heh. You claim you were\n"
+	.string "Looker: ...Heh. You claim you were\n"
 	.string "only making conversation, do you?\p"
 	.string "But, I know better not to believe that.\n"
 	.string "No, no, no.\p"
@@ -917,14 +917,14 @@ JubilifeCity_Text_Looker:
 JubilifeCity_Text_LookerIntro:
 	.string "{STR_VAR_1}: That man... What is he\n"
 	.string "doing?\p"
-	.string "???: WHAAAT?!\p"
-	.string "Mysterious man: ...How did you know?\p"
+	.string "Looker: WHAAAT?!\p"
+	.string "Looker: ...How did you know?\p"
 	.string "How did you unmask me as a member of\n"
 	.string "the International Police?!\p"
 	.string "{STR_VAR_1}: Huh? What? I beg your\n"
 	.string "pardon? I was just making\l"
 	.string "conversation...\p"
-	.string "Shady man: ...Heh. You claim you were\n"
+	.string "Looker: ...Heh. You claim you were\n"
 	.string "only making conversation, do you?\p"
 	.string "But, I know better not to believe that.\n"
 	.string "No, no, no.\p"
@@ -1122,6 +1122,7 @@ JubilifeCity_Text_DawnWelcome_ScrD:
 	call_if_ne VAR_RESULT, FEMALE, JubilifeCity_Text_DawnWelcome_SNDawnCall
 	return
 JubilifeCity_Text_DawnWelcome_ScrL:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox JubilifeCity_Text_DawnWelcome_Lu, MSGBOX_DEFAULT
 	return
 
@@ -1147,6 +1148,7 @@ JubilifeCity_Text_DawnSchool_ScrD:
 	call_if_ne VAR_RESULT, FEMALE, JubilifeCity_Text_DawnSchool_SNDawnCall
 	return
 JubilifeCity_Text_DawnSchool_ScrL:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox JubilifeCity_Text_DawnSchool_Lu, MSGBOX_DEFAULT
 	return
 
@@ -1165,19 +1167,20 @@ JubilifeCity_Text_LookerIntro_ScrD:
 	call_if_ne VAR_RESULT, FEMALE, JubilifeCity_Text_LookerIntro_SNDawnCall
 	return
 JubilifeCity_Text_LookerIntro_ScrL:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox JubilifeCity_Text_LookerIntro_Lu, MSGBOX_DEFAULT
 	return
 
 JubilifeCity_Text_LookerIntro_Lu:
 	.string "{STR_VAR_1}: That guy... What’s he\n"
 	.string "doing?\p"
-	.string "???: WHAAAT?!\p"
-	.string "Mysterious man: ...How did you know?\p"
+	.string "Looker: WHAAAT?!\p"
+	.string "Looker: ...How did you know?\p"
 	.string "How did you unmask me as a member of\n"
 	.string "the International Police?!\p"
 	.string "{STR_VAR_1}: Huh? What? Are you\n"
 	.string "kidding? I was just making small talk...\p"
-	.string "Shady man: ...Heh. You claim you were\n"
+	.string "Looker: ...Heh. You claim you were\n"
 	.string "only making conversation, do you?\p"
 	.string "But, I know better not to believe that.\n"
 	.string "No, no, no.\p"
@@ -1214,6 +1217,7 @@ JubilifeCity_Text_LookerBye_ScrD:
 	call_if_ne VAR_RESULT, FEMALE, JubilifeCity_Text_LookerBye_SNDawnCall
 	return
 JubilifeCity_Text_LookerBye_ScrL:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox JubilifeCity_Text_LookerBye_Lu, MSGBOX_DEFAULT
 	return
 
@@ -1235,6 +1239,7 @@ JubilifeCity_Text_GruntsThreaten_ScrD:
 	call_if_ne VAR_RESULT, FEMALE, JubilifeCity_Text_GruntsThreaten_SNDawnCall
 	return
 JubilifeCity_Text_GruntsThreaten_ScrL:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox JubilifeCity_Text_GruntsThreaten_Lu, MSGBOX_DEFAULT
 	return
 
@@ -1286,6 +1291,7 @@ JubilifeCity_Text_RowanThanks_ScrD:
 	call_if_ne VAR_RESULT, FEMALE, JubilifeCity_Text_RowanThanks_SNDawnCall
 	return
 JubilifeCity_Text_RowanThanks_ScrL:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox JubilifeCity_Text_RowanThanks_Lu, MSGBOX_DEFAULT
 	return
 
@@ -1330,10 +1336,12 @@ JubilifeCity_Text_RowanThanks_Lu:
 	.string "Take care now.$"
 
 JubilifeCity_Text_DawnWelcome_SNDawnCall:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox JubilifeCity_Text_DawnWelcome, MSGBOX_DEFAULT
 	return
 
 JubilifeCity_Text_DawnWelcome_SNLucasCall:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox JubilifeCity_Text_DawnWelcome_SNLu, MSGBOX_DEFAULT
 	return
 
@@ -1354,10 +1362,12 @@ JubilifeCity_Text_DawnWelcome_SNLu:
 	.string "Come on! It’s all right. Follow me.$"
 
 JubilifeCity_Text_DawnSchool_SNDawnCall:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox JubilifeCity_Text_DawnSchool, MSGBOX_DEFAULT
 	return
 
 JubilifeCity_Text_DawnSchool_SNLucasCall:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox JubilifeCity_Text_DawnSchool_SNLu, MSGBOX_DEFAULT
 	return
 
@@ -1371,23 +1381,25 @@ JubilifeCity_Text_DawnSchool_SNLu:
 	.string "OK, see you around!$"
 
 JubilifeCity_Text_LookerIntro_SNDawnCall:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox JubilifeCity_Text_LookerIntro, MSGBOX_DEFAULT
 	return
 
 JubilifeCity_Text_LookerIntro_SNLucasCall:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox JubilifeCity_Text_LookerIntro_SNLu, MSGBOX_DEFAULT
 	return
 
 JubilifeCity_Text_LookerIntro_SNLu:
 	.string "{STR_VAR_1}: That guy... What’s he\n"
 	.string "doing?\p"
-	.string "???: WHAAAT?!\p"
-	.string "Mysterious man: ...How did you know?\p"
+	.string "Looker: WHAAAT?!\p"
+	.string "Looker: ...How did you know?\p"
 	.string "How did you unmask me as a member of\n"
 	.string "the International Police?!\p"
 	.string "{STR_VAR_1}: Huh? What? Are you\n"
 	.string "kidding? I was just making small talk...\p"
-	.string "Shady man: ...Heh. You claim you were\n"
+	.string "Looker: ...Heh. You claim you were\n"
 	.string "only making conversation, do you?\p"
 	.string "But, I know better not to believe that.\n"
 	.string "No, no, no.\p"
@@ -1419,10 +1431,12 @@ JubilifeCity_Text_LookerIntro_SNLu:
 	.string "Perhaps you can make use of this?$"
 
 JubilifeCity_Text_LookerBye_SNDawnCall:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox JubilifeCity_Text_LookerBye, MSGBOX_DEFAULT
 	return
 
 JubilifeCity_Text_LookerBye_SNLucasCall:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox JubilifeCity_Text_LookerBye_SNLu, MSGBOX_DEFAULT
 	return
 
@@ -1439,10 +1453,12 @@ JubilifeCity_Text_LookerBye_SNLu:
 	.string "International Police sounds hard.$"
 
 JubilifeCity_Text_GruntsThreaten_SNDawnCall:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox JubilifeCity_Text_GruntsThreaten, MSGBOX_DEFAULT
 	return
 
 JubilifeCity_Text_GruntsThreaten_SNLucasCall:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox JubilifeCity_Text_GruntsThreaten_SNLu, MSGBOX_DEFAULT
 	return
 
@@ -1489,10 +1505,12 @@ JubilifeCity_Text_GruntsThreaten_SNLu:
 	.string "battle these guys!$"
 
 JubilifeCity_Text_RowanThanks_SNDawnCall:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox JubilifeCity_Text_RowanThanks, MSGBOX_DEFAULT
 	return
 
 JubilifeCity_Text_RowanThanks_SNLucasCall:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox JubilifeCity_Text_RowanThanks_SNLu, MSGBOX_DEFAULT
 	return
 

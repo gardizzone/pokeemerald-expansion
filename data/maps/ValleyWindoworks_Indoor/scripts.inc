@@ -328,7 +328,7 @@ ValleyWindoworks_Indoor_EventScript_KLance::
 	return
 
 ValleyWindoworks_Indoor_Text_KLance1:
-	.string "???: Hold it! ...No. You’re not one of\n"
+	.string "Lance: Hold it! ...No. You’re not one of\n"
 	.string "them.$"
 
 ValleyWindoworks_Indoor_Text_KLance2:

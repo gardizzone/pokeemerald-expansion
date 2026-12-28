@@ -200,7 +200,7 @@ CelesticTown_Ruins_Text_SNCharm3:
 	.string "look around inside the ruins?$"
 
 CelesticTown_Ruins_Text_SNCyrusTalk:
-	.string "???: I would like to know more about\n"
+	.string "Cyrus: I would like to know more about\n"
 	.string "that legend, if you will.\p"
 	.string "Elder: Who might you be...?\p"
 	.string "Cyrus: My name is Cyrus.\p"

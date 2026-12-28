@@ -49,7 +49,7 @@ LakeVerity_Movement_SNCyrusTurn:
 	step_end
 
 LakeVerity_Text_Cyrus:
-	.string "???: ...The flowing time... ...The\n"
+	.string "Cyrus: ...The flowing time... ...The\n"
 	.string "expanding space...\p"
 	.string "I will make it all mine one day... Cyrus\n"
 	.string "is my name. Remember it...\p"
@@ -57,7 +57,7 @@ LakeVerity_Text_Cyrus:
 	.string "legendary POKéMON of the lake bed...$"
 
 LakeVerity_Text_Cyrus2:
-	.string "???: Allow me to pass. Step aside.$"
+	.string "Cyrus: Allow me to pass. Step aside.$"
 
 LakeVerity_Text_Cry:
 	.string "Kyauuun!$"
@@ -472,6 +472,7 @@ LakeVerity_Text_SNAfterMars2_ScrD:
 	call_if_ne VAR_RESULT, FEMALE, LakeVerity_Text_SNAfterMars2_SNDawnCall
 	return
 LakeVerity_Text_SNAfterMars2_ScrL:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox LakeVerity_Text_SNAfterMars2_Lu, MSGBOX_DEFAULT
 	return
 
@@ -482,10 +483,12 @@ LakeVerity_Text_SNAfterMars2_Lu:
 	.string "they took from the lakes...$"
 
 LakeVerity_Text_SNAfterMars2_SNDawnCall:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox LakeVerity_Text_SNAfterMars2, MSGBOX_DEFAULT
 	return
 
 LakeVerity_Text_SNAfterMars2_SNLucasCall:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox LakeVerity_Text_SNAfterMars2_SNLu, MSGBOX_DEFAULT
 	return
 

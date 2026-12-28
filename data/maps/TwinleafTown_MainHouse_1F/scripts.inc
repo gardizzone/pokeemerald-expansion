@@ -292,10 +292,10 @@ TwinleafTown_MainHouse_1F_Text_SNBarrysMomAsk:
 	.string "{RIVAL} for me.$"
 
 TwinleafTown_MainHouse_1F_Text_BarrysMom2:
-	.string "{PLAYER}’s mom: Let me think...\p"
+	.string "{RIVAL}’s mom: Let me think...\p"
 	.string "Knowing my boy, he would probably head\n"
 	.string "straight to Jubilife City...\p"
-	.string "OK, please take that to my {PLAYER}.\p"
+	.string "OK, please take that to my {RIVAL}.\p"
 	.string "Mom: Bye-bye, {PLAYER}! Enjoy your\n"
 	.string "adventure!$"
 

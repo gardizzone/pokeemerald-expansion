@@ -492,6 +492,7 @@ SandgemTown_Text_Dawn_ScrD:
 	call_if_ne VAR_RESULT, FEMALE, SandgemTown_Text_Dawn_SNDawnCall
 	return
 SandgemTown_Text_Dawn_ScrL:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox SandgemTown_Text_Dawn_Lu, MSGBOX_DEFAULT
 	return
 
@@ -509,6 +510,7 @@ SandgemTown_Text_DawnGoIn_ScrD:
 	call_if_ne VAR_RESULT, FEMALE, SandgemTown_Text_DawnGoIn_SNDawnCall
 	return
 SandgemTown_Text_DawnGoIn_ScrL:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox SandgemTown_Text_DawnGoIn_Lu, MSGBOX_DEFAULT
 	return
 
@@ -524,6 +526,7 @@ SandgemTown_Text_Rowan2_ScrD:
 	call_if_ne VAR_RESULT, FEMALE, SandgemTown_Text_Rowan2_SNDawnCall
 	return
 SandgemTown_Text_Rowan2_ScrL:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox SandgemTown_Text_Rowan2_Lu, MSGBOX_DEFAULT
 	return
 
@@ -542,6 +545,7 @@ SandgemTown_Text_Dawn2_ScrD:
 	call_if_ne VAR_RESULT, FEMALE, SandgemTown_Text_Dawn2_SNDawnCall
 	return
 SandgemTown_Text_Dawn2_ScrL:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox SandgemTown_Text_Dawn2_Lu, MSGBOX_DEFAULT
 	return
 
@@ -571,10 +575,12 @@ SandgemTown_Text_Dawn2_Lu:
 	.string "You’ll be safe then. OK, be seeing you!$"
 
 SandgemTown_Text_Dawn_SNDawnCall:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox SandgemTown_Text_Dawn, MSGBOX_DEFAULT
 	return
 
 SandgemTown_Text_Dawn_SNLucasCall:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox SandgemTown_Text_Dawn_SNLu, MSGBOX_DEFAULT
 	return
 
@@ -587,10 +593,12 @@ SandgemTown_Text_Dawn_SNLu:
 	.string "We’ll just go ahead and...$"
 
 SandgemTown_Text_DawnGoIn_SNDawnCall:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox SandgemTown_Text_DawnGoIn, MSGBOX_DEFAULT
 	return
 
 SandgemTown_Text_DawnGoIn_SNLucasCall:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox SandgemTown_Text_DawnGoIn_SNLu, MSGBOX_DEFAULT
 	return
 
@@ -601,10 +609,12 @@ SandgemTown_Text_DawnGoIn_SNLu:
 	.string "Anyway... Let’s go in.$"
 
 SandgemTown_Text_Rowan2_SNDawnCall:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox SandgemTown_Text_Rowan2, MSGBOX_DEFAULT
 	return
 
 SandgemTown_Text_Rowan2_SNLucasCall:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox SandgemTown_Text_Rowan2_SNLu, MSGBOX_DEFAULT
 	return
 
@@ -618,10 +628,12 @@ SandgemTown_Text_Rowan2_SNLu:
 	.string "So, follow me!$"
 
 SandgemTown_Text_Dawn2_SNDawnCall:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox SandgemTown_Text_Dawn2, MSGBOX_DEFAULT
 	return
 
 SandgemTown_Text_Dawn2_SNLucasCall:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox SandgemTown_Text_Dawn2_SNLu, MSGBOX_DEFAULT
 	return
 

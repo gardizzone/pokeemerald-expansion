@@ -46,7 +46,7 @@ PokmonLeague_EventScript_KBlue::
 	end
 
 PokmonLeague_Text_KBlue1:
-	.string "???: Took you long enough!$"
+	.string "Blue: Took you long enough!$"
 
 PokmonLeague_Text_KBlue2:
 	.string "Blue: I got through Victory Road an\n"

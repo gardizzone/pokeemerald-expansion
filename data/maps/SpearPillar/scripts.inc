@@ -691,7 +691,7 @@ SpearPillar_EventScript_KRiftEnter::
 	end
 
 SpearPillar_Text_KRift1:
-	.string "???: I’ll be taking that Chain!$"
+	.string "Archer: I’ll be taking that Chain!$"
 
 SpearPillar_Text_KRift2:
 	.string "Archer: Nobody move! With this, I can\n"
@@ -720,7 +720,7 @@ SpearPillar_Text_KRift7:
 	.string "the air itself.$"
 
 SpearPillar_Text_KRift8:
-	.string "???: {PLAYER}!$"
+	.string "Cynthia: {PLAYER}!$"
 
 SpearPillar_Text_KRift9:
 	.string "Cynthia: I’m too late to stop him... but\n"
