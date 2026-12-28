@@ -1974,3 +1974,14 @@ const struct Tileset gTileset_SinnohFrontierOutsidePrimary =
     .metatileAttributes = gMetatileAttributes_SinnohFrontierOutsidePrimary,
     .callback = InitTilesetAnim_SinnohFrontierOutside,
 };
+
+const struct Tileset gTileset_JubilifeCity =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_JubilifeCity,
+    .palettes = gTilesetPalettes_JubilifeCity,
+    .metatiles = gMetatiles_JubilifeCity,
+    .metatileAttributes = gMetatileAttributes_JubilifeCity,
+    .callback = NULL,
+};
