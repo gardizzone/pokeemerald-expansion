@@ -194,7 +194,6 @@ SnowpointCity_Gym_B1F_Text_SergioDefeat:
 	.string "This result... ...It’s cold. Bitter cold.$"
 
 SnowpointCity_Gym_B1F_Text_SergioPost:
-	.string "Up there, the ice cracks with every\n"
-	.string "step.\p"
-	.string "Cross each tile only once, or you’ll end\n"
-	.string "up down here with us again!$"
+	.string "Fresh snow is your friend in here.\p"
+	.string "It’s the only place where your feet\n"
+	.string "stop on their own!$"

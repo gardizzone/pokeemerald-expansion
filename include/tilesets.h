@@ -17,6 +17,7 @@ extern const struct Tileset gTileset_Rustboro;
 extern const struct Tileset gTileset_Fallarbor;
 extern const struct Tileset gTileset_Mauville;
 extern const struct Tileset gTileset_Canalave;
+extern const struct Tileset gTileset_JubilifeCity;
 extern const struct Tileset gTileset_Celestic;
 extern const struct Tileset gTileset_Jubilife;
 extern const struct Tileset gTileset_Hearthome;

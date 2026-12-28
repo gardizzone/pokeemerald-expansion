@@ -472,11 +472,11 @@ JubilifeCity_Text_SNJRivalL:
 JubilifeCity_Text_SNJWHAAAT:
 	.string "WHAAAT?!$"
 JubilifeCity_Text_SNJHowDidYouUnmaskMe:
-	.string "Mysterious man: ...How did you know?\p"
+	.string "Looker: ...How did you know?\p"
 	.string "How did you unmask me as a member of\n"
 	.string "the International Police?!$"
 JubilifeCity_Text_SNJIKnowBetter:
-	.string "Shady man: ...Heh. You claim you were\n"
+	.string "Looker: ...Heh. You claim you were\n"
 	.string "only making conversation, do you?\p"
 	.string "But, I know better not to believe that.\n"
 	.string "No, no, no.\p"
@@ -537,10 +537,9 @@ JubilifeCity_EventScript_PresidentScene::
 	lockall
 	applymovement LOCALID_JUBILIFE_PRESIDENT, Common_Movement_ExclamationMark
 	waitmovement 0
-	applymovement LOCALID_JUBILIFE_PRESIDENT, JubilifeCity_Movement_PresidentWalks
+	sn_walktoplayer LOCALID_JUBILIFE_PRESIDENT, SN_SPEED_NORMAL
 	waitmovement 0
-	applymovement LOCALID_JUBILIFE_PRESIDENT, Common_Movement_FaceRight
-	applymovement LOCALID_PLAYER, Common_Movement_FaceLeft
+	sn_playerface LOCALID_JUBILIFE_PRESIDENT
 	waitmovement 0
 	msgbox JubilifeCity_Text_PresidentCampaign, MSGBOX_DEFAULT
 	closemessage
@@ -658,6 +657,12 @@ JubilifeCity_EventScript_GalacticScene::
 	call Sinnoh_EventScript_BufferCounterpartName
 	applymovement LOCALID_JUBILIFE_GRUNT_1, Common_Movement_ExclamationMark
 	waitmovement 0
+	sn_walktoplayer LOCALID_JUBILIFE_GRUNT_1, SN_SPEED_NORMAL
+	waitmovement 0
+	sn_playerface LOCALID_JUBILIFE_GRUNT_1
+	waitmovement 0
+	sn_walktoplayer LOCALID_JUBILIFE_GRUNT_2, SN_SPEED_NORMAL
+	waitmovement 0
 	checkplayergender
 	call_if_eq VAR_RESULT, MALE, JubilifeCity_Text_GruntsThreaten_ScrD
 	call_if_eq VAR_RESULT, FEMALE, JubilifeCity_Text_GruntsThreaten_ScrL
@@ -706,20 +711,28 @@ JubilifeCity_EventScript_SNMulti_Battle:
 	addobject LOCALID_JUBILIFE_DAWN
 	msgbox JubilifeCity_Text_GruntsFlee, MSGBOX_DEFAULT
 	closemessage
-	fadescreenswapbuffers FADE_TO_BLACK
+	sn_leave LOCALID_JUBILIFE_GRUNT_1, SN_SPEED_FAST, 0
+	sn_leave LOCALID_JUBILIFE_GRUNT_2, SN_SPEED_FAST, 1
+	waitmovement LOCALID_JUBILIFE_GRUNT_1
+	waitmovement LOCALID_JUBILIFE_GRUNT_2
 	removeobject LOCALID_JUBILIFE_GRUNT_1
 	removeobject LOCALID_JUBILIFE_GRUNT_2
-	fadescreenswapbuffers FADE_FROM_BLACK
+	sn_walktoplayer LOCALID_JUBILIFE_ROWAN, SN_SPEED_NORMAL
+	waitmovement 0
+	sn_playerface LOCALID_JUBILIFE_ROWAN
+	waitmovement 0
 	checkplayergender
 	call_if_eq VAR_RESULT, MALE, JubilifeCity_Text_RowanThanks_ScrD
 	call_if_eq VAR_RESULT, FEMALE, JubilifeCity_Text_RowanThanks_ScrL
 	closemessage
-	fadescreenswapbuffers FADE_TO_BLACK
+	sn_leave LOCALID_JUBILIFE_ROWAN, SN_SPEED_NORMAL, 0
+	sn_leave LOCALID_JUBILIFE_DAWN, SN_SPEED_NORMAL, 1
+	waitmovement LOCALID_JUBILIFE_ROWAN
+	waitmovement LOCALID_JUBILIFE_DAWN
 	removeobject LOCALID_JUBILIFE_ROWAN
 	removeobject LOCALID_JUBILIFE_DAWN
 	setflag FLAG_HIDE_JUBILIFE_DAWN
 	setflag FLAG_HIDE_JUBILIFE_GRUNTS
-	fadescreenswapbuffers FADE_FROM_BLACK
 	setvar VAR_SINNOH_STORY, 20
 	releaseall
 	end
@@ -917,14 +930,14 @@ JubilifeCity_Text_Looker:
 JubilifeCity_Text_LookerIntro:
 	.string "{STR_VAR_1}: That man... What is he\n"
 	.string "doing?\p"
-	.string "???: WHAAAT?!\p"
-	.string "Mysterious man: ...How did you know?\p"
+	.string "Looker: WHAAAT?!\p"
+	.string "Looker: ...How did you know?\p"
 	.string "How did you unmask me as a member of\n"
 	.string "the International Police?!\p"
 	.string "{STR_VAR_1}: Huh? What? I beg your\n"
 	.string "pardon? I was just making\l"
 	.string "conversation...\p"
-	.string "Shady man: ...Heh. You claim you were\n"
+	.string "Looker: ...Heh. You claim you were\n"
 	.string "only making conversation, do you?\p"
 	.string "But, I know better not to believe that.\n"
 	.string "No, no, no.\p"
@@ -1018,6 +1031,10 @@ JubilifeCity_EventScript_LookerScene::
 	playbgm MUS_PL_LOOKER, FALSE
 	applymovement LOCALID_JUBILIFE_LOOKER, Common_Movement_ExclamationMark
 	waitmovement 0
+	sn_walktoplayer LOCALID_JUBILIFE_LOOKER, SN_SPEED_NORMAL
+	waitmovement 0
+	sn_playerface LOCALID_JUBILIFE_LOOKER
+	waitmovement 0
 	checkplayergender
 	call_if_eq VAR_RESULT, MALE, JubilifeCity_Text_LookerIntro_ScrD
 	call_if_eq VAR_RESULT, FEMALE, JubilifeCity_Text_LookerIntro_ScrL
@@ -1026,10 +1043,10 @@ JubilifeCity_EventScript_LookerScene::
 	call_if_eq VAR_RESULT, MALE, JubilifeCity_Text_LookerBye_ScrD
 	call_if_eq VAR_RESULT, FEMALE, JubilifeCity_Text_LookerBye_ScrL
 	closemessage
-	fadescreenswapbuffers FADE_TO_BLACK
+	sn_leave LOCALID_JUBILIFE_LOOKER, SN_SPEED_FAST
+	waitmovement 0
 	removeobject LOCALID_JUBILIFE_LOOKER
 	setflag FLAG_HIDE_JUBILIFE_LOOKER
-	fadescreenswapbuffers FADE_FROM_BLACK
 	setvar VAR_SINNOH_LOOKER, 1
 	fadedefaultbgm
 JubilifeCity_EventScript_LookerEnd::
@@ -1122,6 +1139,7 @@ JubilifeCity_Text_DawnWelcome_ScrD:
 	call_if_ne VAR_RESULT, FEMALE, JubilifeCity_Text_DawnWelcome_SNDawnCall
 	return
 JubilifeCity_Text_DawnWelcome_ScrL:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox JubilifeCity_Text_DawnWelcome_Lu, MSGBOX_DEFAULT
 	return
 
@@ -1147,6 +1165,7 @@ JubilifeCity_Text_DawnSchool_ScrD:
 	call_if_ne VAR_RESULT, FEMALE, JubilifeCity_Text_DawnSchool_SNDawnCall
 	return
 JubilifeCity_Text_DawnSchool_ScrL:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox JubilifeCity_Text_DawnSchool_Lu, MSGBOX_DEFAULT
 	return
 
@@ -1165,19 +1184,20 @@ JubilifeCity_Text_LookerIntro_ScrD:
 	call_if_ne VAR_RESULT, FEMALE, JubilifeCity_Text_LookerIntro_SNDawnCall
 	return
 JubilifeCity_Text_LookerIntro_ScrL:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox JubilifeCity_Text_LookerIntro_Lu, MSGBOX_DEFAULT
 	return
 
 JubilifeCity_Text_LookerIntro_Lu:
 	.string "{STR_VAR_1}: That guy... What’s he\n"
 	.string "doing?\p"
-	.string "???: WHAAAT?!\p"
-	.string "Mysterious man: ...How did you know?\p"
+	.string "Looker: WHAAAT?!\p"
+	.string "Looker: ...How did you know?\p"
 	.string "How did you unmask me as a member of\n"
 	.string "the International Police?!\p"
 	.string "{STR_VAR_1}: Huh? What? Are you\n"
 	.string "kidding? I was just making small talk...\p"
-	.string "Shady man: ...Heh. You claim you were\n"
+	.string "Looker: ...Heh. You claim you were\n"
 	.string "only making conversation, do you?\p"
 	.string "But, I know better not to believe that.\n"
 	.string "No, no, no.\p"
@@ -1214,6 +1234,7 @@ JubilifeCity_Text_LookerBye_ScrD:
 	call_if_ne VAR_RESULT, FEMALE, JubilifeCity_Text_LookerBye_SNDawnCall
 	return
 JubilifeCity_Text_LookerBye_ScrL:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox JubilifeCity_Text_LookerBye_Lu, MSGBOX_DEFAULT
 	return
 
@@ -1235,6 +1256,7 @@ JubilifeCity_Text_GruntsThreaten_ScrD:
 	call_if_ne VAR_RESULT, FEMALE, JubilifeCity_Text_GruntsThreaten_SNDawnCall
 	return
 JubilifeCity_Text_GruntsThreaten_ScrL:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox JubilifeCity_Text_GruntsThreaten_Lu, MSGBOX_DEFAULT
 	return
 
@@ -1286,6 +1308,7 @@ JubilifeCity_Text_RowanThanks_ScrD:
 	call_if_ne VAR_RESULT, FEMALE, JubilifeCity_Text_RowanThanks_SNDawnCall
 	return
 JubilifeCity_Text_RowanThanks_ScrL:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox JubilifeCity_Text_RowanThanks_Lu, MSGBOX_DEFAULT
 	return
 
@@ -1330,10 +1353,12 @@ JubilifeCity_Text_RowanThanks_Lu:
 	.string "Take care now.$"
 
 JubilifeCity_Text_DawnWelcome_SNDawnCall:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox JubilifeCity_Text_DawnWelcome, MSGBOX_DEFAULT
 	return
 
 JubilifeCity_Text_DawnWelcome_SNLucasCall:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox JubilifeCity_Text_DawnWelcome_SNLu, MSGBOX_DEFAULT
 	return
 
@@ -1354,10 +1379,12 @@ JubilifeCity_Text_DawnWelcome_SNLu:
 	.string "Come on! It’s all right. Follow me.$"
 
 JubilifeCity_Text_DawnSchool_SNDawnCall:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox JubilifeCity_Text_DawnSchool, MSGBOX_DEFAULT
 	return
 
 JubilifeCity_Text_DawnSchool_SNLucasCall:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox JubilifeCity_Text_DawnSchool_SNLu, MSGBOX_DEFAULT
 	return
 
@@ -1371,23 +1398,25 @@ JubilifeCity_Text_DawnSchool_SNLu:
 	.string "OK, see you around!$"
 
 JubilifeCity_Text_LookerIntro_SNDawnCall:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox JubilifeCity_Text_LookerIntro, MSGBOX_DEFAULT
 	return
 
 JubilifeCity_Text_LookerIntro_SNLucasCall:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox JubilifeCity_Text_LookerIntro_SNLu, MSGBOX_DEFAULT
 	return
 
 JubilifeCity_Text_LookerIntro_SNLu:
 	.string "{STR_VAR_1}: That guy... What’s he\n"
 	.string "doing?\p"
-	.string "???: WHAAAT?!\p"
-	.string "Mysterious man: ...How did you know?\p"
+	.string "Looker: WHAAAT?!\p"
+	.string "Looker: ...How did you know?\p"
 	.string "How did you unmask me as a member of\n"
 	.string "the International Police?!\p"
 	.string "{STR_VAR_1}: Huh? What? Are you\n"
 	.string "kidding? I was just making small talk...\p"
-	.string "Shady man: ...Heh. You claim you were\n"
+	.string "Looker: ...Heh. You claim you were\n"
 	.string "only making conversation, do you?\p"
 	.string "But, I know better not to believe that.\n"
 	.string "No, no, no.\p"
@@ -1419,10 +1448,12 @@ JubilifeCity_Text_LookerIntro_SNLu:
 	.string "Perhaps you can make use of this?$"
 
 JubilifeCity_Text_LookerBye_SNDawnCall:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox JubilifeCity_Text_LookerBye, MSGBOX_DEFAULT
 	return
 
 JubilifeCity_Text_LookerBye_SNLucasCall:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox JubilifeCity_Text_LookerBye_SNLu, MSGBOX_DEFAULT
 	return
 
@@ -1439,10 +1470,12 @@ JubilifeCity_Text_LookerBye_SNLu:
 	.string "International Police sounds hard.$"
 
 JubilifeCity_Text_GruntsThreaten_SNDawnCall:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox JubilifeCity_Text_GruntsThreaten, MSGBOX_DEFAULT
 	return
 
 JubilifeCity_Text_GruntsThreaten_SNLucasCall:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox JubilifeCity_Text_GruntsThreaten_SNLu, MSGBOX_DEFAULT
 	return
 
@@ -1489,10 +1522,12 @@ JubilifeCity_Text_GruntsThreaten_SNLu:
 	.string "battle these guys!$"
 
 JubilifeCity_Text_RowanThanks_SNDawnCall:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox JubilifeCity_Text_RowanThanks, MSGBOX_DEFAULT
 	return
 
 JubilifeCity_Text_RowanThanks_SNLucasCall:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox JubilifeCity_Text_RowanThanks_SNLu, MSGBOX_DEFAULT
 	return
 

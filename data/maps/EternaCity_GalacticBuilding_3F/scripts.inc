@@ -94,7 +94,7 @@ EternaCity_GalacticBuilding_3F_EventScript_KAriana::
 	end
 
 EternaCity_GalacticBuilding_3F_Text_KAriana1:
-	.string "???: Not so fast, little one.$"
+	.string "Ariana: Not so fast, little one.$"
 
 EternaCity_GalacticBuilding_3F_Text_KAriana2:
 	.string "Ariana: So you are the child Proton was\n"

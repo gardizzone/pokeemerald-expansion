@@ -9350,7 +9350,7 @@
       "width": 70,
       "height": 64,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Rustboro",
+      "secondary_tileset": "gTileset_JubilifeCity",
       "border_filepath": "data/layouts/JubilifeCity/border.bin",
       "blockdata_filepath": "data/layouts/JubilifeCity/map.bin"
     },
@@ -9490,7 +9490,7 @@
       "width": 30,
       "height": 34,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Petalburg",
+      "secondary_tileset": "gTileset_JubilifeCity",
       "border_filepath": "data/layouts/Route202/border.bin",
       "blockdata_filepath": "data/layouts/Route202/map.bin"
     },
@@ -9500,7 +9500,7 @@
       "width": 64,
       "height": 30,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Rustboro",
+      "secondary_tileset": "gTileset_JubilifeCity",
       "border_filepath": "data/layouts/Route203/border.bin",
       "blockdata_filepath": "data/layouts/Route203/map.bin"
     },
@@ -9510,7 +9510,7 @@
       "width": 32,
       "height": 64,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Rustboro",
+      "secondary_tileset": "gTileset_JubilifeCity",
       "border_filepath": "data/layouts/Route204/border.bin",
       "blockdata_filepath": "data/layouts/Route204/map.bin"
     },
@@ -10557,10 +10557,10 @@
     {
       "id": "LAYOUT_OREBURGH_CITY_GYM",
       "name": "OreburghCity_Gym_Layout",
-      "width": 13,
-      "height": 16,
+      "width": 12,
+      "height": 32,
       "primary_tileset": "gTileset_Building",
-      "secondary_tileset": "gTileset_OreburghGym",
+      "secondary_tileset": "gTileset_OreburghGymSN",
       "border_filepath": "data/layouts/OreburghCity_Gym/border.bin",
       "blockdata_filepath": "data/layouts/OreburghCity_Gym/map.bin",
       "border_height": 2,
@@ -10840,10 +10840,10 @@
     {
       "id": "LAYOUT_ETERNA_CITY_GYM",
       "name": "EternaCity_Gym_Layout",
-      "width": 13,
-      "height": 20,
+      "width": 21,
+      "height": 32,
       "primary_tileset": "gTileset_Building",
-      "secondary_tileset": "gTileset_EternaGym",
+      "secondary_tileset": "gTileset_EternaGymSN",
       "border_filepath": "data/layouts/EternaCity_Gym/border.bin",
       "blockdata_filepath": "data/layouts/EternaCity_Gym/map.bin",
       "border_height": 2,
@@ -13037,49 +13037,49 @@
       "id": "LAYOUT_HEARTHOME_CITY_GYM",
       "name": "HearthomeCity_Gym_Layout",
       "width": 29,
-      "height": 25,
+      "height": 81,
       "primary_tileset": "gTileset_Building",
-      "secondary_tileset": "gTileset_HearthomeCityGym",
+      "secondary_tileset": "gTileset_HearthomeGymSN",
       "border_filepath": "data/layouts/HearthomeCity_Gym/border.bin",
       "blockdata_filepath": "data/layouts/HearthomeCity_Gym/map.bin"
     },
     {
       "id": "LAYOUT_VEILSTONE_CITY_GYM",
       "name": "VeilstoneCity_Gym_Layout",
-      "width": 18,
-      "height": 28,
+      "width": 24,
+      "height": 35,
       "primary_tileset": "gTileset_Building",
-      "secondary_tileset": "gTileset_DewfordGym",
+      "secondary_tileset": "gTileset_VeilstoneGymSN",
       "border_filepath": "data/layouts/VeilstoneCity_Gym/border.bin",
       "blockdata_filepath": "data/layouts/VeilstoneCity_Gym/map.bin"
     },
     {
       "id": "LAYOUT_PASTORIA_CITY_GYM",
       "name": "PastoriaCity_Gym_Layout",
-      "width": 17,
-      "height": 20,
+      "width": 25,
+      "height": 44,
       "primary_tileset": "gTileset_Building",
-      "secondary_tileset": "gTileset_PastoriaCityGym",
+      "secondary_tileset": "gTileset_PastoriaGymSN",
       "border_filepath": "data/layouts/PastoriaCity_Gym/border.bin",
       "blockdata_filepath": "data/layouts/PastoriaCity_Gym/map.bin"
     },
     {
       "id": "LAYOUT_CANALAVE_CITY_GYM",
       "name": "CanalaveCity_Gym_Layout",
-      "width": 20,
-      "height": 24,
+      "width": 31,
+      "height": 128,
       "primary_tileset": "gTileset_Building",
-      "secondary_tileset": "gTileset_CanalaveCityGym",
+      "secondary_tileset": "gTileset_CanalaveGymSN",
       "border_filepath": "data/layouts/CanalaveCity_Gym/border.bin",
       "blockdata_filepath": "data/layouts/CanalaveCity_Gym/map.bin"
     },
     {
       "id": "LAYOUT_SNOWPOINT_CITY_GYM_1F",
       "name": "SnowpointCity_Gym_1F_Layout",
-      "width": 17,
-      "height": 26,
+      "width": 23,
+      "height": 31,
       "primary_tileset": "gTileset_Building",
-      "secondary_tileset": "gTileset_SootopolisGym",
+      "secondary_tileset": "gTileset_SnowpointGymSN",
       "border_filepath": "data/layouts/SnowpointCity_Gym_1F/border.bin",
       "blockdata_filepath": "data/layouts/SnowpointCity_Gym_1F/map.bin"
     },
@@ -13096,10 +13096,10 @@
     {
       "id": "LAYOUT_SUNYSHORE_CITY_GYM",
       "name": "SunyshoreCity_Gym_Layout",
-      "width": 10,
-      "height": 21,
+      "width": 15,
+      "height": 22,
       "primary_tileset": "gTileset_Building",
-      "secondary_tileset": "gTileset_MauvilleGym",
+      "secondary_tileset": "gTileset_SunyshoreGym1SN",
       "border_filepath": "data/layouts/SunyshoreCity_Gym/border.bin",
       "blockdata_filepath": "data/layouts/SunyshoreCity_Gym/map.bin"
     },
@@ -13422,6 +13422,136 @@
       "secondary_tileset": "gTileset_BattleArena",
       "border_filepath": "data/layouts/BattleFrontier_BattleArenaLobby/border.bin",
       "blockdata_filepath": "data/layouts/SinnohFrontier_TrainingDojo/map.bin"
+    },
+    {
+      "id": "LAYOUT_PASTORIA_CITY_GYM_LOW",
+      "name": "PastoriaCity_Gym_Low_Layout",
+      "width": 25,
+      "height": 44,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_PastoriaGymSN",
+      "border_filepath": "data/layouts/PastoriaCity_Gym/border.bin",
+      "blockdata_filepath": "data/layouts/PastoriaCity_Gym_Low/map.bin"
+    },
+    {
+      "id": "LAYOUT_PASTORIA_CITY_GYM_HIGH",
+      "name": "PastoriaCity_Gym_High_Layout",
+      "width": 25,
+      "height": 44,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_PastoriaGymSN",
+      "border_filepath": "data/layouts/PastoriaCity_Gym/border.bin",
+      "blockdata_filepath": "data/layouts/PastoriaCity_Gym_High/map.bin"
+    },
+    {
+      "id": "LAYOUT_SUNYSHORE_CITY_GYM_TURN1",
+      "name": "SunyshoreCity_Gym_Turn1_Layout",
+      "width": 15,
+      "height": 22,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_SunyshoreGym1SN",
+      "border_filepath": "data/layouts/SunyshoreCity_Gym/border.bin",
+      "blockdata_filepath": "data/layouts/SunyshoreCity_Gym_Turn1/map.bin"
+    },
+    {
+      "id": "LAYOUT_SUNYSHORE_CITY_GYM_TURN2",
+      "name": "SunyshoreCity_Gym_Turn2_Layout",
+      "width": 15,
+      "height": 22,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_SunyshoreGym1SN",
+      "border_filepath": "data/layouts/SunyshoreCity_Gym/border.bin",
+      "blockdata_filepath": "data/layouts/SunyshoreCity_Gym_Turn2/map.bin"
+    },
+    {
+      "id": "LAYOUT_SUNYSHORE_CITY_GYM_TURN3",
+      "name": "SunyshoreCity_Gym_Turn3_Layout",
+      "width": 15,
+      "height": 22,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_SunyshoreGym1SN",
+      "border_filepath": "data/layouts/SunyshoreCity_Gym/border.bin",
+      "blockdata_filepath": "data/layouts/SunyshoreCity_Gym_Turn3/map.bin"
+    },
+    {
+      "id": "LAYOUT_SUNYSHORE_CITY_GYM_ROOM2",
+      "name": "SunyshoreCity_Gym_Room2_Layout",
+      "width": 17,
+      "height": 29,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_SunyshoreGym2SN",
+      "border_filepath": "data/layouts/SunyshoreCity_Gym_Room2/border.bin",
+      "blockdata_filepath": "data/layouts/SunyshoreCity_Gym_Room2/map.bin"
+    },
+    {
+      "id": "LAYOUT_SUNYSHORE_CITY_GYM_ROOM2_TURN1",
+      "name": "SunyshoreCity_Gym_Room2_Turn1_Layout",
+      "width": 17,
+      "height": 29,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_SunyshoreGym2SN",
+      "border_filepath": "data/layouts/SunyshoreCity_Gym_Room2/border.bin",
+      "blockdata_filepath": "data/layouts/SunyshoreCity_Gym_Room2_Turn1/map.bin"
+    },
+    {
+      "id": "LAYOUT_SUNYSHORE_CITY_GYM_ROOM2_TURN2",
+      "name": "SunyshoreCity_Gym_Room2_Turn2_Layout",
+      "width": 17,
+      "height": 29,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_SunyshoreGym2SN",
+      "border_filepath": "data/layouts/SunyshoreCity_Gym_Room2/border.bin",
+      "blockdata_filepath": "data/layouts/SunyshoreCity_Gym_Room2_Turn2/map.bin"
+    },
+    {
+      "id": "LAYOUT_SUNYSHORE_CITY_GYM_ROOM2_TURN3",
+      "name": "SunyshoreCity_Gym_Room2_Turn3_Layout",
+      "width": 17,
+      "height": 29,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_SunyshoreGym2SN",
+      "border_filepath": "data/layouts/SunyshoreCity_Gym_Room2/border.bin",
+      "blockdata_filepath": "data/layouts/SunyshoreCity_Gym_Room2_Turn3/map.bin"
+    },
+    {
+      "id": "LAYOUT_SUNYSHORE_CITY_GYM_ROOM3",
+      "name": "SunyshoreCity_Gym_Room3_Layout",
+      "width": 22,
+      "height": 38,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_SunyshoreGym3SN",
+      "border_filepath": "data/layouts/SunyshoreCity_Gym_Room3/border.bin",
+      "blockdata_filepath": "data/layouts/SunyshoreCity_Gym_Room3/map.bin"
+    },
+    {
+      "id": "LAYOUT_SUNYSHORE_CITY_GYM_ROOM3_TURN1",
+      "name": "SunyshoreCity_Gym_Room3_Turn1_Layout",
+      "width": 22,
+      "height": 38,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_SunyshoreGym3SN",
+      "border_filepath": "data/layouts/SunyshoreCity_Gym_Room3/border.bin",
+      "blockdata_filepath": "data/layouts/SunyshoreCity_Gym_Room3_Turn1/map.bin"
+    },
+    {
+      "id": "LAYOUT_SUNYSHORE_CITY_GYM_ROOM3_TURN2",
+      "name": "SunyshoreCity_Gym_Room3_Turn2_Layout",
+      "width": 22,
+      "height": 38,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_SunyshoreGym3SN",
+      "border_filepath": "data/layouts/SunyshoreCity_Gym_Room3/border.bin",
+      "blockdata_filepath": "data/layouts/SunyshoreCity_Gym_Room3_Turn2/map.bin"
+    },
+    {
+      "id": "LAYOUT_SUNYSHORE_CITY_GYM_ROOM3_TURN3",
+      "name": "SunyshoreCity_Gym_Room3_Turn3_Layout",
+      "width": 22,
+      "height": 38,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_SunyshoreGym3SN",
+      "border_filepath": "data/layouts/SunyshoreCity_Gym_Room3/border.bin",
+      "blockdata_filepath": "data/layouts/SunyshoreCity_Gym_Room3_Turn3/map.bin"
     }
   ]
 }

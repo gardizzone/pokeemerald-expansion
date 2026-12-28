@@ -11,6 +11,7 @@
 // Opciones (VAR_0x8007)
 #define SN_MOVE_EMOTE     (1 << 0)   // exclamación antes de andar
 #define SN_MOVE_ADJACENT  (1 << 1)   // SinnohPathTo: parar junto al destino y mirarlo
+#define SN_MOVE_OFFSCREEN (1 << 2)   // Walk to the nearest tile out of the screen
 
 // Orientación final (VAR_0x800A) para SinnohPathTo: DIR_SOUTH..DIR_EAST o:
 #define SN_FACE_PLAYER    5

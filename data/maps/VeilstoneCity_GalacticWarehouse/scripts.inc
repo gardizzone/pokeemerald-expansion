@@ -205,7 +205,7 @@ VeilstoneCity_GalacticWarehouse_Text_KPetrel6:
 	.string "like it!$"
 
 VeilstoneCity_GalacticWarehouse_Text_KPetrel7:
-	.string "???: Then I’ll make it two against two!$"
+	.string "Lance: Then I’ll make it two against two!$"
 
 VeilstoneCity_GalacticWarehouse_Text_KPetrel8:
 	.string "Lance: So that’s what I look like to\n"

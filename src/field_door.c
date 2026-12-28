@@ -379,8 +379,43 @@ static const u8 sDoorAnimPalettes_SnCelestic659[] = {0, 0, 0, 0, 0, 0, 0, 0, 0, 
 static const u8 sDoorAnimPalettes_SnVeilstone604[] = {5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5};
 static const u8 sDoorAnimPalettes_SnVeilstone641[] = {7, 7, 7, 7, 9, 9, 9, 9, 9, 9, 9, 9};
 
+// BEGIN generated door art
+static const u8 sDoorAnimTiles_SnJubilife33d[] = INCGFX_U8("graphics/door_anims/sn_jubilife_33d.png", ".4bpp");
+static const u8 sDoorAnimPalettes_SnJubilife33d[] = {10, 10, 10, 10, 11, 11, 11, 11};
+static const u8 sDoorAnimTiles_SnJubilife315[] = INCGFX_U8("graphics/door_anims/sn_jubilife_315.png", ".4bpp");
+static const u8 sDoorAnimPalettes_SnJubilife315[] = {9, 9, 11, 11, 11, 11, 11, 11};
+static const u8 sDoorAnimTiles_SnJubilife30a[] = INCGFX_U8("graphics/door_anims/sn_jubilife_30a.png", ".4bpp");
+static const u8 sDoorAnimPalettes_SnJubilife30a[] = {11, 11, 11, 11, 11, 11, 11, 11};
+// END generated door art
+
 static const struct DoorGraphics sDoorAnimGraphicsTable[] =
 {
+    // BEGIN generated doors
+    {
+        .metatileNum = 0x33D,
+        .tileset = &gTileset_JubilifeCity,
+        .sound = DOOR_SOUND_NORMAL,
+        .size = DOOR_SIZE_1x2_SN,
+        .tiles = sDoorAnimTiles_SnJubilife33d,
+        .palettes = sDoorAnimPalettes_SnJubilife33d
+    },
+    {
+        .metatileNum = 0x315,
+        .tileset = &gTileset_JubilifeCity,
+        .sound = DOOR_SOUND_SLIDING,
+        .size = DOOR_SIZE_1x2_SN,
+        .tiles = sDoorAnimTiles_SnJubilife315,
+        .palettes = sDoorAnimPalettes_SnJubilife315
+    },
+    {
+        .metatileNum = 0x30A,
+        .tileset = &gTileset_JubilifeCity,
+        .sound = DOOR_SOUND_SLIDING,
+        .size = DOOR_SIZE_1x2_SN,
+        .tiles = sDoorAnimTiles_SnJubilife30a,
+        .palettes = sDoorAnimPalettes_SnJubilife30a
+    },
+    // END generated doors
     {
         .metatileNum = 0x23F,
         .tileset = &gTileset_Canalave,

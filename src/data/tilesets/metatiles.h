@@ -513,3 +513,36 @@ const u16 gMetatileAttributes_SinnohFrontierOutside[] = INCBIN_U16("data/tileset
 
 const u16 gMetatiles_SinnohFrontierOutsidePrimary[] = INCBIN_U16("data/tilesets/primary/sinnoh_frontier_outside/metatiles.bin");
 const u16 gMetatileAttributes_SinnohFrontierOutsidePrimary[] = INCBIN_U16("data/tilesets/primary/sinnoh_frontier_outside/metatile_attributes.bin");
+
+const u16 gMetatiles_JubilifeCity[] = INCBIN_U16("data/tilesets/secondary/jubilife_city/metatiles.bin");
+const u16 gMetatileAttributes_JubilifeCity[] = INCBIN_U16("data/tilesets/secondary/jubilife_city/metatile_attributes.bin");
+
+const u16 gMetatiles_SnowpointGymSN[] = INCBIN_U16("data/tilesets/secondary/snowpoint_gym_sn/metatiles.bin");
+const u16 gMetatileAttributes_SnowpointGymSN[] = INCBIN_U16("data/tilesets/secondary/snowpoint_gym_sn/metatile_attributes.bin");
+
+const u16 gMetatiles_OreburghGymSN[] = INCBIN_U16("data/tilesets/secondary/oreburgh_gym_sn/metatiles.bin");
+const u16 gMetatileAttributes_OreburghGymSN[] = INCBIN_U16("data/tilesets/secondary/oreburgh_gym_sn/metatile_attributes.bin");
+
+const u16 gMetatiles_VeilstoneGymSN[] = INCBIN_U16("data/tilesets/secondary/veilstone_gym_sn/metatiles.bin");
+const u16 gMetatileAttributes_VeilstoneGymSN[] = INCBIN_U16("data/tilesets/secondary/veilstone_gym_sn/metatile_attributes.bin");
+
+const u16 gMetatiles_EternaGymSN[] = INCBIN_U16("data/tilesets/secondary/eterna_gym_sn/metatiles.bin");
+const u16 gMetatileAttributes_EternaGymSN[] = INCBIN_U16("data/tilesets/secondary/eterna_gym_sn/metatile_attributes.bin");
+
+const u16 gMetatiles_CanalaveGymSN[] = INCBIN_U16("data/tilesets/secondary/canalave_gym_sn/metatiles.bin");
+const u16 gMetatileAttributes_CanalaveGymSN[] = INCBIN_U16("data/tilesets/secondary/canalave_gym_sn/metatile_attributes.bin");
+
+const u16 gMetatiles_PastoriaGymSN[] = INCBIN_U16("data/tilesets/secondary/pastoria_gym_sn/metatiles.bin");
+const u16 gMetatileAttributes_PastoriaGymSN[] = INCBIN_U16("data/tilesets/secondary/pastoria_gym_sn/metatile_attributes.bin");
+
+const u16 gMetatiles_HearthomeGymSN[] = INCBIN_U16("data/tilesets/secondary/hearthome_gym_sn/metatiles.bin");
+const u16 gMetatileAttributes_HearthomeGymSN[] = INCBIN_U16("data/tilesets/secondary/hearthome_gym_sn/metatile_attributes.bin");
+
+const u16 gMetatiles_SunyshoreGym1SN[] = INCBIN_U16("data/tilesets/secondary/sunyshore_gym1_sn/metatiles.bin");
+const u16 gMetatileAttributes_SunyshoreGym1SN[] = INCBIN_U16("data/tilesets/secondary/sunyshore_gym1_sn/metatile_attributes.bin");
+
+const u16 gMetatiles_SunyshoreGym2SN[] = INCBIN_U16("data/tilesets/secondary/sunyshore_gym2_sn/metatiles.bin");
+const u16 gMetatileAttributes_SunyshoreGym2SN[] = INCBIN_U16("data/tilesets/secondary/sunyshore_gym2_sn/metatile_attributes.bin");
+
+const u16 gMetatiles_SunyshoreGym3SN[] = INCBIN_U16("data/tilesets/secondary/sunyshore_gym3_sn/metatiles.bin");
+const u16 gMetatileAttributes_SunyshoreGym3SN[] = INCBIN_U16("data/tilesets/secondary/sunyshore_gym3_sn/metatile_attributes.bin");

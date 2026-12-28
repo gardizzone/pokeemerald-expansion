@@ -1,156 +1,5 @@
 VeilstoneCity_Gym_MapScripts::
-	map_script MAP_SCRIPT_ON_TRANSITION, VeilstoneCity_Gym_OnTransition
 	.byte 0
-
-VeilstoneCity_Gym_OnTransition:
-	call VeilstoneCity_Gym_EventScript_SetFlashLevel
-	end
-
-VeilstoneCity_Gym_EventScript_SetFlashLevel::
-	goto_if_defeated TRAINER_CAMERON_5, VeilstoneCity_Gym_EventScript_SetLightsOn
-	call VeilstoneCity_Gym_EventScript_CountTrainersDefeated
-	copyvar VAR_0x8001, VAR_0x8000
-	goto_if_eq VAR_0x8000, 0, VeilstoneCity_Gym_EventScript_SetFlashLevel7
-	goto_if_eq VAR_0x8000, 1, VeilstoneCity_Gym_EventScript_SetFlashLevel6
-	goto_if_eq VAR_0x8000, 2, VeilstoneCity_Gym_EventScript_SetFlashLevel5
-	goto_if_eq VAR_0x8000, 3, VeilstoneCity_Gym_EventScript_SetFlashLevel4
-	goto_if_eq VAR_0x8000, 4, VeilstoneCity_Gym_EventScript_SetFlashLevel3
-	goto_if_eq VAR_0x8000, 5, VeilstoneCity_Gym_EventScript_SetFlashLevel2
-	goto VeilstoneCity_Gym_EventScript_SetFlashLevel1
-
-VeilstoneCity_Gym_EventScript_SetLightsOn::
-	setflashlevel 0
-	return
-
-@ Brightest
-VeilstoneCity_Gym_EventScript_SetFlashLevel1::
-	setflashlevel 1
-	return
-
-VeilstoneCity_Gym_EventScript_SetFlashLevel2::
-	setflashlevel 2
-	return
-
-VeilstoneCity_Gym_EventScript_SetFlashLevel3::
-	setflashlevel 3
-	return
-
-VeilstoneCity_Gym_EventScript_SetFlashLevel4::
-	setflashlevel 4
-	return
-
-VeilstoneCity_Gym_EventScript_SetFlashLevel5::
-	setflashlevel 5
-	return
-
-VeilstoneCity_Gym_EventScript_SetFlashLevel6::
-	setflashlevel 6
-	return
-
-@ Darkest
-VeilstoneCity_Gym_EventScript_SetFlashLevel7::
-	setflashlevel 7
-	return
-
-VeilstoneCity_Gym_EventScript_BrightenRoom::
-	call VeilstoneCity_Gym_EventScript_CountTrainersDefeated
-	nop1
-	goto_if_eq VAR_0x8000, VAR_0x8001, VeilstoneCity_Gym_EventScript_NoLightChange
-	copyvar VAR_0x8001, VAR_0x8000
-	goto_if_eq VAR_0x8000, 1, VeilstoneCity_Gym_EventScript_AnimateFlash1Trainer
-	goto_if_eq VAR_0x8000, 2, VeilstoneCity_Gym_EventScript_AnimateFlash2Trainers
-	goto_if_eq VAR_0x8000, 3, VeilstoneCity_Gym_EventScript_AnimateFlash3Trainers
-	goto_if_eq VAR_0x8000, 4, VeilstoneCity_Gym_EventScript_AnimateFlash4Trainers
-	goto_if_eq VAR_0x8000, 5, VeilstoneCity_Gym_EventScript_AnimateFlash5Trainers
-	goto_if_eq VAR_0x8000, 6, VeilstoneCity_Gym_EventScript_AnimateFlash6Trainers
-
-VeilstoneCity_Gym_EventScript_NoLightChange::
-	return
-
-@ NOTE: A little confusingly, a larger animateflash param value is a smaller flash radius
-VeilstoneCity_Gym_EventScript_AnimateFlash1Trainer::
-	playse SE_SWITCH
-	animateflash 6
-	call VeilstoneCity_Gym_EventScript_SetFlashLevel
-	return
-
-VeilstoneCity_Gym_EventScript_AnimateFlash2Trainers::
-	playse SE_SWITCH
-	animateflash 5
-	call VeilstoneCity_Gym_EventScript_SetFlashLevel
-	return
-
-VeilstoneCity_Gym_EventScript_AnimateFlash3Trainers::
-	playse SE_SWITCH
-	animateflash 4
-	call VeilstoneCity_Gym_EventScript_SetFlashLevel
-	return
-
-VeilstoneCity_Gym_EventScript_AnimateFlash4Trainers::
-	playse SE_SWITCH
-	animateflash 3
-	call VeilstoneCity_Gym_EventScript_SetFlashLevel
-	return
-
-VeilstoneCity_Gym_EventScript_AnimateFlash5Trainers::
-	playse SE_SWITCH
-	animateflash 2
-	call VeilstoneCity_Gym_EventScript_SetFlashLevel
-	return
-
-VeilstoneCity_Gym_EventScript_AnimateFlash6Trainers::
-	playse SE_SWITCH
-	animateflash 1
-	call VeilstoneCity_Gym_EventScript_SetFlashLevel
-	return
-
-VeilstoneCity_Gym_EventScript_AnimateFlashFullBrightness::
-	playse SE_SWITCH
-	animateflash 0
-	call VeilstoneCity_Gym_EventScript_SetFlashLevel
-	return
-
-VeilstoneCity_Gym_EventScript_CountTrainersDefeated::
-	setvar VAR_0x8000, 0
-	goto_if_not_defeated TRAINER_JACKI_1, VeilstoneCity_Gym_EventScript_CheckJocelyn
-	addvar VAR_0x8000, 1
-VeilstoneCity_Gym_EventScript_CheckJocelyn::
-	goto_if_not_defeated TRAINER_JACKI_2, VeilstoneCity_Gym_EventScript_CheckLaura
-	addvar VAR_0x8000, 1
-VeilstoneCity_Gym_EventScript_CheckLaura::
-	goto_if_not_defeated TRAINER_JACKI_3, VeilstoneCity_Gym_EventScript_CheckBrenden
-	addvar VAR_0x8000, 1
-VeilstoneCity_Gym_EventScript_CheckBrenden::
-	goto_if_not_defeated TRAINER_BRENDEN, VeilstoneCity_Gym_EventScript_CheckCristian
-	addvar VAR_0x8000, 1
-VeilstoneCity_Gym_EventScript_CheckCristian::
-	goto_if_not_defeated TRAINER_JACKI_4, VeilstoneCity_Gym_EventScript_CheckLilith
-	addvar VAR_0x8000, 1
-VeilstoneCity_Gym_EventScript_CheckLilith::
-	goto_if_not_defeated TRAINER_LILITH, VeilstoneCity_Gym_EventScript_StopCountingTrainers
-	addvar VAR_0x8000, 1
-VeilstoneCity_Gym_EventScript_StopCountingTrainers::
-	return
-
-VeilstoneCity_Gym_EventScript_TakaoBrightenRoom::
-	call VeilstoneCity_Gym_EventScript_BrightenRoom
-	release
-	end
-
-VeilstoneCity_Gym_EventScript_JocelynBrightenRoom::
-	call VeilstoneCity_Gym_EventScript_BrightenRoom
-	release
-	end
-
-VeilstoneCity_Gym_EventScript_LauraBrightenRoom::
-	call VeilstoneCity_Gym_EventScript_BrightenRoom
-	release
-	end
-
-VeilstoneCity_Gym_EventScript_CristianBrightenRoom::
-	call VeilstoneCity_Gym_EventScript_BrightenRoom
-	release
-	end
 
 VeilstoneCity_Gym_Text_GymGuidePostVictory:
 	.string "Whoah! It's turned too bright in here!\p"
@@ -313,7 +162,7 @@ VeilstoneCity_Gym_Text_BrawlyRematchNeedTwoMons:
 	.string "with at least two POKéMON.$"
 
 VeilstoneCity_Gym_EventScript_Colby::
-	trainerbattle_single TRAINER_JACKI_1, VeilstoneCity_Gym_Text_ColbyIntro, VeilstoneCity_Gym_Text_ColbyDefeat, VeilstoneCity_Gym_EventScript_TakaoBrightenRoom
+	trainerbattle_single TRAINER_JACKI_1, VeilstoneCity_Gym_Text_ColbyIntro, VeilstoneCity_Gym_Text_ColbyDefeat
 	msgbox VeilstoneCity_Gym_Text_ColbyPost, MSGBOX_AUTOCLOSE
 	end
 
@@ -331,7 +180,7 @@ VeilstoneCity_Gym_Text_ColbyPost:
 	.string "you like a stack of bricks!$"
 
 VeilstoneCity_Gym_EventScript_Darren::
-	trainerbattle_single TRAINER_JACKI_2, VeilstoneCity_Gym_Text_DarrenIntro, VeilstoneCity_Gym_Text_DarrenDefeat, VeilstoneCity_Gym_EventScript_JocelynBrightenRoom
+	trainerbattle_single TRAINER_JACKI_2, VeilstoneCity_Gym_Text_DarrenIntro, VeilstoneCity_Gym_Text_DarrenDefeat
 	msgbox VeilstoneCity_Gym_Text_DarrenPost, MSGBOX_AUTOCLOSE
 	end
 
@@ -350,7 +199,7 @@ VeilstoneCity_Gym_Text_DarrenPost:
 	.string "POKéMON, however.$"
 
 VeilstoneCity_Gym_EventScript_Jeffery::
-	trainerbattle_single TRAINER_JACKI_3, VeilstoneCity_Gym_Text_JefferyIntro, VeilstoneCity_Gym_Text_JefferyDefeat, VeilstoneCity_Gym_EventScript_LauraBrightenRoom
+	trainerbattle_single TRAINER_JACKI_3, VeilstoneCity_Gym_Text_JefferyIntro, VeilstoneCity_Gym_Text_JefferyDefeat
 	msgbox VeilstoneCity_Gym_Text_JefferyPost, MSGBOX_AUTOCLOSE
 	end
 
@@ -370,7 +219,7 @@ VeilstoneCity_Gym_Text_JefferyPost:
 	.string "making excuses.$"
 
 VeilstoneCity_Gym_EventScript_Rafael::
-	trainerbattle_single TRAINER_JACKI_4, VeilstoneCity_Gym_Text_RafaelIntro, VeilstoneCity_Gym_Text_RafaelDefeat, VeilstoneCity_Gym_EventScript_CristianBrightenRoom
+	trainerbattle_single TRAINER_JACKI_4, VeilstoneCity_Gym_Text_RafaelIntro, VeilstoneCity_Gym_Text_RafaelDefeat
 	msgbox VeilstoneCity_Gym_Text_RafaelPost, MSGBOX_AUTOCLOSE
 	end
 
@@ -395,7 +244,6 @@ VeilstoneCity_Gym_EventScript_Leader::
 	end
 
 VeilstoneCity_Gym_EventScript_LeaderDefeated::
-	call VeilstoneCity_Gym_EventScript_AnimateFlashFullBrightness
 	setflag FLAG_DEFEATED_DEWFORD_GYM
 	message VeilstoneCity_Gym_Text_ReceivedBadge
 	waitmessage
@@ -557,11 +405,11 @@ VeilstoneCity_Gym_Text_SNGuideInfo:
 	.string "trains barefoot.\p"
 	.string "She uses POKéMON like MEDITITE,\n"
 	.string "MACHOKE and her partner LUCARIO.\p"
-	.string "Fighting types are weak to Flying,\n"
-	.string "Psychic and Fairy moves!\p"
-	.string "This Gym is a pitch-dark maze. Every\n"
-	.string "Trainer you defeat makes the room a\l"
-	.string "little brighter.\p"
-	.string "Battle them all to light up the way to\n"
-	.string "MAYLENE!$"
+	.string "Fighting types are weak to Flying\n"
+	.string "and Psychic moves!\p"
+	.string "Piles of tires block the direct way.\n"
+	.string "The only road goes through the rings,\l"
+	.string "and her Trainers are waiting in them.\p"
+	.string "Climb up, win, and get out on the\n"
+	.string "other side!$"
 

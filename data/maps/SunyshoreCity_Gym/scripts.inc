@@ -1,136 +1,27 @@
 SunyshoreCity_Gym_MapScripts::
-	map_script MAP_SCRIPT_ON_TRANSITION, SunyshoreCity_Gym_OnTransitionSN
-	map_script MAP_SCRIPT_ON_LOAD, SunyshoreCity_Gym_OnLoad
 	.byte 0
 
-SunyshoreCity_Gym_OnLoad:
-	goto_if_set FLAG_DEFEATED_MAUVILLE_GYM, SunyshoreCity_Gym_EventScript_DeactivatePuzzle
-	switch VAR_MAUVILLE_GYM_STATE
-	case 0, SunyshoreCity_Gym_EventScript_UpdateBarriers
-	case 1, SunyshoreCity_Gym_EventScript_Switch1Pressed
-	case 2, SunyshoreCity_Gym_EventScript_Switch2Pressed
-	case 3, SunyshoreCity_Gym_EventScript_Switch3Pressed
-	case 4, SunyshoreCity_Gym_EventScript_Switch4Pressed
-	end
-
-SunyshoreCity_Gym_EventScript_UpdateBarriers::
-	goto_if_set FLAG_MAUVILLE_GYM_BARRIERS_STATE, SunyshoreCity_Gym_EventScript_SetAltBarriers
-	end
-
-SunyshoreCity_Gym_EventScript_SetAltBarriers::
-	setmetatile 3, 11, METATILE_MauvilleGym_RedBeamV1_On, TRUE
-	setmetatile 3, 12, METATILE_MauvilleGym_RedBeamV2_On, TRUE
-	setmetatile 3, 13, METATILE_MauvilleGym_PoleTop_On, TRUE
-	setmetatile 4, 10, METATILE_MauvilleGym_RedBeamH1_On, FALSE
-	setmetatile 5, 10, METATILE_MauvilleGym_RedBeamH2_On, FALSE
-	setmetatile 4, 11, METATILE_MauvilleGym_RedBeamH3_On, TRUE
-	setmetatile 5, 11, METATILE_MauvilleGym_RedBeamH4_On, TRUE
-	setmetatile 7, 10, METATILE_MauvilleGym_RedBeamH1_On, FALSE
-	setmetatile 8, 10, METATILE_MauvilleGym_RedBeamH2_On, FALSE
-	setmetatile 7, 11, METATILE_MauvilleGym_RedBeamH3_On, TRUE
-	setmetatile 8, 11, METATILE_MauvilleGym_RedBeamH4_On, TRUE
-	setmetatile 4, 13, METATILE_MauvilleGym_GreenBeamH1_Off, FALSE
-	setmetatile 5, 13, METATILE_MauvilleGym_GreenBeamH2_Off, FALSE
-	setmetatile 4, 14, METATILE_MauvilleGym_GreenBeamH3_Off, FALSE
-	setmetatile 5, 14, METATILE_MauvilleGym_GreenBeamH4_Off, FALSE
-	setmetatile 1, 10, METATILE_MauvilleGym_GreenBeamH1_Off, FALSE
-	setmetatile 2, 10, METATILE_MauvilleGym_GreenBeamH2_Off, FALSE
-	setmetatile 1, 11, METATILE_MauvilleGym_GreenBeamH3_Off, FALSE
-	setmetatile 2, 11, METATILE_MauvilleGym_GreenBeamH4_Off, FALSE
-	setmetatile 6, 8, METATILE_MauvilleGym_PoleBottom_On, TRUE
-	setmetatile 6, 9, METATILE_MauvilleGym_FloorTile, FALSE
-	setmetatile 6, 10, METATILE_MauvilleGym_PoleTop_Off, FALSE
-	setmetatile 4, 6, METATILE_MauvilleGym_GreenBeamH1_Off, FALSE
-	setmetatile 5, 6, METATILE_MauvilleGym_GreenBeamH2_Off, FALSE
-	setmetatile 4, 7, METATILE_MauvilleGym_GreenBeamH3_Off, FALSE
-	setmetatile 5, 7, METATILE_MauvilleGym_GreenBeamH4_Off, FALSE
-	end
-
-SunyshoreCity_Gym_EventScript_Switch1Pressed::
-	setvar VAR_0x8004, 0
-	special MauvilleGymPressSwitch
-	goto SunyshoreCity_Gym_EventScript_UpdateBarriers
-	end
-
-SunyshoreCity_Gym_EventScript_Switch2Pressed::
+@ The buttons turn all the gears of the room: a quarter turn, a quarter turn back or half a turn.
+SunyshoreCity_Gym_EventScript_ButtonQuarter::
 	setvar VAR_0x8004, 1
-	special MauvilleGymPressSwitch
-	goto SunyshoreCity_Gym_EventScript_UpdateBarriers
-	end
+	goto SunyshoreCity_Gym_EventScript_TurnGears
 
-SunyshoreCity_Gym_EventScript_Switch3Pressed::
-	setvar VAR_0x8004, 2
-	special MauvilleGymPressSwitch
-	goto SunyshoreCity_Gym_EventScript_UpdateBarriers
-	end
-
-SunyshoreCity_Gym_EventScript_Switch4Pressed::
+SunyshoreCity_Gym_EventScript_ButtonQuarterBack::
 	setvar VAR_0x8004, 3
-	special MauvilleGymPressSwitch
-	goto SunyshoreCity_Gym_EventScript_UpdateBarriers
-	end
+	goto SunyshoreCity_Gym_EventScript_TurnGears
 
-SunyshoreCity_Gym_EventScript_DeactivatePuzzle::
-	special MauvilleGymDeactivatePuzzle
-	end
-
-SunyshoreCity_Gym_EventScript_Switch1::
-	lockall
-	goto_if_set FLAG_DEFEATED_MAUVILLE_GYM, SunyshoreCity_Gym_EventScript_SwitchDoNothing
-	goto_if_eq VAR_MAUVILLE_GYM_STATE, 1, SunyshoreCity_Gym_EventScript_SwitchDoNothing
-	setvar VAR_MAUVILLE_GYM_STATE, 1
-	setvar VAR_0x8004, 0
-	goto SunyshoreCity_Gym_EventScript_PressFloorSwitch
-	end
-
-SunyshoreCity_Gym_EventScript_Switch2::
-	lockall
-	goto_if_set FLAG_DEFEATED_MAUVILLE_GYM, SunyshoreCity_Gym_EventScript_SwitchDoNothing
-	goto_if_eq VAR_MAUVILLE_GYM_STATE, 2, SunyshoreCity_Gym_EventScript_SwitchDoNothing
-	setvar VAR_MAUVILLE_GYM_STATE, 2
-	setvar VAR_0x8004, 1
-	goto SunyshoreCity_Gym_EventScript_PressFloorSwitch
-	end
-
-SunyshoreCity_Gym_EventScript_Switch3::
-	lockall
-	goto_if_set FLAG_DEFEATED_MAUVILLE_GYM, SunyshoreCity_Gym_EventScript_SwitchDoNothing
-	goto_if_eq VAR_MAUVILLE_GYM_STATE, 3, SunyshoreCity_Gym_EventScript_SwitchDoNothing
-	setvar VAR_MAUVILLE_GYM_STATE, 3
+SunyshoreCity_Gym_EventScript_ButtonHalf::
 	setvar VAR_0x8004, 2
-	goto SunyshoreCity_Gym_EventScript_PressFloorSwitch
-	end
-
-SunyshoreCity_Gym_EventScript_Switch4::
+SunyshoreCity_Gym_EventScript_TurnGears::
 	lockall
-	goto_if_set FLAG_DEFEATED_MAUVILLE_GYM, SunyshoreCity_Gym_EventScript_SwitchDoNothing
-	goto_if_eq VAR_MAUVILLE_GYM_STATE, 4, SunyshoreCity_Gym_EventScript_SwitchDoNothing
-	setvar VAR_MAUVILLE_GYM_STATE, 4
-	setvar VAR_0x8004, 3
-	goto SunyshoreCity_Gym_EventScript_PressFloorSwitch
-	end
-
-SunyshoreCity_Gym_EventScript_PressFloorSwitch::
-	special MauvilleGymSetDefaultBarriers
-	special MauvilleGymPressSwitch
-	special DrawWholeMapView
-	playse SE_UNLOCK
-	goto_if_set FLAG_MAUVILLE_GYM_BARRIERS_STATE, SunyshoreCity_Gym_EventScript_ClearBarriersAltState
-	goto_if_unset FLAG_MAUVILLE_GYM_BARRIERS_STATE, SunyshoreCity_Gym_EventScript_SetBarriersAltState
-	releaseall
-	end
-
-SunyshoreCity_Gym_EventScript_SwitchDoNothing::
-	releaseall
-	end
-
-SunyshoreCity_Gym_EventScript_SetBarriersAltState::
-	setflag FLAG_MAUVILLE_GYM_BARRIERS_STATE
-	releaseall
-	end
-
-SunyshoreCity_Gym_EventScript_ClearBarriersAltState::
-	clearflag FLAG_MAUVILLE_GYM_BARRIERS_STATE
+	playse SE_SWITCH
+	hidefollower
+	delay 10
+	playse SE_M_STRENGTH
+	fadescreen FADE_TO_BLACK
+	special SinnohTurnSunyshoreGears
+	waitse
+	fadescreen FADE_FROM_BLACK
 	releaseall
 	end
 
@@ -288,13 +179,13 @@ SunyshoreCity_Gym_Text_TieraIntro:
 	.string "sure now?$"
 
 SunyshoreCity_Gym_Text_TieraDefeat:
-	.string "The barriers crackle on and off... And\n"
-	.string "I’m switched off...$"
+	.string "The gears just keep on turning...\n"
+	.string "And I’m the one who got crushed...$"
 
 SunyshoreCity_Gym_Text_TieraPost:
-	.string "Our Gym’s electric barriers are sure to\n"
-	.string "give you a shock! Think before you\l"
-	.string "step on a switch.$"
+	.string "Our Gym’s gears are sure to make your\n"
+	.string "head spin! Think before you step on\l"
+	.string "a button.$"
 
 SunyshoreCity_Gym_EventScript_Forrest::
 	trainerbattle_single TRAINER_MIGUEL_4, SunyshoreCity_Gym_Text_ForrestIntro, SunyshoreCity_Gym_Text_ForrestDefeat
@@ -437,9 +328,6 @@ SunyshoreCity_Gym_EventScript_Leader::
 
 SunyshoreCity_Gym_EventScript_LeaderDefeated::
 	setflag FLAG_DEFEATED_MAUVILLE_GYM
-	special MauvilleGymDeactivatePuzzle
-	special DrawWholeMapView
-	playse SE_UNLOCK
 	message SunyshoreCity_Gym_Text_ReceivedBadge
 	waitmessage
 	call Common_EventScript_PlayGymBadgeFanfare
@@ -645,7 +533,10 @@ SunyshoreCity_Gym_Text_SNGuideInfo:
 	.string "Electric types are weak to Ground\n"
 	.string "moves, and Ground types are immune to\l"
 	.string "Electric moves!\p"
-	.string "Electric barriers block the Gym. Step\n"
-	.string "on the floor switches to turn them on\l"
-	.string "and off and open a path to VOLKNER.$"
+	.string "There are three rooms full of gears.\n"
+	.string "Step on a button and they all turn,\l"
+	.string "and so do the walkways on them.\p"
+	.string "Green and blue buttons give a quarter\n"
+	.string "turn, and the red ones half a turn.\p"
+	.string "VOLKNER is waiting in the last room!$"
 

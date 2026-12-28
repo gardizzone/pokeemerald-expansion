@@ -61,6 +61,7 @@
 #include "script.h"
 #include "script_pokemon_util.h"
 #include "secret_base.h"
+#include "sinnoh_scene.h"
 #include "sinnoh_specials.h"
 #include "sound.h"
 #include "sprite.h"
@@ -2165,6 +2166,13 @@ void CB2_ContinueSavedGame(void)
         TryPutTodaysRivalTrainerOnAir();
         SetMainCallback2(CB2_LoadMap);
     }
+    else if (SinnohIsPlayerLostInNewMap())
+    {
+        SetWarpDestinationToLastHealLocation();
+        WarpIntoMap();
+        TryPutTodaysRivalTrainerOnAir();
+        SetMainCallback2(CB2_LoadMap);
+    }
     else
     {
         TryPutTodaysRivalTrainerOnAir();
@@ -2172,6 +2180,7 @@ void CB2_ContinueSavedGame(void)
         SetMainCallback1(CB1_Overworld);
         CB2_ReturnToField();
     }
+    SinnohSetMapsVersion();
 }
 
 static void FieldClearVBlankHBlankCallbacks(void)

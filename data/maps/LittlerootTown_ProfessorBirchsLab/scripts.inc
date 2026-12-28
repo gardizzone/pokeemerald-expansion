@@ -60,6 +60,7 @@ SandgemLab_EventScript_PtDexYes:
 	closemessage
 	applymovement LOCALID_SANDGEM_LAB_ASSISTANT, Common_Movement_FacePlayer
 	waitmovement 0
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox SandgemLab_Text_AssistantGoHome, MSGBOX_DEFAULT
 	closemessage
 	setflag FLAG_HIDE_LAB_DAWN
@@ -80,6 +81,7 @@ SandgemLab_EventScript_Assistant::
 	lock
 	call Sinnoh_EventScript_BufferCounterpartName
 	faceplayer
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox SandgemLab_Text_AssistantAdvice, MSGBOX_DEFAULT
 	release
 	end
@@ -1529,6 +1531,7 @@ SandgemLab_Text_PtCounterpart_ScrD2:
 	call_if_ne VAR_RESULT, FEMALE, SandgemLab_Text_PtCounterpart_SNDawnCall
 	return
 SandgemLab_Text_PtCounterpart_ScrL:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox SandgemLab_Text_PtCounterpart_Lu, MSGBOX_DEFAULT
 	return
 
@@ -1547,10 +1550,12 @@ SandgemLab_Text_PtCounterpart_Lu:
 	.string "I’ll teach you stuff later, OK?$"
 
 SandgemLab_Text_PtCounterpart_SNDawnCall:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox SandgemLab_Text_PtCounterpart, MSGBOX_DEFAULT
 	return
 
 SandgemLab_Text_PtCounterpart_SNLucasCall:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox SandgemLab_Text_PtCounterpart_SNLu, MSGBOX_DEFAULT
 	return
 

@@ -313,6 +313,9 @@ gSpecials::
 	def_special Script_ClearHeldMovement
 	def_special InitRoamer
 	def_special SinnohAddRoamer
+	def_special SinnohPastoriaWaterIsDifferent
+	def_special SinnohPastoriaSetWater
+	def_special SinnohTurnSunyshoreGears
 	def_special SinnohReviveLegendaries
 	def_special SinnohIsSpeciesCaught
 	def_special SinnohIsDexComplete

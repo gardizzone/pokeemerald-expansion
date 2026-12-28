@@ -6,7 +6,7 @@ Route218_East_EventScript_PtNpc1::
 	end
 
 Route218_East_Text_PtNpc1:
-	.string "Boy... I sure am thirsty...$"
+	.string "The sea cuts Route 218 in two.\pWithout a POKéMON that knows Surf,\nyou can only fish from the pier.$"
 
 Route218_East_Text_PtNpc2:
 	.string "You should fish wherever there is a\n"

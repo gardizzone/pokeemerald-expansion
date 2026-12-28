@@ -1,5 +1,11 @@
 CanalaveCity_Gym_MapScripts::
+	map_script MAP_SCRIPT_ON_LOAD, CanalaveCity_Gym_OnLoad
 	.byte 0
+
+@ The red lift next to the entrance only works once Byron is beaten.
+CanalaveCity_Gym_OnLoad:
+	call_if_set FLAG_BADGE06_GET, CanalaveCity_Gym_EventScript_LiftOn
+	end
 
 
 
@@ -310,9 +316,25 @@ CanalaveCity_Gym_Text_SNGuideInfo:
 	.string "MAGNETON, STEELIX and BASTIODON.\p"
 	.string "Steel types are weak to Fire, Fighting\n"
 	.string "and Ground moves!\p"
-	.string "The floor is full of arrow panels that\n"
-	.string "spin you around and send you sliding.\l"
-	.string "The yellow panels stop you.\p"
-	.string "Check where each arrow points to find\n"
-	.string "the way through the maze to BYRON!$"
+	.string "The Gym has four floors, joined by lift\n"
+	.string "platforms. Stand on a plate and it takes\l"
+	.string "you up, down or across.\p"
+	.string "The red lift over there goes straight to\n"
+	.string "the top, but BYRON turns it on only for\l"
+	.string "those who beat him.\p"
+	.string "Start from the last lift on the right of\n"
+	.string "the second row!$"
 
+@ BEGIN generated lift
+CanalaveCity_Gym_EventScript_LiftOn::
+	setmetatile 5, 8, 0x3DA, FALSE
+	setmetatile 6, 8, 0x3DB, FALSE
+	setmetatile 7, 8, 0x3DC, FALSE
+	setmetatile 5, 9, 0x228, FALSE
+	setmetatile 6, 9, 0x3E3, FALSE
+	setmetatile 7, 9, 0x22A, FALSE
+	setmetatile 5, 10, 0x3DD, FALSE
+	setmetatile 6, 10, 0x3DE, FALSE
+	setmetatile 7, 10, 0x3DF, FALSE
+	return
+@ END generated lift

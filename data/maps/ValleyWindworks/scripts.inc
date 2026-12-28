@@ -79,10 +79,10 @@ ValleyWindworks_EventScript_Looker::
 	faceplayer
 	msgbox ValleyWindworks_Text_Looker, MSGBOX_DEFAULT
 	closemessage
-	fadescreenswapbuffers FADE_TO_BLACK
+	sn_leave LOCALID_WINDWORKS_LOOKER, SN_SPEED_FAST
+	waitmovement 0
 	removeobject LOCALID_WINDWORKS_LOOKER
 	setflag FLAG_HIDE_WINDWORKS_LOOKER
-	fadescreenswapbuffers FADE_FROM_BLACK
 	release
 	end
 

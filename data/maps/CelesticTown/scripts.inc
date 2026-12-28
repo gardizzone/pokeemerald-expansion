@@ -162,8 +162,9 @@ CelesticTown_EventScript_SNElderOutScene::
 	goto_if_set FLAG_SN_HIDE_CEL_ELDER_OUT, CelesticTown_EventScript_SNElderOutScene_End
 	lockall
 	setvar VAR_TEMP_F, 1
-	applymovement LOCALID_SN_CEL_ELDER_OUT, Common_Movement_FaceRight
-	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_FaceLeft
+	sn_walktoplayer LOCALID_SN_CEL_ELDER_OUT, SN_SPEED_NORMAL
+	waitmovement 0
+	sn_playerface LOCALID_SN_CEL_ELDER_OUT
 	waitmovement 0
 	msgbox CelesticTown_Text_SNOddSpaceman, MSGBOX_DEFAULT
 	closemessage

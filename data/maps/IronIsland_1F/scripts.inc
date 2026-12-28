@@ -75,10 +75,10 @@ IronIsland_1F_Text_KRed2:
 	.string "dust by a single bolt of lightning!$"
 
 IronIsland_1F_Text_KRed3:
-	.string "???: ......$"
+	.string "Red: ......$"
 
 IronIsland_1F_Text_KRed4:
-	.string "???: ............$"
+	.string "Red: ............$"
 
 IronIsland_1F_Text_KRed5:
 	.string "Pikachu: Pika!$"

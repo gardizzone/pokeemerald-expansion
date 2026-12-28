@@ -49,6 +49,7 @@
 #include "berry_powder.h"
 #include "mystery_gift.h"
 #include "union_room_chat.h"
+#include "sinnoh_scene.h"
 #include "constants/heal_locations.h"
 #include "constants/map_groups.h"
 #include "constants/items.h"
@@ -208,6 +209,7 @@ void NewGameInitData(void)
     ResetLotteryCorner();
     UpdateDailySeed();
     WarpToTruck();
+    SinnohSetMapsVersion();
     if (IS_FRLG)
         RunScriptImmediately(EventScript_ResetAllMapFlagsFrlg);
     else

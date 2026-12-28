@@ -3181,6 +3181,20 @@
 	applymovement \localid, gSinnohMoveBuf\buf
 	.endm
 
+	@ The NPC walks out of the screen by the shortest free way (stays put if there is none).
+	.macro sn_leave localid:req, speed=SN_SPEED_NORMAL, buf=0
+	.if \localid >= 0x4000
+	copyvar VAR_0x8004, \localid
+	.else
+	setvar VAR_0x8004, \localid
+	.endif
+	setvar VAR_0x8005, \buf
+	setvar VAR_0x8006, \speed
+	setvar VAR_0x8007, SN_MOVE_OFFSCREEN
+	special SinnohPathToPlayer
+	applymovement \localid, gSinnohMoveBuf\buf
+	.endm
+
 	@ El jugador se gira hacia el NPC.
 	.macro sn_playerface localid:req, buf=3
 	.if \localid >= 0x4000

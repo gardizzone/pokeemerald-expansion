@@ -13,15 +13,21 @@
 #include "global.h"
 #include "event_data.h"
 #include "event_object_movement.h"
+#include "field_camera.h"
 #include "fieldmap.h"
 #include "field_player_avatar.h"
+#include "overworld.h"
 #include "sinnoh_scene.h"
 #include "constants/event_object_movement.h"
 #include "constants/event_objects.h"
+#include "constants/layouts.h"
 
 #define BUF_LEN    64
 #define GRID       48
 #define GRID_HALF  (GRID / 2)
+// Distance from the player at which a character is out of the screen.
+#define OFFSCREEN_X 8
+#define OFFSCREEN_Y 6
 
 EWRAM_DATA u8 gSinnohMoveBuf0[BUF_LEN] = {0};
 EWRAM_DATA u8 gSinnohMoveBuf1[BUF_LEN] = {0};
@@ -111,7 +117,15 @@ static s32 BuildPath(struct ObjectEvent *mover, s16 tx, s16 ty, bool32 adjacent,
         u32 cur = sQueue[head++];
         s16 cx = ox + cur % GRID, cy = oy + cur / GRID;
         u32 d;
-        if ((!adjacent && cx == tx && cy == ty)
+        if (flags & SN_MOVE_OFFSCREEN)
+        {
+            if (abs(cx - tx) > OFFSCREEN_X || abs(cy - ty) > OFFSCREEN_Y)
+            {
+                goal = cur;
+                break;
+            }
+        }
+        else if ((!adjacent && cx == tx && cy == ty)
          || (adjacent && abs(cx - tx) + abs(cy - ty) == 1))
         {
             goal = cur;
@@ -145,7 +159,7 @@ static s32 BuildPath(struct ObjectEvent *mover, s16 tx, s16 ty, bool32 adjacent,
         buf[len++] = MOVEMENT_ACTION_EMOTE_EXCLAMATION_MARK;
     for (i = n - 1; i >= 0; i--)
         buf[len++] = WalkAction(speed, steps[i]);
-    if (adjacent)
+    if (adjacent && !(flags & SN_MOVE_OFFSCREEN))
     {
         s16 gx = ox + goal % GRID, gy = oy + goal / GRID;
         u32 face = (tx > gx) ? DIR_EAST : (tx < gx) ? DIR_WEST : (ty > gy) ? DIR_SOUTH : DIR_NORTH;
@@ -234,4 +248,91 @@ void SinnohSelectObject(void)
         return;
     gSelectedObjectEvent = o - gObjectEvents;
     gSpecialVar_LastTalked = o->localId;
+}
+
+// Pastoria Gym: the depth of the pool (VAR_0x8004: 0 low, 1 middle, 2 high) is one layout for each state.
+// The layout id is part of the save, and entering the Gym brings the middle one back.
+static const u16 sPastoriaWaterLayouts[] =
+{
+    LAYOUT_PASTORIA_CITY_GYM_LOW,
+    LAYOUT_PASTORIA_CITY_GYM,
+    LAYOUT_PASTORIA_CITY_GYM_HIGH,
+};
+
+bool8 SinnohPastoriaWaterIsDifferent(void)
+{
+    return gSaveBlock1Ptr->mapLayoutId != sPastoriaWaterLayouts[gSpecialVar_0x8004];
+}
+
+void SinnohPastoriaSetWater(void)
+{
+    SetCurrentMapLayout(sPastoriaWaterLayouts[gSpecialVar_0x8004]);
+    InitMap();
+    DrawWholeMapView();
+}
+
+// Sunyshore Gym: each room has one layout for every quarter turn of its gears.
+static const u16 sSunyshoreGearLayouts[][4] =
+{
+    { LAYOUT_SUNYSHORE_CITY_GYM, LAYOUT_SUNYSHORE_CITY_GYM_TURN1, LAYOUT_SUNYSHORE_CITY_GYM_TURN2, LAYOUT_SUNYSHORE_CITY_GYM_TURN3 },
+    { LAYOUT_SUNYSHORE_CITY_GYM_ROOM2, LAYOUT_SUNYSHORE_CITY_GYM_ROOM2_TURN1, LAYOUT_SUNYSHORE_CITY_GYM_ROOM2_TURN2, LAYOUT_SUNYSHORE_CITY_GYM_ROOM2_TURN3 },
+    { LAYOUT_SUNYSHORE_CITY_GYM_ROOM3, LAYOUT_SUNYSHORE_CITY_GYM_ROOM3_TURN1, LAYOUT_SUNYSHORE_CITY_GYM_ROOM3_TURN2, LAYOUT_SUNYSHORE_CITY_GYM_ROOM3_TURN3 },
+};
+
+// VAR_0x8004: how many quarter turns
+void SinnohTurnSunyshoreGears(void)
+{
+    u32 room, turn;
+
+    for (room = 0; room < ARRAY_COUNT(sSunyshoreGearLayouts); room++)
+    {
+        for (turn = 0; turn < 4; turn++)
+        {
+            if (gSaveBlock1Ptr->mapLayoutId == sSunyshoreGearLayouts[room][turn])
+            {
+                SetCurrentMapLayout(sSunyshoreGearLayouts[room][(turn + gSpecialVar_0x8004) % 4]);
+                InitMap();
+                DrawWholeMapView();
+                return;
+            }
+        }
+    }
+}
+
+// Interiors that have a different shape since version 1.2.
+static const u16 sNewShapeMaps[] =
+{
+    MAP_OREBURGH_CITY_GYM,
+    MAP_ETERNA_CITY_GYM,
+    MAP_HEARTHOME_CITY_GYM,
+    MAP_VEILSTONE_CITY_GYM,
+    MAP_PASTORIA_CITY_GYM,
+    MAP_CANALAVE_CITY_GYM,
+    MAP_SNOWPOINT_CITY_GYM_1F,
+    MAP_SNOWPOINT_CITY_GYM_B1F,
+    MAP_SUNYSHORE_CITY_GYM,
+};
+
+bool32 SinnohIsSaveFromOlderMaps(void)
+{
+    return VarGet(VAR_SN_MAPS_VERSION) != SINNOH_MAPS_VERSION;
+}
+
+bool32 SinnohIsPlayerLostInNewMap(void)
+{
+    u32 i, map = (gSaveBlock1Ptr->location.mapGroup << 8) | gSaveBlock1Ptr->location.mapNum;
+
+    if (!SinnohIsSaveFromOlderMaps())
+        return FALSE;
+    for (i = 0; i < ARRAY_COUNT(sNewShapeMaps); i++)
+    {
+        if (map == sNewShapeMaps[i])
+            return TRUE;
+    }
+    return MapGridGetCollisionAt(gSaveBlock1Ptr->pos.x + MAP_OFFSET, gSaveBlock1Ptr->pos.y + MAP_OFFSET) != 0;
+}
+
+void SinnohSetMapsVersion(void)
+{
+    VarSet(VAR_SN_MAPS_VERSION, SINNOH_MAPS_VERSION);
 }

@@ -215,6 +215,10 @@ Route205_South_EventScript_GirlScene::
 	lockall
 	applymovement LOCALID_ROUTE205_GIRL, Common_Movement_ExclamationMark
 	waitmovement 0
+	sn_walktoplayer LOCALID_ROUTE205_GIRL, SN_SPEED_FAST
+	waitmovement 0
+	sn_playerface LOCALID_ROUTE205_GIRL
+	waitmovement 0
 	msgbox Route205_South_Text_Girl, MSGBOX_DEFAULT
 	closemessage
 	setflag FLAG_HIDE_FLOAROMA_GRUNTS

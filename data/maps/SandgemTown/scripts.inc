@@ -29,19 +29,20 @@ SandgemTown_EventScript_Escort::
 	call Sinnoh_EventScript_BufferCounterpartName
 	applymovement LOCALID_SANDGEM_DAWN, Common_Movement_ExclamationMark
 	waitmovement 0
+	sn_walktoplayer LOCALID_SANDGEM_DAWN, SN_SPEED_NORMAL
+	waitmovement 0
+	sn_playerface LOCALID_SANDGEM_DAWN
+	waitmovement 0
 	checkplayergender
 	call_if_eq VAR_RESULT, MALE, SandgemTown_Text_Dawn_ScrD
 	call_if_eq VAR_RESULT, FEMALE, SandgemTown_Text_Dawn_ScrL
 	closemessage
 	playbgm MUS_DP_FOLLOW_ME, FALSE
-	applymovement LOCALID_SANDGEM_DAWN, SandgemTown_Movement_DawnToLab
-	waitmovement 0
-	getplayerxy VAR_0x8004, VAR_0x8005
-	call_if_eq VAR_0x8005, 9, SandgemTown_EventScript_PlayerWalk9
-	call_if_eq VAR_0x8005, 10, SandgemTown_EventScript_PlayerWalk10
-	call_if_eq VAR_0x8005, 11, SandgemTown_EventScript_PlayerWalk11
-	call_if_eq VAR_0x8005, 12, SandgemTown_EventScript_PlayerWalk12
-	call_if_eq VAR_0x8005, 13, SandgemTown_EventScript_PlayerWalk13
+	sn_walkto LOCALID_SANDGEM_DAWN, 8, 10, SN_SPEED_NORMAL, 0, 0, 0
+	delay 20
+	sn_walkto LOCALID_PLAYER, 9, 10, SN_SPEED_NORMAL, 0, 0, 1
+	waitmovement LOCALID_SANDGEM_DAWN
+	waitmovement LOCALID_PLAYER
 	applymovement LOCALID_SANDGEM_DAWN, Common_Movement_FaceRight
 	applymovement LOCALID_PLAYER, Common_Movement_FaceUp
 	waitmovement 0
@@ -71,31 +72,6 @@ SandgemTown_EventScript_Escort::
 SandgemTown_EventScript_EscortEnd::
 	releaseall
 	end
-
-SandgemTown_EventScript_PlayerWalk9::
-	applymovement LOCALID_PLAYER, SandgemTown_Movement_PlayerToLab9
-	waitmovement 0
-	return
-
-SandgemTown_EventScript_PlayerWalk10::
-	applymovement LOCALID_PLAYER, SandgemTown_Movement_PlayerToLab10
-	waitmovement 0
-	return
-
-SandgemTown_EventScript_PlayerWalk11::
-	applymovement LOCALID_PLAYER, SandgemTown_Movement_PlayerToLab11
-	waitmovement 0
-	return
-
-SandgemTown_EventScript_PlayerWalk12::
-	applymovement LOCALID_PLAYER, SandgemTown_Movement_PlayerToLab12
-	waitmovement 0
-	return
-
-SandgemTown_EventScript_PlayerWalk13::
-	applymovement LOCALID_PLAYER, SandgemTown_Movement_PlayerToLab13
-	waitmovement 0
-	return
 
 SandgemTown_EventScript_Rowan::
 	lockall
@@ -306,79 +282,6 @@ SandgemTown_Text_PtNpc3:
 	.string "now, I'd better save this...\p"
 	.string "There! Now I can take a break.$"
 
-SandgemTown_Movement_DawnToLab:
-	walk_up
-	walk_right
-	walk_right
-	walk_right
-	walk_right
-	walk_right
-	step_end
-
-SandgemTown_Movement_PlayerToLab9:
-	walk_right
-	walk_right
-	walk_right
-	walk_right
-	walk_right
-	walk_right
-	walk_right
-	walk_right
-	walk_down
-	step_end
-
-SandgemTown_Movement_PlayerToLab10:
-	walk_up
-	walk_right
-	walk_right
-	walk_right
-	walk_right
-	walk_right
-	walk_right
-	walk_right
-	walk_right
-	walk_down
-	step_end
-
-SandgemTown_Movement_PlayerToLab11:
-	walk_right
-	walk_right
-	walk_right
-	walk_right
-	walk_right
-	walk_right
-	walk_right
-	walk_right
-	walk_up
-	step_end
-
-SandgemTown_Movement_PlayerToLab12:
-	walk_up
-	walk_right
-	walk_right
-	walk_right
-	walk_right
-	walk_right
-	walk_right
-	walk_right
-	walk_right
-	walk_up
-	step_end
-
-SandgemTown_Movement_PlayerToLab13:
-	walk_up
-	walk_up
-	walk_right
-	walk_right
-	walk_right
-	walk_right
-	walk_right
-	walk_right
-	walk_right
-	walk_right
-	walk_up
-	step_end
-
 SandgemTown_Movement_BarryRuns:
 	walk_fast_right
 	walk_fast_down
@@ -492,6 +395,7 @@ SandgemTown_Text_Dawn_ScrD:
 	call_if_ne VAR_RESULT, FEMALE, SandgemTown_Text_Dawn_SNDawnCall
 	return
 SandgemTown_Text_Dawn_ScrL:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox SandgemTown_Text_Dawn_Lu, MSGBOX_DEFAULT
 	return
 
@@ -509,6 +413,7 @@ SandgemTown_Text_DawnGoIn_ScrD:
 	call_if_ne VAR_RESULT, FEMALE, SandgemTown_Text_DawnGoIn_SNDawnCall
 	return
 SandgemTown_Text_DawnGoIn_ScrL:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox SandgemTown_Text_DawnGoIn_Lu, MSGBOX_DEFAULT
 	return
 
@@ -524,6 +429,7 @@ SandgemTown_Text_Rowan2_ScrD:
 	call_if_ne VAR_RESULT, FEMALE, SandgemTown_Text_Rowan2_SNDawnCall
 	return
 SandgemTown_Text_Rowan2_ScrL:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox SandgemTown_Text_Rowan2_Lu, MSGBOX_DEFAULT
 	return
 
@@ -542,6 +448,7 @@ SandgemTown_Text_Dawn2_ScrD:
 	call_if_ne VAR_RESULT, FEMALE, SandgemTown_Text_Dawn2_SNDawnCall
 	return
 SandgemTown_Text_Dawn2_ScrL:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox SandgemTown_Text_Dawn2_Lu, MSGBOX_DEFAULT
 	return
 
@@ -571,10 +478,12 @@ SandgemTown_Text_Dawn2_Lu:
 	.string "You’ll be safe then. OK, be seeing you!$"
 
 SandgemTown_Text_Dawn_SNDawnCall:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox SandgemTown_Text_Dawn, MSGBOX_DEFAULT
 	return
 
 SandgemTown_Text_Dawn_SNLucasCall:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox SandgemTown_Text_Dawn_SNLu, MSGBOX_DEFAULT
 	return
 
@@ -587,10 +496,12 @@ SandgemTown_Text_Dawn_SNLu:
 	.string "We’ll just go ahead and...$"
 
 SandgemTown_Text_DawnGoIn_SNDawnCall:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox SandgemTown_Text_DawnGoIn, MSGBOX_DEFAULT
 	return
 
 SandgemTown_Text_DawnGoIn_SNLucasCall:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox SandgemTown_Text_DawnGoIn_SNLu, MSGBOX_DEFAULT
 	return
 
@@ -601,10 +512,12 @@ SandgemTown_Text_DawnGoIn_SNLu:
 	.string "Anyway... Let’s go in.$"
 
 SandgemTown_Text_Rowan2_SNDawnCall:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox SandgemTown_Text_Rowan2, MSGBOX_DEFAULT
 	return
 
 SandgemTown_Text_Rowan2_SNLucasCall:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox SandgemTown_Text_Rowan2_SNLu, MSGBOX_DEFAULT
 	return
 
@@ -618,10 +531,12 @@ SandgemTown_Text_Rowan2_SNLu:
 	.string "So, follow me!$"
 
 SandgemTown_Text_Dawn2_SNDawnCall:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox SandgemTown_Text_Dawn2, MSGBOX_DEFAULT
 	return
 
 SandgemTown_Text_Dawn2_SNLucasCall:
+	call Sinnoh_EventScript_BufferCounterpartName
 	msgbox SandgemTown_Text_Dawn2_SNLu, MSGBOX_DEFAULT
 	return
 
