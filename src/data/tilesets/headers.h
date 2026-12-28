@@ -2051,3 +2051,47 @@ const struct Tileset gTileset_PastoriaGymSN =
     .metatileAttributes = gMetatileAttributes_PastoriaGymSN,
     .callback = NULL,
 };
+
+const struct Tileset gTileset_HearthomeGymSN =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_HearthomeGymSN,
+    .palettes = gTilesetPalettes_HearthomeGymSN,
+    .metatiles = gMetatiles_HearthomeGymSN,
+    .metatileAttributes = gMetatileAttributes_HearthomeGymSN,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_SunyshoreGym1SN =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_SunyshoreGym1SN,
+    .palettes = gTilesetPalettes_SunyshoreGym1SN,
+    .metatiles = gMetatiles_SunyshoreGym1SN,
+    .metatileAttributes = gMetatileAttributes_SunyshoreGym1SN,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_SunyshoreGym2SN =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_SunyshoreGym2SN,
+    .palettes = gTilesetPalettes_SunyshoreGym2SN,
+    .metatiles = gMetatiles_SunyshoreGym2SN,
+    .metatileAttributes = gMetatileAttributes_SunyshoreGym2SN,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_SunyshoreGym3SN =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_SunyshoreGym3SN,
+    .palettes = gTilesetPalettes_SunyshoreGym3SN,
+    .metatiles = gMetatiles_SunyshoreGym3SN,
+    .metatileAttributes = gMetatileAttributes_SunyshoreGym3SN,
+    .callback = NULL,
+};

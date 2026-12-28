@@ -518,7 +518,9 @@
     "SunyshoreCity_VistaLighthouse",
     "SunyshoreCity_Market",
     "SunyshoreCity_Mart",
-    "SunyshoreCity_Gym"
+    "SunyshoreCity_Gym",
+    "SunyshoreCity_Gym_Room2",
+    "SunyshoreCity_Gym_Room3"
   ],
   "gMapGroup_IndoorPokemonLeague": [
     "PokemonLeague_SouthPokemonCenter_1F",

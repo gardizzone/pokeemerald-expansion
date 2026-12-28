@@ -315,6 +315,7 @@ PastoriaCity_Gym_EventScript_Button::
 	specialvar VAR_RESULT, SinnohPastoriaWaterIsDifferent
 	goto_if_eq VAR_RESULT, FALSE, PastoriaCity_Gym_EventScript_ButtonEnd
 	playse SE_SWITCH
+	hidefollower
 	delay 10
 	fadescreen FADE_TO_BLACK
 	special SinnohPastoriaSetWater

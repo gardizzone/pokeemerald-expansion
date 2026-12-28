@@ -3962,3 +3962,91 @@ const u16 gTilesetPalettes_PastoriaGymSN[][16] =
     INCGFX_U16("data/tilesets/secondary/pastoria_gym_sn/palettes/14.pal", ".gbapal"),
     INCGFX_U16("data/tilesets/secondary/pastoria_gym_sn/palettes/15.pal", ".gbapal"),
 };
+
+const u32 gTilesetTiles_HearthomeGymSN[] = INCGFX_U32("data/tilesets/secondary/hearthome_gym_sn/tiles.png", ".4bpp.fastSmol");
+
+const u16 gTilesetPalettes_HearthomeGymSN[][16] =
+{
+    INCGFX_U16("data/tilesets/secondary/hearthome_gym_sn/palettes/00.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/hearthome_gym_sn/palettes/01.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/hearthome_gym_sn/palettes/02.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/hearthome_gym_sn/palettes/03.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/hearthome_gym_sn/palettes/04.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/hearthome_gym_sn/palettes/05.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/hearthome_gym_sn/palettes/06.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/hearthome_gym_sn/palettes/07.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/hearthome_gym_sn/palettes/08.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/hearthome_gym_sn/palettes/09.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/hearthome_gym_sn/palettes/10.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/hearthome_gym_sn/palettes/11.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/hearthome_gym_sn/palettes/12.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/hearthome_gym_sn/palettes/13.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/hearthome_gym_sn/palettes/14.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/hearthome_gym_sn/palettes/15.pal", ".gbapal"),
+};
+
+const u32 gTilesetTiles_SunyshoreGym1SN[] = INCGFX_U32("data/tilesets/secondary/sunyshore_gym1_sn/tiles.png", ".4bpp.fastSmol");
+
+const u16 gTilesetPalettes_SunyshoreGym1SN[][16] =
+{
+    INCGFX_U16("data/tilesets/secondary/sunyshore_gym1_sn/palettes/00.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/sunyshore_gym1_sn/palettes/01.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/sunyshore_gym1_sn/palettes/02.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/sunyshore_gym1_sn/palettes/03.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/sunyshore_gym1_sn/palettes/04.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/sunyshore_gym1_sn/palettes/05.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/sunyshore_gym1_sn/palettes/06.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/sunyshore_gym1_sn/palettes/07.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/sunyshore_gym1_sn/palettes/08.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/sunyshore_gym1_sn/palettes/09.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/sunyshore_gym1_sn/palettes/10.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/sunyshore_gym1_sn/palettes/11.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/sunyshore_gym1_sn/palettes/12.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/sunyshore_gym1_sn/palettes/13.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/sunyshore_gym1_sn/palettes/14.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/sunyshore_gym1_sn/palettes/15.pal", ".gbapal"),
+};
+
+const u32 gTilesetTiles_SunyshoreGym2SN[] = INCGFX_U32("data/tilesets/secondary/sunyshore_gym2_sn/tiles.png", ".4bpp.fastSmol");
+
+const u16 gTilesetPalettes_SunyshoreGym2SN[][16] =
+{
+    INCGFX_U16("data/tilesets/secondary/sunyshore_gym2_sn/palettes/00.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/sunyshore_gym2_sn/palettes/01.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/sunyshore_gym2_sn/palettes/02.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/sunyshore_gym2_sn/palettes/03.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/sunyshore_gym2_sn/palettes/04.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/sunyshore_gym2_sn/palettes/05.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/sunyshore_gym2_sn/palettes/06.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/sunyshore_gym2_sn/palettes/07.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/sunyshore_gym2_sn/palettes/08.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/sunyshore_gym2_sn/palettes/09.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/sunyshore_gym2_sn/palettes/10.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/sunyshore_gym2_sn/palettes/11.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/sunyshore_gym2_sn/palettes/12.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/sunyshore_gym2_sn/palettes/13.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/sunyshore_gym2_sn/palettes/14.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/sunyshore_gym2_sn/palettes/15.pal", ".gbapal"),
+};
+
+const u32 gTilesetTiles_SunyshoreGym3SN[] = INCGFX_U32("data/tilesets/secondary/sunyshore_gym3_sn/tiles.png", ".4bpp.fastSmol");
+
+const u16 gTilesetPalettes_SunyshoreGym3SN[][16] =
+{
+    INCGFX_U16("data/tilesets/secondary/sunyshore_gym3_sn/palettes/00.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/sunyshore_gym3_sn/palettes/01.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/sunyshore_gym3_sn/palettes/02.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/sunyshore_gym3_sn/palettes/03.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/sunyshore_gym3_sn/palettes/04.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/sunyshore_gym3_sn/palettes/05.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/sunyshore_gym3_sn/palettes/06.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/sunyshore_gym3_sn/palettes/07.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/sunyshore_gym3_sn/palettes/08.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/sunyshore_gym3_sn/palettes/09.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/sunyshore_gym3_sn/palettes/10.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/sunyshore_gym3_sn/palettes/11.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/sunyshore_gym3_sn/palettes/12.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/sunyshore_gym3_sn/palettes/13.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/sunyshore_gym3_sn/palettes/14.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/sunyshore_gym3_sn/palettes/15.pal", ".gbapal"),
+};

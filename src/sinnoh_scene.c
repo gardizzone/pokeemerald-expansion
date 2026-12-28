@@ -270,3 +270,31 @@ void SinnohPastoriaSetWater(void)
     InitMap();
     DrawWholeMapView();
 }
+
+// Sunyshore Gym: each room has one layout for every quarter turn of its gears.
+static const u16 sSunyshoreGearLayouts[][4] =
+{
+    { LAYOUT_SUNYSHORE_CITY_GYM, LAYOUT_SUNYSHORE_CITY_GYM_TURN1, LAYOUT_SUNYSHORE_CITY_GYM_TURN2, LAYOUT_SUNYSHORE_CITY_GYM_TURN3 },
+    { LAYOUT_SUNYSHORE_CITY_GYM_ROOM2, LAYOUT_SUNYSHORE_CITY_GYM_ROOM2_TURN1, LAYOUT_SUNYSHORE_CITY_GYM_ROOM2_TURN2, LAYOUT_SUNYSHORE_CITY_GYM_ROOM2_TURN3 },
+    { LAYOUT_SUNYSHORE_CITY_GYM_ROOM3, LAYOUT_SUNYSHORE_CITY_GYM_ROOM3_TURN1, LAYOUT_SUNYSHORE_CITY_GYM_ROOM3_TURN2, LAYOUT_SUNYSHORE_CITY_GYM_ROOM3_TURN3 },
+};
+
+// VAR_0x8004: how many quarter turns
+void SinnohTurnSunyshoreGears(void)
+{
+    u32 room, turn;
+
+    for (room = 0; room < ARRAY_COUNT(sSunyshoreGearLayouts); room++)
+    {
+        for (turn = 0; turn < 4; turn++)
+        {
+            if (gSaveBlock1Ptr->mapLayoutId == sSunyshoreGearLayouts[room][turn])
+            {
+                SetCurrentMapLayout(sSunyshoreGearLayouts[room][(turn + gSpecialVar_0x8004) % 4]);
+                InitMap();
+                DrawWholeMapView();
+                return;
+            }
+        }
+    }
+}

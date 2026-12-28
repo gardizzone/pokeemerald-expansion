@@ -2166,6 +2166,8 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 	.include "data/maps/SnowpointCity_Gym_1F/scripts.inc"
 	.include "data/maps/SnowpointCity_Gym_B1F/scripts.inc"
 	.include "data/maps/SunyshoreCity_Gym/scripts.inc"
+	.include "data/maps/SunyshoreCity_Gym_Room2/scripts.inc"
+	.include "data/maps/SunyshoreCity_Gym_Room3/scripts.inc"
 	.include "data/maps/HearthomeCity_PokemonFanClub/scripts.inc"
 	.include "data/maps/SolaceonTown_DayCare/scripts.inc"
 	.include "data/maps/VeilstoneCity_GameCorner/scripts.inc"

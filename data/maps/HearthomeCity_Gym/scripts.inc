@@ -4,7 +4,11 @@ HearthomeCity_Gym_MapScripts::
 	.byte 0
 
 HearthomeCity_Gym_OnTransitionSN:
-	setvar VAR_TEMP_3, 0
+	random 3
+	copyvar VAR_TEMP_1, VAR_RESULT
+	random 5
+	copyvar VAR_TEMP_2, VAR_RESULT
+	setvar VAR_TEMP_3, 2
 	goto_if_set FLAG_SN_HEARTHOME_GUIDE_MET, HearthomeCity_Gym_OnTransitionSN_End
 	goto_if_set FLAG_BADGE03_GET, HearthomeCity_Gym_OnTransitionSN_End
 	setvar VAR_TEMP_3, 1
@@ -13,6 +17,7 @@ HearthomeCity_Gym_OnTransitionSN_End:
 
 HearthomeCity_Gym_OnFrameSN:
 	map_script_2 VAR_TEMP_3, 1, HearthomeCity_Gym_EventScript_SNGuideFirst
+	map_script_2 VAR_TEMP_3, 2, HearthomeCity_Gym_EventScript_Whisper
 	.2byte 0
 
 HearthomeCity_Gym_EventScript_SNGuideFirst::
@@ -28,7 +33,7 @@ HearthomeCity_Gym_EventScript_SNGuideFirst::
 	msgbox HearthomeCity_Gym_Text_PtGymGuide, MSGBOX_DEFAULT
 	msgbox HearthomeCity_Gym_Text_SNGuideInfo, MSGBOX_DEFAULT
 	closemessage
-	sn_walkto LOCALID_HEARTHOME_GYM_GUIDE, 15, 20, SN_SPEED_NORMAL, DIR_SOUTH, 0, 0
+	sn_walkto LOCALID_HEARTHOME_GYM_GUIDE, 13, 77, SN_SPEED_NORMAL, DIR_SOUTH, 0, 0
 	waitmovement LOCALID_HEARTHOME_GYM_GUIDE
 	releaseall
 	end
@@ -51,8 +56,8 @@ HearthomeCity_Gym_Text_DonnyDefeat:
 	.string "entrance through a wrong door!$"
 
 HearthomeCity_Gym_Text_DonnyPost:
-	.string "Just walk around and look for the blue\n"
-	.string "marks on the tiles.$"
+	.string "Look at the mat in front of each door.\n"
+	.string "Only one of them is the right one.$"
 
 HearthomeCity_Gym_EventScript_Molly::
 	trainerbattle_single TRAINER_JEFFREY_5, HearthomeCity_Gym_Text_MollyIntro, HearthomeCity_Gym_Text_MollyDefeat
@@ -320,9 +325,192 @@ HearthomeCity_Gym_Text_SNGuideInfo:
 	.string "Ghost types are weak to Ghost and\n"
 	.string "Dark moves, and Normal and Fighting\l"
 	.string "moves can’t touch them!\p"
-	.string "The Gym is split into nine rooms linked\n"
-	.string "by warp panels. Step on a panel to be\l"
-	.string "sent to another room.\p"
-	.string "Some panels take you back where you\n"
-	.string "started, so remember the ones you\l"
-	.string "used! FANTINA waits in the middle room.$"
+	.string "There are two rooms of graves between\n"
+	.string "you and FANTINA. Each has many doors.\p"
+	.string "When you walk in, a voice whispers the\n"
+	.string "shape on the right mat. Pick a wrong\l"
+	.string "door, and you’re back here with me!$"
+
+@ Two rooms full of doors: the right one changes every time.
+@ VAR_TEMP_1 is the right door of the first room, VAR_TEMP_2 the one of the second.
+HearthomeCity_Gym_EventScript_Whisper::
+	lockall
+	setvar VAR_TEMP_3, 0
+	getplayerxy VAR_0x8004, VAR_0x8005
+	goto_if_lt VAR_0x8005, 22, HearthomeCity_Gym_EventScript_WhisperEnd
+	goto_if_ge VAR_0x8005, 72, HearthomeCity_Gym_EventScript_WhisperEnd
+	goto_if_ge VAR_0x8005, 53, HearthomeCity_Gym_EventScript_WhisperFirst
+	copyvar VAR_0x8006, VAR_TEMP_2
+	addvar VAR_0x8006, 3
+	goto HearthomeCity_Gym_EventScript_WhisperShape
+
+HearthomeCity_Gym_EventScript_WhisperFirst::
+	copyvar VAR_0x8006, VAR_TEMP_1
+HearthomeCity_Gym_EventScript_WhisperShape::
+	call_if_eq VAR_0x8006, 0, HearthomeCity_Gym_EventScript_Shape0
+	call_if_eq VAR_0x8006, 1, HearthomeCity_Gym_EventScript_Shape1
+	call_if_eq VAR_0x8006, 2, HearthomeCity_Gym_EventScript_Shape2
+	call_if_eq VAR_0x8006, 3, HearthomeCity_Gym_EventScript_Shape3
+	call_if_eq VAR_0x8006, 4, HearthomeCity_Gym_EventScript_Shape4
+	call_if_eq VAR_0x8006, 5, HearthomeCity_Gym_EventScript_Shape5
+	call_if_eq VAR_0x8006, 6, HearthomeCity_Gym_EventScript_Shape6
+	call_if_eq VAR_0x8006, 7, HearthomeCity_Gym_EventScript_Shape7
+	msgbox HearthomeCity_Gym_Text_Whisper, MSGBOX_DEFAULT
+	closemessage
+HearthomeCity_Gym_EventScript_WhisperEnd::
+	releaseall
+	end
+
+HearthomeCity_Gym_EventScript_Shape0::
+	bufferstring STR_VAR_1, HearthomeCity_Gym_Text_Shape0
+	return
+
+HearthomeCity_Gym_EventScript_Shape1::
+	bufferstring STR_VAR_1, HearthomeCity_Gym_Text_Shape1
+	return
+
+HearthomeCity_Gym_EventScript_Shape2::
+	bufferstring STR_VAR_1, HearthomeCity_Gym_Text_Shape2
+	return
+
+HearthomeCity_Gym_EventScript_Shape3::
+	bufferstring STR_VAR_1, HearthomeCity_Gym_Text_Shape3
+	return
+
+HearthomeCity_Gym_EventScript_Shape4::
+	bufferstring STR_VAR_1, HearthomeCity_Gym_Text_Shape4
+	return
+
+HearthomeCity_Gym_EventScript_Shape5::
+	bufferstring STR_VAR_1, HearthomeCity_Gym_Text_Shape5
+	return
+
+HearthomeCity_Gym_EventScript_Shape6::
+	bufferstring STR_VAR_1, HearthomeCity_Gym_Text_Shape6
+	return
+
+HearthomeCity_Gym_EventScript_Shape7::
+	bufferstring STR_VAR_1, HearthomeCity_Gym_Text_Shape7
+	return
+
+HearthomeCity_Gym_EventScript_FirstDoor::
+	lockall
+	playse SE_DOOR
+	warp MAP_HEARTHOME_CITY_GYM, 14, 63
+	waitstate
+	end
+
+HearthomeCity_Gym_EventScript_DoorA0::
+	lockall
+	playse SE_DOOR
+	goto_if_ne VAR_TEMP_1, 0, HearthomeCity_Gym_EventScript_WrongDoor
+	warp MAP_HEARTHOME_CITY_GYM, 14, 44
+	waitstate
+	end
+
+HearthomeCity_Gym_EventScript_DoorA1::
+	lockall
+	playse SE_DOOR
+	goto_if_ne VAR_TEMP_1, 1, HearthomeCity_Gym_EventScript_WrongDoor
+	warp MAP_HEARTHOME_CITY_GYM, 14, 44
+	waitstate
+	end
+
+HearthomeCity_Gym_EventScript_DoorA2::
+	lockall
+	playse SE_DOOR
+	goto_if_ne VAR_TEMP_1, 2, HearthomeCity_Gym_EventScript_WrongDoor
+	warp MAP_HEARTHOME_CITY_GYM, 14, 44
+	waitstate
+	end
+
+HearthomeCity_Gym_EventScript_DoorB0::
+	lockall
+	playse SE_DOOR
+	goto_if_ne VAR_TEMP_2, 0, HearthomeCity_Gym_EventScript_WrongDoor
+	warp MAP_HEARTHOME_CITY_GYM, 4, 12
+	waitstate
+	end
+
+HearthomeCity_Gym_EventScript_DoorB1::
+	lockall
+	playse SE_DOOR
+	goto_if_ne VAR_TEMP_2, 1, HearthomeCity_Gym_EventScript_WrongDoor
+	warp MAP_HEARTHOME_CITY_GYM, 4, 12
+	waitstate
+	end
+
+HearthomeCity_Gym_EventScript_DoorB2::
+	lockall
+	playse SE_DOOR
+	goto_if_ne VAR_TEMP_2, 2, HearthomeCity_Gym_EventScript_WrongDoor
+	warp MAP_HEARTHOME_CITY_GYM, 4, 12
+	waitstate
+	end
+
+HearthomeCity_Gym_EventScript_DoorB3::
+	lockall
+	playse SE_DOOR
+	goto_if_ne VAR_TEMP_2, 3, HearthomeCity_Gym_EventScript_WrongDoor
+	warp MAP_HEARTHOME_CITY_GYM, 4, 12
+	waitstate
+	end
+
+HearthomeCity_Gym_EventScript_DoorB4::
+	lockall
+	playse SE_DOOR
+	goto_if_ne VAR_TEMP_2, 4, HearthomeCity_Gym_EventScript_WrongDoor
+	warp MAP_HEARTHOME_CITY_GYM, 4, 12
+	waitstate
+	end
+
+HearthomeCity_Gym_EventScript_WrongDoor::
+	warp MAP_HEARTHOME_CITY_GYM, 12, 74
+	waitstate
+	end
+
+HearthomeCity_Gym_EventScript_Panel::
+	lockall
+	goto_if_unset FLAG_BADGE03_GET, HearthomeCity_Gym_EventScript_PanelOff
+	playse SE_WARP_IN
+	warp MAP_HEARTHOME_CITY_GYM, 13, 3
+	waitstate
+	end
+
+HearthomeCity_Gym_EventScript_PanelOff::
+	msgbox HearthomeCity_Gym_Text_PanelOff, MSGBOX_DEFAULT
+	closemessage
+	releaseall
+	end
+
+HearthomeCity_Gym_Text_Whisper:
+	.string "A faint voice whispers in your ear...\p"
+	.string "“Follow the {STR_VAR_1}...”$"
+
+HearthomeCity_Gym_Text_PanelOff:
+	.string "It’s a warp panel, but it’s switched\n"
+	.string "off for now.$"
+
+HearthomeCity_Gym_Text_Shape0:
+	.string "CIRCLE$"
+
+HearthomeCity_Gym_Text_Shape1:
+	.string "SQUARE$"
+
+HearthomeCity_Gym_Text_Shape2:
+	.string "TRIANGLE$"
+
+HearthomeCity_Gym_Text_Shape3:
+	.string "SUN$"
+
+HearthomeCity_Gym_Text_Shape4:
+	.string "RING$"
+
+HearthomeCity_Gym_Text_Shape5:
+	.string "MOON$"
+
+HearthomeCity_Gym_Text_Shape6:
+	.string "STAR$"
+
+HearthomeCity_Gym_Text_Shape7:
+	.string "HEART$"
