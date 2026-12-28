@@ -12,7 +12,9 @@ EternaCity_GalacticBuilding_4F_EventScript_Jupiter::
 	removeobject LOCALID_GB4F_JUPITER
 	setflag FLAG_HIDE_ETERNA_GALACTIC
 	fadescreenswapbuffers FADE_FROM_BLACK
-	applymovement LOCALID_GB4F_OWNER, Common_Movement_FacePlayer
+	sn_walktoplayer LOCALID_GB4F_OWNER, SN_SPEED_NORMAL
+	waitmovement 0
+	sn_playerface LOCALID_GB4F_OWNER
 	waitmovement 0
 	msgbox EternaCity_GalacticBuilding_4F_Text_OwnerThanks, MSGBOX_DEFAULT
 	closemessage

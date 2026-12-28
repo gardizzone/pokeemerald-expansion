@@ -22,6 +22,9 @@
 #define BUF_LEN    64
 #define GRID       48
 #define GRID_HALF  (GRID / 2)
+// Distance from the player at which a character is out of the screen.
+#define OFFSCREEN_X 8
+#define OFFSCREEN_Y 6
 
 EWRAM_DATA u8 gSinnohMoveBuf0[BUF_LEN] = {0};
 EWRAM_DATA u8 gSinnohMoveBuf1[BUF_LEN] = {0};
@@ -111,7 +114,15 @@ static s32 BuildPath(struct ObjectEvent *mover, s16 tx, s16 ty, bool32 adjacent,
         u32 cur = sQueue[head++];
         s16 cx = ox + cur % GRID, cy = oy + cur / GRID;
         u32 d;
-        if ((!adjacent && cx == tx && cy == ty)
+        if (flags & SN_MOVE_OFFSCREEN)
+        {
+            if (abs(cx - tx) > OFFSCREEN_X || abs(cy - ty) > OFFSCREEN_Y)
+            {
+                goal = cur;
+                break;
+            }
+        }
+        else if ((!adjacent && cx == tx && cy == ty)
          || (adjacent && abs(cx - tx) + abs(cy - ty) == 1))
         {
             goal = cur;
@@ -145,7 +156,7 @@ static s32 BuildPath(struct ObjectEvent *mover, s16 tx, s16 ty, bool32 adjacent,
         buf[len++] = MOVEMENT_ACTION_EMOTE_EXCLAMATION_MARK;
     for (i = n - 1; i >= 0; i--)
         buf[len++] = WalkAction(speed, steps[i]);
-    if (adjacent)
+    if (adjacent && !(flags & SN_MOVE_OFFSCREEN))
     {
         s16 gx = ox + goal % GRID, gy = oy + goal / GRID;
         u32 face = (tx > gx) ? DIR_EAST : (tx < gx) ? DIR_WEST : (ty > gy) ? DIR_SOUTH : DIR_NORTH;

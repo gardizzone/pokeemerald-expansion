@@ -385,6 +385,10 @@ LakeVerity_EventScript_SNRowanScene::
 	lockall
 	applymovement LOCALID_SN_VERITY_ROWAN, Common_Movement_ExclamationMark
 	waitmovement 0
+	sn_walktoplayer LOCALID_SN_VERITY_ROWAN, SN_SPEED_NORMAL
+	waitmovement 0
+	sn_playerface LOCALID_SN_VERITY_ROWAN
+	waitmovement 0
 	call LakeVerity_EventScript_SNRowanTalk
 	setflag FLAG_SN_DONE_VERITY_HELP
 	releaseall

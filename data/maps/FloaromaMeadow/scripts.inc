@@ -17,7 +17,9 @@ FloaromaMeadow_EventScript_Grunts::
 	removeobject LOCALID_MEADOW_GRUNT_2
 	setflag FLAG_HIDE_MEADOW_GRUNTS
 	fadescreenswapbuffers FADE_FROM_BLACK
-	applymovement LOCALID_MEADOW_HONEY_MAN, Common_Movement_FacePlayer
+	sn_walktoplayer LOCALID_MEADOW_HONEY_MAN, SN_SPEED_NORMAL
+	waitmovement 0
+	sn_playerface LOCALID_MEADOW_HONEY_MAN
 	waitmovement 0
 	msgbox FloaromaMeadow_Text_HoneyThanks, MSGBOX_DEFAULT
 	giveitem ITEM_WORKS_KEY

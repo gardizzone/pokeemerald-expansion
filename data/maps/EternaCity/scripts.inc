@@ -31,27 +31,37 @@ EternaCity_EventScript_Statue::
 	waitmovement 0
 	msgbox EternaCity_Text_Cyrus, MSGBOX_DEFAULT
 	msgbox EternaCity_Text_BarryStatue, MSGBOX_DEFAULT
+	closemessage
+	sn_walktoplayer LOCALID_ETERNA_CYRUS, SN_SPEED_NORMAL
+	waitmovement 0
+	sn_playerface LOCALID_ETERNA_CYRUS
+	waitmovement 0
 	msgbox EternaCity_Text_Cyrus2, MSGBOX_DEFAULT
 	closemessage
-	fadescreenswapbuffers FADE_TO_BLACK
+	sn_leave LOCALID_ETERNA_CYRUS, SN_SPEED_NORMAL
+	waitmovement 0
 	removeobject LOCALID_ETERNA_CYRUS
-	fadescreenswapbuffers FADE_FROM_BLACK
+	sn_walktoplayer LOCALID_ETERNA_BARRY_STATUE, SN_SPEED_FAST
+	waitmovement 0
+	sn_playerface LOCALID_ETERNA_BARRY_STATUE
+	waitmovement 0
 	msgbox EternaCity_Text_BarryBye, MSGBOX_DEFAULT
 	closemessage
-	fadescreenswapbuffers FADE_TO_BLACK
+	sn_leave LOCALID_ETERNA_BARRY_STATUE, SN_SPEED_FASTER
+	waitmovement 0
 	removeobject LOCALID_ETERNA_BARRY_STATUE
-	fadescreenswapbuffers FADE_FROM_BLACK
-	applymovement LOCALID_ETERNA_CYNTHIA, Common_Movement_FacePlayer
-	applymovement LOCALID_PLAYER, Common_Movement_FaceLeft
+	sn_walktoplayer LOCALID_ETERNA_CYNTHIA, SN_SPEED_NORMAL
+	waitmovement 0
+	sn_playerface LOCALID_ETERNA_CYNTHIA
 	waitmovement 0
 	msgbox EternaCity_Text_Cynthia, MSGBOX_DEFAULT
 	giveitem ITEM_HM_CUT
 	msgbox EternaCity_Text_Cynthia2, MSGBOX_DEFAULT
 	closemessage
-	fadescreenswapbuffers FADE_TO_BLACK
+	sn_leave LOCALID_ETERNA_CYNTHIA, SN_SPEED_NORMAL
+	waitmovement 0
 	removeobject LOCALID_ETERNA_CYNTHIA
 	setflag FLAG_HIDE_ETERNA_STATUE
-	fadescreenswapbuffers FADE_FROM_BLACK
 	setvar VAR_SINNOH_STORY, 26
 	releaseall
 	end

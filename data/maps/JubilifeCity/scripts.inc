@@ -537,10 +537,9 @@ JubilifeCity_EventScript_PresidentScene::
 	lockall
 	applymovement LOCALID_JUBILIFE_PRESIDENT, Common_Movement_ExclamationMark
 	waitmovement 0
-	applymovement LOCALID_JUBILIFE_PRESIDENT, JubilifeCity_Movement_PresidentWalks
+	sn_walktoplayer LOCALID_JUBILIFE_PRESIDENT, SN_SPEED_NORMAL
 	waitmovement 0
-	applymovement LOCALID_JUBILIFE_PRESIDENT, Common_Movement_FaceRight
-	applymovement LOCALID_PLAYER, Common_Movement_FaceLeft
+	sn_playerface LOCALID_JUBILIFE_PRESIDENT
 	waitmovement 0
 	msgbox JubilifeCity_Text_PresidentCampaign, MSGBOX_DEFAULT
 	closemessage
@@ -658,6 +657,12 @@ JubilifeCity_EventScript_GalacticScene::
 	call Sinnoh_EventScript_BufferCounterpartName
 	applymovement LOCALID_JUBILIFE_GRUNT_1, Common_Movement_ExclamationMark
 	waitmovement 0
+	sn_walktoplayer LOCALID_JUBILIFE_GRUNT_1, SN_SPEED_NORMAL
+	waitmovement 0
+	sn_playerface LOCALID_JUBILIFE_GRUNT_1
+	waitmovement 0
+	sn_walktoplayer LOCALID_JUBILIFE_GRUNT_2, SN_SPEED_NORMAL
+	waitmovement 0
 	checkplayergender
 	call_if_eq VAR_RESULT, MALE, JubilifeCity_Text_GruntsThreaten_ScrD
 	call_if_eq VAR_RESULT, FEMALE, JubilifeCity_Text_GruntsThreaten_ScrL
@@ -706,20 +711,28 @@ JubilifeCity_EventScript_SNMulti_Battle:
 	addobject LOCALID_JUBILIFE_DAWN
 	msgbox JubilifeCity_Text_GruntsFlee, MSGBOX_DEFAULT
 	closemessage
-	fadescreenswapbuffers FADE_TO_BLACK
+	sn_leave LOCALID_JUBILIFE_GRUNT_1, SN_SPEED_FAST, 0
+	sn_leave LOCALID_JUBILIFE_GRUNT_2, SN_SPEED_FAST, 1
+	waitmovement LOCALID_JUBILIFE_GRUNT_1
+	waitmovement LOCALID_JUBILIFE_GRUNT_2
 	removeobject LOCALID_JUBILIFE_GRUNT_1
 	removeobject LOCALID_JUBILIFE_GRUNT_2
-	fadescreenswapbuffers FADE_FROM_BLACK
+	sn_walktoplayer LOCALID_JUBILIFE_ROWAN, SN_SPEED_NORMAL
+	waitmovement 0
+	sn_playerface LOCALID_JUBILIFE_ROWAN
+	waitmovement 0
 	checkplayergender
 	call_if_eq VAR_RESULT, MALE, JubilifeCity_Text_RowanThanks_ScrD
 	call_if_eq VAR_RESULT, FEMALE, JubilifeCity_Text_RowanThanks_ScrL
 	closemessage
-	fadescreenswapbuffers FADE_TO_BLACK
+	sn_leave LOCALID_JUBILIFE_ROWAN, SN_SPEED_NORMAL, 0
+	sn_leave LOCALID_JUBILIFE_DAWN, SN_SPEED_NORMAL, 1
+	waitmovement LOCALID_JUBILIFE_ROWAN
+	waitmovement LOCALID_JUBILIFE_DAWN
 	removeobject LOCALID_JUBILIFE_ROWAN
 	removeobject LOCALID_JUBILIFE_DAWN
 	setflag FLAG_HIDE_JUBILIFE_DAWN
 	setflag FLAG_HIDE_JUBILIFE_GRUNTS
-	fadescreenswapbuffers FADE_FROM_BLACK
 	setvar VAR_SINNOH_STORY, 20
 	releaseall
 	end
@@ -1018,6 +1031,10 @@ JubilifeCity_EventScript_LookerScene::
 	playbgm MUS_PL_LOOKER, FALSE
 	applymovement LOCALID_JUBILIFE_LOOKER, Common_Movement_ExclamationMark
 	waitmovement 0
+	sn_walktoplayer LOCALID_JUBILIFE_LOOKER, SN_SPEED_NORMAL
+	waitmovement 0
+	sn_playerface LOCALID_JUBILIFE_LOOKER
+	waitmovement 0
 	checkplayergender
 	call_if_eq VAR_RESULT, MALE, JubilifeCity_Text_LookerIntro_ScrD
 	call_if_eq VAR_RESULT, FEMALE, JubilifeCity_Text_LookerIntro_ScrL
@@ -1026,10 +1043,10 @@ JubilifeCity_EventScript_LookerScene::
 	call_if_eq VAR_RESULT, MALE, JubilifeCity_Text_LookerBye_ScrD
 	call_if_eq VAR_RESULT, FEMALE, JubilifeCity_Text_LookerBye_ScrL
 	closemessage
-	fadescreenswapbuffers FADE_TO_BLACK
+	sn_leave LOCALID_JUBILIFE_LOOKER, SN_SPEED_FAST
+	waitmovement 0
 	removeobject LOCALID_JUBILIFE_LOOKER
 	setflag FLAG_HIDE_JUBILIFE_LOOKER
-	fadescreenswapbuffers FADE_FROM_BLACK
 	setvar VAR_SINNOH_LOOKER, 1
 	fadedefaultbgm
 JubilifeCity_EventScript_LookerEnd::

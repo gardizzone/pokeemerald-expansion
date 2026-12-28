@@ -52,7 +52,9 @@ ValleyWindoworks_Indoor_EventScript_Mars::
 	setflag FLAG_HIDE_ROUTE205_GRUNTS
 	clearflag FLAG_HIDE_WINDWORKS_LOOKER
 	fadescreenswapbuffers FADE_FROM_BLACK
-	applymovement LOCALID_WINDWORKS_WORKER, Common_Movement_FacePlayer
+	sn_walktoplayer LOCALID_WINDWORKS_WORKER, SN_SPEED_NORMAL
+	waitmovement 0
+	sn_playerface LOCALID_WINDWORKS_WORKER
 	waitmovement 0
 	msgbox ValleyWindoworks_Indoor_Text_SNPapa1, MSGBOX_DEFAULT
 	closemessage
