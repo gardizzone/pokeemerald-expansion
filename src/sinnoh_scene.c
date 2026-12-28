@@ -298,3 +298,41 @@ void SinnohTurnSunyshoreGears(void)
         }
     }
 }
+
+// Interiors that have a different shape since version 1.2.
+static const u16 sNewShapeMaps[] =
+{
+    MAP_OREBURGH_CITY_GYM,
+    MAP_ETERNA_CITY_GYM,
+    MAP_HEARTHOME_CITY_GYM,
+    MAP_VEILSTONE_CITY_GYM,
+    MAP_PASTORIA_CITY_GYM,
+    MAP_CANALAVE_CITY_GYM,
+    MAP_SNOWPOINT_CITY_GYM_1F,
+    MAP_SNOWPOINT_CITY_GYM_B1F,
+    MAP_SUNYSHORE_CITY_GYM,
+};
+
+bool32 SinnohIsSaveFromOlderMaps(void)
+{
+    return VarGet(VAR_SN_MAPS_VERSION) != SINNOH_MAPS_VERSION;
+}
+
+bool32 SinnohIsPlayerLostInNewMap(void)
+{
+    u32 i, map = (gSaveBlock1Ptr->location.mapGroup << 8) | gSaveBlock1Ptr->location.mapNum;
+
+    if (!SinnohIsSaveFromOlderMaps())
+        return FALSE;
+    for (i = 0; i < ARRAY_COUNT(sNewShapeMaps); i++)
+    {
+        if (map == sNewShapeMaps[i])
+            return TRUE;
+    }
+    return MapGridGetCollisionAt(gSaveBlock1Ptr->pos.x + MAP_OFFSET, gSaveBlock1Ptr->pos.y + MAP_OFFSET) != 0;
+}
+
+void SinnohSetMapsVersion(void)
+{
+    VarSet(VAR_SN_MAPS_VERSION, SINNOH_MAPS_VERSION);
+}

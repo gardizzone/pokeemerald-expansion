@@ -14,4 +14,12 @@ void SinnohPlayerFaceObject(void);
 void SinnohGetObjectPos(void);
 void SinnohSelectObject(void);
 
+// Raise this when maps change shape: the first time an older save is continued, the part of the map
+// stored in the save is dropped, and a player left in a wall goes back to the last Pokémon Center.
+#define SINNOH_MAPS_VERSION 12
+
+bool32 SinnohIsSaveFromOlderMaps(void);
+bool32 SinnohIsPlayerLostInNewMap(void);
+void SinnohSetMapsVersion(void);
+
 #endif // GUARD_SINNOH_SCENE_H
