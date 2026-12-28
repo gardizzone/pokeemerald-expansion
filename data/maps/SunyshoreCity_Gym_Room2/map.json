@@ -36,7 +36,7 @@
       "movement_range_x": 0,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NORMAL",
-      "trainer_sight_or_berry_tree_id": "3",
+      "trainer_sight_or_berry_tree_id": "1",
       "script": "SunyshoreCity_Gym_EventScript_Jerry",
       "flag": "0"
     },
@@ -78,7 +78,7 @@
       "elevation": 0,
       "var": "VAR_TEMP_0",
       "var_value": "0",
-      "script": "SunyshoreCity_Gym_EventScript_ButtonGreen"
+      "script": "SunyshoreCity_Gym_EventScript_ButtonQuarter"
     },
     {
       "type": "trigger",
@@ -87,7 +87,7 @@
       "elevation": 0,
       "var": "VAR_TEMP_0",
       "var_value": "0",
-      "script": "SunyshoreCity_Gym_EventScript_ButtonBlue"
+      "script": "SunyshoreCity_Gym_EventScript_ButtonQuarterBack"
     },
     {
       "type": "trigger",
@@ -96,7 +96,7 @@
       "elevation": 0,
       "var": "VAR_TEMP_0",
       "var_value": "0",
-      "script": "SunyshoreCity_Gym_EventScript_ButtonBlue"
+      "script": "SunyshoreCity_Gym_EventScript_ButtonQuarterBack"
     }
   ],
   "bg_events": []

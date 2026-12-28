@@ -72,7 +72,7 @@
       "elevation": 0,
       "var": "VAR_TEMP_0",
       "var_value": "0",
-      "script": "SunyshoreCity_Gym_EventScript_ButtonGreen"
+      "script": "SunyshoreCity_Gym_EventScript_ButtonQuarter"
     },
     {
       "type": "trigger",
@@ -81,7 +81,7 @@
       "elevation": 0,
       "var": "VAR_TEMP_0",
       "var_value": "0",
-      "script": "SunyshoreCity_Gym_EventScript_ButtonGreen"
+      "script": "SunyshoreCity_Gym_EventScript_ButtonQuarter"
     }
   ],
   "bg_events": [

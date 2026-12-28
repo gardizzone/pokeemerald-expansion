@@ -1,16 +1,16 @@
 SunyshoreCity_Gym_MapScripts::
 	.byte 0
 
-@ The buttons turn all the gears of the room: green a quarter turn, blue a quarter turn back, red half a turn.
-SunyshoreCity_Gym_EventScript_ButtonGreen::
+@ The buttons turn all the gears of the room: a quarter turn, a quarter turn back or half a turn.
+SunyshoreCity_Gym_EventScript_ButtonQuarter::
 	setvar VAR_0x8004, 1
 	goto SunyshoreCity_Gym_EventScript_TurnGears
 
-SunyshoreCity_Gym_EventScript_ButtonBlue::
+SunyshoreCity_Gym_EventScript_ButtonQuarterBack::
 	setvar VAR_0x8004, 3
 	goto SunyshoreCity_Gym_EventScript_TurnGears
 
-SunyshoreCity_Gym_EventScript_ButtonRed::
+SunyshoreCity_Gym_EventScript_ButtonHalf::
 	setvar VAR_0x8004, 2
 SunyshoreCity_Gym_EventScript_TurnGears::
 	lockall
@@ -536,7 +536,7 @@ SunyshoreCity_Gym_Text_SNGuideInfo:
 	.string "There are three rooms full of gears.\n"
 	.string "Step on a button and they all turn,\l"
 	.string "and so do the walkways on them.\p"
-	.string "Green is a quarter turn, blue turns\n"
-	.string "them back, and red is half a turn.\p"
+	.string "Green and blue buttons give a quarter\n"
+	.string "turn, and the red ones half a turn.\p"
 	.string "VOLKNER is waiting in the last room!$"
 
