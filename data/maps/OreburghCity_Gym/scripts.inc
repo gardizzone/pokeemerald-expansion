@@ -85,9 +85,8 @@ OreburghCity_Gym_Text_ExplainTM:
 	.string "foes that switch into battle.\p"
 	.string "Incidentally, a TM will teach its move\n"
 	.string "to a POKéMON instantly.\p"
-	.string "But a TM will break when you use it, so\n"
-	.string "make certain you want a POKéMON\p"
-	.string "to learn that move.$"
+	.string "And a TM never breaks, so you can use\n"
+	.string "it on as many POKéMON as you like.$"
 
 OreburghCity_Gym_Text_RoarkPost:
 	.string "In this region of Sinnoh, there are\n"

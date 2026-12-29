@@ -269,6 +269,8 @@ VeilstoneCity_GameCorner_EventScript_TMIceBeam::
 	goto VeilstoneCity_GameCorner_EventScript_ConfirmTMPrize
 
 VeilstoneCity_GameCorner_EventScript_ConfirmTMPrize::
+	checkitem VAR_0x8004
+	goto_if_eq VAR_RESULT, TRUE, VeilstoneCity_GameCorner_EventScript_AlreadyHaveTM
 	special BufferTMHMMoveName
 	msgbox VeilstoneCity_GameCorner_Text_SoYourChoiceIsTheTMX, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, VeilstoneCity_GameCorner_EventScript_CancelTMSelect
@@ -344,6 +346,15 @@ VeilstoneCity_GameCorner_EventScript_BuyTMIceBeam::
 	msgbox VeilstoneCity_GameCorner_Text_HereYouGo, MSGBOX_DEFAULT
 	goto VeilstoneCity_GameCorner_EventScript_ReturnToChooseTMPrize
 	end
+
+@ TMs can be used over and over: a second one would only waste coins
+VeilstoneCity_GameCorner_EventScript_AlreadyHaveTM::
+	msgbox VeilstoneCity_GameCorner_Text_AlreadyHaveTM, MSGBOX_DEFAULT
+	goto VeilstoneCity_GameCorner_EventScript_ReturnToChooseTMPrize
+
+VeilstoneCity_GameCorner_Text_AlreadyHaveTM::
+	.string "You already have that TM, and it can be\n"
+	.string "used as many times as you like.$"
 
 VeilstoneCity_GameCorner_EventScript_NotEnoughCoinsForTM::
 	msgbox VeilstoneCity_GameCorner_Text_NotEnoughCoins, MSGBOX_DEFAULT
