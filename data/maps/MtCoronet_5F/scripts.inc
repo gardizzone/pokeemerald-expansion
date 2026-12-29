@@ -1,4 +1,5 @@
 MtCoronet_5F_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, MtCoronet_5F_OnTransitionSN
 	.byte 0
 
 MtCoronet_5F_EventScript_Grunt::
@@ -41,3 +42,15 @@ MtCoronet_5F_Text_Grunt2Defeat:
 MtCoronet_5F_Text_Grunt2Post:
 	.string "...Is our boss about to ditch us and\n"
 	.string "claim everything for himself?$"
+
+MtCoronet_5F_OnTransitionSN:
+	call MtCoronet_5F_EventScript_SNGrunts
+	end
+
+@ Team Galactic is here only while Cyrus is at Spear Pillar.
+MtCoronet_5F_EventScript_SNGrunts:
+	setflag FLAG_TEMP_1F
+	goto_if_ne VAR_SINNOH_STORY, 32, MtCoronet_5F_EventScript_SNGruntsEnd
+	clearflag FLAG_TEMP_1F
+MtCoronet_5F_EventScript_SNGruntsEnd:
+	return

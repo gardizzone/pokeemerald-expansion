@@ -237,8 +237,8 @@ OreburghCity_EventScript_PtNpc11::
 	end
 
 OreburghCity_Text_PtNpc11:
-	.string "TMs are single use only, but HMs can be\n"
-	.string "used over and over.\p"
+	.string "TMs can be used over and over, just\n"
+	.string "like HMs.\p"
 	.string "It's tricky trying to decide which\n"
 	.string "POKéMON should learn what moves.$"
 

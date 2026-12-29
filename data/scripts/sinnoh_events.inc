@@ -507,3 +507,26 @@ Sinnoh_EventScript_ReturnToFrontier::
 	waitstate
 	releaseall
 	end
+
+@ The wall clock of the Pokémon Centers: it shows the time and lets the player change it.
+Sinnoh_EventScript_CenterClock::
+	lockall
+	callnative BufferWallClockTime
+	msgbox Sinnoh_Text_CenterClock, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, Sinnoh_EventScript_CenterClockEnd
+	closemessage
+	fadescreen FADE_TO_BLACK
+	special StartWallClock
+	callnative BufferWallClockTime
+	msgbox Sinnoh_Text_CenterClockSet, MSGBOX_DEFAULT
+Sinnoh_EventScript_CenterClockEnd:
+	closemessage
+	releaseall
+	end
+
+Sinnoh_Text_CenterClock:
+	.string "The clock says it's {STR_VAR_1}.\p"
+	.string "Would you like to change the time?$"
+
+Sinnoh_Text_CenterClockSet:
+	.string "The clock now says {STR_VAR_1}.$"

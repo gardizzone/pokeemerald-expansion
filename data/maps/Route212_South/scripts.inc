@@ -1,4 +1,5 @@
 Route212_South_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, Route212_South_OnTransitionSN
 	.byte 0
 
 Route212_South_EventScript_Juan::
@@ -299,3 +300,43 @@ Route212_South_Text_PtSign3:
 	.string "struggle and squirm for a bit.\p"
 	.string "Bicycles cannot be ridden on marshy\n"
 	.string "ground, incidentally.$"
+
+Route212_South_OnTransitionSN:
+	call Route212_South_EventScript_SNGateVisible
+	end
+
+Route212_South_EventScript_SNGateVisible:
+	setflag FLAG_TEMP_1E
+	goto_if_set FLAG_BADGE04_GET, Route212_South_EventScript_SNGateVisibleEnd
+Route212_South_EventScript_SNGateVisibleShut:
+	clearflag FLAG_TEMP_1E
+Route212_South_EventScript_SNGateVisibleEnd:
+	return
+
+Route212_South_EventScript_SNGateNpc::
+	msgbox Route212_South_Text_SNGate, MSGBOX_NPC
+	end
+
+Route212_South_EventScript_SNGate::
+	goto_if_set FLAG_BADGE04_GET, Route212_South_EventScript_SNGateOpen
+Route212_South_EventScript_SNGateShut:
+	lockall
+	msgbox Route212_South_Text_SNGate, MSGBOX_DEFAULT
+	closemessage
+	applymovement OBJ_EVENT_ID_PLAYER, Route212_South_Movement_SNGate
+	waitmovement 0
+	releaseall
+Route212_South_EventScript_SNGateOpen:
+	end
+
+Route212_South_Movement_SNGate:
+	walk_up
+	step_end
+
+Route212_South_Text_SNGate:
+	.string "Stop right there!\p"
+	.string "The marsh ahead has flooded the path\n"
+	.string "after days of heavy rain.\p"
+	.string "We only let experienced TRAINERS pass:\n"
+	.string "you need the COBBLE BADGE, from\l"
+	.string "VEILSTONE CITY.$"

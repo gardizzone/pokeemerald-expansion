@@ -13,6 +13,7 @@ Route209_Access_Text_PtNpc1:
 	.string "curious.$"
 
 Route209_Access_OnTransitionSN:
+	call Route209_Access_EventScript_SNGateVisible
 	call Route209_Access_EventScript_SNVis_R209_BARRY
 	end
 
@@ -27,6 +28,7 @@ Route209_Access_EventScript_SNVis_R209_BARRY_End:
 	return
 
 Route209_Access_EventScript_SNR209BARRY_T0::
+	goto_if_unset FLAG_BADGE03_GET, Route209_Access_EventScript_SNGate
 	goto_if_set FLAG_SN_HIDE_R209_BARRY, Route209_Access_EventScript_SNR209BARRY_T0_End
 	lockall
 	sn_walktoplayer LOCALID_SN_R209_BARRY, SN_SPEED_FAST, SN_MOVE_EMOTE
@@ -51,6 +53,7 @@ Route209_Access_EventScript_SNR209BARRY_T0_P:
 	step_end
 
 Route209_Access_EventScript_SNR209BARRY_T1::
+	goto_if_unset FLAG_BADGE03_GET, Route209_Access_EventScript_SNGate
 	goto_if_set FLAG_SN_HIDE_R209_BARRY, Route209_Access_EventScript_SNR209BARRY_T1_End
 	lockall
 	sn_walktoplayer LOCALID_SN_R209_BARRY, SN_SPEED_FAST, SN_MOVE_EMOTE
@@ -74,6 +77,7 @@ Route209_Access_EventScript_SNR209BARRY_T1_P:
 	step_end
 
 Route209_Access_EventScript_SNR209BARRY_T2::
+	goto_if_unset FLAG_BADGE03_GET, Route209_Access_EventScript_SNGate
 	goto_if_set FLAG_SN_HIDE_R209_BARRY, Route209_Access_EventScript_SNR209BARRY_T2_End
 	lockall
 	sn_walktoplayer LOCALID_SN_R209_BARRY, SN_SPEED_FAST, SN_MOVE_EMOTE
@@ -190,3 +194,35 @@ Route209_Access_EventScript_SNBarry_Post:
 	.string "ya, {PLAYER}!\p"
 	.string "You’ll be shocked by my growth the\n"
 	.string "next time we meet!$"
+
+Route209_Access_EventScript_SNGateVisible:
+	setflag FLAG_TEMP_1E
+	goto_if_set FLAG_BADGE03_GET, Route209_Access_EventScript_SNGateVisibleEnd
+	clearflag FLAG_TEMP_1E
+Route209_Access_EventScript_SNGateVisibleEnd:
+	return
+
+Route209_Access_EventScript_SNGateNpc::
+	msgbox Route209_Access_Text_SNGate, MSGBOX_NPC
+	end
+
+Route209_Access_EventScript_SNGate:
+	lockall
+	msgbox Route209_Access_Text_SNGate, MSGBOX_DEFAULT
+	closemessage
+	applymovement OBJ_EVENT_ID_PLAYER, Route209_Access_Movement_SNGate
+	waitmovement 0
+	releaseall
+	end
+
+Route209_Access_Movement_SNGate:
+	walk_left
+	step_end
+
+Route209_Access_Text_SNGate:
+	.string "Hold on, TRAINER!\p"
+	.string "The LOST TOWER on ROUTE 209 has been\n"
+	.string "very restless lately.\p"
+	.string "Only TRAINERS who carry HEARTHOME's\n"
+	.string "RELIC BADGE may go that way.\p"
+	.string "Visit FANTINA at the GYM first!$"

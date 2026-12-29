@@ -852,7 +852,9 @@ static void Task_SetClock_HandleConfirmInput(u8 taskId)
 
 static void Task_SetClock_Confirmed(u8 taskId)
 {
-    RtcInitLocalTimeOffset(gTasks[taskId].tHours, gTasks[taskId].tMinutes);
+    // Only the hour changes: a clock that is already running keeps its day.
+    RtcCalcLocalTime();
+    RtcCalcLocalTimeOffset(FlagGet(FLAG_SYS_CLOCK_SET) ? gLocalTime.days : 0, gTasks[taskId].tHours, gTasks[taskId].tMinutes, 0);
     BeginNormalPaletteFade(PALETTES_ALL, 0, 0, 16, RGB_BLACK);
     gTasks[taskId].func = Task_SetClock_Exit;
 }

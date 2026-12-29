@@ -1,4 +1,5 @@
 MtCoronet_3F_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, MtCoronet_3F_OnTransitionSN
 	.byte 0
 
 MtCoronet_3F_EventScript_Grunt::
@@ -38,3 +39,15 @@ MtCoronet_3F_Text_Grunt2Post:
 	.string "It’s too late!\p"
 	.string "No amount of desperation from a kid\n"
 	.string "like you will make a difference!$"
+
+MtCoronet_3F_OnTransitionSN:
+	call MtCoronet_3F_EventScript_SNGrunts
+	end
+
+@ Team Galactic is here only while Cyrus is at Spear Pillar.
+MtCoronet_3F_EventScript_SNGrunts:
+	setflag FLAG_TEMP_1F
+	goto_if_ne VAR_SINNOH_STORY, 32, MtCoronet_3F_EventScript_SNGruntsEnd
+	clearflag FLAG_TEMP_1F
+MtCoronet_3F_EventScript_SNGruntsEnd:
+	return

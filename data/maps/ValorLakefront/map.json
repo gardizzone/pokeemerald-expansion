@@ -272,7 +272,7 @@
       "type": "trigger",
       "x": 52,
       "y": 57,
-      "elevation": 3,
+      "elevation": 0,
       "var": "VAR_TEMP_F",
       "var_value": "0",
       "script": "ValorLakefront_EventScript_SNCollectorBlock"
@@ -281,7 +281,7 @@
       "type": "trigger",
       "x": 52,
       "y": 58,
-      "elevation": 3,
+      "elevation": 0,
       "var": "VAR_TEMP_F",
       "var_value": "0",
       "script": "ValorLakefront_EventScript_SNCollectorBlock"
@@ -290,7 +290,7 @@
       "type": "trigger",
       "x": 52,
       "y": 59,
-      "elevation": 3,
+      "elevation": 0,
       "var": "VAR_TEMP_F",
       "var_value": "0",
       "script": "ValorLakefront_EventScript_SNCollectorBlock"
@@ -299,7 +299,7 @@
       "type": "trigger",
       "x": 52,
       "y": 60,
-      "elevation": 3,
+      "elevation": 0,
       "var": "VAR_TEMP_F",
       "var_value": "0",
       "script": "ValorLakefront_EventScript_SNCollectorBlock"
@@ -308,7 +308,7 @@
       "type": "trigger",
       "x": 52,
       "y": 61,
-      "elevation": 3,
+      "elevation": 0,
       "var": "VAR_TEMP_F",
       "var_value": "0",
       "script": "ValorLakefront_EventScript_SNCollectorBlock"

@@ -24,6 +24,8 @@ SinnohFrontier_ExchangeCorner_EventScript_Choose::
 	callnative SinnohFrontier_BufferPrize
 	copyvar VAR_TEMP_1, VAR_0x8005
 	copyvar VAR_TEMP_2, VAR_0x8006
+	call_if_eq VAR_TEMP_0, FRONTIER_PRIZES_TMS, SinnohFrontier_ExchangeCorner_EventScript_CheckTM
+	goto_if_eq VAR_RESULT, 0xFF, SinnohFrontier_ExchangeCorner_EventScript_AlreadyHaveTM
 	msgbox gStringVar4, MSGBOX_YESNO
 	goto_if_ne VAR_RESULT, YES, SinnohFrontier_ExchangeCorner_EventScript_Choose
 	copyvar VAR_0x8004, VAR_TEMP_2
@@ -37,6 +39,17 @@ SinnohFrontier_ExchangeCorner_EventScript_Choose::
 	special UpdateBattlePointsWindow
 	playse SE_SHOP
 	msgbox SinnohFrontier_ExchangeCorner_Text_Here, MSGBOX_DEFAULT
+	goto SinnohFrontier_ExchangeCorner_EventScript_Choose
+
+@ TMs can be used over and over: a second one would only waste BP
+SinnohFrontier_ExchangeCorner_EventScript_CheckTM::
+	checkitem VAR_TEMP_1
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_NopReturn
+	setvar VAR_RESULT, 0xFF
+	return
+
+SinnohFrontier_ExchangeCorner_EventScript_AlreadyHaveTM::
+	msgbox VeilstoneCity_GameCorner_Text_AlreadyHaveTM, MSGBOX_DEFAULT
 	goto SinnohFrontier_ExchangeCorner_EventScript_Choose
 
 SinnohFrontier_ExchangeCorner_EventScript_NotEnough::

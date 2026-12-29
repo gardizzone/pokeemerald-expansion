@@ -29,7 +29,14 @@ Route217_House2_EventScript_PtNpc1::
 	goto Route217_House2_EventScript_PtNpc1_TryGiveIciclePlate
 
 Route217_House2_EventScript_PtNpc1_IFoundIciclePlate:
+	checkitem ITEM_HM_ROCK_CLIMB
+	goto_if_eq VAR_RESULT, FALSE, Route217_House2_EventScript_PtNpc1_DroppedHM
 	msgbox Route217_House2_Text_PtNpc1_1, MSGBOX_DEFAULT
+	release
+	end
+
+Route217_House2_EventScript_PtNpc1_DroppedHM:
+	msgbox Route217_House2_Text_PtNpc1_0, MSGBOX_DEFAULT
 	release
 	end
 
