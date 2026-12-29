@@ -12,6 +12,7 @@
 #include "pokerus.h"
 #include "random.h"
 #include "rtc.h"
+#include "string_util.h"
 #include "time_events.h"
 #include "tv.h"
 #include "wallclock.h"
@@ -113,6 +114,19 @@ static void ReturnFromStartWallClock(void)
 
 void StartWallClock(void)
 {
+    // Time events wait while the player is in a Pokémon Center. Do them now, because the new time restarts the count.
+    RtcCalcLocalTime();
+    if (FlagGet(FLAG_SYS_CLOCK_SET))
+    {
+        UpdatePerDay(&gLocalTime);
+        UpdatePerMinute(&gLocalTime);
+    }
     SetMainCallback2(CB2_StartWallClock);
     gMain.savedCallback = ReturnFromStartWallClock;
+}
+
+void BufferWallClockTime(void)
+{
+    RtcCalcLocalTime();
+    FormatDecimalTimeWithoutSeconds(gStringVar1, gLocalTime.hours, gLocalTime.minutes, FALSE);
 }

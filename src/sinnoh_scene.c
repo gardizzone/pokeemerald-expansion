@@ -11,15 +11,19 @@
 //     applymovement LOCALID_RIVAL, gSinnohMoveBuf0
 //     waitmovement 0
 #include "global.h"
+#include "clock.h"
 #include "event_data.h"
 #include "event_object_movement.h"
 #include "field_camera.h"
 #include "fieldmap.h"
+#include "item.h"
 #include "field_player_avatar.h"
 #include "overworld.h"
 #include "sinnoh_scene.h"
 #include "constants/event_object_movement.h"
 #include "constants/event_objects.h"
+#include "constants/heal_locations.h"
+#include "constants/items.h"
 #include "constants/layouts.h"
 
 #define BUF_LEN    64
@@ -318,13 +322,105 @@ bool32 SinnohIsSaveFromOlderMaps(void)
     return VarGet(VAR_SN_MAPS_VERSION) != SINNOH_MAPS_VERSION;
 }
 
+// Places that could be entered too early before version 1.3. The way back needs these, too.
+#define NEEDS_STRENGTH      (1 << 0)
+#define NEEDS_CLIMB         (1 << 1)
+#define NEEDS_STORY_END     (1 << 2) // the Distortion World is over
+#define OPEN_WITH_PSYDUCK   (1 << 3) // or there is the way through Route 210
+
+static const struct {
+    u16 map;
+    u16 needs;
+} sClosedPlaces[] =
+{
+    {MAP_CELESTIC_TOWN,                   NEEDS_STRENGTH | OPEN_WITH_PSYDUCK},
+    {MAP_CELESTIC_TOWN_HOUSE1,            NEEDS_STRENGTH | OPEN_WITH_PSYDUCK},
+    {MAP_CELESTIC_TOWN_HOUSE2,            NEEDS_STRENGTH | OPEN_WITH_PSYDUCK},
+    {MAP_CELESTIC_TOWN_HOUSE3,            NEEDS_STRENGTH | OPEN_WITH_PSYDUCK},
+    {MAP_CELESTIC_TOWN_HOUSE4,            NEEDS_STRENGTH | OPEN_WITH_PSYDUCK},
+    {MAP_CELESTIC_TOWN_POKEMON_CENTER_1F, NEEDS_STRENGTH | OPEN_WITH_PSYDUCK},
+    {MAP_CELESTIC_TOWN_POKEMON_CENTER_2F, NEEDS_STRENGTH | OPEN_WITH_PSYDUCK},
+    {MAP_CELESTIC_TOWN_RUINS,             NEEDS_STRENGTH | OPEN_WITH_PSYDUCK},
+    {MAP_ROUTE210_NORTH,                  NEEDS_STRENGTH | OPEN_WITH_PSYDUCK},
+    {MAP_ROUTE211_EAST,                   NEEDS_STRENGTH | OPEN_WITH_PSYDUCK},
+    {MAP_MT_CORONET_1F_NORTH_ROOM1,       NEEDS_STRENGTH},
+    {MAP_MT_CORONET_1F_NORTH_ROOM2,       NEEDS_STRENGTH},
+    {MAP_MT_CORONET_B1F,                  NEEDS_STRENGTH},
+    {MAP_ICEBERG_RUINS,                   NEEDS_STRENGTH},
+    {MAP_ROUTE216,                        NEEDS_STRENGTH},
+    {MAP_ROUTE216_HOUSE,                  NEEDS_STRENGTH},
+    {MAP_ROUTE217,                        NEEDS_STRENGTH},
+    {MAP_ROUTE217_HOUSE1,                 NEEDS_STRENGTH},
+    {MAP_ROUTE217_HOUSE2,                 NEEDS_STRENGTH},
+    {MAP_ACUITY_LAKEFRONT,                NEEDS_STRENGTH},
+    {MAP_SNOWPOINT_CITY,                  NEEDS_STRENGTH},
+    {MAP_SNOWPOINT_CITY_GYM_1F,           NEEDS_STRENGTH},
+    {MAP_SNOWPOINT_CITY_GYM_B1F,          NEEDS_STRENGTH},
+    {MAP_SNOWPOINT_CITY_HOUSE1,           NEEDS_STRENGTH},
+    {MAP_SNOWPOINT_CITY_HOUSE2,           NEEDS_STRENGTH},
+    {MAP_SNOWPOINT_CITY_MART,             NEEDS_STRENGTH},
+    {MAP_SNOWPOINT_CITY_POKEMON_CENTER_1F, NEEDS_STRENGTH},
+    {MAP_SNOWPOINT_CITY_POKEMON_CENTER_2F, NEEDS_STRENGTH},
+    {MAP_LAKE_ACUITY,                     NEEDS_STRENGTH | NEEDS_CLIMB},
+    {MAP_LAKE_ACUITY_LOW_WATER,           NEEDS_STRENGTH | NEEDS_CLIMB},
+    {MAP_MT_CORONET_1F_TUNNEL_ROOM,       NEEDS_STRENGTH | NEEDS_CLIMB},
+    {MAP_MT_CORONET_2F,                   NEEDS_STRENGTH | NEEDS_CLIMB},
+    {MAP_MT_CORONET_3F,                   NEEDS_STRENGTH | NEEDS_CLIMB},
+    {MAP_MT_CORONET_4F_ROOM1,             NEEDS_STRENGTH | NEEDS_CLIMB},
+    {MAP_MT_CORONET_4F_ROOM3,             NEEDS_STRENGTH | NEEDS_CLIMB},
+    {MAP_MT_CORONET_5F,                   NEEDS_STRENGTH | NEEDS_CLIMB},
+    {MAP_MT_CORONET_6F,                   NEEDS_STRENGTH | NEEDS_CLIMB},
+    {MAP_MT_CORONET_OUTSIDE_NORTH,        NEEDS_STRENGTH | NEEDS_CLIMB},
+    {MAP_MT_CORONET_OUTSIDE_SOUTH,        NEEDS_STRENGTH | NEEDS_CLIMB},
+    {MAP_SPEAR_PILLAR,                    NEEDS_STRENGTH | NEEDS_CLIMB},
+    {MAP_SPRING_PATH,                     NEEDS_STORY_END},
+    {MAP_SENDOFF_SPRING,                  NEEDS_STORY_END | NEEDS_CLIMB},
+    {MAP_TURNBACK_CAVE_ENTRANCE,          NEEDS_STORY_END | NEEDS_CLIMB},
+    {MAP_TURNBACK_CAVE_ROOM1,             NEEDS_STORY_END | NEEDS_CLIMB},
+    {MAP_TURNBACK_CAVE_ROOM2,             NEEDS_STORY_END | NEEDS_CLIMB},
+    {MAP_TURNBACK_CAVE_ROOM3,             NEEDS_STORY_END | NEEDS_CLIMB},
+    {MAP_TURNBACK_CAVE_PILLAR1,           NEEDS_STORY_END | NEEDS_CLIMB},
+    {MAP_TURNBACK_CAVE_PILLAR2,           NEEDS_STORY_END | NEEDS_CLIMB},
+    {MAP_TURNBACK_CAVE_PILLAR3,           NEEDS_STORY_END | NEEDS_CLIMB},
+    {MAP_TURNBACK_CAVE_GIRATINA_ROOM,     NEEDS_STORY_END | NEEDS_CLIMB},
+};
+
+static bool32 IsPlaceClosed(const struct WarpData *place, s32 x, s32 y)
+{
+    u32 i, needs, map = (place->mapGroup << 8) | place->mapNum;
+
+    for (i = 0; i < ARRAY_COUNT(sClosedPlaces); i++)
+    {
+        if (map == sClosedPlaces[i].map)
+            break;
+    }
+    if (i == ARRAY_COUNT(sClosedPlaces))
+        return FALSE;
+    // The part of the cave next to Route 211's west side is open from the start.
+    if (map == MAP_MT_CORONET_1F_NORTH_ROOM1 && y > 21 && (x < 17 || (x < 19 && y < 30)))
+        return FALSE;
+    needs = sClosedPlaces[i].needs;
+    if ((needs & OPEN_WITH_PSYDUCK) && FlagGet(FLAG_SN_PSYDUCK_GONE))
+        return FALSE;
+    return ((needs & NEEDS_STRENGTH) && !(FlagGet(FLAG_BADGE06_GET) && CheckBagHasItem(ITEM_HM_STRENGTH, 1)))
+        || ((needs & NEEDS_CLIMB) && !(FlagGet(FLAG_BADGE07_GET) && CheckBagHasItem(ITEM_HM_ROCK_CLIMB, 1)))
+        || ((needs & NEEDS_STORY_END) && VarGet(VAR_SINNOH_STORY) < 33);
+}
+
 bool32 SinnohIsPlayerLostInNewMap(void)
 {
     u32 i, map = (gSaveBlock1Ptr->location.mapGroup << 8) | gSaveBlock1Ptr->location.mapNum;
+    u32 oldVersion = VarGet(VAR_SN_MAPS_VERSION);
+    u32 closed;
 
     if (!SinnohIsSaveFromOlderMaps())
         return FALSE;
-    for (i = 0; i < ARRAY_COUNT(sNewShapeMaps); i++)
+    closed = IsPlaceClosed(&gSaveBlock1Ptr->location, gSaveBlock1Ptr->pos.x, gSaveBlock1Ptr->pos.y);
+    if (closed || IsPlaceClosed(&gSaveBlock1Ptr->lastHealLocation, gSaveBlock1Ptr->lastHealLocation.x, gSaveBlock1Ptr->lastHealLocation.y))
+        SetLastHealLocationWarp(FlagGet(FLAG_BADGE03_GET) ? HEAL_LOCATION_HEARTHOME_CITY : HEAL_LOCATION_ETERNA_CITY);
+    if (closed)
+        return TRUE;
+    for (i = 0; i < ARRAY_COUNT(sNewShapeMaps) && oldVersion < 12; i++)
     {
         if (map == sNewShapeMaps[i])
             return TRUE;
@@ -335,4 +431,7 @@ bool32 SinnohIsPlayerLostInNewMap(void)
 void SinnohSetMapsVersion(void)
 {
     VarSet(VAR_SN_MAPS_VERSION, SINNOH_MAPS_VERSION);
+    // Nobody sets a clock at the start in Sinnoh: without this berries do not grow and no day ever passes.
+    if (!FlagGet(FLAG_SYS_CLOCK_SET))
+        InitTimeBasedEvents();
 }

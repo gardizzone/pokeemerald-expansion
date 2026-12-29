@@ -1,4 +1,5 @@
 Route214_MapScripts::
+	map_script MAP_SCRIPT_ON_LOAD, Route214_OnLoadSN
 	.byte 0
 
 Route214_EventScript_Carlos::
@@ -229,4 +230,49 @@ Route214_EventScript_SNHoneyTree_Fresh:
 	msgbox SN_HoneyTree_Text_Done, MSGBOX_DEFAULT
 Route214_EventScript_SNHoneyTree_End:
 	release
+	end
+
+@ Trees hide the way to Spring Path until the Distortion World is over.
+Route214_OnLoadSN:
+	goto_if_ge VAR_SINNOH_STORY, 33, Route214_OnLoadSN_End
+	setmetatile 32, 63, 0x1de, TRUE
+	setmetatile 33, 63, 0x9d, TRUE
+	setmetatile 34, 63, 0x97, TRUE
+	setmetatile 35, 63, 0x9d, TRUE
+	setmetatile 36, 63, 0x97, TRUE
+	setmetatile 37, 63, 0x9d, TRUE
+	setmetatile 38, 63, 0x97, TRUE
+	setmetatile 39, 63, 0x9d, TRUE
+	setmetatile 40, 63, 0x97, TRUE
+	setmetatile 32, 64, 0x1d6, TRUE
+	setmetatile 33, 64, 0x7f, TRUE
+	setmetatile 34, 64, 0x7e, TRUE
+	setmetatile 35, 64, 0x7f, TRUE
+	setmetatile 36, 64, 0x7e, TRUE
+	setmetatile 37, 64, 0x7f, TRUE
+	setmetatile 38, 64, 0x7e, TRUE
+	setmetatile 39, 64, 0x7f, TRUE
+	setmetatile 40, 64, 0x7e, TRUE
+	setmetatile 32, 65, 0x1de, TRUE
+	setmetatile 33, 65, 0x9d, TRUE
+	setmetatile 34, 65, 0x97, TRUE
+	setmetatile 35, 65, 0x9d, TRUE
+	setmetatile 36, 65, 0x97, TRUE
+	setmetatile 37, 65, 0x9d, TRUE
+	setmetatile 38, 65, 0x97, TRUE
+	setmetatile 39, 65, 0x9d, TRUE
+	setmetatile 40, 65, 0x97, TRUE
+	setmetatile 32, 66, 0x1d6, TRUE
+	setmetatile 33, 66, 0x7f, TRUE
+	setmetatile 34, 66, 0x7e, TRUE
+	setmetatile 32, 67, 0x1e6, TRUE
+	setmetatile 33, 67, 0x1e7, TRUE
+	setmetatile 34, 67, 0x1e6, TRUE
+	setmetatile 35, 67, 0x1e7, TRUE
+	setmetatile 36, 67, 0x1e6, TRUE
+	setmetatile 37, 67, 0x1e7, TRUE
+	setmetatile 38, 67, 0x1e6, TRUE
+	setmetatile 39, 67, 0x1e7, TRUE
+	setmetatile 40, 67, 0x1e6, TRUE
+Route214_OnLoadSN_End:
 	end

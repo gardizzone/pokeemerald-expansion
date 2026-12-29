@@ -1,4 +1,5 @@
 MtCoronet_4F_Room1_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, MtCoronet_4F_Room1_OnTransitionSN
 	.byte 0
 
 MtCoronet_4F_Room1_EventScript_Grunt::
@@ -39,3 +40,15 @@ MtCoronet_4F_Room1_Text_Grunt2Post:
 	.string "can’t stop Team Galactic alone!\p"
 	.string "It doesn’t matter how many POKéMON\n"
 	.string "you try to use as your tools!$"
+
+MtCoronet_4F_Room1_OnTransitionSN:
+	call MtCoronet_4F_Room1_EventScript_SNGrunts
+	end
+
+@ Team Galactic is here only while Cyrus is at Spear Pillar.
+MtCoronet_4F_Room1_EventScript_SNGrunts:
+	setflag FLAG_TEMP_1F
+	goto_if_ne VAR_SINNOH_STORY, 32, MtCoronet_4F_Room1_EventScript_SNGruntsEnd
+	clearflag FLAG_TEMP_1F
+MtCoronet_4F_Room1_EventScript_SNGruntsEnd:
+	return
