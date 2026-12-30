@@ -921,7 +921,13 @@
 #define TRAINER_DOJO_SPEED                  882
 // End of the Sinnoh Frontier list
 
-#define TRAINERS_COUNT_EMERALD     890
+// Side quests, the myths of Sinnoh
+#define TRAINER_SN_QUEST_DANCER             890
+#define TRAINER_SN_QUEST_SWORDSMAN          891
+#define TRAINER_SN_QUEST_SKIER              892
+// End of the side quest list
+
+#define TRAINERS_COUNT_EMERALD     893
 #define MAX_TRAINERS_COUNT_EMERALD 960
 
 #if IS_FRLG

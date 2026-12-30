@@ -71,6 +71,34 @@
       "dest_warp_id": "0"
     }
   ],
-  "coord_events": [],
+  "coord_events": [
+    {
+      "type": "trigger",
+      "x": 3,
+      "y": 6,
+      "elevation": 3,
+      "var": "VAR_SN_Q_SOLACEON",
+      "var_value": "1",
+      "script": "Sinnoh_EventScript_Quest_SOLACEON_Spot"
+    },
+    {
+      "type": "trigger",
+      "x": 4,
+      "y": 6,
+      "elevation": 3,
+      "var": "VAR_SN_Q_SOLACEON",
+      "var_value": "1",
+      "script": "Sinnoh_EventScript_Quest_SOLACEON_Spot"
+    },
+    {
+      "type": "trigger",
+      "x": 5,
+      "y": 6,
+      "elevation": 3,
+      "var": "VAR_SN_Q_SOLACEON",
+      "var_value": "1",
+      "script": "Sinnoh_EventScript_Quest_SOLACEON_Spot"
+    }
+  ],
   "bg_events": []
 }

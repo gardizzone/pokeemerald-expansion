@@ -2274,6 +2274,7 @@ Sinnoh_Text_ForeignOwMon3:
 	.string "cry!$"
 	.include "data/scripts/sinnoh_starter_gifts.inc"
 	.include "data/scripts/sinnoh_legends.inc"
+	.include "data/scripts/sinnoh_quests.inc"
 	.include "data/scripts/sinnoh_events.inc"
 
 @ Sinnoh Frontier

@@ -137,6 +137,169 @@
       "dest_warp_id": "0"
     }
   ],
-  "coord_events": [],
+  "coord_events": [
+    {
+      "type": "trigger",
+      "x": 3,
+      "y": 4,
+      "elevation": 3,
+      "var": "VAR_SN_Q_OREBURGH",
+      "var_value": "1",
+      "script": "Sinnoh_EventScript_Quest_OREBURGH_Spot"
+    },
+    {
+      "type": "trigger",
+      "x": 4,
+      "y": 4,
+      "elevation": 3,
+      "var": "VAR_SN_Q_OREBURGH",
+      "var_value": "1",
+      "script": "Sinnoh_EventScript_Quest_OREBURGH_Spot"
+    },
+    {
+      "type": "trigger",
+      "x": 5,
+      "y": 4,
+      "elevation": 3,
+      "var": "VAR_SN_Q_OREBURGH",
+      "var_value": "1",
+      "script": "Sinnoh_EventScript_Quest_OREBURGH_Spot"
+    },
+    {
+      "type": "trigger",
+      "x": 6,
+      "y": 4,
+      "elevation": 3,
+      "var": "VAR_SN_Q_OREBURGH",
+      "var_value": "1",
+      "script": "Sinnoh_EventScript_Quest_OREBURGH_Spot"
+    },
+    {
+      "type": "trigger",
+      "x": 7,
+      "y": 4,
+      "elevation": 3,
+      "var": "VAR_SN_Q_OREBURGH",
+      "var_value": "1",
+      "script": "Sinnoh_EventScript_Quest_OREBURGH_Spot"
+    },
+    {
+      "type": "trigger",
+      "x": 8,
+      "y": 4,
+      "elevation": 3,
+      "var": "VAR_SN_Q_OREBURGH",
+      "var_value": "1",
+      "script": "Sinnoh_EventScript_Quest_OREBURGH_Spot"
+    },
+    {
+      "type": "trigger",
+      "x": 9,
+      "y": 4,
+      "elevation": 3,
+      "var": "VAR_SN_Q_OREBURGH",
+      "var_value": "1",
+      "script": "Sinnoh_EventScript_Quest_OREBURGH_Spot"
+    },
+    {
+      "type": "trigger",
+      "x": 10,
+      "y": 4,
+      "elevation": 3,
+      "var": "VAR_SN_Q_OREBURGH",
+      "var_value": "1",
+      "script": "Sinnoh_EventScript_Quest_OREBURGH_Spot"
+    },
+    {
+      "type": "trigger",
+      "x": 11,
+      "y": 4,
+      "elevation": 3,
+      "var": "VAR_SN_Q_OREBURGH",
+      "var_value": "1",
+      "script": "Sinnoh_EventScript_Quest_OREBURGH_Spot"
+    },
+    {
+      "type": "trigger",
+      "x": 12,
+      "y": 4,
+      "elevation": 3,
+      "var": "VAR_SN_Q_OREBURGH",
+      "var_value": "1",
+      "script": "Sinnoh_EventScript_Quest_OREBURGH_Spot"
+    },
+    {
+      "type": "trigger",
+      "x": 13,
+      "y": 4,
+      "elevation": 3,
+      "var": "VAR_SN_Q_OREBURGH",
+      "var_value": "1",
+      "script": "Sinnoh_EventScript_Quest_OREBURGH_Spot"
+    },
+    {
+      "type": "trigger",
+      "x": 14,
+      "y": 4,
+      "elevation": 3,
+      "var": "VAR_SN_Q_OREBURGH",
+      "var_value": "1",
+      "script": "Sinnoh_EventScript_Quest_OREBURGH_Spot"
+    },
+    {
+      "type": "trigger",
+      "x": 15,
+      "y": 4,
+      "elevation": 3,
+      "var": "VAR_SN_Q_OREBURGH",
+      "var_value": "1",
+      "script": "Sinnoh_EventScript_Quest_OREBURGH_Spot"
+    },
+    {
+      "type": "trigger",
+      "x": 16,
+      "y": 4,
+      "elevation": 3,
+      "var": "VAR_SN_Q_OREBURGH",
+      "var_value": "1",
+      "script": "Sinnoh_EventScript_Quest_OREBURGH_Spot"
+    },
+    {
+      "type": "trigger",
+      "x": 17,
+      "y": 4,
+      "elevation": 3,
+      "var": "VAR_SN_Q_OREBURGH",
+      "var_value": "1",
+      "script": "Sinnoh_EventScript_Quest_OREBURGH_Spot"
+    },
+    {
+      "type": "trigger",
+      "x": 18,
+      "y": 4,
+      "elevation": 3,
+      "var": "VAR_SN_Q_OREBURGH",
+      "var_value": "1",
+      "script": "Sinnoh_EventScript_Quest_OREBURGH_Spot"
+    },
+    {
+      "type": "trigger",
+      "x": 19,
+      "y": 4,
+      "elevation": 3,
+      "var": "VAR_SN_Q_OREBURGH",
+      "var_value": "1",
+      "script": "Sinnoh_EventScript_Quest_OREBURGH_Spot"
+    },
+    {
+      "type": "trigger",
+      "x": 20,
+      "y": 4,
+      "elevation": 3,
+      "var": "VAR_SN_Q_OREBURGH",
+      "var_value": "1",
+      "script": "Sinnoh_EventScript_Quest_OREBURGH_Spot"
+    }
+  ],
   "bg_events": []
 }
