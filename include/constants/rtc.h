@@ -47,10 +47,10 @@
     #define MORNING_HOUR_END   10
 
     #define DAY_HOUR_BEGIN     10
-    #define DAY_HOUR_END       20
+    #define DAY_HOUR_END       17
 
-    #define EVENING_HOUR_BEGIN 0
-    #define EVENING_HOUR_END   0
+    #define EVENING_HOUR_BEGIN 17 // the twilight of Platinum
+    #define EVENING_HOUR_END   20
 
     #define NIGHT_HOUR_BEGIN   20
     #define NIGHT_HOUR_END     4

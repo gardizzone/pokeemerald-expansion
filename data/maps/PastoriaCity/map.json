@@ -583,15 +583,15 @@
     },
     {
       "type": "sign",
-      "x": 39,
-      "y": 8,
+      "x": 38,
+      "y": 9,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "PastoriaCity_EventScript_PtSign3"
     },
     {
       "type": "sign",
-      "x": 35,
+      "x": 31,
       "y": 40,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
