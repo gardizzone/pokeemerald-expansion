@@ -4,9 +4,8 @@ LostTower_5F_MapScripts::
 
 LostTower_5F_OnTransitionSN:
 	call LostTower_5F_EventScript_BeastsVis
-	goto_if_unset FLAG_BADGE03_GET, LostTower_5F_OnTransitionSN_End
-	setflag FLAG_SN_USED_DEFOG_IN_ROUTE_209_LOST_TOWER_5F
-LostTower_5F_OnTransitionSN_End:
+	@ The fog is back each time: using Defog here sets the flag.
+	clearflag FLAG_SN_USED_DEFOG_IN_ROUTE_209_LOST_TOWER_5F
 	end
 
 LostTower_5F_Text_PtNpc1_0:
@@ -124,7 +123,7 @@ LostTower_5F_EventScript_KProton::
 	msgbox LostTower_5F_Text_KProton6, MSGBOX_DEFAULT
 	setvar VAR_SN_K_TOWER, 1
 	closemessage
-	sn_walkto LOCALID_KANTO_TOWER_PROTON, 5, 8, SN_SPEED_FAST, 0, 0, 0
+	sn_walkto LOCALID_KANTO_TOWER_PROTON, 11, 5, SN_SPEED_FAST, 0, 0, 0
 	waitmovement LOCALID_KANTO_TOWER_PROTON
 	removeobject LOCALID_KANTO_TOWER_PROTON
 	playmoncry SPECIES_GASTLY, CRY_MODE_NORMAL
@@ -225,9 +224,9 @@ LostTower_5F_EventScript_KBeasts::
 	end
 
 LostTower_5F_Movement_BeastRun::
-	jump_2_right
-	walk_faster_right
-	walk_faster_right
+	jump_2_down
+	walk_faster_down
+	walk_faster_down
 	set_invisible
 	step_end
 

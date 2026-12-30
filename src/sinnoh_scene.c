@@ -425,6 +425,10 @@ bool32 SinnohIsPlayerLostInNewMap(void)
         if (map == sNewShapeMaps[i])
             return TRUE;
     }
+    // The floors of the Lost Tower are different since version 1.4.
+    if (oldVersion < 14 && gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_LOST_TOWER_1F)
+     && gSaveBlock1Ptr->location.mapNum >= MAP_NUM(MAP_LOST_TOWER_1F) && gSaveBlock1Ptr->location.mapNum <= MAP_NUM(MAP_LOST_TOWER_5F))
+        return TRUE;
     return MapGridGetCollisionAt(gSaveBlock1Ptr->pos.x + MAP_OFFSET, gSaveBlock1Ptr->pos.y + MAP_OFFSET) != 0;
 }
 

@@ -53,6 +53,8 @@ static void FieldMove_Defog(void)
     SetWeatherScreenFadeOut();
     FieldEffectActiveListRemove(FLDEFF_DEFOG);
     SetWeather(WEATHER_NONE);
+    if (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_LOST_TOWER_5F) && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_LOST_TOWER_5F))
+        FlagSet(FLAG_SN_USED_DEFOG_IN_ROUTE_209_LOST_TOWER_5F);
     u32 taskId = CreateTask(EndDefogTask, 0);
     gTasks[taskId].tFrameCount = 0;
 };
