@@ -20601,6 +20601,102 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Outrage
 - Stone Edge
 
+=== TRAINER_SN_QUEST_DANCER ===
+Name: MIRELLE
+Class: TRAINER_CLASS_SOCIALITE
+Pic: TRAINER_PIC_SINNOH_SOCIALITE
+Gender: Female
+Music: Rich
+Double Battle: No
+AI: Smart Trainer
+
+Kirlia
+Level: 24
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Confusion
+- Double Team
+- Calm Mind
+- Magical Leaf
+
+Lopunny
+Level: 24
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Quick Attack
+- Jump Kick
+- Baton Pass
+- Dizzy Punch
+
+Ditto
+Level: 26
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Transform
+
+=== TRAINER_SN_QUEST_SWORDSMAN ===
+Name: KENJIRO
+Class: TRAINER_CLASS_BLACK_BELT
+Pic: TRAINER_PIC_BLACK_BELT_FRLG
+Gender: Male
+Music: Intense
+Double Battle: No
+AI: Smart Trainer
+
+Scyther
+Level: 30
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Wing Attack
+- Fury Cutter
+- Quick Attack
+- Focus Energy
+
+Medicham
+Level: 30
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Force Palm
+- Psychic
+- Meditate
+- Hidden Power
+
+Gallade
+Level: 32
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Slash
+- Psycho Cut
+- Brick Break
+- Swords Dance
+
+=== TRAINER_SN_QUEST_SKIER ===
+Name: INGRID
+Class: TRAINER_CLASS_SKIER
+Pic: TRAINER_PIC_SINNOH_SKIER_F
+Gender: Female
+Music: Cool
+Double Battle: No
+AI: Smart Trainer
+
+Piloswine
+Level: 40
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Ice Fang
+- Earthquake
+- Ancient Power
+- Hail
+
+Froslass
+Level: 40
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Ominous Wind
+- Ice Beam
+- Confuse Ray
+- Astonish
+
+Abomasnow
+Level: 42
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Wood Hammer
+- Ice Punch
+- Ice Shard
+- Ingrain
+
 === TRAINER_SN_CLAUDE ===
 Name: CLAUDE
 Class: TRAINER_CLASS_AI_ASSISTANT

@@ -161,6 +161,61 @@
       "dest_warp_id": "0"
     }
   ],
-  "coord_events": [],
+  "coord_events": [
+    {
+      "type": "trigger",
+      "x": 36,
+      "y": 39,
+      "elevation": 3,
+      "var": "VAR_SN_Q_TWINLEAF",
+      "var_value": "1",
+      "script": "Sinnoh_EventScript_Quest_TWINLEAF_Spot"
+    },
+    {
+      "type": "trigger",
+      "x": 37,
+      "y": 39,
+      "elevation": 3,
+      "var": "VAR_SN_Q_TWINLEAF",
+      "var_value": "1",
+      "script": "Sinnoh_EventScript_Quest_TWINLEAF_Spot"
+    },
+    {
+      "type": "trigger",
+      "x": 38,
+      "y": 39,
+      "elevation": 3,
+      "var": "VAR_SN_Q_TWINLEAF",
+      "var_value": "1",
+      "script": "Sinnoh_EventScript_Quest_TWINLEAF_Spot"
+    },
+    {
+      "type": "trigger",
+      "x": 39,
+      "y": 39,
+      "elevation": 3,
+      "var": "VAR_SN_Q_TWINLEAF",
+      "var_value": "1",
+      "script": "Sinnoh_EventScript_Quest_TWINLEAF_Spot"
+    },
+    {
+      "type": "trigger",
+      "x": 40,
+      "y": 39,
+      "elevation": 3,
+      "var": "VAR_SN_Q_TWINLEAF",
+      "var_value": "1",
+      "script": "Sinnoh_EventScript_Quest_TWINLEAF_Spot"
+    },
+    {
+      "type": "trigger",
+      "x": 41,
+      "y": 39,
+      "elevation": 3,
+      "var": "VAR_SN_Q_TWINLEAF",
+      "var_value": "1",
+      "script": "Sinnoh_EventScript_Quest_TWINLEAF_Spot"
+    }
+  ],
   "bg_events": []
 }

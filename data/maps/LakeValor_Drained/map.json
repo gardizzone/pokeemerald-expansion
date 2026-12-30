@@ -459,7 +459,7 @@
   ],
   "warp_events": [
     {
-      "x": 45,
+      "x": 44,
       "y": 3,
       "elevation": 0,
       "dest_map": "MAP_VALOR_LAKEFRONT",
@@ -473,7 +473,7 @@
       "dest_warp_id": "0"
     },
     {
-      "x": 45,
+      "x": 44,
       "y": 4,
       "elevation": 0,
       "dest_map": "MAP_VALOR_LAKEFRONT",
