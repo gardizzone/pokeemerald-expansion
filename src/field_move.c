@@ -187,7 +187,7 @@ const struct FieldMoveInfo gFieldMoveInfo[FIELD_MOVES_COUNT] =
         .fieldMoveFunc = SetUpFieldMove_Defog,
 #if OW_DEFOG_FIELD_MOVE
         .unlockType = BADGE_UNLOCK,
-        .arg = FLAG_TO_BADGE(FLAG_BADGE04_GET),
+        .arg = FLAG_TO_BADGE(FLAG_BADGE03_GET),
 #else
         .unlockType = CANT_UNLOCK,
 #endif

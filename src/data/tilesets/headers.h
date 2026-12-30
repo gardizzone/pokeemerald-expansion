@@ -2095,3 +2095,14 @@ const struct Tileset gTileset_SunyshoreGym3SN =
     .metatileAttributes = gMetatileAttributes_SunyshoreGym3SN,
     .callback = NULL,
 };
+
+const struct Tileset gTileset_LostTowerSN =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_LostTowerSN,
+    .palettes = gTilesetPalettes_LostTowerSN,
+    .metatiles = gMetatiles_LostTowerSN,
+    .metatileAttributes = gMetatileAttributes_LostTowerSN,
+    .callback = NULL,
+};
