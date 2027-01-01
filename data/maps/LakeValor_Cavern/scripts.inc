@@ -105,7 +105,14 @@ LakeValor_Cavern_EventScript_SNAZELF::
 	specialvar VAR_RESULT, GetBattleOutcome
 	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, LakeValor_Cavern_EventScript_SNAZELF_Ran
 	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, LakeValor_Cavern_EventScript_SNAZELF_Ran
+	goto_if_ne VAR_RESULT, B_OUTCOME_CAUGHT, LakeValor_Cavern_EventScript_SNAZELF_Beaten
 	setflag FLAG_SN_DONE_AZELF
+	setflag FLAG_SN_HIDE_AZELF
+	goto Common_EventScript_RemoveStaticPokemon
+	end
+
+LakeValor_Cavern_EventScript_SNAZELF_Beaten:
+	@ it comes back, as in Platinum
 	setflag FLAG_SN_HIDE_AZELF
 	goto Common_EventScript_RemoveStaticPokemon
 	end

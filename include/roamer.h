@@ -12,6 +12,7 @@ void CreateRoamerMonInstance(u32 roamerIndex);
 bool8 TryStartRoamerEncounter(void);
 void UpdateRoamerHPStatus(struct Pokemon *mon);
 void SetRoamerInactive(u32 roamerIndex);
+void SinnohRestoreRoamer(enum Species species, u32 level);
 void GetRoamerLocation(u32 roamerIndex, u8 *mapGroup, u8 *mapNum);
 bool8 TryAddRoamer(enum Species species, u8 level);
 void MoveAllRoamersToOtherLocationSets(void);

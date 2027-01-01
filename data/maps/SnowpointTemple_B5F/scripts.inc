@@ -28,7 +28,14 @@ SnowpointTemple_B5F_EventScript_SNREGIGIGAS::
 	specialvar VAR_RESULT, GetBattleOutcome
 	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, SnowpointTemple_B5F_EventScript_SNREGIGIGAS_Ran
 	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, SnowpointTemple_B5F_EventScript_SNREGIGIGAS_Ran
+	goto_if_ne VAR_RESULT, B_OUTCOME_CAUGHT, SnowpointTemple_B5F_EventScript_SNREGIGIGAS_Beaten
 	setflag FLAG_SN_DONE_REGIGIGAS
+	setflag FLAG_SN_HIDE_REGIGIGAS
+	goto Common_EventScript_RemoveStaticPokemon
+	end
+
+SnowpointTemple_B5F_EventScript_SNREGIGIGAS_Beaten:
+	@ it comes back, as in Platinum
 	setflag FLAG_SN_HIDE_REGIGIGAS
 	goto Common_EventScript_RemoveStaticPokemon
 	end

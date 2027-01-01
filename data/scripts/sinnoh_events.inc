@@ -21,7 +21,13 @@ Sinnoh_EventScript_Legend_LATIAS::
 	specialvar VAR_RESULT, GetBattleOutcome
 	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, Sinnoh_EventScript_LegendLeft_LATIAS
 	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, Sinnoh_EventScript_LegendLeft_LATIAS
+	goto_if_ne VAR_RESULT, B_OUTCOME_CAUGHT, Sinnoh_EventScript_LegendLeft_LATIAS_Beaten
 	setflag FLAG_SN_DONE_LATIAS
+	setflag FLAG_TEMP_1C
+	goto Common_EventScript_RemoveStaticPokemon
+
+Sinnoh_EventScript_LegendLeft_LATIAS_Beaten:
+	@ it comes back, as in Platinum
 	setflag FLAG_TEMP_1C
 	goto Common_EventScript_RemoveStaticPokemon
 
@@ -54,7 +60,13 @@ Sinnoh_EventScript_Legend_LATIOS::
 	specialvar VAR_RESULT, GetBattleOutcome
 	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, Sinnoh_EventScript_LegendLeft_LATIOS
 	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, Sinnoh_EventScript_LegendLeft_LATIOS
+	goto_if_ne VAR_RESULT, B_OUTCOME_CAUGHT, Sinnoh_EventScript_LegendLeft_LATIOS_Beaten
 	setflag FLAG_SN_DONE_LATIOS
+	setflag FLAG_TEMP_1D
+	goto Common_EventScript_RemoveStaticPokemon
+
+Sinnoh_EventScript_LegendLeft_LATIOS_Beaten:
+	@ it comes back, as in Platinum
 	setflag FLAG_TEMP_1D
 	goto Common_EventScript_RemoveStaticPokemon
 
@@ -95,7 +107,13 @@ Sinnoh_EventScript_Legend_CELEBI::
 	specialvar VAR_RESULT, GetBattleOutcome
 	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, Sinnoh_EventScript_LegendLeft_CELEBI
 	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, Sinnoh_EventScript_LegendLeft_CELEBI
+	goto_if_ne VAR_RESULT, B_OUTCOME_CAUGHT, Sinnoh_EventScript_LegendLeft_CELEBI_Beaten
 	setflag FLAG_SN_DONE_CELEBI
+	setflag FLAG_TEMP_1D
+	goto Common_EventScript_RemoveStaticPokemon
+
+Sinnoh_EventScript_LegendLeft_CELEBI_Beaten:
+	@ it comes back, as in Platinum
 	setflag FLAG_TEMP_1D
 	goto Common_EventScript_RemoveStaticPokemon
 
@@ -154,7 +172,13 @@ Sinnoh_EventScript_Legend_JIRACHI::
 	specialvar VAR_RESULT, GetBattleOutcome
 	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, Sinnoh_EventScript_LegendLeft_JIRACHI
 	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, Sinnoh_EventScript_LegendLeft_JIRACHI
+	goto_if_ne VAR_RESULT, B_OUTCOME_CAUGHT, Sinnoh_EventScript_LegendLeft_JIRACHI_Beaten
 	setflag FLAG_SN_DONE_JIRACHI
+	setflag FLAG_TEMP_1D
+	goto Common_EventScript_RemoveStaticPokemon
+
+Sinnoh_EventScript_LegendLeft_JIRACHI_Beaten:
+	@ it comes back, as in Platinum
 	setflag FLAG_TEMP_1D
 	goto Common_EventScript_RemoveStaticPokemon
 
