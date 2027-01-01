@@ -622,11 +622,17 @@ static void MatchOwMonsToWildTables(void)
 {
     struct ObjectEventTemplate *templates = gSaveBlock1Ptr->objectEventTemplates;
     u32 headerId = GetCurrentMapWildMonHeaderId();
+    u32 places[2] = {0, 0}; // wandering Pokémon on land and in the water
     u32 i, j;
     u16 list[NUM_WATER_MONS_ENCOUNTER_SLOTS + NUM_FISHING_MONS_ENCOUNTER_SLOTS + 1];
 
     if (headerId == HEADER_NONE)
         return;
+    for (i = 0; i < gMapHeader.events->objectEventCount; i++)
+    {
+        if (IsWanderingMonTemplate(&templates[i]))
+            places[IsTemplateOnWater(&templates[i])]++;
+    }
     for (i = 0; i < gMapHeader.events->objectEventCount; i++)
     {
         u32 n, known, start;
@@ -638,7 +644,9 @@ static void MatchOwMonsToWildTables(void)
             continue;
         for (known = 0; known < n && list[known] != species; known++)
             ;
-        if (known < n && CountSpeciesOnMap(species, &templates[i]) == 1)
+        // In the small maps with more species than places, they take turns
+        if (known < n && CountSpeciesOnMap(species, &templates[i]) == 1
+         && (n <= places[IsTemplateOnWater(&templates[i])] || Random() % 2))
             continue;
         // Not here now, or there is another one: give its place to a species that nobody shows yet.
         start = Random() % n;

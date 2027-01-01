@@ -600,6 +600,32 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Route213_EventScript_SNChaseWest",
       "flag": "FLAG_SN_HIDE_CHASE_213W"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(TENTACOOL)",
+      "x": 92,
+      "y": 16,
+      "elevation": 1,
+      "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
+      "movement_range_x": 1,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Sinnoh_EventScript_OwMon_Tentacool",
+      "flag": "0"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(WINGULL)",
+      "x": 93,
+      "y": 54,
+      "elevation": 1,
+      "movement_type": "MOVEMENT_TYPE_WANDER_AROUND",
+      "movement_range_x": 1,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Sinnoh_EventScript_OwMon_Wingull",
+      "flag": "0"
     }
   ],
   "warp_events": [
