@@ -51,7 +51,13 @@ IcebergRuins_EventScript_SNREGICE::
 	specialvar VAR_RESULT, GetBattleOutcome
 	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, IcebergRuins_EventScript_SNREGICE_Ran
 	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, IcebergRuins_EventScript_SNREGICE_Ran
+	goto_if_ne VAR_RESULT, B_OUTCOME_CAUGHT, IcebergRuins_EventScript_SNREGICE_Beaten
 	setflag FLAG_SN_DONE_REGICE
+	setflag FLAG_SN_HIDE_REGICE
+	goto Common_EventScript_RemoveStaticPokemon
+
+IcebergRuins_EventScript_SNREGICE_Beaten:
+	@ it comes back, as in Platinum
 	setflag FLAG_SN_HIDE_REGICE
 	goto Common_EventScript_RemoveStaticPokemon
 

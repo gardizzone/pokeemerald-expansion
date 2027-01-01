@@ -24,7 +24,13 @@ Sinnoh_EventScript_Legend_ARTICUNO::
 	specialvar VAR_RESULT, GetBattleOutcome
 	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, Sinnoh_EventScript_LegendLeft_ARTICUNO
 	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, Sinnoh_EventScript_LegendLeft_ARTICUNO
+	goto_if_ne VAR_RESULT, B_OUTCOME_CAUGHT, Sinnoh_EventScript_LegendLeft_ARTICUNO_Beaten
 	setflag FLAG_SN_DONE_ARTICUNO
+	setflag FLAG_TEMP_1C
+	goto Common_EventScript_RemoveStaticPokemon
+
+Sinnoh_EventScript_LegendLeft_ARTICUNO_Beaten:
+	@ it comes back, as in Platinum
 	setflag FLAG_TEMP_1C
 	goto Common_EventScript_RemoveStaticPokemon
 
@@ -59,7 +65,13 @@ Sinnoh_EventScript_Legend_ZAPDOS::
 	specialvar VAR_RESULT, GetBattleOutcome
 	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, Sinnoh_EventScript_LegendLeft_ZAPDOS
 	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, Sinnoh_EventScript_LegendLeft_ZAPDOS
+	goto_if_ne VAR_RESULT, B_OUTCOME_CAUGHT, Sinnoh_EventScript_LegendLeft_ZAPDOS_Beaten
 	setflag FLAG_SN_DONE_ZAPDOS
+	setflag FLAG_TEMP_1C
+	goto Common_EventScript_RemoveStaticPokemon
+
+Sinnoh_EventScript_LegendLeft_ZAPDOS_Beaten:
+	@ it comes back, as in Platinum
 	setflag FLAG_TEMP_1C
 	goto Common_EventScript_RemoveStaticPokemon
 
@@ -94,7 +106,13 @@ Sinnoh_EventScript_Legend_MOLTRES::
 	specialvar VAR_RESULT, GetBattleOutcome
 	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, Sinnoh_EventScript_LegendLeft_MOLTRES
 	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, Sinnoh_EventScript_LegendLeft_MOLTRES
+	goto_if_ne VAR_RESULT, B_OUTCOME_CAUGHT, Sinnoh_EventScript_LegendLeft_MOLTRES_Beaten
 	setflag FLAG_SN_DONE_MOLTRES
+	setflag FLAG_TEMP_1C
+	goto Common_EventScript_RemoveStaticPokemon
+
+Sinnoh_EventScript_LegendLeft_MOLTRES_Beaten:
+	@ it comes back, as in Platinum
 	setflag FLAG_TEMP_1C
 	goto Common_EventScript_RemoveStaticPokemon
 
@@ -129,7 +147,13 @@ Sinnoh_EventScript_Legend_GROUDON::
 	specialvar VAR_RESULT, GetBattleOutcome
 	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, Sinnoh_EventScript_LegendLeft_GROUDON
 	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, Sinnoh_EventScript_LegendLeft_GROUDON
+	goto_if_ne VAR_RESULT, B_OUTCOME_CAUGHT, Sinnoh_EventScript_LegendLeft_GROUDON_Beaten
 	setflag FLAG_SN_DONE_GROUDON
+	setflag FLAG_TEMP_1C
+	goto Common_EventScript_RemoveStaticPokemon
+
+Sinnoh_EventScript_LegendLeft_GROUDON_Beaten:
+	@ it comes back, as in Platinum
 	setflag FLAG_TEMP_1C
 	goto Common_EventScript_RemoveStaticPokemon
 
@@ -164,7 +188,13 @@ Sinnoh_EventScript_Legend_KYOGRE::
 	specialvar VAR_RESULT, GetBattleOutcome
 	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, Sinnoh_EventScript_LegendLeft_KYOGRE
 	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, Sinnoh_EventScript_LegendLeft_KYOGRE
+	goto_if_ne VAR_RESULT, B_OUTCOME_CAUGHT, Sinnoh_EventScript_LegendLeft_KYOGRE_Beaten
 	setflag FLAG_SN_DONE_KYOGRE
+	setflag FLAG_TEMP_1C
+	goto Common_EventScript_RemoveStaticPokemon
+
+Sinnoh_EventScript_LegendLeft_KYOGRE_Beaten:
+	@ it comes back, as in Platinum
 	setflag FLAG_TEMP_1C
 	goto Common_EventScript_RemoveStaticPokemon
 
@@ -200,7 +230,13 @@ Sinnoh_EventScript_Legend_RAYQUAZA::
 	specialvar VAR_RESULT, GetBattleOutcome
 	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, Sinnoh_EventScript_LegendLeft_RAYQUAZA
 	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, Sinnoh_EventScript_LegendLeft_RAYQUAZA
+	goto_if_ne VAR_RESULT, B_OUTCOME_CAUGHT, Sinnoh_EventScript_LegendLeft_RAYQUAZA_Beaten
 	setflag FLAG_SN_DONE_RAYQUAZA
+	setflag FLAG_TEMP_1C
+	goto Common_EventScript_RemoveStaticPokemon
+
+Sinnoh_EventScript_LegendLeft_RAYQUAZA_Beaten:
+	@ it comes back, as in Platinum
 	setflag FLAG_TEMP_1C
 	goto Common_EventScript_RemoveStaticPokemon
 
@@ -234,7 +270,14 @@ Sinnoh_EventScript_Legend_MEWTWO::
 	specialvar VAR_RESULT, GetBattleOutcome
 	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, Sinnoh_EventScript_LegendLeft_MEWTWO
 	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, Sinnoh_EventScript_LegendLeft_MEWTWO
+	goto_if_ne VAR_RESULT, B_OUTCOME_CAUGHT, Sinnoh_EventScript_LegendLeft_MEWTWO_Beaten
 	setflag FLAG_SN_DONE_MEWTWO
+	setflag FLAG_SN_MEWTWO_STORY_DONE
+	setflag FLAG_TEMP_1C
+	goto Common_EventScript_RemoveStaticPokemon
+
+Sinnoh_EventScript_LegendLeft_MEWTWO_Beaten:
+	@ it comes back, as in Platinum
 	setflag FLAG_SN_MEWTWO_STORY_DONE
 	setflag FLAG_TEMP_1C
 	goto Common_EventScript_RemoveStaticPokemon

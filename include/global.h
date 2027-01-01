@@ -665,7 +665,9 @@ struct SaveBlock2
              u16 optionsBattleStyle:1; // OPTIONS_BATTLE_STYLE_[SHIFT/SET]
              u16 optionsBattleSceneOff:1; // whether battle animations are disabled
              u16 regionMapZoom:1; // whether the map is zoomed in
-             //u16 padding1:4;
+             u16 moveSplitGen4:1; // physical or special: FALSE = by the type of the move (Gen III), TRUE = by the move itself (Gen IV)
+             u16 moveSplitChosen:1; // the player has been asked about the split
+             //u16 padding1:2;
              //u16 padding2;
     /*0x18*/ struct Pokedex pokedex;
     /*0x90*/ u8 filler_90[0x8];

@@ -51,7 +51,13 @@ RockPeakRuins_EventScript_SNREGIROCK::
 	specialvar VAR_RESULT, GetBattleOutcome
 	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, RockPeakRuins_EventScript_SNREGIROCK_Ran
 	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, RockPeakRuins_EventScript_SNREGIROCK_Ran
+	goto_if_ne VAR_RESULT, B_OUTCOME_CAUGHT, RockPeakRuins_EventScript_SNREGIROCK_Beaten
 	setflag FLAG_SN_DONE_REGIROCK
+	setflag FLAG_SN_HIDE_REGIROCK
+	goto Common_EventScript_RemoveStaticPokemon
+
+RockPeakRuins_EventScript_SNREGIROCK_Beaten:
+	@ it comes back, as in Platinum
 	setflag FLAG_SN_HIDE_REGIROCK
 	goto Common_EventScript_RemoveStaticPokemon
 

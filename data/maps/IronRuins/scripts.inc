@@ -51,7 +51,13 @@ IronRuins_EventScript_SNREGISTEEL::
 	specialvar VAR_RESULT, GetBattleOutcome
 	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, IronRuins_EventScript_SNREGISTEEL_Ran
 	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, IronRuins_EventScript_SNREGISTEEL_Ran
+	goto_if_ne VAR_RESULT, B_OUTCOME_CAUGHT, IronRuins_EventScript_SNREGISTEEL_Beaten
 	setflag FLAG_SN_DONE_REGISTEEL
+	setflag FLAG_SN_HIDE_REGISTEEL
+	goto Common_EventScript_RemoveStaticPokemon
+
+IronRuins_EventScript_SNREGISTEEL_Beaten:
+	@ it comes back, as in Platinum
 	setflag FLAG_SN_HIDE_REGISTEEL
 	goto Common_EventScript_RemoveStaticPokemon
 

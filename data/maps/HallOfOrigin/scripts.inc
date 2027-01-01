@@ -28,7 +28,14 @@ HallOfOrigin_EventScript_SNARCEUS::
 	specialvar VAR_RESULT, GetBattleOutcome
 	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, HallOfOrigin_EventScript_SNARCEUS_Ran
 	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, HallOfOrigin_EventScript_SNARCEUS_Ran
+	goto_if_ne VAR_RESULT, B_OUTCOME_CAUGHT, HallOfOrigin_EventScript_SNARCEUS_Beaten
 	setflag FLAG_SN_DONE_ARCEUS
+	setflag FLAG_SN_HIDE_ARCEUS
+	goto Common_EventScript_RemoveStaticPokemon
+	end
+
+HallOfOrigin_EventScript_SNARCEUS_Beaten:
+	@ it comes back, as in Platinum
 	setflag FLAG_SN_HIDE_ARCEUS
 	goto Common_EventScript_RemoveStaticPokemon
 	end

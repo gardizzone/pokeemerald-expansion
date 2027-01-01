@@ -1,5 +1,6 @@
 #include "global.h"
 #include "sinnoh_radar.h"
+#include "sinnoh_specials.h"
 #include "battle_setup.h"
 #include "bike.h"
 #include "coord_event_weather.h"
@@ -179,6 +180,13 @@ int ProcessPlayerFieldInput(struct FieldInput *input)
 
     if (TryRunOnFrameMapScript() == TRUE)
         return TRUE;
+
+    // Games started before version 1.7 have not been asked about the physical/special split.
+    if (!gSaveBlock2Ptr->moveSplitChosen && FlagGet(FLAG_SYS_POKEMON_GET))
+    {
+        ScriptContext_SetupScript(Sinnoh_EventScript_ChooseMoveSplit);
+        return TRUE;
+    }
 
     if (input->pressedBButton && TrySetupDiveEmergeScript() == TRUE)
         return TRUE;

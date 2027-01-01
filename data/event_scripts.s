@@ -2275,6 +2275,7 @@ Sinnoh_Text_ForeignOwMon3:
 	.include "data/scripts/sinnoh_starter_gifts.inc"
 	.include "data/scripts/sinnoh_legends.inc"
 	.include "data/scripts/sinnoh_quests.inc"
+	.include "data/scripts/sinnoh_move_split.inc"
 	.include "data/scripts/sinnoh_chase.inc"
 	.include "data/scripts/sinnoh_events.inc"
 

@@ -19,6 +19,9 @@
 #include "item.h"
 #include "field_player_avatar.h"
 #include "overworld.h"
+#include "pokedex.h"
+#include "pokemon.h"
+#include "roamer.h"
 #include "sinnoh_scene.h"
 #include "constants/event_object_movement.h"
 #include "constants/event_objects.h"
@@ -432,8 +435,61 @@ bool32 SinnohIsPlayerLostInNewMap(void)
     return MapGridGetCollisionAt(gSaveBlock1Ptr->pos.x + MAP_OFFSET, gSaveBlock1Ptr->pos.y + MAP_OFFSET) != 0;
 }
 
+// Before version 1.7 a Pokémon that can be met only once was gone when it fainted. In Platinum it comes back.
+static const struct {
+    u16 flag;
+    u16 species;
+} sOneTimeMons[] =
+{
+    {FLAG_SN_DONE_DRIFLOON,  SPECIES_DRIFLOON},
+    {FLAG_SN_DONE_UXIE,      SPECIES_UXIE},
+    {FLAG_SN_DONE_AZELF,     SPECIES_AZELF},
+    {FLAG_SN_DONE_DIALGA,    SPECIES_DIALGA},
+    {FLAG_SN_DONE_GIRATINA,  SPECIES_GIRATINA},
+    {FLAG_SN_DONE_PALKIA,    SPECIES_PALKIA},
+    {FLAG_SN_DONE_HEATRAN,   SPECIES_HEATRAN},
+    {FLAG_SN_DONE_REGIGIGAS, SPECIES_REGIGIGAS},
+    {FLAG_SN_DONE_REGIROCK,  SPECIES_REGIROCK},
+    {FLAG_SN_DONE_REGICE,    SPECIES_REGICE},
+    {FLAG_SN_DONE_REGISTEEL, SPECIES_REGISTEEL},
+    {FLAG_SN_DONE_DARKRAI,   SPECIES_DARKRAI},
+    {FLAG_SN_DONE_SHAYMIN,   SPECIES_SHAYMIN},
+    {FLAG_SN_DONE_ARCEUS,    SPECIES_ARCEUS},
+    {FLAG_SN_DONE_ARTICUNO,  SPECIES_ARTICUNO},
+    {FLAG_SN_DONE_ZAPDOS,    SPECIES_ZAPDOS},
+    {FLAG_SN_DONE_MOLTRES,   SPECIES_MOLTRES},
+    {FLAG_SN_DONE_MEWTWO,    SPECIES_MEWTWO},
+    {FLAG_SN_DONE_GROUDON,   SPECIES_GROUDON},
+    {FLAG_SN_DONE_KYOGRE,    SPECIES_KYOGRE},
+    {FLAG_SN_DONE_RAYQUAZA,  SPECIES_RAYQUAZA},
+    {FLAG_SN_DONE_LATIAS,    SPECIES_LATIAS},
+    {FLAG_SN_DONE_LATIOS,    SPECIES_LATIOS},
+    {FLAG_SN_DONE_CELEBI,    SPECIES_CELEBI},
+    {FLAG_SN_DONE_JIRACHI,   SPECIES_JIRACHI},
+};
+
+static bool32 IsSpeciesCaught(enum Species species)
+{
+    return GetSetPokedexFlag(SpeciesToNationalPokedexNum(species), FLAG_GET_CAUGHT);
+}
+
+static void BringBackOneTimeMons(void)
+{
+    for (u32 i = 0; i < ARRAY_COUNT(sOneTimeMons); i++)
+    {
+        if (!IsSpeciesCaught(sOneTimeMons[i].species))
+            FlagClear(sOneTimeMons[i].flag);
+    }
+    if (FlagGet(FLAG_SN_DONE_MESPRIT) && !IsSpeciesCaught(SPECIES_MESPRIT))
+        SinnohRestoreRoamer(SPECIES_MESPRIT, 50);
+    if (FlagGet(FLAG_SN_DONE_CRESSELIA) && !IsSpeciesCaught(SPECIES_CRESSELIA))
+        SinnohRestoreRoamer(SPECIES_CRESSELIA, 50);
+}
+
 void SinnohSetMapsVersion(void)
 {
+    if (VarGet(VAR_SN_MAPS_VERSION) < 15)
+        BringBackOneTimeMons();
     VarSet(VAR_SN_MAPS_VERSION, SINNOH_MAPS_VERSION);
     // Nobody sets a clock at the start in Sinnoh: without this berries do not grow and no day ever passes.
     if (!FlagGet(FLAG_SYS_CLOCK_SET))

@@ -276,106 +276,58 @@ EternaCity_Gym_Text_SNGuideInfo:
 	.string "the long hand will point at GARDENIA!$"
 
 @ BEGIN generated clock hands
+EternaCity_Gym_EventScript_ClockHandW::
+	setmetatile 10, 11, 0x21C, TRUE
+	setmetatile 10, 12, 0x21B, TRUE
+	setmetatile 10, 13, 0x21C, TRUE
+	setmetatile 10, 14, 0x21D, TRUE
+	setmetatile 10, 15, 0x21C, TRUE
+	setmetatile 5, 16, 0x218, FALSE
+	setmetatile 6, 16, 0x218, FALSE
+	setmetatile 7, 16, 0x218, FALSE
+	setmetatile 8, 16, 0x218, FALSE
+	setmetatile 9, 16, 0x218, FALSE
+	setmetatile 11, 16, 0x21C, TRUE
+	setmetatile 12, 16, 0x21D, TRUE
+	setmetatile 13, 16, 0x21C, TRUE
+	setmetatile 14, 16, 0x21B, TRUE
+	setmetatile 15, 16, 0x21C, TRUE
+	return
+
 EternaCity_Gym_EventScript_ClockHandE::
-	setmetatile 10, 10, 0x279, FALSE
-	setmetatile 10, 11, 0x286, TRUE
-	setmetatile 10, 12, 0x290, TRUE
-	setmetatile 11, 12, 0x28E, TRUE
-	setmetatile 9, 13, 0x29B, TRUE
-	setmetatile 10, 13, 0x29B, TRUE
-	setmetatile 11, 13, 0x29B, TRUE
-	setmetatile 9, 14, 0x2A5, TRUE
-	setmetatile 10, 14, 0x2A5, TRUE
-	setmetatile 11, 14, 0x2A5, TRUE
-	setmetatile 5, 15, 0x2B4, TRUE
-	setmetatile 6, 15, 0x2B3, TRUE
-	setmetatile 7, 15, 0x2B2, TRUE
-	setmetatile 8, 15, 0x2B1, TRUE
-	setmetatile 9, 15, 0x34F, TRUE
-	setmetatile 10, 15, 0x2AF, TRUE
-	setmetatile 11, 15, 0x350, TRUE
-	setmetatile 12, 15, 0x351, TRUE
-	setmetatile 13, 15, 0x352, TRUE
-	setmetatile 14, 15, 0x353, TRUE
-	setmetatile 15, 15, 0x354, TRUE
-	setmetatile 5, 16, 0x2C1, TRUE
-	setmetatile 6, 16, 0x2B4, TRUE
-	setmetatile 7, 16, 0x2B2, TRUE
-	setmetatile 8, 16, 0x2B1, TRUE
-	setmetatile 9, 16, 0x355, TRUE
-	setmetatile 11, 16, 0x356, FALSE
-	setmetatile 12, 16, 0x357, FALSE
-	setmetatile 13, 16, 0x358, FALSE
-	setmetatile 14, 16, 0x359, FALSE
-	setmetatile 15, 16, 0x35A, FALSE
+	setmetatile 10, 11, 0x21C, TRUE
+	setmetatile 10, 12, 0x21B, TRUE
+	setmetatile 10, 13, 0x21C, TRUE
+	setmetatile 10, 14, 0x21D, TRUE
+	setmetatile 10, 15, 0x21C, TRUE
+	setmetatile 5, 16, 0x21C, TRUE
+	setmetatile 6, 16, 0x21B, TRUE
+	setmetatile 7, 16, 0x21C, TRUE
+	setmetatile 8, 16, 0x21D, TRUE
+	setmetatile 9, 16, 0x21C, TRUE
+	setmetatile 11, 16, 0x218, FALSE
+	setmetatile 12, 16, 0x218, FALSE
+	setmetatile 13, 16, 0x218, FALSE
+	setmetatile 14, 16, 0x218, FALSE
+	setmetatile 15, 16, 0x218, FALSE
 	return
 
 EternaCity_Gym_EventScript_ClockHandN::
-	setmetatile 10, 10, 0x35B, FALSE
-	setmetatile 10, 11, 0x35C, FALSE
-	setmetatile 10, 12, 0x35D, FALSE
-	setmetatile 11, 12, 0x35E, TRUE
-	setmetatile 9, 13, 0x35F, TRUE
-	setmetatile 10, 13, 0x35D, FALSE
-	setmetatile 11, 13, 0x360, TRUE
-	setmetatile 9, 14, 0x361, TRUE
-	setmetatile 10, 14, 0x35D, FALSE
-	setmetatile 11, 14, 0x362, TRUE
-	setmetatile 5, 15, 0x2B4, TRUE
-	setmetatile 6, 15, 0x2B3, TRUE
-	setmetatile 7, 15, 0x2B2, TRUE
-	setmetatile 8, 15, 0x2B1, TRUE
-	setmetatile 9, 15, 0x363, TRUE
-	setmetatile 10, 15, 0x364, FALSE
-	setmetatile 11, 15, 0x365, TRUE
-	setmetatile 12, 15, 0x2B1, TRUE
-	setmetatile 13, 15, 0x2B2, TRUE
-	setmetatile 14, 15, 0x2B3, TRUE
-	setmetatile 15, 15, 0x2B4, TRUE
-	setmetatile 5, 16, 0x2C1, TRUE
-	setmetatile 6, 16, 0x2B4, TRUE
-	setmetatile 7, 16, 0x2B2, TRUE
-	setmetatile 8, 16, 0x2B1, TRUE
-	setmetatile 9, 16, 0x355, TRUE
-	setmetatile 11, 16, 0x2C0, TRUE
-	setmetatile 12, 16, 0x2B1, TRUE
-	setmetatile 13, 16, 0x2B2, TRUE
-	setmetatile 14, 16, 0x2B4, TRUE
-	setmetatile 15, 16, 0x2C1, TRUE
-	return
-
-EternaCity_Gym_EventScript_ClockHandW::
-	setmetatile 10, 10, 0x279, FALSE
-	setmetatile 10, 11, 0x286, TRUE
-	setmetatile 10, 12, 0x290, TRUE
-	setmetatile 11, 12, 0x28E, TRUE
-	setmetatile 9, 13, 0x29B, TRUE
-	setmetatile 10, 13, 0x29B, TRUE
-	setmetatile 11, 13, 0x29B, TRUE
-	setmetatile 9, 14, 0x2A5, TRUE
-	setmetatile 10, 14, 0x2A5, TRUE
-	setmetatile 11, 14, 0x2A5, TRUE
-	setmetatile 5, 15, 0x2AA, TRUE
-	setmetatile 6, 15, 0x2AB, TRUE
-	setmetatile 7, 15, 0x2AC, TRUE
-	setmetatile 8, 15, 0x2AD, TRUE
-	setmetatile 9, 15, 0x2AE, TRUE
-	setmetatile 10, 15, 0x2AF, TRUE
-	setmetatile 11, 15, 0x2B0, TRUE
-	setmetatile 12, 15, 0x2B1, TRUE
-	setmetatile 13, 15, 0x2B2, TRUE
-	setmetatile 14, 15, 0x2B3, TRUE
-	setmetatile 15, 15, 0x2B4, TRUE
-	setmetatile 5, 16, 0x2BA, FALSE
-	setmetatile 6, 16, 0x2BB, FALSE
-	setmetatile 7, 16, 0x2BC, FALSE
-	setmetatile 8, 16, 0x2BD, FALSE
-	setmetatile 9, 16, 0x2BE, FALSE
-	setmetatile 11, 16, 0x2C0, TRUE
-	setmetatile 12, 16, 0x2B1, TRUE
-	setmetatile 13, 16, 0x2B2, TRUE
-	setmetatile 14, 16, 0x2B4, TRUE
-	setmetatile 15, 16, 0x2C1, TRUE
+	setmetatile 10, 11, 0x21F, FALSE
+	setmetatile 10, 12, 0x21F, FALSE
+	setmetatile 10, 13, 0x21F, FALSE
+	setmetatile 10, 14, 0x21F, FALSE
+	setmetatile 10, 15, 0x21F, FALSE
+	setmetatile 5, 16, 0x21C, TRUE
+	setmetatile 6, 16, 0x21B, TRUE
+	setmetatile 7, 16, 0x21C, TRUE
+	setmetatile 8, 16, 0x21D, TRUE
+	setmetatile 9, 16, 0x21C, TRUE
+	setmetatile 11, 16, 0x21C, TRUE
+	setmetatile 12, 16, 0x21D, TRUE
+	setmetatile 13, 16, 0x21C, TRUE
+	setmetatile 14, 16, 0x21B, TRUE
+	setmetatile 15, 16, 0x21C, TRUE
 	return
 
 @ END generated clock hands

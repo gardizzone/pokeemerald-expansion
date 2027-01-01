@@ -162,6 +162,17 @@ void SinnohAddRoamer(void)
     TryAddRoamer(gSpecialVar_0x8004, gSpecialVar_0x8005);
 }
 
+// A roamer that fainted before version 1.7 was lost: this brings it back.
+void SinnohRestoreRoamer(enum Species species, u32 level)
+{
+    for (u32 i = 0; i < ROAMER_COUNT; i++)
+    {
+        if (ROAMER(i)->active && ROAMER(i)->species == species)
+            return;
+    }
+    TryAddRoamer(species, level);
+}
+
 void InitRoamer(void)
 {
     if (gSpecialVar_0x8004 == 0) // Red
@@ -290,6 +301,11 @@ void UpdateRoamerHPStatus(struct Pokemon *mon)
     u32 status = GetMonData(mon, MON_DATA_STATUS);
 
     ROAMER(gEncounteredRoamerIndex)->hp = GetMonData(mon, MON_DATA_HP);
+    if (ROAMER(gEncounteredRoamerIndex)->hp == 0) // it fainted: it roams again, rested
+    {
+        ROAMER(gEncounteredRoamerIndex)->hp = GetMonData(mon, MON_DATA_MAX_HP);
+        status = 0;
+    }
     ROAMER(gEncounteredRoamerIndex)->statusA = status;
     ROAMER(gEncounteredRoamerIndex)->statusB = status >> 8;
 

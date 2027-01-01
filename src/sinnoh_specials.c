@@ -808,3 +808,10 @@ void SinnohFootprintRead(void)
     gSpecialVar_0x8004 = (GetMonData(mon, MON_DATA_PERSONALITY) % 4) * 5 + level;
     gSpecialVar_0x8005 = level;
 }
+
+// VAR_0x8004 = 0: physical or special by type (Gen III), 1: move by move (Gen IV).
+void SinnohSetMoveSplit(void)
+{
+    gSaveBlock2Ptr->moveSplitGen4 = (gSpecialVar_0x8004 == 1);
+    gSaveBlock2Ptr->moveSplitChosen = TRUE;
+}
