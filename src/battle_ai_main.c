@@ -2,6 +2,7 @@
 #include "main.h"
 #include "malloc.h"
 #include "battle.h"
+#include "battle_safari.h"
 #include "battle_anim.h"
 #include "battle_ai_util.h"
 #include "battle_ai_items.h"
@@ -7020,9 +7021,7 @@ static s32 AI_Roaming(enum BattlerId battlerAtk, enum BattlerId battlerDef, enum
 // Safari Pokémon logic
 static s32 AI_Safari(enum BattlerId battlerAtk, enum BattlerId battlerDef, enum Move move, s32 score)
 {
-    u32 safariFleeRate = gBattleStruct->safariEscapeFactor * 5; // Safari flee rate, from 0-20.
-
-    if ((Random() % 100) < safariFleeRate)
+    if (SafariMonFlees())
         AI_Flee();
     else
         AI_Watch();

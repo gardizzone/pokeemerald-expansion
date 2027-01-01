@@ -35,7 +35,12 @@ LakeValor_Cavern_EventScript_SNVis_AZELF_End:
 	return
 
 LakeValor_Cavern_EventScript_SNSaturn::
+	goto_if_defeated TRAINER_SN_SATURN_SHORE, LakeValor_Cavern_EventScript_SNSaturn_Again
 	trainerbattle_single TRAINER_BENJAMIN_3, LakeValor_Cavern_EventScript_SNSaturn_Intro, LakeValor_Cavern_EventScript_SNSaturn_Defeat, LakeValor_Cavern_EventScript_SNSaturn_Won
+	end
+
+LakeValor_Cavern_EventScript_SNSaturn_Again:
+	trainerbattle_single TRAINER_BENJAMIN_3, LakeValor_Cavern_EventScript_SNSaturn_IntroAgain, LakeValor_Cavern_EventScript_SNSaturn_Defeat, LakeValor_Cavern_EventScript_SNSaturn_Won
 	end
 
 LakeValor_Cavern_EventScript_SNSaturn_Won:
@@ -49,6 +54,16 @@ LakeValor_Cavern_EventScript_SNSaturn_Won:
 	call LakeValor_Cavern_EventScript_KLance
 	release
 	end
+LakeValor_Cavern_EventScript_SNSaturn_IntroAgain:
+	.string "Saturn: The child from the\n"
+	.string "lakefront. I told you that you would\p"
+	.string "not be fast enough.\p"
+	.string "The bomb has done its work, and the\n"
+	.string "POKéMON of Lake Valor is already\p"
+	.string "ours.\p"
+	.string "But anything and anyone that opposes\n"
+	.string "Team Galactic must be crushed!$"
+
 LakeValor_Cavern_EventScript_SNSaturn_Intro:
 	.string "I recognize your face!\p"
 	.string "You’re the child who raided the Team\n"

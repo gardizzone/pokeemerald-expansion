@@ -158,3 +158,183 @@ GreatMarsh_Text_KRocket8:
 	.string "The Croagunk puffs out its cheeks at\n"
 	.string "the poachers and hops into the reeds.$"
 @ End of scene: Rocket
+
+@ Quick Tram: every station goes to the other two on its side of the railway
+
+GreatMarsh_EventScript_SNTram1::
+	lockall
+	msgbox GreatMarsh_Text_SNTram, MSGBOX_DEFAULT
+	dynmultichoice 18, 5, FALSE, 3, 0, DYN_MULTICHOICE_CB_NONE, GreatMarsh_Text_SNArea3, GreatMarsh_Text_SNArea5, GreatMarsh_Text_SNTramNo
+	goto_if_eq VAR_RESULT, 0, GreatMarsh_EventScript_SNTramTo3
+	goto_if_eq VAR_RESULT, 1, GreatMarsh_EventScript_SNTramTo5
+	closemessage
+	releaseall
+	end
+
+GreatMarsh_EventScript_SNTramTo1:
+	setvar VAR_0x8004, 31
+	setvar VAR_0x8005, 10
+	goto GreatMarsh_EventScript_SNTramGo
+
+GreatMarsh_EventScript_SNSign1::
+	msgbox GreatMarsh_Text_SNSign1, MSGBOX_SIGN
+	end
+
+GreatMarsh_Text_SNSign1:
+	.string "GREAT MARSH\n"
+	.string "AREA 1$"
+
+GreatMarsh_Text_SNArea1:
+	.string "AREA 1$"
+
+GreatMarsh_EventScript_SNTram2::
+	lockall
+	msgbox GreatMarsh_Text_SNTram, MSGBOX_DEFAULT
+	dynmultichoice 18, 5, FALSE, 3, 0, DYN_MULTICHOICE_CB_NONE, GreatMarsh_Text_SNArea4, GreatMarsh_Text_SNArea6, GreatMarsh_Text_SNTramNo
+	goto_if_eq VAR_RESULT, 0, GreatMarsh_EventScript_SNTramTo4
+	goto_if_eq VAR_RESULT, 1, GreatMarsh_EventScript_SNTramTo6
+	closemessage
+	releaseall
+	end
+
+GreatMarsh_EventScript_SNTramTo2:
+	setvar VAR_0x8004, 38
+	setvar VAR_0x8005, 10
+	goto GreatMarsh_EventScript_SNTramGo
+
+GreatMarsh_EventScript_SNSign2::
+	msgbox GreatMarsh_Text_SNSign2, MSGBOX_SIGN
+	end
+
+GreatMarsh_Text_SNSign2:
+	.string "GREAT MARSH\n"
+	.string "AREA 2$"
+
+GreatMarsh_Text_SNArea2:
+	.string "AREA 2$"
+
+GreatMarsh_EventScript_SNTram3::
+	lockall
+	msgbox GreatMarsh_Text_SNTram, MSGBOX_DEFAULT
+	dynmultichoice 18, 5, FALSE, 3, 0, DYN_MULTICHOICE_CB_NONE, GreatMarsh_Text_SNArea1, GreatMarsh_Text_SNArea5, GreatMarsh_Text_SNTramNo
+	goto_if_eq VAR_RESULT, 0, GreatMarsh_EventScript_SNTramTo1
+	goto_if_eq VAR_RESULT, 1, GreatMarsh_EventScript_SNTramTo5
+	closemessage
+	releaseall
+	end
+
+GreatMarsh_EventScript_SNTramTo3:
+	setvar VAR_0x8004, 31
+	setvar VAR_0x8005, 52
+	goto GreatMarsh_EventScript_SNTramGo
+
+GreatMarsh_EventScript_SNSign3::
+	msgbox GreatMarsh_Text_SNSign3, MSGBOX_SIGN
+	end
+
+GreatMarsh_Text_SNSign3:
+	.string "GREAT MARSH\n"
+	.string "AREA 3$"
+
+GreatMarsh_Text_SNArea3:
+	.string "AREA 3$"
+
+GreatMarsh_EventScript_SNTram4::
+	lockall
+	msgbox GreatMarsh_Text_SNTram, MSGBOX_DEFAULT
+	dynmultichoice 18, 5, FALSE, 3, 0, DYN_MULTICHOICE_CB_NONE, GreatMarsh_Text_SNArea2, GreatMarsh_Text_SNArea6, GreatMarsh_Text_SNTramNo
+	goto_if_eq VAR_RESULT, 0, GreatMarsh_EventScript_SNTramTo2
+	goto_if_eq VAR_RESULT, 1, GreatMarsh_EventScript_SNTramTo6
+	closemessage
+	releaseall
+	end
+
+GreatMarsh_EventScript_SNTramTo4:
+	setvar VAR_0x8004, 38
+	setvar VAR_0x8005, 52
+	goto GreatMarsh_EventScript_SNTramGo
+
+GreatMarsh_EventScript_SNSign4::
+	msgbox GreatMarsh_Text_SNSign4, MSGBOX_SIGN
+	end
+
+GreatMarsh_Text_SNSign4:
+	.string "GREAT MARSH\n"
+	.string "AREA 4$"
+
+GreatMarsh_Text_SNArea4:
+	.string "AREA 4$"
+
+GreatMarsh_EventScript_SNTram5::
+	lockall
+	msgbox GreatMarsh_Text_SNTram, MSGBOX_DEFAULT
+	dynmultichoice 18, 5, FALSE, 3, 0, DYN_MULTICHOICE_CB_NONE, GreatMarsh_Text_SNArea1, GreatMarsh_Text_SNArea3, GreatMarsh_Text_SNTramNo
+	goto_if_eq VAR_RESULT, 0, GreatMarsh_EventScript_SNTramTo1
+	goto_if_eq VAR_RESULT, 1, GreatMarsh_EventScript_SNTramTo3
+	closemessage
+	releaseall
+	end
+
+GreatMarsh_EventScript_SNTramTo5:
+	setvar VAR_0x8004, 31
+	setvar VAR_0x8005, 78
+	goto GreatMarsh_EventScript_SNTramGo
+
+GreatMarsh_EventScript_SNSign5::
+	msgbox GreatMarsh_Text_SNSign5, MSGBOX_SIGN
+	end
+
+GreatMarsh_Text_SNSign5:
+	.string "GREAT MARSH\n"
+	.string "AREA 5$"
+
+GreatMarsh_Text_SNArea5:
+	.string "AREA 5$"
+
+GreatMarsh_EventScript_SNTram6::
+	lockall
+	msgbox GreatMarsh_Text_SNTram, MSGBOX_DEFAULT
+	dynmultichoice 18, 5, FALSE, 3, 0, DYN_MULTICHOICE_CB_NONE, GreatMarsh_Text_SNArea2, GreatMarsh_Text_SNArea4, GreatMarsh_Text_SNTramNo
+	goto_if_eq VAR_RESULT, 0, GreatMarsh_EventScript_SNTramTo2
+	goto_if_eq VAR_RESULT, 1, GreatMarsh_EventScript_SNTramTo4
+	closemessage
+	releaseall
+	end
+
+GreatMarsh_EventScript_SNTramTo6:
+	setvar VAR_0x8004, 38
+	setvar VAR_0x8005, 78
+	goto GreatMarsh_EventScript_SNTramGo
+
+GreatMarsh_EventScript_SNSign6::
+	msgbox GreatMarsh_Text_SNSign6, MSGBOX_SIGN
+	end
+
+GreatMarsh_Text_SNSign6:
+	.string "GREAT MARSH\n"
+	.string "AREA 6$"
+
+GreatMarsh_Text_SNArea6:
+	.string "AREA 6$"
+
+GreatMarsh_EventScript_SNTramGo:
+	closemessage
+	playse SE_DING_DONG
+	waitse
+	fadescreen FADE_TO_BLACK
+	playse SE_TRUCK_MOVE
+	delay 60
+	playse SE_TRUCK_STOP
+	waitse
+	warpsilent MAP_GREAT_MARSH, VAR_0x8004, VAR_0x8005
+	waitstate
+	releaseall
+	end
+
+GreatMarsh_Text_SNTram:
+	.string "It’s the switch to call the GREAT MARSH\n"
+	.string "QUICK TRAM.\p"
+	.string "Where would you like to go?$"
+
+GreatMarsh_Text_SNTramNo:
+	.string "Exit$"

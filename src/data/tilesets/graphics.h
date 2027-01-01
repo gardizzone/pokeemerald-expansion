@@ -4072,3 +4072,25 @@ const u16 gTilesetPalettes_LostTowerSN[][16] =
     INCGFX_U16("data/tilesets/secondary/lost_tower_sn/palettes/14.pal", ".gbapal"),
     INCGFX_U16("data/tilesets/secondary/lost_tower_sn/palettes/15.pal", ".gbapal"),
 };
+
+const u32 gTilesetTiles_GreatMarshSN[] = INCGFX_U32("data/tilesets/secondary/great_marsh_sn/tiles.png", ".4bpp.fastSmol");
+
+const u16 gTilesetPalettes_GreatMarshSN[][16] =
+{
+    INCGFX_U16("data/tilesets/secondary/great_marsh_sn/palettes/00.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/great_marsh_sn/palettes/01.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/great_marsh_sn/palettes/02.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/great_marsh_sn/palettes/03.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/great_marsh_sn/palettes/04.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/great_marsh_sn/palettes/05.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/great_marsh_sn/palettes/06.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/great_marsh_sn/palettes/07.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/great_marsh_sn/palettes/08.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/great_marsh_sn/palettes/09.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/great_marsh_sn/palettes/10.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/great_marsh_sn/palettes/11.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/great_marsh_sn/palettes/12.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/great_marsh_sn/palettes/13.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/great_marsh_sn/palettes/14.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/great_marsh_sn/palettes/15.pal", ".gbapal"),
+};

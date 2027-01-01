@@ -475,8 +475,8 @@
   "bg_events": [
     {
       "type": "sign",
-      "x": 13,
-      "y": 15,
+      "x": 14,
+      "y": 13,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Route214_EventScript_PtSign1"
@@ -484,7 +484,7 @@
     {
       "type": "sign",
       "x": 26,
-      "y": 76,
+      "y": 77,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Route214_EventScript_PtSign2"

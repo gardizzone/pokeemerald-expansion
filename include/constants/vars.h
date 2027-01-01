@@ -318,6 +318,7 @@
 #define VAR_SN_Q_STORY                           (SINNOH_VARS_START + 0x1F)
 #define VAR_SN_Q_PRIZE                           (SINNOH_VARS_START + 0x20)
 #define VAR_SN_Q_FINAL                           (SINNOH_VARS_START + 0x21)
+#define VAR_SN_CHASE                             (SINNOH_VARS_START + 0x22) // the Galactic Bomb chase, see data/scripts/sinnoh_chase.inc
 // Add new vars here
 #define VARS_END                                         0x413F
 #define VARS_COUNT                                       (VARS_END - VARS_START + 1)

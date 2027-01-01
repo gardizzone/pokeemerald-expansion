@@ -12,6 +12,10 @@ static const u8 sTileBitAttributes[NUM_METATILE_BEHAVIORS] =
     [MB_TALL_GRASS]                         = TILE_FLAG_UNUSED | TILE_FLAG_HAS_ENCOUNTERS,
     [MB_LONG_GRASS]                         = TILE_FLAG_UNUSED | TILE_FLAG_HAS_ENCOUNTERS,
     [MB_UNUSED_05]                          = TILE_FLAG_HAS_ENCOUNTERS,
+    [MB_MARSH_MUD]                          = TILE_FLAG_UNUSED,
+    [MB_MARSH_GRASS]                        = TILE_FLAG_UNUSED | TILE_FLAG_HAS_ENCOUNTERS,
+    [MB_MARSH_DEEP]                         = TILE_FLAG_UNUSED,
+    [MB_MARSH_DEEP_GRASS]                   = TILE_FLAG_UNUSED | TILE_FLAG_HAS_ENCOUNTERS,
     [MB_DEEP_SAND]                          = TILE_FLAG_UNUSED | TILE_FLAG_HAS_ENCOUNTERS,
     [MB_SHORT_GRASS]                        = TILE_FLAG_UNUSED,
     [MB_CAVE]                               = TILE_FLAG_UNUSED | TILE_FLAG_HAS_ENCOUNTERS,
@@ -716,6 +720,17 @@ bool8 MetatileBehavior_IsTallGrass(u8 metatileBehavior)
         return TRUE;
     else
         return FALSE;
+}
+
+// Great Marsh: deep mud traps whoever steps on it.
+bool8 MetatileBehavior_IsMarshDeep(u8 metatileBehavior)
+{
+    return metatileBehavior == MB_MARSH_DEEP || metatileBehavior == MB_MARSH_DEEP_GRASS;
+}
+
+bool8 MetatileBehavior_IsMarshGrass(u8 metatileBehavior)
+{
+    return metatileBehavior == MB_MARSH_GRASS || metatileBehavior == MB_MARSH_DEEP_GRASS;
 }
 
 bool8 MetatileBehavior_IsLongGrass(u8 metatileBehavior)

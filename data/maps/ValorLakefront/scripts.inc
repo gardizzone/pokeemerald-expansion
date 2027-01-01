@@ -11,9 +11,9 @@ ValorLakefront_Text_PtSign1:
 	.string "Than You Can Wish For$"
 
 ValorLakefront_OnTransitionSN:
+	call ValorLakefront_EventScript_SNVis_VL_GRUNT
 	call ValorLakefront_EventScript_SNVis_VALOR_BARRY
 	call ValorLakefront_EventScript_SNLakeWarp
-	call ValorLakefront_EventScript_SNVis_VL_GRUNT
 	call ValorLakefront_EventScript_SNVis_VALOR_CYNTHIA
 	setflag FLAG_SN_HIDE_VALOR_COLLECTOR
 	goto_if_ge VAR_SINNOH_STORY, 33, ValorLakefront_OnTransitionSN_End
@@ -24,7 +24,7 @@ ValorLakefront_OnTransitionSN_End:
 ValorLakefront_EventScript_SNVis_VALOR_CYNTHIA:
 	setflag FLAG_SN_HIDE_VALOR_CYNTHIA
 	goto_if_unset FLAG_BADGE05_GET, ValorLakefront_EventScript_SNVis_VALOR_CYNTHIA_End
-	goto_if_not_defeated TRAINER_ROBERT_2, ValorLakefront_EventScript_SNVis_VALOR_CYNTHIA_End
+	goto_if_lt VAR_SN_CHASE, 6, ValorLakefront_EventScript_SNVis_VALOR_CYNTHIA_End
 	goto_if_set FLAG_SN_RECEIVED_SECRET_POTION, ValorLakefront_EventScript_SNVis_VALOR_CYNTHIA_End
 	clearflag FLAG_SN_HIDE_VALOR_CYNTHIA
 ValorLakefront_EventScript_SNVis_VALOR_CYNTHIA_End:
@@ -107,46 +107,217 @@ ValorLakefront_EventScript_SNLakeDrained:
 	setdynamicwarp MAP_LAKE_VALOR_DRAINED, 2
 	return
 
+@ The Galactic Bomb chase
+
 ValorLakefront_EventScript_SNVis_VL_GRUNT:
+	call Sinnoh_EventScript_ChaseState
+	setflag FLAG_SN_HIDE_CHASE_VALOR_S
 	setflag FLAG_SN_HIDE_VL_GRUNT
-	goto_if_unset FLAG_BADGE05_GET, ValorLakefront_EventScript_SNVis_VL_GRUNT_End
-	goto_if_defeated TRAINER_ROBERT_2, ValorLakefront_EventScript_SNVis_VL_GRUNT_End
-	clearflag FLAG_SN_HIDE_VL_GRUNT
+	setflag FLAG_SN_HIDE_CHASE_GUARDS
+	setflag FLAG_SN_HIDE_CHASE_SATURN
+	setvar VAR_TEMP_1, 0
+	call_if_eq VAR_SN_CHASE, 3, ValorLakefront_EventScript_SNShowSouth
+	call_if_eq VAR_SN_CHASE, 4, ValorLakefront_EventScript_SNShowNorth
+	goto_if_eq VAR_SN_CHASE, 0, ValorLakefront_EventScript_SNVis_VL_GRUNT_End
+	goto_if_ge VAR_SN_CHASE, 6, ValorLakefront_EventScript_SNVis_VL_GRUNT_End
+	@ somebody who saved inside the lake may still walk out
+	getplayerxy VAR_TEMP_2, VAR_TEMP_3
+	goto_if_eq VAR_TEMP_2, 41, ValorLakefront_EventScript_SNVis_VL_GRUNT_End
+	clearflag FLAG_SN_HIDE_CHASE_GUARDS
+	goto_if_ne VAR_SN_CHASE, 5, ValorLakefront_EventScript_SNVis_VL_GRUNT_End
+	clearflag FLAG_SN_HIDE_CHASE_SATURN
+	setvar VAR_TEMP_1, 1
 ValorLakefront_EventScript_SNVis_VL_GRUNT_End:
 	return
+ValorLakefront_EventScript_SNShowSouth:
+	clearflag FLAG_SN_HIDE_CHASE_VALOR_S
+	return
+ValorLakefront_EventScript_SNShowNorth:
+	clearflag FLAG_SN_HIDE_VL_GRUNT
+	return
 
-ValorLakefront_EventScript_SNGrunt::
-	trainerbattle_single TRAINER_ROBERT_2, ValorLakefront_EventScript_SNGrunt_Intro, ValorLakefront_EventScript_SNGrunt_Defeat, ValorLakefront_EventScript_SNGrunt_Won
-	end
-ValorLakefront_EventScript_SNGrunt_Won:
-	lock
-	msgbox ValorLakefront_EventScript_SNGrunt_Post, MSGBOX_DEFAULT
+ValorLakefront_EventScript_SNChaseSouth::
+	lockall
+	msgbox ValorLakefront_Text_SNSouth1, MSGBOX_DEFAULT
 	closemessage
-	fadescreen FADE_TO_BLACK
-	removeobject VAR_LAST_TALKED
+	applymovement LOCALID_SN_CHASE_GRUNT_S, Common_Movement_ExclamationMark
+	waitmovement 0
+	sn_playerface LOCALID_SN_CHASE_GRUNT_S
+	applymovement LOCALID_SN_CHASE_GRUNT_S, Common_Movement_FacePlayer
+	waitmovement 0
+	msgbox ValorLakefront_Text_SNSouth2, MSGBOX_DEFAULT
+	closemessage
+	sn_walkto LOCALID_SN_CHASE_GRUNT_S, 44, 46, SN_SPEED_FASTER, 0, 0, 0
+	waitmovement LOCALID_SN_CHASE_GRUNT_S
+	removeobject LOCALID_SN_CHASE_GRUNT_S
+	setflag FLAG_SN_HIDE_CHASE_VALOR_S
+	setvar VAR_SN_CHASE, 4
+	clearflag FLAG_SN_HIDE_VL_GRUNT
+	addobject LOCALID_SN_CHASE_GRUNT_N
+	releaseall
+	end
+
+ValorLakefront_EventScript_SNChaseNorth::
+	lockall
+	sn_playerface LOCALID_SN_CHASE_GRUNT_N
+	applymovement LOCALID_SN_CHASE_GRUNT_N, Common_Movement_FacePlayer
+	waitmovement 0
+	msgbox ValorLakefront_Text_SNNorth1, MSGBOX_DEFAULT
+	closemessage
+	trainerbattle_no_intro TRAINER_ROBERT_2, ValorLakefront_Text_SNNorth2
+	setvar VAR_SN_CHASE, 5
+	msgbox ValorLakefront_Text_SNNorth3, MSGBOX_DEFAULT
+	closemessage
+	sn_walkto LOCALID_SN_CHASE_GRUNT_N, 44, 29, SN_SPEED_FAST, 0, 0, 0
+	waitmovement LOCALID_SN_CHASE_GRUNT_N
+	removeobject LOCALID_SN_CHASE_GRUNT_N
 	setflag FLAG_SN_HIDE_VL_GRUNT
-	goto_if_set FLAG_SN_RECEIVED_SECRET_POTION, ValorLakefront_EventScript_SNNoCyn
-	clearflag FLAG_SN_HIDE_VALOR_CYNTHIA
-	addobject LOCALID_SN_VALOR_CYNTHIA
-ValorLakefront_EventScript_SNNoCyn:
-	fadescreen FADE_FROM_BLACK
+	clearflag FLAG_SN_HIDE_CHASE_GUARDS
+	clearflag FLAG_SN_HIDE_CHASE_SATURN
+	addobject LOCALID_SN_SHORE_GUARD_1
+	addobject LOCALID_SN_SHORE_GUARD_2
+	addobject LOCALID_SN_SHORE_SATURN
+	setvar VAR_TEMP_1, 1
+	releaseall
+	end
+
+ValorLakefront_EventScript_SNShoreGuard::
+	lock
+	faceplayer
+	msgbox ValorLakefront_Text_SNGuard, MSGBOX_DEFAULT
 	release
 	end
-ValorLakefront_EventScript_SNGrunt_Intro:
-	.string "Aww, no... You’re still on my tail...?\p"
-	.string "The lake’s within sight...\p"
-	.string "You leave me no choice... My POKéMON\n"
-	.string "will KO you...$"
 
-ValorLakefront_EventScript_SNGrunt_Defeat:
+ValorLakefront_EventScript_SNShore::
+	lockall
+	msgbox ValorLakefront_Text_SNShore1, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_SN_SHORE_SATURN, Common_Movement_ExclamationMark
+	waitmovement 0
+	sn_playerface LOCALID_SN_SHORE_SATURN
+	applymovement LOCALID_SN_SHORE_SATURN, Common_Movement_FacePlayer
+	waitmovement 0
+	msgbox ValorLakefront_Text_SNShore2, MSGBOX_DEFAULT
+	closemessage
+	goto_if_defeated TRAINER_SN_GRUNT_SHORE, ValorLakefront_EventScript_SNShore_Saturn
+	sn_walktoplayer LOCALID_SN_SHORE_GUARD_2, SN_SPEED_FAST, 0, 2
+	waitmovement LOCALID_SN_SHORE_GUARD_2
+	sn_playerface LOCALID_SN_SHORE_GUARD_2
+	waitmovement 0
+	msgbox ValorLakefront_Text_SNShore3, MSGBOX_DEFAULT
+	closemessage
+	trainerbattle_no_intro TRAINER_SN_GRUNT_SHORE, ValorLakefront_Text_SNShore4
+ValorLakefront_EventScript_SNShore_Saturn:
+	sn_playerface LOCALID_SN_SHORE_SATURN
+	waitmovement 0
+	msgbox ValorLakefront_Text_SNShore5, MSGBOX_DEFAULT
+	closemessage
+	trainerbattle_no_intro TRAINER_SN_SATURN_SHORE, ValorLakefront_Text_SNShore6
+	msgbox ValorLakefront_Text_SNShore7, MSGBOX_DEFAULT
+	closemessage
+	setvar VAR_SN_CHASE, 6
+	setvar VAR_TEMP_1, 0
+	fadescreen FADE_TO_BLACK
+	removeobject LOCALID_SN_SHORE_SATURN
+	removeobject LOCALID_SN_SHORE_GUARD_1
+	removeobject LOCALID_SN_SHORE_GUARD_2
+	setflag FLAG_SN_HIDE_CHASE_SATURN
+	setflag FLAG_SN_HIDE_CHASE_GUARDS
+	playse SE_EXIT
+	delay 30
+	fadescreen FADE_FROM_BLACK
+	goto_if_set FLAG_SN_RECEIVED_SECRET_POTION, ValorLakefront_EventScript_SNShore_End
+	clearflag FLAG_SN_HIDE_VALOR_CYNTHIA
+	clearflag FLAG_SN_HIDE_VALOR_BARRY
+	addobject LOCALID_SN_VALOR_CYNTHIA
+	addobject LOCALID_SN_VALOR_BARRY
+	sn_walktoplayer LOCALID_SN_VALOR_CYNTHIA, SN_SPEED_NORMAL, 0, 1
+	waitmovement LOCALID_SN_VALOR_CYNTHIA
+	sn_playerface LOCALID_SN_VALOR_CYNTHIA
+	waitmovement 0
+	sn_talkto LOCALID_SN_VALOR_CYNTHIA
+	goto ValorLakefront_EventScript_SNCynthia
+ValorLakefront_EventScript_SNShore_End:
+	releaseall
+	end
+
+ValorLakefront_Text_SNSouth1:
+	.string "Grunt: ...Pant...pant... Why am I\n"
+	.string "running like this anyway?!\p"
+	.string "That new world... The new universe\n"
+	.string "that our boss was talking about...\p"
+	.string "It’s making me giddy thinking about\n"
+	.string "it... When we use this thing...$"
+
+ValorLakefront_Text_SNSouth2:
+	.string "Gweh! You were eavesdropping! I was\n"
+	.string "only talking to myself!\p"
+	.string "You’re persistent, too... I’m pooped\n"
+	.string "out from all the running...\p"
+	.string "But, I’m not... going to battle\n"
+	.string "you...$"
+
+ValorLakefront_Text_SNNorth1:
+	.string "Grunt: Aww, no... You’re still on my\n"
+	.string "tail...?\p"
+	.string "The lake’s within sight... You leave\n"
+	.string "me no choice... My POKéMON will KO\p"
+	.string "you...$"
+
+ValorLakefront_Text_SNNorth2:
 	.string "Gweh! I’m running on fumes...$"
 
-ValorLakefront_EventScript_SNGrunt_Post:
-	.string "I can’t battle anymore... I’m running on\n"
-	.string "fumes...\p"
-	.string "I’ll have to give this to the\n"
-	.string "Commander...\p"
-	.string "I wish... I got to use it at the lake...$"
+ValorLakefront_Text_SNNorth3:
+	.string "I can’t battle anymore... But you’re\n"
+	.string "too late!\p"
+	.string "The Commander is waiting right\n"
+	.string "there, at the gate of the lake!$"
+
+ValorLakefront_Text_SNGuard:
+	.string "Lake Valor is closed! Team Galactic\n"
+	.string "is taking measurements. Scram!$"
+
+ValorLakefront_Text_SNShore1:
+	.string "Saturn: ...The smaller bomb worked\n"
+	.string "at the Great Marsh. Good.\p"
+	.string "For a lake, we need one a hundred\n"
+	.string "times stronger. Mark the shore, and\p"
+	.string "count the steps to the water.$"
+
+ValorLakefront_Text_SNShore2:
+	.string "Grunt: Commander! That’s the kid who\n"
+	.string "chased me all the way here!\p"
+	.string "Saturn: So you led a witness\n"
+	.string "straight to us. We’ll discuss that\p"
+	.string "later.$"
+
+ValorLakefront_Text_SNShore3:
+	.string "Grunt: Nobody gets past us! The lake\n"
+	.string "belongs to Team Galactic!$"
+
+ValorLakefront_Text_SNShore4:
+	.string "Commander, I need a hand here!$"
+
+ValorLakefront_Text_SNShore5:
+	.string "Saturn: I must do everything myself,\n"
+	.string "then.\p"
+	.string "I am Saturn, Commander of Team\n"
+	.string "Galactic. You have seen the bomb. I\p"
+	.string "can’t let you walk away.$"
+
+ValorLakefront_Text_SNShore6:
+	.string "Saturn: ...Impressive, for a child.$"
+
+ValorLakefront_Text_SNShore7:
+	.string "It makes no difference. We have all\n"
+	.string "the measurements we came for.\p"
+	.string "Under this water sleeps something\n"
+	.string "our boss needs. When he gives the\p"
+	.string "order, the whole lake will be gone.\p"
+	.string "On that day, no child will be fast\n"
+	.string "enough to stop it. Team Galactic, we\p"
+	.string "leave!$"
+@ End of the chase
 
 ValorLakefront_EventScript_SNSuiteLady::
 	lock
@@ -282,7 +453,7 @@ ValorLakefront_Text_SNHaventSeen:
 ValorLakefront_EventScript_SNVis_VALOR_BARRY:
 	setflag FLAG_SN_HIDE_VALOR_BARRY
 	goto_if_unset FLAG_BADGE05_GET, ValorLakefront_EventScript_SNVis_VALOR_BARRY_End
-	goto_if_not_defeated TRAINER_ROBERT_2, ValorLakefront_EventScript_SNVis_VALOR_BARRY_End
+	goto_if_lt VAR_SN_CHASE, 6, ValorLakefront_EventScript_SNVis_VALOR_BARRY_End
 	goto_if_set FLAG_SN_RECEIVED_SECRET_POTION, ValorLakefront_EventScript_SNVis_VALOR_BARRY_End
 	clearflag FLAG_SN_HIDE_VALOR_BARRY
 ValorLakefront_EventScript_SNVis_VALOR_BARRY_End:

@@ -926,8 +926,10 @@
 #define TRAINER_SN_QUEST_SWORDSMAN          891
 #define TRAINER_SN_QUEST_SKIER              892
 // End of the side quest list
+#define TRAINER_SN_SATURN_SHORE             893
+#define TRAINER_SN_GRUNT_SHORE              894
 
-#define TRAINERS_COUNT_EMERALD     893
+#define TRAINERS_COUNT_EMERALD     895
 #define MAX_TRAINERS_COUNT_EMERALD 960
 
 #if IS_FRLG

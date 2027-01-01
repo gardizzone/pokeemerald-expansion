@@ -1,6 +1,7 @@
 #include "global.h"
 #include "battle.h"
 #include "battle_scripts.h"
+#include "random.h"
 #include "safari_zone.h"
 #include "sound.h"
 
@@ -67,8 +68,78 @@ static const u8 sPkblToEscapeFactor[][3] = {
 static const u8 sGoNearCounterToCatchFactor[] = {4, 3, 2, 1};
 static const u8 sGoNearCounterToEscapeFactor[] = {4, 4, 4, 4};
 
-#define safariBaitThrowCounter safariPkblThrowCounter
-#define safariRockThrowCounter safariGoNearCounter
+// SAFARI_ACTIONS_FRLG works as in Platinum: bait makes the Pokémon easier to catch but more likely to flee,
+// mud does the opposite. Both go through 13 stages and start from the middle one.
+#define safariEscapeStage safariPkblThrowCounter
+#define safariCatchStage  safariGoNearCounter
+#define SAFARI_STAGE_MAX  12
+#define SAFARI_STAGE_MID  6
+
+static const struct { u8 num, den; } sSafariStages[SAFARI_STAGE_MAX + 1] =
+{
+    {10, 40}, {10, 35}, {10, 30}, {10, 25}, {10, 20}, {10, 15}, {10, 10},
+    {15, 10}, {20, 10}, {25, 10}, {30, 10}, {35, 10}, {40, 10},
+};
+
+#define SAFARI_DEFAULT_FLEE_RATE 90
+static const struct { u16 species; u8 rate; } sSafariFleeRates[] =
+{
+    {SPECIES_BARBOACH, 120},
+    {SPECIES_BIBAREL, 60},
+    {SPECIES_CARNIVINE, 60},
+    {SPECIES_CARVANHA, 90},
+    {SPECIES_CROAGUNK, 150},
+    {SPECIES_DRAPION, 60},
+    {SPECIES_EXEGGCUTE, 120},
+    {SPECIES_GULPIN, 120},
+    {SPECIES_GYARADOS, 60},
+    {SPECIES_HOOTHOOT, 90},
+    {SPECIES_KANGASKHAN, 150},
+    {SPECIES_KECLEON, 120},
+    {SPECIES_MAGIKARP, 90},
+    {SPECIES_NOCTOWL, 60},
+    {SPECIES_PARAS, 120},
+    {SPECIES_QUAGSIRE, 60},
+    {SPECIES_SHROOMISH, 120},
+    {SPECIES_SKORUPI, 120},
+    {SPECIES_TANGELA, 90},
+    {SPECIES_TOXICROAK, 120},
+    {SPECIES_TROPIUS, 60},
+    {SPECIES_WHISCASH, 0},
+    {SPECIES_WOOPER, 120},
+    {SPECIES_YANMA, 120},
+};
+
+void InitSafariStages(void)
+{
+    gBattleStruct->safariCatchStage = gBattleStruct->safariEscapeStage = (GetSafariActions() == SAFARI_ACTIONS_FRLG) ? SAFARI_STAGE_MID : 0;
+}
+
+// Catch rate of the wild Pokémon in a Safari battle, before the Ball's multiplier.
+u32 GetSafariCatchRate(void)
+{
+    u32 rate;
+    if (GetSafariActions() != SAFARI_ACTIONS_FRLG)
+        return gBattleStruct->safariCatchFactor * 1275 / 100;
+    rate = gSpeciesInfo[GetMonData(&gParties[B_TRAINER_OPPONENT_A][0], MON_DATA_SPECIES)].catchRate;
+    return rate * sSafariStages[gBattleStruct->safariCatchStage].num / sSafariStages[gBattleStruct->safariCatchStage].den;
+}
+
+bool32 SafariMonFlees(void)
+{
+    u32 i, rate = SAFARI_DEFAULT_FLEE_RATE;
+    enum Species species = GetMonData(&gParties[B_TRAINER_OPPONENT_A][0], MON_DATA_SPECIES);
+
+    if (GetSafariActions() != SAFARI_ACTIONS_FRLG)
+        return (Random() % 100) < gBattleStruct->safariEscapeFactor * 5;
+    for (i = 0; i < ARRAY_COUNT(sSafariFleeRates); i++)
+    {
+        if (sSafariFleeRates[i].species == species)
+            rate = sSafariFleeRates[i].rate;
+    }
+    rate = rate * sSafariStages[gBattleStruct->safariEscapeStage].num / sSafariStages[gBattleStruct->safariEscapeStage].den;
+    return Random() % 255 <= rate;
+}
 
 // B_ACTION_SAFARI_WATCH_CAREFULLY
 void HandleAction_WatchesCarefully(void)
@@ -78,22 +149,6 @@ void HandleAction_WatchesCarefully(void)
     gBattle_BG0_Y = 0;
 
     gBattleCommunication[MULTISTRING_CHOOSER] = B_MSG_MON_WATCHING;
-    if (GetSafariActions() == SAFARI_ACTIONS_FRLG)
-    {
-        if (gBattleStruct->safariRockThrowCounter > 0)
-        {
-            if (--gBattleStruct->safariRockThrowCounter > 0)
-                gBattleCommunication[MULTISTRING_CHOOSER] = B_MSG_MON_ANGRY;
-            else
-                gBattleStruct->safariCatchFactor = GetInitialSafariCatchFactor();
-        }
-        else if (gBattleStruct->safariBaitThrowCounter > 0)
-        {
-            if (--gBattleStruct->safariBaitThrowCounter > 0)
-                gBattleCommunication[MULTISTRING_CHOOSER] = B_MSG_MON_EATING;
-        }
-        gBattlescriptCurrInstr = gBattlescriptsForSafariActions[0];
-    }
     gBattlescriptCurrInstr = gBattlescriptsForSafariActions[0];
     gCurrentActionFuncId = B_ACTION_EXEC_SCRIPT;
 }
@@ -176,15 +231,10 @@ void HandleAction_ThrowBait(void)
     gBattle_BG0_X = 0;
     gBattle_BG0_Y = 0;
 
-    gBattleStruct->safariBaitThrowCounter += Random() % 5 + 2;
-    if (gBattleStruct->safariBaitThrowCounter > 6)
-        gBattleStruct->safariBaitThrowCounter = 6;
-
-    gBattleStruct->safariRockThrowCounter = 0;
-    gBattleStruct->safariCatchFactor >>= 1;
-
-    if (gBattleStruct->safariCatchFactor <= 2)
-        gBattleStruct->safariCatchFactor = 3;
+    if (gBattleStruct->safariCatchStage < SAFARI_STAGE_MAX)
+        gBattleStruct->safariCatchStage++;
+    if (Random() % 10 != 0 && gBattleStruct->safariEscapeStage < SAFARI_STAGE_MAX)
+        gBattleStruct->safariEscapeStage++;
 
     gBattlescriptCurrInstr = gBattlescriptsForSafariActions[5];
 
@@ -198,15 +248,10 @@ void HandleAction_ThrowRock(void)
     gBattle_BG0_X = 0;
     gBattle_BG0_Y = 0;
 
-    gBattleStruct->safariRockThrowCounter += Random() % 5 + 2;
-    if (gBattleStruct->safariRockThrowCounter > 6)
-        gBattleStruct->safariRockThrowCounter = 6;
-
-    gBattleStruct->safariBaitThrowCounter = 0;
-    gBattleStruct->safariCatchFactor <<= 1;
-
-    if (gBattleStruct->safariCatchFactor > 20)
-        gBattleStruct->safariCatchFactor = 20;
+    if (gBattleStruct->safariEscapeStage > 0)
+        gBattleStruct->safariEscapeStage--;
+    if (Random() % 10 != 0 && gBattleStruct->safariCatchStage > 0)
+        gBattleStruct->safariCatchStage--;
 
     gBattlescriptCurrInstr = gBattlescriptsForSafariActions[4];
 
@@ -222,5 +267,5 @@ void HandleAction_SafariZoneRun(void)
     gBattleOutcome = B_OUTCOME_RAN;
 }
 
-#undef safariBaitThrowCounter
-#undef safariRockThrowCounter
+#undef safariEscapeStage
+#undef safariCatchStage

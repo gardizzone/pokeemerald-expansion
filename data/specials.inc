@@ -351,6 +351,7 @@ gSpecials::
 	def_special SinnohPlayerFaceObject
 	def_special SinnohGetObjectPos
 	def_special SinnohDailyOutbreak
+	def_special SinnohFootprintRead
 	def_special TryUpdateRusturfTunnelState
 	def_special IsGrassTypeInParty
 	def_special DoContestHallWarp, waitstate=1

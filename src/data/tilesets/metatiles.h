@@ -549,3 +549,6 @@ const u16 gMetatileAttributes_SunyshoreGym3SN[] = INCBIN_U16("data/tilesets/seco
 
 const u16 gMetatiles_LostTowerSN[] = INCBIN_U16("data/tilesets/secondary/lost_tower_sn/metatiles.bin");
 const u16 gMetatileAttributes_LostTowerSN[] = INCBIN_U16("data/tilesets/secondary/lost_tower_sn/metatile_attributes.bin");
+
+const u16 gMetatiles_GreatMarshSN[] = INCBIN_U16("data/tilesets/secondary/great_marsh_sn/metatiles.bin");
+const u16 gMetatileAttributes_GreatMarshSN[] = INCBIN_U16("data/tilesets/secondary/great_marsh_sn/metatile_attributes.bin");

@@ -545,6 +545,19 @@
       "trainer_sight_or_berry_tree_id": "ITEM_DAWN_STONE",
       "script": "Common_EventScript_FindItem",
       "flag": "FLAG_ITEM_ROUTE225_DAWN_STONE"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(MACHOKE)",
+      "x": 24,
+      "y": 84,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
+      "movement_range_x": 1,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Sinnoh_EventScript_OwMon_Machoke",
+      "flag": "0"
     }
   ],
   "warp_events": [
@@ -574,7 +587,7 @@
   "bg_events": [
     {
       "type": "sign",
-      "x": 19,
+      "x": 20,
       "y": 87,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
@@ -583,7 +596,7 @@
     {
       "type": "sign",
       "x": 22,
-      "y": 10,
+      "y": 11,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Route225_EventScript_PtSign2"

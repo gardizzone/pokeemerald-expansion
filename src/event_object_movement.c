@@ -158,7 +158,6 @@ static void GetGroundEffectFlags_Seaweed(struct ObjectEvent *, u32 *);
 static void GetGroundEffectFlags_JumpLanding(struct ObjectEvent *, u32 *);
 static u8 ObjectEventGetNearbyReflectionType(struct ObjectEvent *);
 static u8 GetReflectionTypeByMetatileBehavior(u32);
-static void InitObjectPriorityByElevation(struct Sprite *, u8);
 static void ObjectEventUpdateSubpriority(struct ObjectEvent *, struct Sprite *);
 static void DoTracksGroundEffect_None(struct ObjectEvent *, struct Sprite *, u8);
 static void DoTracksGroundEffect_Unused(struct ObjectEvent *, struct Sprite *, u8);
@@ -6667,7 +6666,19 @@ enum Collision GetCollisionAtCoords(struct ObjectEvent *objectEvent, s16 x, s16 
     collision = GetVanillaCollision(objectEvent, x, y, dir);
 
     //sideways stairs direction change checks
-    collision = GetSidewaysStairsCollision(objectEvent, dir, currentBehavior, nextBehavior, collision);
+    {
+        enum Collision straight = collision;
+        s16 dy = 0;
+
+        collision = GetSidewaysStairsCollision(objectEvent, dir, currentBehavior, nextBehavior, collision);
+        if (collision == COLLISION_SIDEWAYS_STAIRS_TO_LEFT)
+            dy = (dir == DIR_EAST) ? -1 : (dir == DIR_WEST) ? 1 : 0;
+        else if (collision == COLLISION_SIDEWAYS_STAIRS_TO_RIGHT)
+            dy = (dir == DIR_EAST) ? 1 : (dir == DIR_WEST) ? -1 : 0;
+        // Never slide from the stairs into a wall: go straight on instead, if there is room.
+        if (dy != 0 && MapGridGetCollisionAt(x, y + dy))
+            return straight;
+    }
     switch (collision)
     {
     case COLLISION_SIDEWAYS_STAIRS_TO_LEFT:
@@ -10191,7 +10202,7 @@ static void UpdateObjectEventElevationAndPriority(struct ObjectEvent *objEvent, 
     sprite->oam.priority = sElevationToPriority[objEvent->previousElevation];
 }
 
-static void InitObjectPriorityByElevation(struct Sprite *sprite, u8 elevation)
+void InitObjectPriorityByElevation(struct Sprite *sprite, u8 elevation)
 {
     sprite->subspriteTableNum = sElevationToSubspriteTableNum[elevation];
     sprite->oam.priority = sElevationToPriority[elevation];

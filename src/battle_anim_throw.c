@@ -472,7 +472,7 @@ const struct SpriteTemplate gPokeblockSpriteTemplate =
 
 static const union AnimCmd sAnim_SafariRock[] =
 {
-    ANIMCMD_FRAME(64, 1),
+    ANIMCMD_FRAME(1, 1),
     ANIMCMD_END,
 };
 
@@ -482,9 +482,9 @@ static const union AnimCmd *const sAnims_SafariRock[] = {
 
 const struct SpriteTemplate sSafariRockSpriteTemplate =
 {
-    .tileTag = ANIM_TAG_ROCKS,
-    .paletteTag = ANIM_TAG_ROCKS,
-    .oam = &gOamData_AffineOff_ObjNormal_32x32,
+    .tileTag = ANIM_TAG_MUD_SAND, // a ball of mud, as in the Great Marsh of Platinum
+    .paletteTag = ANIM_TAG_MUD_SAND,
+    .oam = &gOamData_AffineOff_ObjNormal_16x16,
     .anims = sAnims_SafariRock,
     .callback = SpriteCB_PokeBlock_Throw,
 };

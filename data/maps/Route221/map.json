@@ -405,7 +405,7 @@
     {
       "type": "sign",
       "x": 84,
-      "y": 17,
+      "y": 18,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Route221_EventScript_PtSign1"

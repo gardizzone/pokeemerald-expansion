@@ -225,3 +225,11 @@ Route206_EventScript_SNHoneyTree_Fresh:
 Route206_EventScript_SNHoneyTree_End:
 	release
 	end
+
+Route206_Text_PtSign2:
+	.string "Rt. 206\n"
+	.string "Eterna City$"
+
+Route206_EventScript_PtSign2::
+	msgbox Route206_Text_PtSign2, MSGBOX_SIGN
+	end

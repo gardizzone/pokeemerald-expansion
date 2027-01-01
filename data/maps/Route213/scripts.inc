@@ -234,84 +234,128 @@ Route213_OnTransitionSN:
 	call Route213_EventScript_SNVis_BOMB
 	end
 
+@ The Galactic Bomb chase
+
 Route213_EventScript_SNVis_BOMB:
+	call Sinnoh_EventScript_ChaseState
 	setflag FLAG_SN_HIDE_BOMB
-	goto_if_unset FLAG_BADGE05_GET, Route213_EventScript_SNVis_BOMB_End
-	goto_if_defeated TRAINER_ELLIOT_1, Route213_EventScript_SNVis_BOMB_End
+	setflag FLAG_SN_HIDE_CHASE_213W
+	setflag FLAG_SN_HIDE_CHASE_LOOKER
+	call_if_eq VAR_SN_CHASE, 1, Route213_EventScript_SNShowWest
+	call_if_eq VAR_SN_CHASE, 2, Route213_EventScript_SNShowEast
+	return
+Route213_EventScript_SNShowWest:
+	clearflag FLAG_SN_HIDE_CHASE_213W
+	return
+Route213_EventScript_SNShowEast:
 	clearflag FLAG_SN_HIDE_BOMB
-Route213_EventScript_SNVis_BOMB_End:
 	return
 
-Route213_EventScript_SNBomb::
-	lock
-	msgbox Route213_EventScript_SNBomb_T1, MSGBOX_DEFAULT
-	faceplayer
-	msgbox Route213_EventScript_SNBomb_T2, MSGBOX_DEFAULT
-	msgbox Route213_EventScript_SNBomb_T3, MSGBOX_DEFAULT
-	release
-	end
-
-Route213_EventScript_SNBomb_Looker::
-	lock
-	faceplayer
-	msgbox Route213_EventScript_SNBomb_L1, MSGBOX_DEFAULT
-	msgbox Route213_EventScript_SNBomb_L2, MSGBOX_DEFAULT
-	msgbox Route213_EventScript_SNBomb_L3, MSGBOX_DEFAULT
+Route213_EventScript_SNChaseWest::
+	lockall
+	msgbox Route213_Text_SNWest1, MSGBOX_DEFAULT
 	closemessage
-	sn_walkto LOCALID_SN_BOMB_GRUNT, 52, 0, SN_SPEED_NORMAL, 0, 0, 0
-	sn_walkto LOCALID_SN_BOMB_LOOKER, 52, 0, SN_SPEED_NORMAL, 0, 0, 1
-	waitmovement LOCALID_SN_BOMB_GRUNT
-	waitmovement LOCALID_SN_BOMB_LOOKER
-	removeobject LOCALID_SN_BOMB_GRUNT
-	removeobject LOCALID_SN_BOMB_LOOKER
-	setflag FLAG_SN_HIDE_BOMB
-	release
+	applymovement LOCALID_SN_CHASE_GRUNT_W, Common_Movement_ExclamationMark
+	waitmovement 0
+	sn_playerface LOCALID_SN_CHASE_GRUNT_W
+	applymovement LOCALID_SN_CHASE_GRUNT_W, Common_Movement_FacePlayer
+	waitmovement 0
+	msgbox Route213_Text_SNWest2, MSGBOX_DEFAULT
+	closemessage
+	sn_walkto LOCALID_SN_CHASE_GRUNT_W, 21, 9, SN_SPEED_FASTER, 0, 0, 0
+	waitmovement LOCALID_SN_CHASE_GRUNT_W
+	removeobject LOCALID_SN_CHASE_GRUNT_W
+	setflag FLAG_SN_HIDE_CHASE_213W
+	setvar VAR_SN_CHASE, 2
+	clearflag FLAG_SN_HIDE_BOMB
+	addobject LOCALID_SN_BOMB_GRUNT
+	releaseall
 	end
 
-Route213_EventScript_SNBomb_T1:
-	.string "We needed the energy from the Valley\n"
-	.string "Windworks to make this...\p"
-	.string "It would take a scientific genius to\n"
-	.string "make something like this...\p"
-	.string "Therefore, our boss, who made this, is a\n"
-	.string "scientific mechanical genius!$"
+Route213_EventScript_SNChaseEast::
+	lockall
+	msgbox Route213_Text_SNEast1, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_SN_BOMB_GRUNT, Common_Movement_ExclamationMark
+	waitmovement 0
+	sn_playerface LOCALID_SN_BOMB_GRUNT
+	applymovement LOCALID_SN_BOMB_GRUNT, Common_Movement_FacePlayer
+	waitmovement 0
+	msgbox Route213_Text_SNEast2, MSGBOX_DEFAULT
+	closemessage
+	sn_walkto LOCALID_SN_BOMB_GRUNT, 53, 29, SN_SPEED_FASTER, 0, 0, 0
+	waitmovement LOCALID_SN_BOMB_GRUNT
+	removeobject LOCALID_SN_BOMB_GRUNT
+	setflag FLAG_SN_HIDE_BOMB
+	setvar VAR_SN_CHASE, 3
+	clearflag FLAG_SN_HIDE_CHASE_LOOKER
+	addobject LOCALID_SN_BOMB_LOOKER
+	sn_walktoplayer LOCALID_SN_BOMB_LOOKER, SN_SPEED_FAST, 0, 0
+	waitmovement LOCALID_SN_BOMB_LOOKER
+	sn_playerface LOCALID_SN_BOMB_LOOKER
+	waitmovement 0
+	msgbox Route213_Text_SNLooker1, MSGBOX_DEFAULT
+	msgbox Route213_Text_SNLooker2, MSGBOX_DEFAULT
+	closemessage
+	sn_walkto LOCALID_SN_BOMB_LOOKER, 53, 29, SN_SPEED_FASTER, 0, 0, 0
+	waitmovement LOCALID_SN_BOMB_LOOKER
+	removeobject LOCALID_SN_BOMB_LOOKER
+	setflag FLAG_SN_HIDE_CHASE_LOOKER
+	releaseall
+	end
 
-Route213_EventScript_SNBomb_T2:
+Route213_Text_SNWest1:
+	.string "Grunt: We needed the energy from the\n"
+	.string "Valley Windworks to make this...\p"
+	.string "It would take a scientific genius to\n"
+	.string "make something like this.\p"
+	.string "Therefore our boss, who made this,\n"
+	.string "is a scientific genius!$"
+
+Route213_Text_SNWest2:
 	.string "Graw! You were eavesdropping! I was\n"
 	.string "just thinking out loud!\p"
 	.string "But I’m not going to waste my energy\n"
 	.string "knocking you around...$"
 
-Route213_EventScript_SNBomb_T3:
-	.string "But, boy, this Galactic Bomb packs a\n"
-	.string "pretty big wallop.\p"
-	.string "With this baby here there’s not much we\n"
-	.string "can’t blow up.\p"
+Route213_Text_SNEast1:
+	.string "Grunt: But, boy, this Galactic Bomb\n"
+	.string "packs a pretty big wallop.\p"
+	.string "With this baby here, there’s not\n"
+	.string "much we can’t blow up.\p"
 	.string "I wonder what they have planned for\n"
 	.string "this?$"
 
-Route213_EventScript_SNBomb_L1:
-	.string "Looker: Hello, my friend!\p"
-	.string "The cargo that the Team Galactic\n"
-	.string "brought is worrisome, so I have come.\p"
-	.string "...You say the cargo, it was a bomb? And\n"
-	.string "there was an explosion?\p"
-	.string "The explosion was at the Great Marsh?\p"
-	.string "Furthermore, you are pursuing a man... A\n"
-	.string "man with funny bowl-cut hair.\p"
-	.string "In an outfit that is very strange?\p"
-	.string "In other words, that is the Team\n"
+Route213_Text_SNEast2:
+	.string "Graw! You were eavesdropping! I was\n"
+	.string "just thinking out loud!\p"
+	.string "You’re a persistent pest... I’m\n"
+	.string "getting tired of running away...\p"
+	.string "The lake! If I reach the lake, the\n"
+	.string "Commander will deal with you!$"
+
+Route213_Text_SNLooker1:
+	.string "Looker: Hello, my friend! The cargo\n"
+	.string "that Team Galactic brought is\p"
+	.string "worrisome, so I have come.\p"
+	.string "...You say the cargo, it was a bomb?\n"
+	.string "And there was an explosion at the\p"
+	.string "Great Marsh?\p"
+	.string "Furthermore, you are pursuing a man\n"
+	.string "with funny bowl-cut hair, in an\p"
+	.string "outfit that is very strange?\p"
+	.string "In other words, that is Team\n"
 	.string "Galactic!$"
 
-Route213_EventScript_SNBomb_L2:
-	.string "Oh, no, no, no! How did I miss it?\p"
-	.string "Ah, Looker, this time you have made a\n"
-	.string "mistake of the ages!\p"
-	.string "The man, who I have seen running away,\n"
-	.string "he was the bearer of the bomb!$"
-
-Route213_EventScript_SNBomb_L3:
-	.string "Ach! This will not do! Wait! Wait, I say!$"
+Route213_Text_SNLooker2:
+	.string "Oh, no, no, no! How did I miss it?\n"
+	.string "Ah, Looker, this time you have made\p"
+	.string "a mistake of the ages!\p"
+	.string "The man I have just seen running\n"
+	.string "away, he was the bearer of the bomb!\p"
+	.string "Ach! This will not do! Wait! Wait, I\n"
+	.string "say!$"
+@ End of the chase
 
 Route213_EventScript_SNHoneyTree::
 	lock

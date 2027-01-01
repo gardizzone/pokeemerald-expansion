@@ -744,6 +744,12 @@ Sinnoh_EventScript_OwMon_Wingull::
 Sinnoh_Text_OwMon_Wingull:
 	.string "Wingull: Gulll!$"
 
+Sinnoh_EventScript_OwMon_Skorupi::
+	sn_owmon SPECIES_SKORUPI, Sinnoh_Text_OwMon_Skorupi
+
+Sinnoh_Text_OwMon_Skorupi:
+	.string "Skorupi: Skooor!$"
+
 Sinnoh_EventScript_OwMon_Wooper::
 	sn_owmon SPECIES_WOOPER, Sinnoh_Text_OwMon_Wooper
 
