@@ -237,7 +237,6 @@ Route209_EventScript_SNTower::
 	goto_if_set FLAG_SN_DONE_SPIRITOMB, Route209_EventScript_SNTowerText
 	checkitem ITEM_ODD_KEYSTONE
 	goto_if_eq VAR_RESULT, FALSE, Route209_EventScript_SNTowerText
-	goto_if_unset FLAG_SYS_GAME_CLEAR, Route209_EventScript_SNTowerText
 	msgbox Route209_Text_SNPutKeystone, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, Route209_EventScript_SNTowerEnd
 	removeitem ITEM_ODD_KEYSTONE
@@ -272,17 +271,22 @@ Route209_EventScript_SNSpiritomb::
 	special BattleSetup_StartLegendaryBattle
 	clearflag FLAG_SYS_CTRL_OBJ_DELETE
 	specialvar VAR_RESULT, GetBattleOutcome
-	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, Route209_EventScript_SNSpiritomb_Ran
-	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, Route209_EventScript_SNSpiritomb_Ran
+	goto_if_ne VAR_RESULT, B_OUTCOME_CAUGHT, Route209_EventScript_SNSpiritomb_Ran
 	setflag FLAG_SN_DONE_SPIRITOMB
 	
 	release
 	end
 
 Route209_EventScript_SNSpiritomb_Ran:
-	setvar VAR_0x8004, SPECIES_SPIRITOMB
+	additem ITEM_ODD_KEYSTONE
+	msgbox Route209_Text_SNKeystoneFellOut, MSGBOX_DEFAULT
 	release
 	end
+
+Route209_Text_SNKeystoneFellOut:
+	.string "The crying has stopped.\p"
+	.string "The ODD KEYSTONE has fallen out of the\n"
+	.string "tower.$"
 
 Route209_EventScript_SNFisher::
 	lock
