@@ -637,7 +637,7 @@
   "bg_events": [
     {
       "type": "sign",
-      "x": 23,
+      "x": 22,
       "y": 38,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
@@ -646,14 +646,14 @@
     {
       "type": "sign",
       "x": 21,
-      "y": 20,
+      "y": 21,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "VeilstoneCity_EventScript_PtSign2"
     },
     {
       "type": "sign",
-      "x": 43,
+      "x": 42,
       "y": 19,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
@@ -661,7 +661,7 @@
     },
     {
       "type": "sign",
-      "x": 27,
+      "x": 28,
       "y": 29,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
@@ -678,7 +678,7 @@
     {
       "type": "sign",
       "x": 33,
-      "y": 47,
+      "y": 48,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "VeilstoneCity_EventScript_PtSign6"
@@ -686,7 +686,7 @@
     {
       "type": "sign",
       "x": 38,
-      "y": 47,
+      "y": 48,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "VeilstoneCity_EventScript_PtSign7"

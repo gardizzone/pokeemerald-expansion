@@ -6667,7 +6667,19 @@ enum Collision GetCollisionAtCoords(struct ObjectEvent *objectEvent, s16 x, s16 
     collision = GetVanillaCollision(objectEvent, x, y, dir);
 
     //sideways stairs direction change checks
-    collision = GetSidewaysStairsCollision(objectEvent, dir, currentBehavior, nextBehavior, collision);
+    {
+        enum Collision straight = collision;
+        s16 dy = 0;
+
+        collision = GetSidewaysStairsCollision(objectEvent, dir, currentBehavior, nextBehavior, collision);
+        if (collision == COLLISION_SIDEWAYS_STAIRS_TO_LEFT)
+            dy = (dir == DIR_EAST) ? -1 : (dir == DIR_WEST) ? 1 : 0;
+        else if (collision == COLLISION_SIDEWAYS_STAIRS_TO_RIGHT)
+            dy = (dir == DIR_EAST) ? 1 : (dir == DIR_WEST) ? -1 : 0;
+        // Never slide from the stairs into a wall: go straight on instead, if there is room.
+        if (dy != 0 && MapGridGetCollisionAt(x, y + dy))
+            return straight;
+    }
     switch (collision)
     {
     case COLLISION_SIDEWAYS_STAIRS_TO_LEFT:

@@ -1878,6 +1878,8 @@
 #define FLAG_SN_HIDE_CHASE_GUARDS                   (SINNOH_FLAGS_START + 0x8E)
 #define FLAG_SN_HIDE_CHASE_SATURN                   (SINNOH_FLAGS_START + 0x8F)
 #define FLAG_SN_HIDE_CHASE_HOTEL                    (SINNOH_FLAGS_START + 0x90)
+#define FLAG_SN_MET_FOOTSTEP                        (SINNOH_FLAGS_START + 0x91)
+#define FLAG_SN_FOOTSTEP_GIFT                       (SINNOH_FLAGS_START + 0x92)
 
 #define SINNOH_FLAGS_END                            (SINNOH_FLAGS_START + 255)
 

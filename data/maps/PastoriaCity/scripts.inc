@@ -349,6 +349,7 @@ PastoriaCity_EventScript_SNWakeA::
 
 PastoriaCity_EventScript_SNBomb::
 	lock
+	hidefollower
 	msgbox PastoriaCity_Text_SNWB1, MSGBOX_DEFAULT
 	closemessage
 	playse SE_M_EXPLOSION
@@ -363,6 +364,7 @@ PastoriaCity_EventScript_SNBomb::
 	msgbox PastoriaCity_Text_SNWB2, MSGBOX_DEFAULT
 	clearflag FLAG_SN_HIDE_PAST_GRUNT
 	addobject LOCALID_SN_PAST_GRUNT
+	sn_playerface LOCALID_SN_PAST_GRUNT
 	applymovement LOCALID_SN_PAST_WAKE_B, Common_Movement_ExclamationMark
 	applymovement LOCALID_SN_PAST_BARRY_B, Common_Movement_ExclamationMark
 	waitmovement 0

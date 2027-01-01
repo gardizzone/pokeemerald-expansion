@@ -23,6 +23,7 @@
 #include "metatile_behavior.h"
 #include "wild_encounter.h"
 #include "roamer.h"
+#include "field_specials.h"
 
 // Proyecto Sinnoh: specials propios para eventos de Platino.
 
@@ -683,4 +684,18 @@ void SinnohReleaseBeasts(void)
     TryAddRoamer(SPECIES_RAIKOU, 50);
     TryAddRoamer(SPECIES_ENTEI, 50);
     TryAddRoamer(SPECIES_SUICUNE, 50);
+}
+
+// Dr. Footstep: VAR_0x8004 = kind of Pokémon (from its personality) * 5 + how close it feels (0-4), VAR_0x8005 = how close.
+void SinnohFootprintRead(void)
+{
+    struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][GetLeadMonIndex()];
+    u32 friendship = GetMonData(mon, MON_DATA_FRIENDSHIP);
+    u32 level = friendship >= 255 ? 4 : friendship >= 200 ? 3 : friendship >= 150 ? 2 : friendship >= 70 ? 1 : 0;
+
+    StringCopy(gStringVar1, GetSpeciesName(GetMonData(mon, MON_DATA_SPECIES)));
+    GetMonData(mon, MON_DATA_NICKNAME, gStringVar2);
+    StringGet_Nickname(gStringVar2);
+    gSpecialVar_0x8004 = (GetMonData(mon, MON_DATA_PERSONALITY) % 4) * 5 + level;
+    gSpecialVar_0x8005 = level;
 }
