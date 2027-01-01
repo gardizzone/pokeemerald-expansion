@@ -11856,7 +11856,7 @@
       "width": 66,
       "height": 94,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Lilycove",
+      "secondary_tileset": "gTileset_GreatMarshSN",
       "border_filepath": "data/layouts/GreatMarsh/border.bin",
       "blockdata_filepath": "data/layouts/GreatMarsh/map.bin"
     },

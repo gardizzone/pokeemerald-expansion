@@ -2106,3 +2106,14 @@ const struct Tileset gTileset_LostTowerSN =
     .metatileAttributes = gMetatileAttributes_LostTowerSN,
     .callback = NULL,
 };
+
+const struct Tileset gTileset_GreatMarshSN =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_GreatMarshSN,
+    .palettes = gTilesetPalettes_GreatMarshSN,
+    .metatiles = gMetatiles_GreatMarshSN,
+    .metatileAttributes = gMetatileAttributes_GreatMarshSN,
+    .callback = NULL,
+};
