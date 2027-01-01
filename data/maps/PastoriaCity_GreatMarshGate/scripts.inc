@@ -101,7 +101,7 @@ PastoriaCity_GreatMarshGate_EventScript_SNRoom:
 	specialvar VAR_RESULT, SinnohCountAllMons
 	copyvar VAR_SN_SAFARI_START, VAR_RESULT
 	safari_enter SAFARI_EVENT_HOENN
-	warp MAP_GREAT_MARSH, 37, 86
+	warp MAP_GREAT_MARSH, 37, 85
 	waitstate
 	end
 PastoriaCity_GreatMarshGate_EventScript_SNNoMoney:
@@ -147,8 +147,19 @@ PastoriaCity_GreatMarshGate_EventScript_SNNoMoneyT:
 PastoriaCity_GreatMarshGate_EventScript_SNBinoculars::
 	lockall
 	msgbox PastoriaCity_GreatMarshGate_EventScript_SNBinoculars_T1, MSGBOX_DEFAULT
+	setvar VAR_0x8006, 0
+PastoriaCity_GreatMarshGate_EventScript_SNBinoculars_Next:
+	copyvar VAR_0x8004, VAR_0x8006
 	special SinnohMarshBinoculars
-	msgbox PastoriaCity_GreatMarshGate_EventScript_SNBinoculars_T2, MSGBOX_DEFAULT
+	showmonpic VAR_0x8005, 10, 3
+	message PastoriaCity_GreatMarshGate_EventScript_SNBinoculars_T2
+	waitmessage
+	playmoncry VAR_0x8005, CRY_MODE_NORMAL
+	waitbuttonpress
+	waitmoncry
+	hidemonpic
+	addvar VAR_0x8006, 1
+	goto_if_lt VAR_0x8006, 6, PastoriaCity_GreatMarshGate_EventScript_SNBinoculars_Next
 	releaseall
 	end
 
@@ -159,9 +170,8 @@ PastoriaCity_GreatMarshGate_EventScript_SNBinoculars_T1:
 	.string "be caught, and where they are.$"
 
 PastoriaCity_GreatMarshGate_EventScript_SNBinoculars_T2:
-	.string "{PLAYER} looked through the\n"
-	.string "binoculars... A wild {STR_VAR_1} can be\l"
-	.string "seen in the Great Marsh today!$"
+	.string "AREA {STR_VAR_2}: a wild {STR_VAR_1}\n"
+	.string "can be seen there today!$"
 
 PastoriaCity_GreatMarshGate_Text_SNFirst:
 	.string "Welcome to the Great Marsh! Is this\n"

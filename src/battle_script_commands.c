@@ -1,5 +1,6 @@
 #include "global.h"
 #include "battle.h"
+#include "battle_safari.h"
 #include "battle_hold_effects.h"
 #include "battle_message.h"
 #include "battle_anim.h"
@@ -5731,7 +5732,7 @@ static u32 ComputeCaptureOdds(u32 wildMonBattler, u32 playerBattler)
     s32 catchRate;
 
     if (HasAnyBattleFlags(BATTLE_TYPE_SAFARI))
-        catchRate = gBattleStruct->safariCatchFactor * 1275 / 100;
+        catchRate = GetSafariCatchRate();
     else
         catchRate = GetBattleMonCatchRate(battleMon);
 

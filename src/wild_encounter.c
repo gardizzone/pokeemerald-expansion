@@ -23,6 +23,7 @@
 #include "roamer.h"
 #include "safari_zone.h"
 #include "script.h"
+#include "sinnoh_dex_places.h"
 #include "tv.h"
 #include "wild_encounter.h"
 #include "battle_debug.h"
@@ -423,6 +424,63 @@ u8 ChooseWildMonLevel(const struct WildPokemon *wildPokemon, u8 wildMonIndex, en
     }
 }
 
+static bool32 IsGreatMarsh(void)
+{
+    return gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_GREAT_MARSH) && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_GREAT_MARSH);
+}
+
+// Areas 1-6 of Platinum (here 0-5), from the player's position.
+u32 GetGreatMarshAreaAt(u32 x, u32 y)
+{
+    return (x >= 33) + (y >= 65 ? 4 : y >= 33 ? 2 : 0);
+}
+
+u32 GetGreatMarshArea(void)
+{
+    return GetGreatMarshAreaAt(gSaveBlock1Ptr->pos.x, gSaveBlock1Ptr->pos.y);
+}
+
+// Platinum's lists of daily Pokémon. Each day every area gets one of them, in the land slots 7 and 8.
+static const u16 sGreatMarshDailyMons[2][32] =
+{
+    {
+        SPECIES_WOOPER, SPECIES_WOOPER, SPECIES_WOOPER, SPECIES_CARNIVINE,
+        SPECIES_SKORUPI, SPECIES_CROAGUNK, SPECIES_QUAGSIRE, SPECIES_WOOPER,
+        SPECIES_SKORUPI, SPECIES_CROAGUNK, SPECIES_QUAGSIRE, SPECIES_WOOPER,
+        SPECIES_WOOPER, SPECIES_WOOPER, SPECIES_WOOPER, SPECIES_WOOPER,
+        SPECIES_SKORUPI, SPECIES_CROAGUNK, SPECIES_SKORUPI, SPECIES_CARNIVINE,
+        SPECIES_YANMA, SPECIES_WOOPER, SPECIES_WOOPER, SPECIES_WOOPER,
+        SPECIES_WOOPER, SPECIES_TROPIUS, SPECIES_WOOPER, SPECIES_WOOPER,
+        SPECIES_SKORUPI, SPECIES_CARNIVINE, SPECIES_CROAGUNK, SPECIES_TANGELA,
+    },
+    {
+        SPECIES_TOXICROAK, SPECIES_KECLEON, SPECIES_KECLEON, SPECIES_CARNIVINE,
+        SPECIES_SKORUPI, SPECIES_CROAGUNK, SPECIES_QUAGSIRE, SPECIES_DRAPION,
+        SPECIES_SKORUPI, SPECIES_CROAGUNK, SPECIES_QUAGSIRE, SPECIES_KANGASKHAN,
+        SPECIES_PARAS, SPECIES_DRAPION, SPECIES_EXEGGCUTE, SPECIES_EXEGGCUTE,
+        SPECIES_SKORUPI, SPECIES_CROAGUNK, SPECIES_SKORUPI, SPECIES_CARNIVINE,
+        SPECIES_YANMA, SPECIES_SHROOMISH, SPECIES_PARAS, SPECIES_KANGASKHAN,
+        SPECIES_GULPIN, SPECIES_TROPIUS, SPECIES_GULPIN, SPECIES_SHROOMISH,
+        SPECIES_SKORUPI, SPECIES_CARNIVINE, SPECIES_CROAGUNK, SPECIES_TANGELA,
+    },
+};
+
+u16 GetGreatMarshDailyMon(u32 area)
+{
+    u32 seed = (VarGet(VAR_DAYS) * 6 + area + 1) * 1103515245 + 24691;
+    return sGreatMarshDailyMons[FlagGet(FLAG_SYS_NATIONAL_DEX) ? 1 : 0][((seed >> 16) ^ (seed >> 9)) % 32];
+}
+
+bool32 IsGreatMarshDailyMon(u16 species)
+{
+    for (u32 i = 0; i < 32; i++)
+    {
+        if (sGreatMarshDailyMons[FlagGet(FLAG_SYS_NATIONAL_DEX) ? 1 : 0][i] == species)
+            return TRUE;
+    }
+    return FALSE;
+}
+
 u16 GetCurrentMapWildMonHeaderId(void)
 {
     u16 i;
@@ -444,6 +502,11 @@ u16 GetCurrentMapWildMonHeaderId(void)
                     alteringCaveId = 0;
 
                 i += alteringCaveId;
+            }
+            // Great Marsh: one table for each of the six areas
+            else if (IsGreatMarsh())
+            {
+                i += GetGreatMarshArea();
             }
             // Proyecto Sinnoh: tras la Liga se usa la tabla siguiente del mismo mapa, si existe
             else if (FlagGet(FLAG_SYS_GAME_CLEAR)
@@ -566,6 +629,39 @@ u16 SinnohPickForeignSpecies(u16 map, enum WildPokemonArea area)
     return SPECIES_NONE;
 }
 
+// Pokédex: the places of a species of another region, once the National Pokédex is active.
+u32 SinnohAddForeignDexPlaces(u16 species, struct DexPlace *places, u32 count, u32 max, u32 (*add)(struct DexPlace *, u32, u32, u32, u32, u32, u32))
+{
+    u32 i, j, k;
+    if (!FlagGet(FLAG_SYS_NATIONAL_DEX))
+        return count;
+    for (i = 0; i < ARRAY_COUNT(sSinnohPostgameEncounters); i++)
+    {
+        u32 total = 0, weight = 0;
+        u16 map = sSinnohPostgameEncounters[i].map;
+        for (j = 0; j < 4 && sSinnohPostgameEncounters[i].species[j] != species; j++)
+            ;
+        if (j == 4)
+            continue;
+        for (k = 0; k < ARRAY_COUNT(sSinnohPostgameEncounters); k++)
+        {
+            if (sSinnohPostgameEncounters[k].map != map || sSinnohPostgameEncounters[k].area != sSinnohPostgameEncounters[i].area)
+                continue;
+            for (j = 0; j < 4; j++)
+            {
+                u32 w = SinnohForeignWeight(sSinnohPostgameEncounters[k].species[j]);
+                total += w;
+                if (sSinnohPostgameEncounters[k].species[j] == species)
+                    weight += w;
+            }
+        }
+        count = add(places, count, max, Overworld_GetMapHeaderByGroupAndId(map >> 8, map & 0xFF)->regionMapSectionId,
+                    sSinnohPostgameEncounters[i].area == WILD_AREA_WATER ? DEX_PLACE_SURF : DEX_PLACE_LAND, DEX_TIME_ANY,
+                    max(1, SINNOH_FOREIGN_CHANCE * weight / total));
+    }
+    return count;
+}
+
 static u16 SinnohPostgameSpecies(enum WildPokemonArea area)
 {
     if (Random() % 100 >= SINNOH_FOREIGN_CHANCE)
@@ -630,6 +726,8 @@ bool8 TryGenerateWildMon(const struct WildPokemonInfo *wildMonInfo, enum WildPok
 
     if (area == WILD_AREA_LAND && (postgameSpecies = SinnohTrophyGardenOverride()) != SPECIES_NONE)
         CreateWildMon(postgameSpecies, level);
+    else if (area == WILD_AREA_LAND && IsGreatMarsh() && (wildMonIndex == 6 || wildMonIndex == 7))
+        CreateWildMon(GetGreatMarshDailyMon(GetGreatMarshArea()), level);
     else if ((area == WILD_AREA_LAND || area == WILD_AREA_WATER) && (postgameSpecies = SinnohPostgameSpecies(area)) != SPECIES_NONE)
         CreateWildMon(postgameSpecies, level);
     else

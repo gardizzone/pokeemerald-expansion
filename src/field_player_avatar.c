@@ -442,8 +442,67 @@ static void npc_clear_strange_bits(struct ObjectEvent *objEvent)
     gPlayerAvatar.flags &= ~PLAYER_AVATAR_FLAG_DASH;
 }
 
+// Great Marsh, as in Platinum: the player sinks into the deep mud and has to
+// turn in a different direction five times to get out. In the reeds a wild
+// Pokémon may appear while struggling.
+#define MARSH_TURNS 5
+#define MARSH_SINK  4
+static EWRAM_DATA s16 sMarshX = 0;
+static EWRAM_DATA s16 sMarshY = 0;
+static EWRAM_DATA u8 sMarshTurns = 0;
+
+static bool32 TryHoldPlayerInDeepMud(enum Direction direction)
+{
+    struct ObjectEvent *player = &gObjectEvents[gPlayerAvatar.objectEventId];
+    struct Sprite *sprite = &gSprites[player->spriteId];
+
+    if (!MetatileBehavior_IsMarshDeep(player->currentMetatileBehavior))
+    {
+        sMarshX = -1;
+        return FALSE;
+    }
+    if (sMarshX != player->currentCoords.x || sMarshY != player->currentCoords.y)
+    {
+        sMarshX = player->currentCoords.x;
+        sMarshY = player->currentCoords.y;
+        sMarshTurns = 0;
+        PlaySE(SE_MUD_BALL);
+    }
+    if (sMarshTurns >= MARSH_TURNS)
+        return FALSE;
+
+    gPlayerAvatar.runningState = NOT_MOVING;
+    sprite->y2 = MARSH_SINK;
+    sprite->subspriteTableNum = 3; // the legs go behind the mud
+    if (direction == DIR_NONE || direction > DIR_EAST || direction == player->facingDirection)
+        return TRUE;
+
+    sMarshTurns++;
+    if (MetatileBehavior_IsMarshGrass(player->currentMetatileBehavior)
+     && StandardWildEncounter(player->currentMetatileBehavior, player->currentMetatileBehavior))
+    {
+        sMarshTurns = MARSH_TURNS;
+        return TRUE;
+    }
+    if (sMarshTurns >= MARSH_TURNS)
+    {
+        PlaySE(SE_LEDGE);
+        sprite->y2 = 0;
+        InitObjectPriorityByElevation(sprite, player->previousElevation);
+        PlayerSetAnimId(GetJumpInPlaceMovementAction(direction), COPY_MOVE_NONE);
+    }
+    else
+    {
+        PlaySE(SE_PUDDLE);
+        PlayerSetAnimId(GetWalkInPlaceFasterMovementAction(direction), COPY_MOVE_FACE);
+    }
+    return TRUE;
+}
+
 static void MovePlayerAvatarUsingKeypadInput(enum Direction direction, u16 newKeys, u16 heldKeys)
 {
+    if (TryHoldPlayerInDeepMud(direction))
+        return;
     if (gPlayerAvatar.flags & (PLAYER_AVATAR_FLAG_MACH_BIKE | PLAYER_AVATAR_FLAG_ACRO_BIKE))
         MovePlayerOnBike(direction, newKeys, heldKeys);
     else

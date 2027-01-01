@@ -22,6 +22,7 @@
 #include "fieldmap.h"
 #include "metatile_behavior.h"
 #include "wild_encounter.h"
+#include "sinnoh_dex_places.h"
 #include "roamer.h"
 #include "field_specials.h"
 
@@ -213,16 +214,30 @@ u16 SinnohTrophyGardenOverride(void)
 }
 
 // Árbol de miel: VAR_0x8004 = especie que aparece (tabla de Platino), VAR_0x8005 = nivel.
-static const u16 sHoneyMons[] = {
-    SPECIES_WURMPLE, SPECIES_CHERUBI, SPECIES_SILCOON, SPECIES_CASCOON, SPECIES_BURMY, SPECIES_COMBEE,
-    SPECIES_COMBEE, SPECIES_AIPOM, SPECIES_AIPOM, SPECIES_HERACROSS, SPECIES_BURMY, SPECIES_CHERUBI,
+static const u16 sHoneyMons[2][6] = {
+    {SPECIES_COMBEE, SPECIES_WURMPLE, SPECIES_BURMY, SPECIES_CHERUBI, SPECIES_AIPOM, SPECIES_AIPOM},
+    {SPECIES_BURMY, SPECIES_CHERUBI, SPECIES_COMBEE, SPECIES_AIPOM, SPECIES_AIPOM, SPECIES_HERACROSS},
 };
+bool32 IsHoneyTreeMon(u16 species)
+{
+    for (u32 i = 0; i < ARRAY_COUNT(sHoneyMons) * ARRAY_COUNT(sHoneyMons[0]); i++)
+    {
+        if (sHoneyMons[i / 6][i % 6] == species)
+            return TRUE;
+    }
+    return species == SPECIES_MUNCHLAX;
+}
+
 void SinnohHoneyTreeMon(void)
 {
+    u32 group = (Random() % 100 < 35); // 20 % in the normal trees and 70 % in Munchlax's
+    u32 roll = Random() % 100;
+    u32 slot = roll < 5 ? 5 : roll < 10 ? 4 : roll < 20 ? 3 : roll < 40 ? 2 : roll < 60 ? 1 : 0;
+
     if (Random() % 100 == 0)
         gSpecialVar_0x8004 = SPECIES_MUNCHLAX;
     else
-        gSpecialVar_0x8004 = sHoneyMons[Random() % ARRAY_COUNT(sHoneyMons)];
+        gSpecialVar_0x8004 = sHoneyMons[group][slot];
     gSpecialVar_0x8005 = 5 + Random() % 11;
     CreateScriptedWildMon(gSpecialVar_0x8004, gSpecialVar_0x8005, ITEM_NONE);
     StringCopy(gStringVar1, GetSpeciesName(gSpecialVar_0x8004));
@@ -239,14 +254,12 @@ void SinnohHoneySlather(void)
 }
 
 // Prismáticos del Gran Pantano: Pokémon que se ve hoy, en STR_VAR_1.
-static const u16 sMarshMons[] = {
-    SPECIES_BIBAREL, SPECIES_QUAGSIRE, SPECIES_WOOPER, SPECIES_SKORUPI, SPECIES_CARNIVINE, SPECIES_CROAGUNK,
-    SPECIES_YANMA, SPECIES_TANGELA, SPECIES_GULPIN, SPECIES_KECLEON, SPECIES_SHROOMISH, SPECIES_ARBOK,
-    SPECIES_EXEGGCUTE, SPECIES_TOXICROAK, SPECIES_DRAPION, SPECIES_STARAVIA, SPECIES_ROSELIA, SPECIES_MARILL,
-};
+// VAR_0x8004 = area (0-5): STR_VAR_1 = Pokémon of the day, VAR_0x8005 = species, STR_VAR_2 = number of the area.
 void SinnohMarshBinoculars(void)
 {
-    StringCopy(gStringVar1, GetSpeciesName(sMarshMons[(VarGet(VAR_DAYS) * 5 + Random() % 3) % ARRAY_COUNT(sMarshMons)]));
+    gSpecialVar_0x8005 = GetGreatMarshDailyMon(gSpecialVar_0x8004);
+    StringCopy(gStringVar1, GetSpeciesName(gSpecialVar_0x8005));
+    ConvertIntToDecimalStringN(gStringVar2, gSpecialVar_0x8004 + 1, STR_CONV_MODE_LEFT_ALIGN, 1);
 }
 
 // VAR_RESULT = día de la semana (0-6) según el contador de días.
@@ -551,12 +564,100 @@ static bool32 IsSpeciesAlreadyOnMap(u16 species)
     return FALSE;
 }
 
+// Land, or water and rod, species that can be met at this time of the day where the template stands.
+static u32 GetTemplateWildSpecies(const struct ObjectEventTemplate *template, u32 headerId, bool32 water, u16 *list, u32 max)
+{
+    const struct WildPokemonInfo *infos[2] = {NULL, NULL};
+    u32 counts[2] = {0, 0};
+    u32 i, j, k, n = 0;
+    bool32 marsh = (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_GREAT_MARSH) && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_GREAT_MARSH));
+    u32 marshArea = GetGreatMarshAreaAt(template->x, template->y);
+
+    if (marsh)
+        headerId = headerId - GetGreatMarshArea() + marshArea;
+    if (water)
+    {
+        infos[0] = gWildMonHeaders[headerId].encounterTypes[GetTimeOfDayForEncounters(headerId, WILD_AREA_WATER)].waterMonsInfo;
+        infos[1] = gWildMonHeaders[headerId].encounterTypes[GetTimeOfDayForEncounters(headerId, WILD_AREA_FISHING)].fishingMonsInfo;
+        counts[0] = NUM_WATER_MONS_ENCOUNTER_SLOTS;
+        counts[1] = NUM_FISHING_MONS_ENCOUNTER_SLOTS;
+    }
+    else
+    {
+        infos[0] = gWildMonHeaders[headerId].encounterTypes[GetTimeOfDayForEncounters(headerId, WILD_AREA_LAND)].landMonsInfo;
+        counts[0] = NUM_LAND_MONS_ENCOUNTER_SLOTS;
+        if (marsh)
+            list[n++] = GetGreatMarshDailyMon(marshArea);
+    }
+    for (k = 0; k < 2; k++)
+    {
+        for (i = 0; infos[k] != NULL && i < counts[k]; i++)
+        {
+            u16 species = infos[k]->wildPokemon[i].species;
+            for (j = 0; j < n && list[j] != species; j++)
+                ;
+            if (species != SPECIES_NONE && j == n && n < max)
+                list[n++] = species;
+        }
+    }
+    return n;
+}
+
+static u32 CountSpeciesOnMap(u16 species, const struct ObjectEventTemplate *near)
+{
+    u32 i, n = 0;
+    bool32 marsh = (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_GREAT_MARSH) && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_GREAT_MARSH));
+    for (i = 0; i < gMapHeader.events->objectEventCount; i++)
+    {
+        const struct ObjectEventTemplate *template = &gSaveBlock1Ptr->objectEventTemplates[i];
+        if (template->graphicsId == species + OBJ_EVENT_MON
+         && (!marsh || GetGreatMarshAreaAt(template->x, template->y) == GetGreatMarshAreaAt(near->x, near->y)))
+            n++;
+    }
+    return n;
+}
+
+// The Pokémon that wander a map are always species that can be met there at this time of the day.
+static void MatchOwMonsToWildTables(void)
+{
+    struct ObjectEventTemplate *templates = gSaveBlock1Ptr->objectEventTemplates;
+    u32 headerId = GetCurrentMapWildMonHeaderId();
+    u32 i, j;
+    u16 list[NUM_WATER_MONS_ENCOUNTER_SLOTS + NUM_FISHING_MONS_ENCOUNTER_SLOTS + 1];
+
+    if (headerId == HEADER_NONE)
+        return;
+    for (i = 0; i < gMapHeader.events->objectEventCount; i++)
+    {
+        u32 n, known, start;
+        u16 species = templates[i].graphicsId - OBJ_EVENT_MON;
+        if (!IsWanderingMonTemplate(&templates[i]))
+            continue;
+        n = GetTemplateWildSpecies(&templates[i], headerId, IsTemplateOnWater(&templates[i]), list, ARRAY_COUNT(list));
+        if (n == 0)
+            continue;
+        for (known = 0; known < n && list[known] != species; known++)
+            ;
+        if (known < n && CountSpeciesOnMap(species, &templates[i]) == 1)
+            continue;
+        // Not here now, or there is another one: give its place to a species that nobody shows yet.
+        start = Random() % n;
+        for (j = 0; j < n && CountSpeciesOnMap(list[(start + j) % n], &templates[i]) != 0; j++)
+            ;
+        if (j == n && known < n)
+            continue;
+        templates[i].graphicsId = list[(start + j) % n] + OBJ_EVENT_MON;
+        templates[i].script = Sinnoh_EventScript_ForeignOwMon;
+    }
+}
+
 void SinnohPlaceForeignOwMons(void)
 {
     struct ObjectEventTemplate *templates = gSaveBlock1Ptr->objectEventTemplates;
     u16 map = (gSaveBlock1Ptr->location.mapGroup << 8) | gSaveBlock1Ptr->location.mapNum;
     u32 i, tries, turn;
 
+    MatchOwMonsToWildTables();
     if (!FlagGet(FLAG_SYS_NATIONAL_DEX))
         return;
     turn = Random() & 1;

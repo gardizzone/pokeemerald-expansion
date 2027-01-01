@@ -190,6 +190,7 @@ bool8 ObjectEventFaceOppositeDirection(struct ObjectEvent *objectEvent, enum Dir
 enum Direction GetOppositeDirection(enum Direction direction);
 enum Direction GetNinetyDegreeDirection(enum Direction direction, bool32 clockwise);
 u8 GetWalkInPlaceFasterMovementAction(u32);
+void InitObjectPriorityByElevation(struct Sprite *sprite, u8 elevation);
 u8 GetWalkInPlaceFastMovementAction(u32);
 u8 GetWalkInPlaceNormalMovementAction(u32);
 u8 GetWalkInPlaceSlowMovementAction(u32);

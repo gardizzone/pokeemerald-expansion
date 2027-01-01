@@ -12,4 +12,8 @@ void HandleAction_ThrowBait(void);
 void HandleAction_ThrowRock(void);
 void HandleAction_SafariZoneRun(void);
 
+void InitSafariStages(void);
+u32 GetSafariCatchRate(void);
+bool32 SafariMonFlees(void);
+
 #endif // GUARD_BATTLE_SAFARI_H
