@@ -445,11 +445,11 @@ void SinnohMaidTarget(void)
     ConvertIntToDecimalStringN(gStringVar1, t, STR_CONV_MODE_LEFT_ALIGN, 2);
 }
 
-// Suma a VAR_0x8005 los turnos del último combate y pone el total en STR_VAR_2.
+// Adds the turns of the last battle to VAR_TEMP_D. The counter only grows at the end of a turn,
+// so the one in which the last Pokémon fainted is added here.
 void SinnohAddBattleTurns(void)
 {
-    gSpecialVar_0x8005 += gBattleResults.battleTurnCounter;
-    ConvertIntToDecimalStringN(gStringVar2, gSpecialVar_0x8005, STR_CONV_MODE_LEFT_ALIGN, 3);
+    VarSet(VAR_TEMP_D, VarGet(VAR_TEMP_D) + gBattleResults.battleTurnCounter + 1);
 }
 
 // Restaurante del Lago Valor: cada día se sientan cinco de las nueve parejas.
