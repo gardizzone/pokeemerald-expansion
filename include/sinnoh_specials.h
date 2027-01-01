@@ -28,11 +28,14 @@ void SinnohSpaTreatment(void);
 void SinnohUnownFormsCount(void);
 void SinnohCountAllMons(void);
 void SinnohGiratinaAltered(void);
+void SinnohSetMoveSplit(void);
 enum TrainerPicID SinnohTutorialBackPic(void);
 void SinnohLoadCounterpartMon(void);
 void SinnohStartCatchTutorial(void);
 
 void SinnohPlaceForeignOwMons(void);
 void SinnohRestoreForeignOwMonScripts(void);
+
+extern const u8 Sinnoh_EventScript_ChooseMoveSplit[];
 
 #endif // GUARD_SINNOH_SPECIALS_H

@@ -9224,7 +9224,8 @@ enum DamageCategory GetBattleMoveCategory(enum Move move)
     if (GetMoveCategory(move) == DAMAGE_CATEGORY_STATUS)
         return DAMAGE_CATEGORY_STATUS;
 
-    if (B_PHYSICAL_SPECIAL_SPLIT < GEN_4)
+    // The player chooses the split. Both sides of a link battle have to use the same one.
+    if (B_PHYSICAL_SPECIAL_SPLIT < GEN_4 && (!gSaveBlock2Ptr->moveSplitGen4 || (inBattle && gBattleTypeFlags & (BATTLE_TYPE_LINK | BATTLE_TYPE_RECORDED_LINK))))
     {
         if (inBattle)
             return gTypesInfo[GetBattleMoveType(move)].damageCategory;

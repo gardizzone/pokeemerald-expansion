@@ -49,6 +49,9 @@ extern const u8 gText_RowanIntro_ConfirmNameMale[];
 extern const u8 gText_RowanIntro_SoYoure[];
 extern const u8 gText_RowanIntro_RivalNameDialogue[];
 extern const u8 gText_RowanIntro_ConfirmRivalName[];
+extern const u8 gText_RowanIntro_SplitDialogue[];
+extern const u8 gText_RowanIntro_SplitChoiceGen3[];
+extern const u8 gText_RowanIntro_SplitChoiceGen4[];
 extern const u8 gText_RowanIntro_EndDialogue[];
 extern const u8 gText_RowanIntro_ControlInfoUnderstood[];
 extern const u8 gText_RowanIntro_HavePokeBall[];
@@ -179,6 +182,9 @@ enum RowanIntroState
     RI_RIVAL_RETURN,
     RI_RIVAL_CONFIRM_YESNO,
     RI_RIVAL_FADE_OUT,
+    RI_SPLIT_TEXT,
+    RI_SPLIT_MENU,
+    RI_SPLIT_MENU_INPUT,
     RI_END_DIALOGUE,
     RI_END_DIALOGUE_WAIT,
     RI_END_AVATAR_FADE_IN,
@@ -259,6 +265,17 @@ static const struct WindowTemplate sInfoMenuWindowTemplate =
     .baseBlock = 0x6D,
 };
 
+static const struct WindowTemplate sSplitMenuWindowTemplate =
+{
+    .bg = BG_TEXT,
+    .tilemapLeft = 2,
+    .tilemapTop = 2,
+    .width = 15,
+    .height = 4,
+    .paletteNum = 15,
+    .baseBlock = 0x6D,
+};
+
 static const struct WindowTemplate sRivalMenuWindowTemplate =
 {
     .bg = BG_TEXT,
@@ -290,6 +307,12 @@ static const struct MenuAction sInfoMenuActions[] =
     {gText_RowanIntro_ChoiceControlInfo, {NULL}},
     {gText_RowanIntro_ChoiceAdventureInfo, {NULL}},
     {gText_RowanIntro_ChoiceNoInfo, {NULL}},
+};
+
+static const struct MenuAction sSplitMenuActions[] =
+{
+    {gText_RowanIntro_SplitChoiceGen3, {NULL}},
+    {gText_RowanIntro_SplitChoiceGen4, {NULL}},
 };
 
 static const struct MenuAction sRivalMenuActions[] =
@@ -1306,8 +1329,32 @@ static void Task_RowanIntro(u8 taskId)
             ShowSlot(SLOT_A, &sGfx_Rowan, POS_CENTER, POS_Y);
             HideSlot(SLOT_A);
             StartSpriteFade(1 << SLOT_A, TRUE, 1);
-            sRI.state = RI_END_DIALOGUE;
+            sRI.state = RI_SPLIT_TEXT;
         }
+        break;
+    case RI_SPLIT_TEXT:
+        if (!sRI.fading)
+        {
+            PrintMessage(gText_RowanIntro_SplitDialogue);
+            sRI.state = RI_SPLIT_MENU;
+        }
+        break;
+    case RI_SPLIT_MENU:
+        if (IsMessageDone())
+        {
+            ShowListMenu(&sSplitMenuWindowTemplate, sSplitMenuActions, ARRAY_COUNT(sSplitMenuActions));
+            sRI.state = RI_SPLIT_MENU_INPUT;
+        }
+        break;
+    case RI_SPLIT_MENU_INPUT:
+        input = Menu_ProcessInputNoWrap();
+        if (input == MENU_NOTHING_CHOSEN || input == MENU_B_PRESSED)
+            break;
+        PlaySE(SE_SELECT);
+        CloseListMenu();
+        gSaveBlock2Ptr->moveSplitGen4 = input;
+        gSaveBlock2Ptr->moveSplitChosen = TRUE;
+        sRI.state = RI_END_DIALOGUE;
         break;
     case RI_END_DIALOGUE:
         if (!sRI.fading)

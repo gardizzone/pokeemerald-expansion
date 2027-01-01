@@ -100,6 +100,22 @@ gText_RowanIntro_ConfirmRivalName::
 	.string "{RIVAL}, is it? That's your friend's\n"
 	.string "name?$"
 
+gText_RowanIntro_SplitDialogue::
+	.string "One more thing, {PLAYER}.\p"
+	.string "How should it be decided whether a\n"
+	.string "move is physical or special?\p"
+	.string "By the move's type, as in the third\n"
+	.string "generation of games?\p"
+	.string "Or move by move, as in the fourth?\p"
+	.string "You may change your mind at any time\n"
+	.string "in the OPTION menu.$"
+
+gText_RowanIntro_SplitChoiceGen3::
+	.string "BY TYPE (GEN III)$"
+
+gText_RowanIntro_SplitChoiceGen4::
+	.string "BY MOVE (GEN IV)$"
+
 gText_RowanIntro_EndDialogue::
 	.string "All right, {PLAYER}, the time has come.\p"
 	.string "Your very own tale of grand adventure\n"
