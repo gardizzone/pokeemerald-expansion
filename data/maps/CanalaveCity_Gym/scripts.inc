@@ -327,14 +327,14 @@ CanalaveCity_Gym_Text_SNGuideInfo:
 
 @ BEGIN generated lift
 CanalaveCity_Gym_EventScript_LiftOn::
-	setmetatile 5, 8, 0x3DA, FALSE
-	setmetatile 6, 8, 0x3DB, FALSE
-	setmetatile 7, 8, 0x3DC, FALSE
-	setmetatile 5, 9, 0x228, FALSE
-	setmetatile 6, 9, 0x3E3, FALSE
-	setmetatile 7, 9, 0x22A, FALSE
-	setmetatile 5, 10, 0x3DD, FALSE
-	setmetatile 6, 10, 0x3DE, FALSE
-	setmetatile 7, 10, 0x3DF, FALSE
+	setmetatile 5, 8, 0x207, FALSE
+	setmetatile 6, 8, 0x256, FALSE
+	setmetatile 7, 8, 0x209, FALSE
+	setmetatile 5, 9, 0x20F, FALSE
+	setmetatile 6, 9, 0x257, FALSE
+	setmetatile 7, 9, 0x211, FALSE
+	setmetatile 5, 10, 0x214, FALSE
+	setmetatile 6, 10, 0x215, FALSE
+	setmetatile 7, 10, 0x216, FALSE
 	return
 @ END generated lift
