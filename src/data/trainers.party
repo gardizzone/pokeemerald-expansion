@@ -20697,6 +20697,68 @@ IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Ice Shard
 - Ingrain
 
+=== TRAINER_SN_SATURN_SHORE ===
+Name: SATURN
+Class: TRAINER_CLASS_GALACTIC_COMMANDER
+Pic: TRAINER_PIC_SINNOH_COMMANDER_SATURN
+Gender: Male
+Music: Aqua
+Double Battle: No
+AI: Smart Trainer
+
+Golbat
+Level: 34
+EVs: 60 Atk / 60 Spe
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+- Air Cutter
+- Bite
+- Confuse Ray
+- Supersonic
+
+Bronzor
+Level: 34
+EVs: 60 HP / 60 Atk
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+- Gyro Ball
+- Confusion
+- Hypnosis
+- Iron Defense
+
+Toxicroak @ Oran Berry
+Level: 36
+EVs: 60 Atk / 60 Spe
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+- Poison Jab
+- Revenge
+- Mud Bomb
+- Feint Attack
+
+
+=== TRAINER_SN_GRUNT_SHORE ===
+Name: GRUNT
+Class: TRAINER_CLASS_TEAM_GALACTIC
+Pic: TRAINER_PIC_SINNOH_GALACTIC_GRUNT_F
+Gender: Female
+Music: Aqua
+Double Battle: No
+AI: Basic Trainer
+
+Glameow
+Level: 32
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+- Fake Out
+- Scratch
+- Hypnosis
+- Feint Attack
+
+Golbat
+Level: 32
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+- Bite
+- Wing Attack
+- Supersonic
+- Astonish
+
 === TRAINER_SN_CLAUDE ===
 Name: CLAUDE
 Class: TRAINER_CLASS_AI_ASSISTANT

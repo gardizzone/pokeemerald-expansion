@@ -73,8 +73,8 @@
     {
       "local_id": "LOCALID_SN_VALOR_CYNTHIA",
       "graphics_id": "OBJ_EVENT_GFX_SINNOH_CYNTHIA",
-      "x": 47,
-      "y": 27,
+      "x": 46,
+      "y": 36,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 0,
@@ -85,16 +85,17 @@
       "flag": "FLAG_SN_HIDE_VALOR_CYNTHIA"
     },
     {
+      "local_id": "LOCALID_SN_CHASE_GRUNT_N",
       "graphics_id": "OBJ_EVENT_GFX_SINNOH_GALAXY_GRUNT_M",
-      "x": 42,
-      "y": 56,
+      "x": 45,
+      "y": 36,
       "elevation": 3,
-      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
       "movement_range_x": 0,
       "movement_range_y": 0,
-      "trainer_type": "TRAINER_TYPE_NORMAL",
-      "trainer_sight_or_berry_tree_id": "4",
-      "script": "ValorLakefront_EventScript_SNGrunt",
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "ValorLakefront_EventScript_SNChaseNorth",
       "flag": "FLAG_SN_HIDE_VL_GRUNT"
     },
     {
@@ -126,8 +127,8 @@
     {
       "local_id": "LOCALID_SN_VALOR_BARRY",
       "graphics_id": "OBJ_EVENT_GFX_SINNOH_BARRY",
-      "x": 46,
-      "y": 28,
+      "x": 45,
+      "y": 39,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 0,
@@ -228,6 +229,62 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Sinnoh_EventScript_OwMon_Bibarel",
       "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_SN_CHASE_GRUNT_S",
+      "graphics_id": "OBJ_EVENT_GFX_SINNOH_GALAXY_GRUNT_M",
+      "x": 39,
+      "y": 56,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "ValorLakefront_EventScript_SNChaseSouth",
+      "flag": "FLAG_SN_HIDE_CHASE_VALOR_S"
+    },
+    {
+      "local_id": "LOCALID_SN_SHORE_GUARD_1",
+      "graphics_id": "OBJ_EVENT_GFX_SINNOH_GALAXY_GRUNT_M",
+      "x": 42,
+      "y": 27,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "ValorLakefront_EventScript_SNShoreGuard",
+      "flag": "FLAG_SN_HIDE_CHASE_GUARDS"
+    },
+    {
+      "local_id": "LOCALID_SN_SHORE_GUARD_2",
+      "graphics_id": "OBJ_EVENT_GFX_SINNOH_GALAXY_GRUNT_F",
+      "x": 42,
+      "y": 28,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "ValorLakefront_EventScript_SNShoreGuard",
+      "flag": "FLAG_SN_HIDE_CHASE_GUARDS"
+    },
+    {
+      "local_id": "LOCALID_SN_SHORE_SATURN",
+      "graphics_id": "OBJ_EVENT_GFX_SINNOH_SATURN",
+      "x": 44,
+      "y": 27,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "ValorLakefront_EventScript_SNShore",
+      "flag": "FLAG_SN_HIDE_CHASE_SATURN"
     }
   ],
   "warp_events": [
@@ -312,6 +369,240 @@
       "var": "VAR_TEMP_F",
       "var_value": "0",
       "script": "ValorLakefront_EventScript_SNCollectorBlock"
+    },
+    {
+      "type": "trigger",
+      "x": 35,
+      "y": 55,
+      "elevation": 3,
+      "var": "VAR_SN_CHASE",
+      "var_value": "3",
+      "script": "ValorLakefront_EventScript_SNChaseSouth"
+    },
+    {
+      "type": "trigger",
+      "x": 36,
+      "y": 55,
+      "elevation": 3,
+      "var": "VAR_SN_CHASE",
+      "var_value": "3",
+      "script": "ValorLakefront_EventScript_SNChaseSouth"
+    },
+    {
+      "type": "trigger",
+      "x": 37,
+      "y": 55,
+      "elevation": 3,
+      "var": "VAR_SN_CHASE",
+      "var_value": "3",
+      "script": "ValorLakefront_EventScript_SNChaseSouth"
+    },
+    {
+      "type": "trigger",
+      "x": 38,
+      "y": 55,
+      "elevation": 3,
+      "var": "VAR_SN_CHASE",
+      "var_value": "3",
+      "script": "ValorLakefront_EventScript_SNChaseSouth"
+    },
+    {
+      "type": "trigger",
+      "x": 39,
+      "y": 55,
+      "elevation": 3,
+      "var": "VAR_SN_CHASE",
+      "var_value": "3",
+      "script": "ValorLakefront_EventScript_SNChaseSouth"
+    },
+    {
+      "type": "trigger",
+      "x": 40,
+      "y": 55,
+      "elevation": 3,
+      "var": "VAR_SN_CHASE",
+      "var_value": "3",
+      "script": "ValorLakefront_EventScript_SNChaseSouth"
+    },
+    {
+      "type": "trigger",
+      "x": 41,
+      "y": 55,
+      "elevation": 3,
+      "var": "VAR_SN_CHASE",
+      "var_value": "3",
+      "script": "ValorLakefront_EventScript_SNChaseSouth"
+    },
+    {
+      "type": "trigger",
+      "x": 42,
+      "y": 55,
+      "elevation": 3,
+      "var": "VAR_SN_CHASE",
+      "var_value": "3",
+      "script": "ValorLakefront_EventScript_SNChaseSouth"
+    },
+    {
+      "type": "trigger",
+      "x": 35,
+      "y": 54,
+      "elevation": 3,
+      "var": "VAR_SN_CHASE",
+      "var_value": "3",
+      "script": "ValorLakefront_EventScript_SNChaseSouth"
+    },
+    {
+      "type": "trigger",
+      "x": 36,
+      "y": 54,
+      "elevation": 3,
+      "var": "VAR_SN_CHASE",
+      "var_value": "3",
+      "script": "ValorLakefront_EventScript_SNChaseSouth"
+    },
+    {
+      "type": "trigger",
+      "x": 37,
+      "y": 54,
+      "elevation": 3,
+      "var": "VAR_SN_CHASE",
+      "var_value": "3",
+      "script": "ValorLakefront_EventScript_SNChaseSouth"
+    },
+    {
+      "type": "trigger",
+      "x": 38,
+      "y": 54,
+      "elevation": 3,
+      "var": "VAR_SN_CHASE",
+      "var_value": "3",
+      "script": "ValorLakefront_EventScript_SNChaseSouth"
+    },
+    {
+      "type": "trigger",
+      "x": 39,
+      "y": 54,
+      "elevation": 3,
+      "var": "VAR_SN_CHASE",
+      "var_value": "3",
+      "script": "ValorLakefront_EventScript_SNChaseSouth"
+    },
+    {
+      "type": "trigger",
+      "x": 40,
+      "y": 54,
+      "elevation": 3,
+      "var": "VAR_SN_CHASE",
+      "var_value": "3",
+      "script": "ValorLakefront_EventScript_SNChaseSouth"
+    },
+    {
+      "type": "trigger",
+      "x": 41,
+      "y": 54,
+      "elevation": 3,
+      "var": "VAR_SN_CHASE",
+      "var_value": "3",
+      "script": "ValorLakefront_EventScript_SNChaseSouth"
+    },
+    {
+      "type": "trigger",
+      "x": 42,
+      "y": 54,
+      "elevation": 3,
+      "var": "VAR_SN_CHASE",
+      "var_value": "3",
+      "script": "ValorLakefront_EventScript_SNChaseSouth"
+    },
+    {
+      "type": "trigger",
+      "x": 42,
+      "y": 38,
+      "elevation": 3,
+      "var": "VAR_SN_CHASE",
+      "var_value": "4",
+      "script": "ValorLakefront_EventScript_SNChaseNorth"
+    },
+    {
+      "type": "trigger",
+      "x": 43,
+      "y": 38,
+      "elevation": 3,
+      "var": "VAR_SN_CHASE",
+      "var_value": "4",
+      "script": "ValorLakefront_EventScript_SNChaseNorth"
+    },
+    {
+      "type": "trigger",
+      "x": 44,
+      "y": 38,
+      "elevation": 3,
+      "var": "VAR_SN_CHASE",
+      "var_value": "4",
+      "script": "ValorLakefront_EventScript_SNChaseNorth"
+    },
+    {
+      "type": "trigger",
+      "x": 45,
+      "y": 38,
+      "elevation": 3,
+      "var": "VAR_SN_CHASE",
+      "var_value": "4",
+      "script": "ValorLakefront_EventScript_SNChaseNorth"
+    },
+    {
+      "type": "trigger",
+      "x": 46,
+      "y": 38,
+      "elevation": 3,
+      "var": "VAR_SN_CHASE",
+      "var_value": "4",
+      "script": "ValorLakefront_EventScript_SNChaseNorth"
+    },
+    {
+      "type": "trigger",
+      "x": 47,
+      "y": 38,
+      "elevation": 3,
+      "var": "VAR_SN_CHASE",
+      "var_value": "4",
+      "script": "ValorLakefront_EventScript_SNChaseNorth"
+    },
+    {
+      "type": "trigger",
+      "x": 44,
+      "y": 31,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "1",
+      "script": "ValorLakefront_EventScript_SNShore"
+    },
+    {
+      "type": "trigger",
+      "x": 45,
+      "y": 31,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "1",
+      "script": "ValorLakefront_EventScript_SNShore"
+    },
+    {
+      "type": "trigger",
+      "x": 46,
+      "y": 31,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "1",
+      "script": "ValorLakefront_EventScript_SNShore"
+    },
+    {
+      "type": "trigger",
+      "x": 47,
+      "y": 31,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "1",
+      "script": "ValorLakefront_EventScript_SNShore"
     }
   ],
   "bg_events": [

@@ -1871,6 +1871,14 @@
 #define FLAG_SINNOH_FRONTIER_VISITED                        (SINNOH_FLAGS_START + 0xC7)
 #define FLAG_HIDE_SINNOH_FRONTIER_CAITLIN                   (SINNOH_FLAGS_START + 0xC8)
 
+// The Galactic Bomb chase
+#define FLAG_SN_HIDE_CHASE_213W                     (SINNOH_FLAGS_START + 0x8B)
+#define FLAG_SN_HIDE_CHASE_LOOKER                   (SINNOH_FLAGS_START + 0x8C)
+#define FLAG_SN_HIDE_CHASE_VALOR_S                  (SINNOH_FLAGS_START + 0x8D)
+#define FLAG_SN_HIDE_CHASE_GUARDS                   (SINNOH_FLAGS_START + 0x8E)
+#define FLAG_SN_HIDE_CHASE_SATURN                   (SINNOH_FLAGS_START + 0x8F)
+#define FLAG_SN_HIDE_CHASE_HOTEL                    (SINNOH_FLAGS_START + 0x90)
+
 #define SINNOH_FLAGS_END                            (SINNOH_FLAGS_START + 255)
 
 #define FLAGS_COUNT (SINNOH_FLAGS_END + 1)
