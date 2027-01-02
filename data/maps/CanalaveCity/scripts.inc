@@ -368,8 +368,7 @@ CanalaveCity_EventScript_SNVis_CANAL_BARRY_End:
 CanalaveCity_EventScript_SNBarry::
 	lock
 	faceplayer
-	checkitem ITEM_HM_STRENGTH
-	goto_if_eq VAR_RESULT, FALSE, CanalaveCity_EventScript_SNBarry_NoHM
+	@ He fights at once, as in Platinum: the boat to Iron Island, where HM Strength is, leaves from behind him
 	msgbox CanalaveCity_EventScript_SNBarry_Intro, MSGBOX_DEFAULT
 	closemessage
 	switch VAR_STARTER_MON
@@ -395,10 +394,6 @@ CanalaveCity_EventScript_SNBarry_After:
 	release
 	end
 
-CanalaveCity_EventScript_SNBarry_NoHM:
-	msgbox CanalaveCity_EventScript_SNBarry_NoHMT, MSGBOX_DEFAULT
-	release
-	end
 CanalaveCity_EventScript_SNBarry_Intro:
 	.string "BARRY: Whoops! Hey, {PLAYER}!\p"
 	.string "You’re going to challenge the Gym\n"
@@ -423,16 +418,6 @@ CanalaveCity_EventScript_SNBarry_Post:
 	.string "and toughen up some more.\p"
 	.string "Yeah, train at Iron Island! That’s what\n"
 	.string "I did before going to the Gym!$"
-
-CanalaveCity_EventScript_SNBarry_NoHMT:
-	.string "BARRY: Hey, you’re here! Finally!\p"
-	.string "Oh, but what the...\p"
-	.string "Aww, you haven’t gone to Iron Island,\n"
-	.string "have you?\p"
-	.string "You didn’t get the HM Strength, did\n"
-	.string "you?\p"
-	.string "Aww, sheesh! I’ll wait here for you!\n"
-	.string "Hurry up and go already!$"
 
 CanalaveCity_EventScript_SNCANALAVECITYBARRY_T0::
 	goto_if_set FLAG_SN_HIDE_CANAL_BARRY, CanalaveCity_EventScript_SNCANALAVECITYBARRY_T0_End
